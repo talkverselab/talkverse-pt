@@ -12,6 +12,8 @@
   - 플랫폼 폴더(android·ios·linux·macos·web·windows) 와 `.gitignore`·`analysis_options.yaml` 수정 — 이 세션 이전부터 있던 것, **`ios/Runner.xcodeproj/project.pbxproj` 는 checkout 금지**. `ios/Podfile`·`Podfile.lock`·swiftpm 폴더·`macos/Podfile` 도 미추적.
   - `data/review/scene/<편>/`·`<편>_f/` 20폴더(장면 컷 그림 사본, 폴더당 약 1.2MB) — 게시본은 art 저장소 `~/talkverse/pt-art`·R2. 공개 저장소에 그림을 넣을지 정하지 않아 커밋 안 함.
   - `data/review/grok/out/*.md`·`run_1118.log`(Grok 답·로그), `data/review/art/ref_*.{png,jpg}`, `tools/zealot_push.sh`.
+- **11-29 임시 파일 정리(uk 전달, 사용자 지시)**: 지운 것 = `ios/Pods`(204K)·빈 음성 로그 2개·이 세션 scratchpad — 합 약 0.4MB(build/·.dart_tool/·android/.gradle·__pycache__·.wrangler 는 11-28 에 이미 없음). 내장 여유 80GB. 남긴 것: 음성 원본 `~/tts_work/pt/wav`·참고 음성·작은 실행 로그, 커밋 안 한 작업물, 다른 pt 세션의 scratchpad(`b27c4cb8…`).
+- **11-29 공지 반영할 것(다시 열리면)**: 음성 미달 조각은 가장 나은 판을 그대로 쓰고 추가 재생성은 닫힘(사용자) → 아래 「33조각 재생성」은 하지 않는다. 화면 단계 이름 R→L(절벽 R1~R5→L0~L4, 회화 R0~R5→L0~L5, 내부 키는 그대로)·`~/talkverse/VI_STANDARD.md` 항목 확인·언어감각 무료 S5 는 아직 안 함.
 - **지울 후보(확인 뒤)**: `~/tts_work/pt/rescore_1124_bak`·`trim_1124_bak`·`mp4_1124_bak`(합 약 13MB, 재생성 끝난 뒤).
 - **사용자(또는 uk)에게 물을 것**: ① iOS 앱 시작 때 구매 복원 확인을 넣을지(uk 결정 대기) ② 묶은 상태 받아쓰기 검사를 나머지 997조각에도 돌릴지 ③ 장면 「매칭」·purpose `"dating"` 도 바꿀지 ④ 메모리 규칙 「음성은 낮에도 가능」은 권한 정책이 막아 저장 못 함 — 필요하면 사용자가 직접.
 
