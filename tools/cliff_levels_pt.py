@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""절벽구간 분석(2026-12-01 확정 방식, 분석만 — 앱의 구간·단원·기록 키는 바꾸지 않는다).
+  ~/.venvs/pt_nlp/bin/python tools/cliff_levels_pt.py   → data/review/cliff_levels_pt.json
+끊는 법은 공용 도구(~/talkverse/vi/tools/freq/cliff_levels.py)와 같다: ① 전체 55·60% 직전 = L0A·L0B 끝
+② L0 를 뺀 나머지의 55% 직전 = L1 끝 ③ L0·L1 을 뺀 나머지의 60·70·80% 직전 = L2·L3·L4 끝.
+빈도표 = data/cliff/pt_PT_top5000_lemma.csv(기본형 5,000개). 분모는 이 표의 합(공용 도구와 같게) —
+말뭉치 전체 합(TOTAL)을 분모로 한 값도 alt 로 함께 낸다(표 밖 꼬리가 5.8% 라 L3·L4 는 표 밖).
+회화 = 남성판 묶음 65편. 낱말은 기본형으로 맞춘다(말뭉치와 같은 규칙: 접어 분리·축약형 풀기·숫자 제외 → spaCy, 기본형·표면형 중 앞선 순위). {name}·등장인물 이름은 뺀다."""
+import csv, json, re, sys
+from collections import Counter
+from pathlib import Path
+import spacy
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'tools'))
+from rd_pt import rd  # noqa: E402
+
+TOTAL = 971578  # 말뭉치 전체 토큰(data/cliff/README.md)
+NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
+rows = list(csv.DictReader(open(ROOT / 'data/cliff/pt_PT_top5000_lemma.csv', encoding='utf-8-sig')))
+f = [int(r['count']) for r in rows]
+words = [r['lemma'] for r in rows]
+
+
+def ends(start, targets, base):
+    s, out, ti = 0, [], 0
+    for i in range(start, len(f)):
+        s += f[i]
+        while ti < len(targets) and s / base * 100 >= targets[ti]:
+            out.append(i); ti += 1
+    return out
+
+
+def levels(total=None):
+    tail = (total - sum(f)) if total else 0
+    a, b = ends(0, [55, 60], sum(f) + tail)
+    l1 = ends(b, [55], sum(f[b:]) + tail)
+    rest = ends(l1[0], [60, 70, 80], sum(f[l1[0]:]) + tail) if l1 else []
+    return [a, b] + l1 + rest
+
+
+E_ = levels()
+tot = sum(f)
+table, prev = [], 0
+for n, e in zip(NAMES, E_):
+    sh = sum(f[prev:e]) / tot * 100
+    table.append({'level': n, 'from': prev + 1, 'to': e, 'words': e - prev, 'share': round(sh, 2),
+                  'cum': round(sum(f[:e]) / tot * 100, 2), 'per100': round(sh / (e - prev) * 100, 2),
+                  'cum_corpus': round(sum(f[:e]) / TOTAL * 100, 2)})
+    prev = e
+
+# ── 회화 ──
+# 말뭉치를 셀 때와 같은 규칙(tools/pt_cliff.py 에서 그대로 읽음): 접어 분리, 전치사 축약형 → 두 원형(na → em+o), 숫자 제외
+src = (ROOT / 'tools/pt_cliff.py').read_text(encoding='utf-8')
+ns = {'re': re}
+exec(src[src.index('CL = r'):src.index('def text_of')] + src[src.index('CONTR = {}'):src.index('valid_cache')], ns)
+split_clitics, CONTR = ns['split_clitics'], ns['CONTR']
+rank = {}
+for i, w in enumerate(words):
+    rank.setdefault(w, i + 1)
+nlp = spacy.load('pt_core_news_sm', disable=['parser', 'ner'])
+d = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8'))
+eps = d if isinstance(d, list) else d.get('dialogues') or d.get('episodes')
+cast = {n.lower() for e in eps for v in e.get('speakers', {}).values() for n in re.findall(r'[^\W\d_]+', v.replace('{name}', ''))}
+lines = []  # (region, [rank…])
+for e in eps:
+    for t in e['turns']:
+        rs = []
+        for tok in nlp(split_clitics(t['tl'].replace('{name}', ' '))):
+            low = tok.text.lower()
+            if tok.pos_ in ('PUNCT', 'SYM', 'NUM', 'SPACE', 'X') or not tok.text.isalpha() or low in cast:
+                continue
+            if low in CONTR and tok.pos_ in ('ADP', 'DET'):
+                rs += [(rank.get(x, 99999), x) for x in CONTR[low]]
+                continue
+            lem = low if tok.pos_ == 'PROPN' else tok.lemma_.lower()
+            rs.append((min(rank.get(lem, 99999), rank.get(low, 99999)), lem if lem in rank else low))
+        if rs:
+            lines.append((e['region'], rs))
+alltok = [x for _, rs in lines for x in rs]
+seen = {w for _, w in alltok}
+prev = 0
+for row in table:
+    e = row['to']
+    row['known'] = round(sum(r <= e for r, _ in alltok) / len(alltok) * 100, 1)
+    row['full_lines'] = round(sum(all(r <= e for r, _ in rs) for _, rs in lines) / len(lines) * 100, 1)
+    row['in_dialogue'] = round(sum(w in seen for w in words[prev:e]) / (e - prev) * 100, 1)
+    prev = e
+stages = []
+for reg in sorted({r for r, _ in lines}):
+    tk = [x for r, rs in lines if r == reg for x in rs]
+    ln = [rs for r, rs in lines if r == reg]
+    stages.append({'stage': reg, 'episodes': sum(e['region'] == reg for e in eps), 'tokens': len(tk),
+                   'known': [round(sum(r <= e for r, _ in tk) / len(tk) * 100, 1) for e in E_],
+                   'full': [round(sum(all(r <= e for r, _ in rs) for rs in ln) / len(ln) * 100, 1) for e in E_]})
+beyond = Counter(w for r, w in alltok if r > E_[-1])
+
+ko = {r['word']: r['ko'].strip() for r in csv.DictReader(open(ROOT / 'assets/data/freq/lang_pt_top.csv', encoding='utf-8-sig'))}
+for r in csv.DictReader(open(ROOT / 'data/freq/ko_fill_pt_PT.csv', encoding='utf-8')):
+    if not ko.get(r['word']):
+        ko[r['word']] = r['ko'].strip()
+out = {
+    'lang': 'pt-PT', 'table_words': len(f), 'table_share_of_corpus': round(tot / TOTAL * 100, 2),
+    'ends': E_, 'levels': table, 'alt_corpus_total_ends': levels(TOTAL),
+    'dialogue': {'episodes': len(eps), 'lines': len(lines), 'tokens': len(alltok), 'stages': stages,
+                 'beyond_L4_types': len(beyond), 'beyond_L4_top': beyond.most_common(40)},
+    'freq': f,
+    'words': [[w, rd(w), ko.get(w, ''), int(w in seen)] for w in words[:E_[-1]]],
+}
+dst = ROOT / 'data/review/cliff_levels_pt.json'
+json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+for r in table:
+    print(r)
+print('말뭉치 전체 분모:', out['alt_corpus_total_ends'], '· 회화', out['dialogue']['episodes'], '편', len(lines), '줄', len(alltok), '낱말 · L4 밖 낱말', len(beyond))
+for s in stages:
+    print(s)
+print(beyond.most_common(25))
+print('뜻 없음', sum(1 for w in out['words'] if not w[2]), '/ 잡음 표시', sum(1 for w in out['words'] if w[2] == '-'))
