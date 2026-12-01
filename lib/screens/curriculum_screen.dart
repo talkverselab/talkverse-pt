@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../services/usage.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -445,6 +446,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+
+  @override
+  void initState() {
+    super.initState();
+    Usage.dialogue(d.id); // 열람 기록 — 커리큘럼으로 연 편도 같은 편 id(잠긴 단계는 고를 수 없음)
+  }
 
   @override
   void dispose() {

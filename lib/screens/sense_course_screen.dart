@@ -6,6 +6,8 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/embed_env.dart';
 import '../core/l10n.dart';
+import '../core/level_label.dart';
+import '../services/usage.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
@@ -106,7 +108,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
 
   Future<void> _open(int index) async {
     final d = _data;
-    // 2급부터 이용권(PAYWALL_SPEC §2, 서버 freeSenseLevels)
+    // 무료는 S5 까지, S6부터 이용권(서버 freeSenseLevels, VI_STANDARD §3)
     if (d != null && !await Access.unlock(context, Access.senseLevelOpen(SenseCourse.levelOrd(SenseCourse.flat(d), index)))) {
       if (mounted) setState(() {});
       return;
@@ -147,7 +149,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
         child: Row(children: [
           Expanded(
-            child: Text('${lv['id']}  ${lv['title']}',
+            child: Text('${senseLabel('${lv['id']}')}  ${lv['title']}',
                 style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           ),
           if (!open) const LockIcon(),
@@ -215,7 +217,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      setState(() => _all = all);
+      if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}'); // 열람 기록
     });
   }
 
@@ -254,7 +259,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title'] ?? ''}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel('${lv['id']}')} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title'] ?? ''}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

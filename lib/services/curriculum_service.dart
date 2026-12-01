@@ -339,7 +339,7 @@ class CurriculumService {
   /// 단계 목록 — 비어 있으면(JSON 없음·실패) 옛 동작(회화 레벨 R) 그대로.
   List<CurStage> stages = const [];
   /// 이용권 없이 여는 문법 스텝 수·언어감각 급 수(PAYWALL_SPEC §2, 서버 JSON 최상위).
-  int freeSteps = 2, freeSenseLevels = 1;
+  int freeSteps = 2, freeSenseLevels = 5; // S5 까지 무료(전 언어 통일 11-29)
   int planRev = 0;
   bool get stageMode => stages.isNotEmpty;
 
@@ -348,7 +348,7 @@ class CurriculumService {
   void applyPlan(Map<String, dynamic> j) {
     planRev = (j['rev'] as num?)?.toInt() ?? 0;
     freeSteps = (j['freeSteps'] as num?)?.toInt() ?? 2;
-    freeSenseLevels = (j['freeSenseLevels'] as num?)?.toInt() ?? 1;
+    freeSenseLevels = (j['freeSenseLevels'] as num?)?.toInt() ?? 5;
     stages = [
       for (final s in (j['stages'] as List? ?? const []))
         if (s is Map) CurStage.fromJson(s)

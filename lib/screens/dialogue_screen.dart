@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
+import '../services/usage.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
@@ -215,12 +216,18 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    _logView();
   }
 
   @override
   void dispose() {
     DialogueAudio.instance.stop();
     super.dispose();
+  }
+
+  /// 열람 기록 — 잠긴 편은 자물쇠만 보이므로 세지 않는다(결제로 열리면 그때).
+  void _logView() {
+    if (Access.dialogueOpen(d)) Usage.dialogue(d.id);
   }
 
   void _openPlay({int at = 0}) => openFull(context, (_) => _PlayFull(dialogue: d, at: at));
@@ -237,12 +244,12 @@ class _DialogueScreenState extends State<DialogueScreen> {
               const SizedBox(height: 12),
               Text(tr('이용권으로 열리는 회화예요'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
               const SizedBox(height: 6),
-              Text(tr('1단계(레벨 0·1) 회화는 무료예요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+              Text(tr('1단계(입문·L1) 회화는 무료예요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
               const SizedBox(height: 18),
               FilledButton(
                 onPressed: () async {
                   await Access.unlock(context, false);
-                  if (mounted) setState(() {});
+                  if (mounted) setState(_logView);
                 },
                 child: Text(tr('이용권 보기')),
               ),

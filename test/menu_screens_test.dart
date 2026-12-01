@@ -32,7 +32,7 @@ void main() {
       expect(find.textContaining('(+5)'), findsOneWidget);
       await t.tap(find.textContaining('회화 단어 포함'));
       await t.pump();
-      await t.tap(find.text('R1 · 1-55'));
+      await t.tap(find.text('L0A · 1-55'));
       await t.pump();
       expect(find.text('#1-20'), findsOneWidget);
       expect(t.takeException(), isNull);

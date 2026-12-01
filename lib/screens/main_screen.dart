@@ -423,7 +423,7 @@ class _MenuGrid extends StatelessWidget {
             builder: (_) => const CustomScriptScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: tr('R1~R5 · 2,000어'), badge: 'F', color: AppColors.lusa,
+        _MenuItem(label: tr('절벽 단어'), sub: tr('L0A~L3 · 2,000어'), badge: 'F', color: AppColors.lusa,
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어 퀴즈'), sub: tr('3단계 · 4지선다 10문제'), badge: 'Q', color: AppColors.irregular,
           builder: (_) => const WordQuizHome()),

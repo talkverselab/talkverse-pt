@@ -16,7 +16,7 @@ void main() {
     svc.applyPlan({
       'rev': 2,
       'freeSteps': 2,
-      'freeSenseLevels': 1,
+      'freeSenseLevels': 5,
       'stages': [
         {'n': 1, 'title': '1단계', 'dialogueIds': [], 'free': true},
         {'n': 2, 'title': '2단계', 'dialogueIds': [], 'free': false},
@@ -26,7 +26,7 @@ void main() {
   });
   tearDown(() => svc.applyPlan(const {'rev': 0, 'stages': []}));
 
-  test('이용권 없음: 1단계·R0·R1·문법 1~2·언어감각 1급만 열림', () {
+  test('이용권 없음: 1단계·R0·R1·문법 1~2·언어감각 S1~S5만 열림', () {
     expect(Access.stageOpen('1'), isTrue);
     expect(Access.stageOpen('2'), isFalse);
     expect(Access.stageOpen('3'), isFalse);
@@ -37,8 +37,8 @@ void main() {
     expect(Access.dialogueOpen(d('R5')), isFalse);
     expect(Access.grammarStepOpen(2), isTrue);
     expect(Access.grammarStepOpen(3), isFalse);
-    expect(Access.senseLevelOpen(1), isTrue);
-    expect(Access.senseLevelOpen(2), isFalse);
+    expect(Access.senseLevelOpen(5), isTrue);
+    expect(Access.senseLevelOpen(6), isFalse);
   });
 
   test('서버 값이 무료 한도를 바꾼다', () {

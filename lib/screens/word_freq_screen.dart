@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/l10n.dart';
+import '../core/level_label.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
@@ -42,11 +43,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static Map<String, _Region> get _regions => {
         'ALL': _Region(tr('전체'), AppColors.sumi),
-        'R1': _Region('R1 · 1-${kCliffsPt[0]}', AppColors.beni),
-        'R2': _Region('R2 · ${kCliffsPt[0] + 1}-${kCliffsPt[1]}', AppColors.beniLight),
-        'R3': _Region('R3 · ${kCliffsPt[1] + 1}-${kCliffsPt[2]}', AppColors.kinDeep),
-        'R4': _Region('R4 · ${kCliffsPt[2] + 1}-${kCliffsPt[3]}', AppColors.matcha),
-        'R5': _Region('R5 · ${kCliffsPt[3] + 1}-$kWordCap', AppColors.muted),
+        'R1': _Region('L0A · 1-${kCliffsPt[0]}', AppColors.beni),
+        'R2': _Region('L0B · ${kCliffsPt[0] + 1}-${kCliffsPt[1]}', AppColors.beniLight),
+        'R3': _Region('L1 · ${kCliffsPt[1] + 1}-${kCliffsPt[2]}', AppColors.kinDeep),
+        'R4': _Region('L2 · ${kCliffsPt[2] + 1}-${kCliffsPt[3]}', AppColors.matcha),
+        'R5': _Region('L3 · ${kCliffsPt[3] + 1}-$kWordCap', AppColors.muted),
         'C': _Region(tr('회화'), AppColors.ai),
       };
 
@@ -236,7 +237,7 @@ class _UnitBlock extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                     decoration: BoxDecoration(color: region.color, borderRadius: BorderRadius.circular(2)),
-                    child: Text(first.region == 'C' ? tr('회화') : first.region, style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
+                    child: Text(first.region == 'C' ? tr('회화') : cliffLabel(first.region), style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
                   ),
               ],
             ),

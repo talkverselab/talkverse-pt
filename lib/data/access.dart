@@ -5,7 +5,7 @@ import '../services/dialogue_service.dart';
 import 'entitlement.dart';
 
 /// 무료/유료 범위(~/talkverse/PAYWALL_SPEC.md, 2026-11-23 uk 의 정함 — 사용자 「1 2 모두 진행」).
-/// 무료 = 커리큘럼 1단계 · 회화 R0·R1(옛 이야기 L1 포함) · 글자/발음/단어 기본 · 문법 1~2스텝 · 언어감각 1급.
+/// 무료 = 커리큘럼 1단계 · 회화 R0·R1(옛 이야기 L1 포함) · 글자/발음/단어 기본 · 문법 1~2스텝 · 언어감각 S1~S5.
 /// 그 밖은 이용권(lang_pt_* 또는 all_*). 한도는 서버 커리큘럼 JSON(단계 free · freeSteps · freeSenseLevels)이 정하고, 없으면 위 기본.
 /// 잠긴 곳은 숨기지 않고 자물쇠 → 결제 화면(애플 3.1.1·2.1).
 class Access {

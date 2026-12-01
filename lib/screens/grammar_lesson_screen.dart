@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
+import '../services/usage.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
 import '../services/tts_service.dart';
@@ -124,10 +125,10 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               : IconButton(
                                   tooltip: tr('테스트'),
                                   icon: const Icon(Icons.quiz, color: AppColors.rojo),
-                                  onPressed: () => Navigator.push(
-                                    context,
-                                    MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
-                                  ),
+                                  onPressed: () {
+                                    Usage.grammar(l.number);
+                                    Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)));
+                                  },
                                 ),
                           // 3스텝부터 이용권(PAYWALL_SPEC §2, 서버 freeSteps)
                           onTap: () async {
@@ -136,6 +137,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               return;
                             }
                             if (!context.mounted) return;
+                            Usage.grammar(l.number);
                             await Navigator.push(context, MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)));
                             if (mounted) setState(() {});
                           },
