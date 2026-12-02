@@ -31,8 +31,27 @@ class DialogueAudio {
   }
 
   /// 음성을 끝까지 재생한다. 음성이 없거나 재생에 실패하면 false(부르는 쪽이 TTS 로 넘긴다).
-  Future<bool> play(String episodeId, DialogueTurn t, {double rate = 1.0}) async {
-    final l = line(episodeId, t);
+  Future<bool> play(String episodeId, DialogueTurn t, {double rate = 1.0}) => playLine(line(episodeId, t), rate: rate, tag: '$episodeId/${t.num}');
+
+  /// L0 자주 쓰는 문장 — 서버 음성 목록에서 편 id 가 `l0_` 로 시작하는 줄을 **문장 글자**로 찾는다(uk 2026-12-02, 베트남어앱 방식).
+  /// 학습자 성별 판이 먼저, 없으면 다른 판.
+  AudioLine? sentenceLine(String text) {
+    final want = LearnerPrefs.isFemale ? 'f' : 'm', n = _norm(text);
+    AudioLine? other;
+    for (final e in ContentSync.instance.audioIndex.entries) {
+      if (!e.key.startsWith('l0_')) continue;
+      for (final voices in e.value.values) {
+        for (final v in voices.entries) {
+          if (_norm(v.value.text) != n) continue;
+          if (v.key == want) return v.value;
+          other ??= v.value;
+        }
+      }
+    }
+    return other;
+  }
+
+  Future<bool> playLine(AudioLine? l, {double rate = 1.0, String tag = ''}) async {
     if (l == null) return false;
     final my = ++_gen;
     try {
@@ -57,7 +76,7 @@ class DialogueAudio {
       }
       return true;
     } catch (e) {
-      debugPrint('DialogueAudio: 재생 실패 $episodeId/${t.num} $e');
+      debugPrint('DialogueAudio: 재생 실패 $tag $e');
       return false;
     }
   }
@@ -79,6 +98,12 @@ String ttsText(String tl) => (LearnerPrefs.name.value.isNotEmpty ? tl.replaceAll
     .replaceAll(RegExp(r'\{[a-z_]+\}'), '')
     .replaceAll(RegExp(r'[«»]|[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]', unicode: true), '')
     .trim();
+
+/// L0 문장 하나 읽기: 녹음이 있으면 그것, 없으면 기기 음성.
+Future<void> speakSentence(String text) async {
+  if (await DialogueAudio.instance.playLine(DialogueAudio.instance.sentenceLine(text), tag: 'l0')) return;
+  await TtsService.instance.speak(text);
+}
 
 /// 턴 하나 읽기: 생성 음성이 있으면 그것, 없으면 기기 음성. 끝날 때까지 기다린다.
 Future<void> speakTurn(Dialogue d, DialogueTurn t, {double rate = 1.0}) async {

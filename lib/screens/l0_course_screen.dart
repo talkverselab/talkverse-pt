@@ -10,13 +10,13 @@ import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
-import '../services/tts_service.dart';
+import '../services/dialogue_audio.dart';
 import '../services/usage.dart';
 
 /// L0 「자주 쓰는 문장」 — 200문장, 하루 20문장 × 10일(베트남어앱 l0_course_screen 의 틀, 2026-12-02 사용자 지시 「L0 는 리뷰 없이 바로 게시」).
 /// 2일차부터 **맨 위에 누적 복습(필수)** = 플래시카드: 한국어 뜻을 보고 말해 본 뒤 뒤집고, 아는 문장만 체크. 「달성률 보기」로 언제든 끝낸다.
 /// 달성률 = 복습한 문장 가운데 체크한(아는) 문장의 비율 — 낮아도 그대로 보여 주고, 꾸짖는 말 없이 칭찬만 한다.
-/// 자료 `assets/data/sentences/l0_sentences_pt.json`(만들기 tools/l0_sentences_pt.py). 무료. 소리는 녹음이 올라오기 전까지 기기 TTS.
+/// 자료 `assets/data/sentences/l0_sentences_pt.json`(만들기 tools/l0_sentences_pt.py). 무료. 소리는 서버 음성 목록(편 id `l0_…`)에 녹음이 있으면 녹음, 없으면 기기 TTS.
 class L0Item {
   final String id, tl, rd, ko;
   const L0Item(this.id, this.tl, this.rd, this.ko);
@@ -237,7 +237,7 @@ class _L0DayScreenState extends State<L0DayScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -308,7 +308,7 @@ class L0Card extends StatelessWidget {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppColors.line)),
           child: InkWell(
             borderRadius: BorderRadius.circular(12),
-            onTap: () => TtsService.instance.speak(item.tl),
+            onTap: () => speakSentence(item.tl),
             child: Padding(
               padding: const EdgeInsets.fromLTRB(14, 11, 8, 11),
               child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -373,7 +373,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
 
   @override
   void dispose() {
-    TtsService.instance.stop();
+    DialogueAudio.instance.stop();
     super.dispose();
   }
 
@@ -418,7 +418,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
           borderRadius: BorderRadius.circular(16),
           onTap: () {
             setState(() => _open = !_open);
-            if (_open) TtsService.instance.speak(x.tl);
+            if (_open) speakSentence(x.tl);
           },
           child: Container(
             padding: const EdgeInsets.all(20),
@@ -430,7 +430,7 @@ class _L0ReviewScreenState extends State<L0ReviewScreen> {
               if (_open) ...[
                 Text(x.tl, textAlign: TextAlign.center, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900, color: AppColors.beni, height: 1.35)),
                 if (x.rd.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 6), child: KoReadingText(x.rd, textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight))),
-                IconButton(tooltip: tr('다시 듣기'), icon: const Icon(Icons.volume_up, color: AppColors.beni), onPressed: () => TtsService.instance.speak(x.tl)),
+                IconButton(tooltip: tr('다시 듣기'), icon: const Icon(Icons.volume_up, color: AppColors.beni), onPressed: () => speakSentence(x.tl)),
               ] else ...[
                 Text(tr('포르투갈어로 말해 보세요'), style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.beni)),
                 const SizedBox(height: 6),
