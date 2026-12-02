@@ -1,6 +1,13 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-11-07
 
-규칙은 `CLAUDE.md`(서명 §1·Zealot §8·판 §9·회화 원칙 §10), 언어앱 공통 절차는 `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`.
+기준 = `~/talkverse/VI_STANDARD.md`·`~/talkverse/NOTICES.md`·이 파일. 저장소의 CLAUDE.md 는 12-02 밤 사용자 지시로 지움(새로 만들지 않음).
+
+## 운영 사실(12-02 CLAUDE.md 에서 옮김)
+- **이름·ID**: Zealot 앱 이름 「포르투갈어유니버스」(바꾸면 Zealot 에 새 앱이 생김). Android applicationId `com.talkverse.portuguese_universe`, iOS 번들 ID `com.talkverse.portugueseUniverse`. 로그인 client_id `pt`. 공개 저장소 `talkverselab/talkverse-pt` — 자막·말뭉치 제공처·작품 이름과 원문은 어디에도 넣지 않는다.
+- **서명 키 — 새로 만들지 말 것**: SHA-1 `9cc4bc932638be43a3982df20b71c4750288476b`(alias `androiddebugkey`). CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64` 로 복원해 서명. 백업 = Doppler `keys/prd` 의 `SIGNKEY_*`(내용이 같은 다른 앱 이름으로 저장 — `SIGNKEY_INDEX` 참조) + PC `D:\backup\signing_keys\talkverse-pt\`. 로컬 `android/key.properties`·`signing-key.jks` 는 이미 같은 키(커밋 금지). **M4·M6 의 `~/.android/debug.keystore` 는 다른 키 — 복사하지 말 것.** 설치 실패 시 앱을 지우지 말고 `apksigner verify --print-certs` 로 SHA-1 부터 확인.
+- **빌드·배포**: master 푸시 → GitHub Actions `release.yml` 이 서명 APK + `latest.json` 을 `latest` 릴리스에 올림(빌드 번호 = 실행 번호, `**.md` 만 바뀐 푸시는 빌드 안 함 — `[skip ci]` 도). 앱 안 「앱 업데이트」로 설치. Zealot = CI APK 를 받아 올림: `gh release download latest -R talkverselab/talkverse-pt -p '*.apk'` → `~/Library/Android/sdk/build-tools/36.0.0/apksigner verify --print-certs` 로 SHA-1 확인 → `~/bin/zealot-upload <apk> "포르투갈어유니버스" -c "<한 줄>"`(또는 `bash tools/zealot_push.sh`). PC 백업 `scp` → `pc:"D:/OneDrive/app project/talkverse-pt/talkverse-pt-latest.apk"`. iOS 는 `tools/ios_release.sh`(11-23부터 단독 iOS 멈춤). 폰 케이블 설치는 `adb -s R3CY20HDN2K install --user 0 -r <apk>`(듀얼 프로필에 두 번 깔리지 않게).
+- **서버 원고 올리기**: `python3 tools/script_publish.py --publish` — 회화 성별판 묶음·문법·언어감각·커리큘럼 중 앱 안 기준표(`assets/data/script_rev.json`)와 달라진 파일만 올리고 rev 를 올린다. 규격 `docs/CONTENT_SYNC.md` §6.
+- **표시 언어**: UI 문구는 `tr()`/`trf()` 로 감싸고 `lib/core/l10n_dict.dart` 의 En·Ja·Zh 사전에 한 줄씩 넣는다(콘텐츠는 번역 대상 아님). 화면 바닥 여백은 `bottomInset(context)`, 플랫폼 판단은 `lib/core/platform.dart`.
 
 ## ▶ 12-01 화면 표기·베트남어 기준 반영(9db169c, Android 빌드 33)
 - **한 것(VI_STANDARD §1~§4, 화면 글자만 — 내부 키 R1~R5·`r1_` 편 id·경로·page id 그대로)**:
