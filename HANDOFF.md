@@ -28,7 +28,9 @@
 ## 12-02 L0 「자주 쓰는 문장」 초안(사용자 지시, uk 전달)
 - Claude 초안 **200문장**(하루 20문장 × 10일, 뒤로 갈수록 길어짐): 원본 `data/review/l0/l0_src.txt`(포르투갈어 | 뜻), 묶음 `data/review/l0/l0_sentences_pt.json`(독음은 `rd_pt` 규칙). 만들기·재기 `~/.venvs/pt_nlp/bin/python tools/l0_sentences_pt.py`.
 - L0 낱말(빈도 1~55위) **55/55 = 100%** 가 문장에 나옴(목표 95%). 문장 낱말의 약 85%가 L0 낱말.
-- 남은 것(기다림): Gemini·Grok 검수, 음성, 앱 반영(assets 에는 아직 안 넣음). 독음은 규칙으로 만든 것이라 사람이 보지 않았다.
+- **12-02 저녁 바로 게시(사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)**: 스스로 한 번 훑어 3곳 고침(connosco, querer·estas 독음). 앱 화면 `lib/screens/l0_course_screen.dart`(vi 틀: 하루 20문장, 2일차부터 누적 복습 플래시카드·달성률·칭찬만), 홈 「기초」 첫 칸 「L0 자주 쓰는 문장」, 묶음 `assets/data/sentences/l0_sentences_pt.json`, 무료. 열람 기록 `l0/day1`~`l0/day10`, 화면 목록 86개(free 43·pro 43).
+- 음성: 지금은 기기 TTS. 녹음은 uk 가 밤 묶음에 넣음 — 문장 목록 = `assets/data/sentences/l0_sentences_pt.json`(id s001~s200, `tl`). 녹음이 올라와도 화면이 그것을 틀게 하는 연결은 아직 없음(DialogueAudio 는 회화 편·턴 기준) — 올라오면 연결할 것.
+- 그림: 그리지 않음(사용자가 pt 창에서 직접 말할 때까지). 독음은 규칙으로 만든 것이라 사람이 다 보지는 않았다.
 
 ## ▶ 12-02 지금 상태 — 구간 결정 대기
 - 아티팩트는 언어마다 한 개 「포르투갈어 절벽구간과 진행률」 = https://claude.ai/artifact/NowDF74BuStHFY3bgVJhma (진행률 아티팩트를 따로 만들지 않음). 페이지 HTML 은 저장소에 없음 — 고칠 때 아티팩트를 읽어 와서 고친다.

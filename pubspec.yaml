@@ -66,6 +66,7 @@ flutter:
     - assets/data/pt-PT/dialogues/
     - assets/data/freq/
     - assets/data/grammar/
+    - assets/data/sentences/
     - assets/data/vocab/
     - assets/images/ipa/
 

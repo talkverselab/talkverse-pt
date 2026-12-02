@@ -1,4 +1,4 @@
-# 하루 20문장 × 10일. 형식: 포르투갈어 | 한국어 뜻
+# 하루 20문장 × 10일. 형식: 포르투갈어 | 한국어 뜻 [| 독음 — 규칙 독음이 틀릴 때만]
 ## 1
 Olá!|안녕!
 Bom dia!|좋은 아침이에요!
@@ -163,7 +163,7 @@ Não é bem assim.|꼭 그렇지는 않아.
 Mas isso já é outra coisa.|근데 그건 또 다른 얘기야.
 É por isso que eu não queria vir.|그래서 내가 오기 싫었던 거야.
 Não foi por mal.|나쁜 뜻으로 그런 게 아니었어.
-Foi sem querer.|일부러 그런 게 아니야.
+Foi sem querer.|일부러 그런 게 아니야.|포이 쎙 께레르.
 Não tem nada a ver comigo.|나랑은 아무 상관 없어.
 Isso não se faz.|그러면 안 되지.
 Está tudo dito.|할 말은 다 했어.
@@ -200,12 +200,12 @@ O que é que queres que eu faça?|내가 뭘 하길 바라?
 Só quero que fiques bem.|난 네가 잘 지내기만 바라.
 Não há nada que eu possa fazer por ti?|내가 너한테 해 줄 수 있는 게 없을까?
 Podes ficar em minha casa, se quiseres.|원하면 우리 집에 있어도 돼.
-É muito bom ter-te aqui com a gente.|네가 여기 우리랑 있으니까 정말 좋다.
+É muito bom ter-te aqui connosco.|네가 여기 우리랑 있으니까 정말 좋다.
 Se houver alguma coisa, diz-me logo.|무슨 일 있으면 바로 말해.
 Não vou dizer mais nada, tu já sabes tudo.|더는 말 안 할게, 넌 이미 다 알잖아.
 Vamos ver como é que as coisas ficam.|일이 어떻게 되는지 보자.
 Foi tudo muito bom, mas já tenho de ir.|다 정말 좋았는데, 이제 가야 해.
 Quem diria que nos víamos aqui!|여기서 만날 줄 누가 알았겠어!
-É por estas e por outras que eu gosto de ti.|이래서 내가 널 좋아한다니까.
+É por estas e por outras que eu gosto de ti.|이래서 내가 널 좋아한다니까.|에 뽀르 에쉬따즈 이 뽀르 오우트라쉬 끄 에우 고쉬뚜 드 띠.
 Seja o que for, eu estou cá para ti.|무슨 일이든, 내가 네 곁에 있어.
 Foi um dia muito bom, não foi?|정말 좋은 하루였어, 그렇지?

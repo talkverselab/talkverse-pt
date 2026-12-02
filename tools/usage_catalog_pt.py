@@ -35,6 +35,10 @@ for st in J(f'{A}/grammar/lessons.json')['steps']:
     n = int(g.get('lesson') or st['step'])
     add(f'grammar/lesson{n}', 'free' if n <= cur.get('freeSteps', 2) else 'pro', st.get('title') or g.get('title', ''))
 
+n_l0 = sum(len(s['sentences']) for s in J(f'{A}/sentences/l0_sentences_pt.json')['sets'])
+for d in range(1, (n_l0 + 19) // 20 + 1):
+    add(f'l0/day{d}', 'free', f'자주 쓰는 문장 {d}일차')
+
 ok = re.compile(r'^[\w./:#-]{1,120}$', re.A)
 bad = [p['page'] for p in pages if not ok.match(p['page'])]
 assert not bad, bad
