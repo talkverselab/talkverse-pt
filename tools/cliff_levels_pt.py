@@ -53,7 +53,14 @@ def norm(l, pos):
     return BASE.get(l) or FIX.get(l, l)
 
 
-lv = CL.levels(f)
+def levels_1201(g):
+    """12-01 방식(L2·L3·L4 = 나머지의 60·70·80%). 공용 도구는 12-02 에 vi 방식(30·60% + 1,200개)으로 바뀌었다."""
+    a, b = CL.ends(g, 0, [55, 60])
+    (l1,) = CL.ends(g, b, [55])
+    return list(zip(['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4'], [a, b, l1] + CL.ends(g, l1, [60, 70, 80])))
+
+
+lv = levels_1201(f)
 NAMES = [n for n, _ in lv]
 E_ = [e for _, e in lv]
 tot = sum(f)
@@ -63,7 +70,9 @@ for n, e in lv:
     table.append({'level': n, 'from': prev + 1, 'to': e, 'words': e - prev, 'share': round(sh, 2),
                   'cum': round(sum(f[:e]) / tot * 100, 2), 'per100': round(sh / (e - prev) * 100, 2)})
     prev = e
-variants = {f'위 {k:,}개로 자름': [e for _, e in CL.levels(f[:k])] for k in (5000, 2000)}
+variants = {f'위 {k:,}개로 자름': [e for _, e in levels_1201(f[:k])] for k in (5000, 2000)}
+# 사용자가 고를 안: 모집단(표 전부·3,000·2,500·2,000) × 끊는 법(12-02 vi 방식 · 12-01 방식)
+options = [{'pop': k or len(f), 'method': m, 'ends': [e for _, e in fn(f[:k] if k else f)]} for k in (None, 3000, 2500, 2000) for m, fn in (('vi_1202', CL.levels), ('1201', levels_1201))]
 
 # ── 회화 ──
 rank = {w: i + 1 for i, w in enumerate(words)}
@@ -122,7 +131,7 @@ for r in csv.DictReader(open(ROOT / 'data/freq/ko_fill_pt_PT.csv', encoding='utf
         ko[r['word']] = r['ko'].strip()
 out = {
     'lang': 'pt-PT', 'table_words': len(f), 'table_tokens': tot, 'works': 176, 'files': 288, 'alpha_tokens': 1549652,
-    'ends': E_, 'levels': table, 'variants': variants,
+    'ends': E_, 'levels': table, 'variants': variants, 'options': options,
     'dialogue': {'episodes': len(eps), 'lines': len(lines), 'tokens': len(alltok), 'stages': stages,
                  'beyond_L4_types': len(beyond), 'beyond_L4_top': beyond.most_common(40)},
     'steps_at': STEPS, 'steps': steps, 'dialogue_curve': curve,
