@@ -1,0 +1,166 @@
+{
+ "ep": "l0_day1",
+ "cast": {},
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Olá!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Bom dia!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Boa tarde!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Boa noite!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Tudo bem?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tudo bem, e tu?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Sim."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Não."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Está bem."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Obrigado."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Obrigada."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "De nada."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Por favor."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Desculpa."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Com licença."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "Não faz mal."
+    ]
+   ]
+  },
+  "17": {
+   "segs": [
+    [
+     "neutral",
+     "Até já!"
+    ]
+   ]
+  },
+  "18": {
+   "segs": [
+    [
+     "neutral",
+     "Até amanhã!"
+    ]
+   ]
+  },
+  "19": {
+   "segs": [
+    [
+     "neutral",
+     "Pois é."
+    ]
+   ]
+  },
+  "20": {
+   "segs": [
+    [
+     "neutral",
+     "Claro que sim."
+    ]
+   ]
+  }
+ }
+}

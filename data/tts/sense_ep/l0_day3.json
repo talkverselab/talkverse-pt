@@ -1,0 +1,169 @@
+{
+ "id": "l0_day3",
+ "title": "L0 자주 쓰는 문장 3일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "O que é isto?",
+   "rd": "우 끄 에 이쉬뚜?",
+   "ko": "이게 뭐야?",
+   "sid": "s041"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "O que é que queres?",
+   "rd": "우 끄 에 끄 께르쉬?",
+   "ko": "뭘 원해?",
+   "sid": "s042"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Quero um café, por favor.",
+   "rd": "께루 웅 까페, 뽀르 파보르.",
+   "ko": "커피 한 잔 주세요.",
+   "sid": "s043"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Queres vir comigo?",
+   "rd": "께르쉬 비르 꾸미구?",
+   "ko": "나랑 같이 갈래?",
+   "sid": "s044"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Quero, sim.",
+   "rd": "께루, 씽.",
+   "ko": "응, 그럴래.",
+   "sid": "s045"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Agora não posso.",
+   "rd": "아고라 나웅 뽀쑤.",
+   "ko": "지금은 안 돼.",
+   "sid": "s046"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Posso ver?",
+   "rd": "뽀쑤 베르?",
+   "ko": "봐도 돼?",
+   "sid": "s047"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Podes dizer outra vez?",
+   "rd": "뽀드쉬 디제르 오우트라 베쉬?",
+   "ko": "다시 말해 줄 수 있어?",
+   "sid": "s048"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Podes falar mais devagar?",
+   "rd": "뽀드쉬 팔라르 마이쉬 드바가르?",
+   "ko": "더 천천히 말해 줄 수 있어?",
+   "sid": "s049"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Não percebi nada.",
+   "rd": "나웅 쁘르쓰비 나다.",
+   "ko": "하나도 못 알아들었어.",
+   "sid": "s050"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "O que é que isso quer dizer?",
+   "rd": "우 끄 에 끄 이쑤 께르 디제르?",
+   "ko": "그게 무슨 뜻이야?",
+   "sid": "s051"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Como é que se diz isto em português?",
+   "rd": "꼬무 에 끄 쓰 디즈 이쉬뚜 앵 뿌르뚜게쉬?",
+   "ko": "이건 포르투갈어로 뭐라고 해?",
+   "sid": "s052"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Diz-me uma coisa.",
+   "rd": "디쉬 므 우마 꼬이자.",
+   "ko": "하나만 말해 줘.",
+   "sid": "s053"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tenho uma coisa para te dizer.",
+   "rd": "뗑유 우마 꼬이자 빠라 뜨 디제르.",
+   "ko": "너한테 할 말이 있어.",
+   "sid": "s054"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Não tenho nada para fazer.",
+   "rd": "나웅 뗑유 나다 빠라 파제르.",
+   "ko": "할 일이 아무것도 없어.",
+   "sid": "s055"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Tens tempo agora?",
+   "rd": "뗑쉬 뗌뿌 아고라?",
+   "ko": "지금 시간 있어?",
+   "sid": "s056"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Tenho, sim. Diz lá.",
+   "rd": "뗑유, 씽. 디쉬 라.",
+   "ko": "응, 있어. 말해 봐.",
+   "sid": "s057"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Só um bocadinho.",
+   "rd": "쏘 웅 부까딩유.",
+   "ko": "조금만.",
+   "sid": "s058"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Já está.",
+   "rd": "자 이쉬따.",
+   "ko": "다 됐어.",
+   "sid": "s059"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Ainda não.",
+   "rd": "아인다 나웅.",
+   "ko": "아직 아니야.",
+   "sid": "s060"
+  }
+ ]
+}

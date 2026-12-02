@@ -1,0 +1,166 @@
+{
+ "ep": "l0_day4",
+ "cast": {},
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Onde é que estás?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Estou aqui."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Estou em casa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Já vou!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Vou já para aí."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Vem cá."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Fica aqui comigo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Vamos lá!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Para onde é que vais?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Vou para casa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Quem é que vem?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Vêm todos."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Não vem ninguém."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Ele já foi."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "Ela ainda está lá."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "neutral",
+     "Nós ficamos aqui."
+    ]
+   ]
+  },
+  "17": {
+   "segs": [
+    [
+     "neutral",
+     "Está tudo bem por aí?"
+    ]
+   ]
+  },
+  "18": {
+   "segs": [
+    [
+     "neutral",
+     "Por aqui está tudo bem."
+    ]
+   ]
+  },
+  "19": {
+   "segs": [
+    [
+     "neutral",
+     "O que é que há por aqui?"
+    ]
+   ]
+  },
+  "20": {
+   "segs": [
+    [
+     "neutral",
+     "Não há nada aqui."
+    ]
+   ]
+  }
+ }
+}

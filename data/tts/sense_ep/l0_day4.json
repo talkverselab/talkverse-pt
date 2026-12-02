@@ -1,0 +1,169 @@
+{
+ "id": "l0_day4",
+ "title": "L0 자주 쓰는 문장 4일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Onde é que estás?",
+   "rd": "옹드 에 끄 이쉬따쉬?",
+   "ko": "어디야?",
+   "sid": "s061"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Estou aqui.",
+   "rd": "이쉬또우 아끼.",
+   "ko": "나 여기 있어.",
+   "sid": "s062"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Estou em casa.",
+   "rd": "이쉬또우 앵 까자.",
+   "ko": "집에 있어.",
+   "sid": "s063"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Já vou!",
+   "rd": "자 보우!",
+   "ko": "지금 가!",
+   "sid": "s064"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Vou já para aí.",
+   "rd": "보우 자 빠라 아이.",
+   "ko": "지금 그쪽으로 갈게.",
+   "sid": "s065"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Vem cá.",
+   "rd": "벵 까.",
+   "ko": "이리 와.",
+   "sid": "s066"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Fica aqui comigo.",
+   "rd": "피까 아끼 꾸미구.",
+   "ko": "여기 나랑 같이 있어.",
+   "sid": "s067"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vamos lá!",
+   "rd": "바무쉬 라!",
+   "ko": "자, 가자! · 해 보자!",
+   "sid": "s068"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Para onde é que vais?",
+   "rd": "빠라 옹드 에 끄 바이쉬?",
+   "ko": "어디 가?",
+   "sid": "s069"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Vou para casa.",
+   "rd": "보우 빠라 까자.",
+   "ko": "집에 가.",
+   "sid": "s070"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Quem é que vem?",
+   "rd": "껭 에 끄 벵?",
+   "ko": "누가 와?",
+   "sid": "s071"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vêm todos.",
+   "rd": "벵잉 또두쉬.",
+   "ko": "다들 와.",
+   "sid": "s072"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Não vem ninguém.",
+   "rd": "나웅 벵 닝겡.",
+   "ko": "아무도 안 와.",
+   "sid": "s073"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Ele já foi.",
+   "rd": "엘르 자 포이.",
+   "ko": "그 사람은 벌써 갔어.",
+   "sid": "s074"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Ela ainda está lá.",
+   "rd": "엘라 아인다 이쉬따 라.",
+   "ko": "그 여자는 아직 거기 있어.",
+   "sid": "s075"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Nós ficamos aqui.",
+   "rd": "노쉬 피까무즈 아끼.",
+   "ko": "우리는 여기 있을게.",
+   "sid": "s076"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Está tudo bem por aí?",
+   "rd": "이쉬따 뚜두 벵 뽀르 아이?",
+   "ko": "거기는 다 괜찮아?",
+   "sid": "s077"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Por aqui está tudo bem.",
+   "rd": "뽀르 아끼 이쉬따 뚜두 벵.",
+   "ko": "여기는 다 괜찮아.",
+   "sid": "s078"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "O que é que há por aqui?",
+   "rd": "우 끄 에 끄 아 뽀르 아끼?",
+   "ko": "이 근처에 뭐가 있어?",
+   "sid": "s079"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Não há nada aqui.",
+   "rd": "나웅 아 나다 아끼.",
+   "ko": "여기는 아무것도 없어.",
+   "sid": "s080"
+  }
+ ]
+}

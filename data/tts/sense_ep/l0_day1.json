@@ -1,0 +1,169 @@
+{
+ "id": "l0_day1",
+ "title": "L0 자주 쓰는 문장 1일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Olá!",
+   "rd": "올라!",
+   "ko": "안녕!",
+   "sid": "s001"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Bom dia!",
+   "rd": "봉 디아!",
+   "ko": "좋은 아침이에요!",
+   "sid": "s002"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Boa tarde!",
+   "rd": "보아 따르드!",
+   "ko": "안녕하세요! (오후 인사)",
+   "sid": "s003"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Boa noite!",
+   "rd": "보아 노이뜨!",
+   "ko": "안녕하세요! · 잘 자요! (저녁·밤 인사)",
+   "sid": "s004"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Tudo bem?",
+   "rd": "뚜두 벵?",
+   "ko": "잘 지내?",
+   "sid": "s005"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tudo bem, e tu?",
+   "rd": "뚜두 벵, 이 뚜?",
+   "ko": "잘 지내, 너는?",
+   "sid": "s006"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sim.",
+   "rd": "씽.",
+   "ko": "응. · 네.",
+   "sid": "s007"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Não.",
+   "rd": "나웅.",
+   "ko": "아니. · 아니요.",
+   "sid": "s008"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Está bem.",
+   "rd": "이쉬따 벵.",
+   "ko": "알겠어. · 좋아.",
+   "sid": "s009"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Obrigado.",
+   "rd": "오브리가두.",
+   "ko": "고마워. (말하는 사람이 남자)",
+   "sid": "s010"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Obrigada.",
+   "rd": "오브리가다.",
+   "ko": "고마워. (말하는 사람이 여자)",
+   "sid": "s011"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "De nada.",
+   "rd": "드 나다.",
+   "ko": "천만에.",
+   "sid": "s012"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Por favor.",
+   "rd": "뽀르 파보르.",
+   "ko": "부탁해요. · 제발.",
+   "sid": "s013"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Desculpa.",
+   "rd": "드쉬꿀빠.",
+   "ko": "미안해.",
+   "sid": "s014"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Com licença.",
+   "rd": "꽁 리쎈싸.",
+   "ko": "실례합니다.",
+   "sid": "s015"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Não faz mal.",
+   "rd": "나웅 파쉬 말.",
+   "ko": "괜찮아. (문제없어)",
+   "sid": "s016"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Até já!",
+   "rd": "아떼 자!",
+   "ko": "이따 봐!",
+   "sid": "s017"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Até amanhã!",
+   "rd": "아떼 아망양!",
+   "ko": "내일 봐!",
+   "sid": "s018"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Pois é.",
+   "rd": "뽀이즈 에.",
+   "ko": "그러게. · 맞아.",
+   "sid": "s019"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Claro que sim.",
+   "rd": "끌라루 끄 씽.",
+   "ko": "물론이지.",
+   "sid": "s020"
+  }
+ ]
+}

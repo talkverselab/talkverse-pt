@@ -1,0 +1,169 @@
+{
+ "id": "l0_day5",
+ "title": "L0 자주 쓰는 문장 5일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "O que é que estás a fazer?",
+   "rd": "우 끄 에 끄 이쉬따즈 아 파제르?",
+   "ko": "뭐 하고 있어?",
+   "sid": "s081"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Não estou a fazer nada.",
+   "rd": "나웅 이쉬또우 아 파제르 나다.",
+   "ko": "아무것도 안 하고 있어.",
+   "sid": "s082"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Estou a ver um filme.",
+   "rd": "이쉬또우 아 베르 웅 필므.",
+   "ko": "영화 보고 있어.",
+   "sid": "s083"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "O que é que vais fazer hoje?",
+   "rd": "우 끄 에 끄 바이쉬 파제르 오즈?",
+   "ko": "오늘 뭐 할 거야?",
+   "sid": "s084"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ainda não sei o que vou fazer.",
+   "rd": "아인다 나웅 쎄이 우 끄 보우 파제르.",
+   "ko": "뭘 할지 아직 모르겠어.",
+   "sid": "s085"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Tenho de ir.",
+   "rd": "뗑유 드 이르.",
+   "ko": "가야 해.",
+   "sid": "s086"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Tenho de fazer isto hoje.",
+   "rd": "뗑유 드 파제르 이쉬뚜 오즈.",
+   "ko": "이거 오늘 해야 해.",
+   "sid": "s087"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Não tens de fazer nada.",
+   "rd": "나웅 뗑쉬 드 파제르 나다.",
+   "ko": "넌 아무것도 안 해도 돼.",
+   "sid": "s088"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Podes fazer isso por mim?",
+   "rd": "뽀드쉬 파제르 이쑤 뽀르 밍?",
+   "ko": "나 대신 그거 해 줄 수 있어?",
+   "sid": "s089"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Posso, claro.",
+   "rd": "뽀쑤, 끌라루.",
+   "ko": "물론 할 수 있지.",
+   "sid": "s090"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Eu faço isso.",
+   "rd": "에우 파쑤 이쑤.",
+   "ko": "그건 내가 할게.",
+   "sid": "s091"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Já fiz tudo.",
+   "rd": "자 피쉬 뚜두.",
+   "ko": "다 했어.",
+   "sid": "s092"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Como é que se faz isto?",
+   "rd": "꼬무 에 끄 쓰 파즈 이쉬뚜?",
+   "ko": "이건 어떻게 해?",
+   "sid": "s093"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Faz como quiseres.",
+   "rd": "파쉬 꼬무 끼제르쉬.",
+   "ko": "너 하고 싶은 대로 해.",
+   "sid": "s094"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Não é assim que se faz.",
+   "rd": "나웅 에 아씽 끄 쓰 파쉬.",
+   "ko": "그렇게 하는 게 아니야.",
+   "sid": "s095"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Deixa estar.",
+   "rd": "데이샤 이쉬따르.",
+   "ko": "그냥 둬. · 됐어.",
+   "sid": "s096"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Dá-me isso, por favor.",
+   "rd": "다 므 이쑤, 뽀르 파보르.",
+   "ko": "그거 나 줘.",
+   "sid": "s097"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Dou-te já.",
+   "rd": "도우 뜨 자.",
+   "ko": "금방 줄게.",
+   "sid": "s098"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Ele deu-me isto para ti.",
+   "rd": "엘르 데우 므 이쉬뚜 빠라 띠.",
+   "ko": "그 사람이 이거 너 주라고 줬어.",
+   "sid": "s099"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Fica com isso.",
+   "rd": "피까 꽁 이쑤.",
+   "ko": "그건 네가 가져.",
+   "sid": "s100"
+  }
+ ]
+}

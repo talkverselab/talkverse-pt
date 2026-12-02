@@ -1,0 +1,169 @@
+{
+ "id": "l0_day2",
+ "title": "L0 자주 쓰는 문장 2일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Como é que te chamas?",
+   "rd": "꼬무 에 끄 뜨 샤마쉬?",
+   "ko": "이름이 뭐야?",
+   "sid": "s021"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Chamo-me Alex.",
+   "rd": "샤무 므 알렉스.",
+   "ko": "내 이름은 알렉스야.",
+   "sid": "s022"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Muito prazer.",
+   "rd": "무이뚜 프라제르.",
+   "ko": "만나서 반가워.",
+   "sid": "s023"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "De onde é que és?",
+   "rd": "드 옹드 에 끄 에쉬?",
+   "ko": "어디 출신이야?",
+   "sid": "s024"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Não sou daqui.",
+   "rd": "나웅 쏘우 다끼.",
+   "ko": "나는 여기 사람이 아니야.",
+   "sid": "s025"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "E tu, és daqui?",
+   "rd": "이 뚜, 에쉬 다끼?",
+   "ko": "너는 여기 사람이야?",
+   "sid": "s026"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Sim, sou de cá.",
+   "rd": "씽, 쏘우 드 까.",
+   "ko": "응, 여기 사람이야.",
+   "sid": "s027"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Não sei.",
+   "rd": "나웅 쎄이.",
+   "ko": "몰라.",
+   "sid": "s028"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Já sei.",
+   "rd": "자 쎄이.",
+   "ko": "이제 알겠어. · 알아.",
+   "sid": "s029"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Não faço ideia.",
+   "rd": "나웅 파쑤 이데이아.",
+   "ko": "전혀 모르겠어.",
+   "sid": "s030"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Acho que sim.",
+   "rd": "아슈 끄 씽.",
+   "ko": "그런 것 같아.",
+   "sid": "s031"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Acho que não.",
+   "rd": "아슈 끄 나웅.",
+   "ko": "아닌 것 같아.",
+   "sid": "s032"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Se calhar.",
+   "rd": "쓰 깔랴르.",
+   "ko": "아마도.",
+   "sid": "s033"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Pode ser.",
+   "rd": "뽀드 쎄르.",
+   "ko": "그럴 수도 있지. · 그래도 돼.",
+   "sid": "s034"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Não é nada disso.",
+   "rd": "나웅 에 나다 디쑤.",
+   "ko": "전혀 그런 게 아니야.",
+   "sid": "s035"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "É isso mesmo.",
+   "rd": "에 이쑤 메쥬무.",
+   "ko": "바로 그거야.",
+   "sid": "s036"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Tens razão.",
+   "rd": "뗑쉬 하자웅.",
+   "ko": "네 말이 맞아.",
+   "sid": "s037"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "A sério?",
+   "rd": "아 쎄리우?",
+   "ko": "정말?",
+   "sid": "s038"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Que bom!",
+   "rd": "끄 봉!",
+   "ko": "잘됐다!",
+   "sid": "s039"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Que coisa!",
+   "rd": "끄 꼬이자!",
+   "ko": "이게 무슨 일이야! · 참 나!",
+   "sid": "s040"
+  }
+ ]
+}

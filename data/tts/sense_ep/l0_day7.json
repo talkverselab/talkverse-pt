@@ -1,0 +1,169 @@
+{
+ "id": "l0_day7",
+ "title": "L0 자주 쓰는 문장 7일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sabes o que é que ele disse?",
+   "rd": "싸브즈 우 끄 에 끄 엘르 디쓰?",
+   "ko": "그 사람이 뭐라고 했는지 알아?",
+   "sid": "s121"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ele disse que não vem.",
+   "rd": "엘르 디쓰 끄 나웅 벵.",
+   "ko": "안 온다고 했어.",
+   "sid": "s122"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ela diz que sim, mas eu acho que não.",
+   "rd": "엘라 디쉬 끄 씽, 마즈 에우 아슈 끄 나웅.",
+   "ko": "그 여자는 그렇다고 하는데, 나는 아닌 것 같아.",
+   "sid": "s123"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Quem é que te disse isso?",
+   "rd": "껭 에 끄 뜨 디쓰 이쑤?",
+   "ko": "누가 너한테 그런 말 했어?",
+   "sid": "s124"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Não fui eu.",
+   "rd": "나웅 푸이 에우.",
+   "ko": "나 아니야.",
+   "sid": "s125"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Foi ele que fez isto.",
+   "rd": "포이 엘르 끄 페즈 이쉬뚜.",
+   "ko": "이거 한 건 그 사람이야.",
+   "sid": "s126"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Não sei quem é.",
+   "rd": "나웅 쎄이 껭 에.",
+   "ko": "누구인지 몰라.",
+   "sid": "s127"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Sabes como é que ele é.",
+   "rd": "싸브쉬 꼬무 에 끄 엘르 에.",
+   "ko": "그 사람 어떤지 알잖아.",
+   "sid": "s128"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Eu já sabia.",
+   "rd": "에우 자 싸비아.",
+   "ko": "난 이미 알고 있었어.",
+   "sid": "s129"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Ninguém sabe de nada.",
+   "rd": "닝겡 싸브 드 나다.",
+   "ko": "아무도 아무것도 몰라.",
+   "sid": "s130"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Não digas isso.",
+   "rd": "나웅 디가즈 이쑤.",
+   "ko": "그런 말 하지 마.",
+   "sid": "s131"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Não digas nada a ninguém.",
+   "rd": "나웅 디가쉬 나다 아 닝겡.",
+   "ko": "아무한테도 아무 말 하지 마.",
+   "sid": "s132"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Diz-lhe que eu já vou.",
+   "rd": "디쉬 리 끄 에우 자 보우.",
+   "ko": "내가 곧 간다고 그 사람한테 전해 줘.",
+   "sid": "s133"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Já te disse que não.",
+   "rd": "자 뜨 디쓰 끄 나웅.",
+   "ko": "아니라고 이미 말했잖아.",
+   "sid": "s134"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Como eu estava a dizer…",
+   "rd": "꼬무 에우 이쉬따바 아 디제르…",
+   "ko": "내가 말하던 대로…",
+   "sid": "s135"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Estás a falar a sério?",
+   "rd": "이쉬따즈 아 팔라르 아 쎄리우?",
+   "ko": "진심으로 하는 말이야?",
+   "sid": "s136"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Estou a falar contigo.",
+   "rd": "이쉬또우 아 팔라르 꼰띠구.",
+   "ko": "너한테 말하고 있잖아.",
+   "sid": "s137"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Podemos falar um bocadinho?",
+   "rd": "뿌데무쉬 팔라르 웅 부까딩유?",
+   "ko": "잠깐 얘기 좀 할 수 있어?",
+   "sid": "s138"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Fala com ele.",
+   "rd": "팔라 꽁 엘르.",
+   "ko": "그 사람이랑 얘기해 봐.",
+   "sid": "s139"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Não quero falar disso agora.",
+   "rd": "나웅 께루 팔라르 디쑤 아고라.",
+   "ko": "지금은 그 얘기 하고 싶지 않아.",
+   "sid": "s140"
+  }
+ ]
+}

@@ -77,7 +77,7 @@ def refs():
 
 if __name__ == '__main__':
     done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
-    ids = [e for e in L.planned() if e not in done]
+    ids = [e for e in L.planned() if e not in done and e.startswith(os.environ.get('TTS_ONLY', ''))]   # TTS_ONLY=l0_ = 그 접두 편만
     log('남은 편', len(ids))
     if '--refs' in sys.argv:
         refs()
@@ -93,7 +93,7 @@ if __name__ == '__main__':
         sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', *eps); pc_run()
         for ep in eps:
             fetch(ep)
-        for rnd in range(3):
+        for rnd in range(int(os.environ.get('TTS_TRIES', 3))):   # 재생성 차수(uk 12-03 L0: TTS_TRIES=2)
             # whisper 가 한 파일에서 멈추는 일이 있어(일본어 7시간) 편별 하위 프로세스 + 600초 제한. 넘기면 그 편 재생성본은 버리고 넘어간다.
             tot = 0
             for ep in eps:

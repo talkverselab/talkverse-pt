@@ -1,0 +1,169 @@
+{
+ "id": "l0_day6",
+ "title": "L0 자주 쓰는 문장 6일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Gosto muito disto.",
+   "rd": "고쉬뚜 무이뚜 디쉬뚜.",
+   "ko": "이거 정말 좋아해.",
+   "sid": "s101"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Não gosto nada disso.",
+   "rd": "나웅 고쉬뚜 나다 디쑤.",
+   "ko": "그건 전혀 안 좋아해.",
+   "sid": "s102"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Está muito bom.",
+   "rd": "이쉬따 무이뚜 봉.",
+   "ko": "아주 맛있어. · 아주 좋아.",
+   "sid": "s103"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Este é melhor do que esse.",
+   "rd": "에쉬뜨 에 믈료르 두 끄 에쓰.",
+   "ko": "이게 그것보다 더 좋아.",
+   "sid": "s104"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "É bom demais.",
+   "rd": "에 봉 드마이쉬.",
+   "ko": "너무 좋아.",
+   "sid": "s105"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "É muito mais do que eu queria.",
+   "rd": "에 무이뚜 마이쉬 두 끄 에우 께리아.",
+   "ko": "내가 원했던 것보다 훨씬 많아.",
+   "sid": "s106"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Quero mais um, por favor.",
+   "rd": "께루 마이즈 웅, 뽀르 파보르.",
+   "ko": "하나 더 주세요.",
+   "sid": "s107"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Já não quero mais nada.",
+   "rd": "자 나웅 께루 마이쉬 나다.",
+   "ko": "이제 더는 아무것도 필요 없어.",
+   "sid": "s108"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Isto é para ti.",
+   "rd": "이쉬뚜 에 빠라 띠.",
+   "ko": "이건 네 거야. · 이건 너 주려고.",
+   "sid": "s109"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "É tudo para mim?",
+   "rd": "에 뚜두 빠라 밍?",
+   "ko": "전부 내 거야?",
+   "sid": "s110"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "É o meu.",
+   "rd": "에 우 메우.",
+   "ko": "내 거야.",
+   "sid": "s111"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Este é o teu, não é?",
+   "rd": "에쉬뜨 에 우 떼우, 나웅 에?",
+   "ko": "이게 네 거 맞지?",
+   "sid": "s112"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "A minha casa é aqui.",
+   "rd": "아 밍야 까자 에 아끼.",
+   "ko": "우리 집은 여기야.",
+   "sid": "s113"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "O senhor é daqui?",
+   "rd": "우 쎙요르 에 다끼?",
+   "ko": "(남자분께) 여기 분이세요?",
+   "sid": "s114"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "A senhora quer mais alguma coisa?",
+   "rd": "아 쎙요라 께르 마이즈 알구마 꼬이자?",
+   "ko": "(여자분께) 더 필요한 거 있으세요?",
+   "sid": "s115"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Não, é só isto.",
+   "rd": "나웅, 에 쏘 이쉬뚜.",
+   "ko": "아니요, 이게 다예요.",
+   "sid": "s116"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Quanto é tudo?",
+   "rd": "꽌뚜 에 뚜두?",
+   "ko": "전부 얼마예요?",
+   "sid": "s117"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Aqui está o seu café.",
+   "rd": "아끼 이쉬따 우 쎄우 까페.",
+   "ko": "주문하신 커피 여기 있습니다.",
+   "sid": "s118"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Tem um bom dia!",
+   "rd": "땡 웅 봉 디아!",
+   "ko": "좋은 하루 보내!",
+   "sid": "s119"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Para ti também!",
+   "rd": "빠라 띠 땀벵!",
+   "ko": "너도!",
+   "sid": "s120"
+  }
+ ]
+}

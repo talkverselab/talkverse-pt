@@ -7,6 +7,7 @@ sys.path.insert(0, f'{R}/tools')
 from rd_pt import rd as rd_pt  # noqa: E402
 V = json.load(open(f'{R}/data/tts/voices.json', encoding='utf-8'))
 EP = {os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/assets/data/pt-PT/dialogues/male/*/*/*.json')}
+EP.update({os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/data/tts/sense_ep/*.json')})   # L0 문장 편 l0_dayN(tools/tts/l0_ep.py) — 남·여 같은 파일
 PICK = re.compile(r'\{([^{}|]*)\|([^{}|]*)\}')
 SIL = re.compile(r'[\s….,!?«»]')
 
@@ -22,7 +23,7 @@ def fill(s, g, key='text'):
 
 
 def ep_file(ep, g):
-    return EP[ep] if g == 'm' else EP[ep].replace('/male/', '/female/')
+    return EP[ep] if g == 'm' or '/male/' not in EP[ep] else EP[ep].replace('/male/', '/female/')
 
 
 def turns(ep):

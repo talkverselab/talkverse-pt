@@ -1,0 +1,169 @@
+{
+ "id": "l0_day9",
+ "title": "L0 자주 쓰는 문장 9일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Há quanto tempo estás aqui?",
+   "rd": "아 꽌뚜 뗌뿌 이쉬따즈 아끼?",
+   "ko": "여기 온 지 얼마나 됐어?",
+   "sid": "s161"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Estou cá há um dia.",
+   "rd": "이쉬또우 까 아 웅 디아.",
+   "ko": "여기 온 지 하루 됐어.",
+   "sid": "s162"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Já cá estive muitas vezes.",
+   "rd": "자 까 이쉬띠브 무이따쉬 베즈쉬.",
+   "ko": "여기 여러 번 와 봤어.",
+   "sid": "s163"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "É a primeira vez que venho cá.",
+   "rd": "에 아 프리메이라 베쉬 끄 벵유 까.",
+   "ko": "여기 오는 건 처음이야.",
+   "sid": "s164"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Um dia destes vamos ver isso.",
+   "rd": "웅 디아 데쉬뜨쉬 바무쉬 베르 이쑤.",
+   "ko": "조만간 그거 보러 가자.",
+   "sid": "s165"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Todos os dias é a mesma coisa.",
+   "rd": "또두즈 우쉬 디아즈 에 아 메쥬마 꼬이자.",
+   "ko": "매일 똑같아.",
+   "sid": "s166"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hoje não me dá jeito.",
+   "rd": "오즈 나웅 므 다 제이뚜.",
+   "ko": "오늘은 좀 곤란해.",
+   "sid": "s167"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Fica para outro dia.",
+   "rd": "피까 빠라 오우트루 디아.",
+   "ko": "다음에 하자.",
+   "sid": "s168"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "O dia está muito bom hoje.",
+   "rd": "우 디아 이쉬따 무이뚜 봉 오즈.",
+   "ko": "오늘 날씨 정말 좋다.",
+   "sid": "s169"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Tenho estado muito bem, e tu?",
+   "rd": "뗑유 이쉬따두 무이뚜 벵, 이 뚜?",
+   "ko": "난 아주 잘 지냈어, 너는?",
+   "sid": "s170"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Há muito tempo que não te via!",
+   "rd": "아 무이뚜 뗌뿌 끄 나웅 뜨 비아!",
+   "ko": "정말 오랜만이다!",
+   "sid": "s171"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "O que é que tens feito?",
+   "rd": "우 끄 에 끄 뗑쉬 페이뚜?",
+   "ko": "그동안 뭐 하고 지냈어?",
+   "sid": "s172"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Nada de mais.",
+   "rd": "나다 드 마이쉬.",
+   "ko": "별거 없어.",
+   "sid": "s173"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Tudo na mesma.",
+   "rd": "뚜두 나 메쥬마.",
+   "ko": "다 그대로야.",
+   "sid": "s174"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Vê lá se vens ver-nos.",
+   "rd": "베 라 쓰 벵쉬 베르 누쉬.",
+   "ko": "우리 보러 한번 와.",
+   "sid": "s175"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Vou ver o que posso fazer.",
+   "rd": "보우 베르 우 끄 뽀쑤 파제르.",
+   "ko": "내가 뭘 할 수 있는지 볼게.",
+   "sid": "s176"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Depois digo-te alguma coisa.",
+   "rd": "드뽀이쉬 디구 뜨 알구마 꼬이자.",
+   "ko": "나중에 연락할게.",
+   "sid": "s177"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Dá cá um abraço!",
+   "rd": "다 까 웅 아브라쑤!",
+   "ko": "이리 와, 한번 안자!",
+   "sid": "s178"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Fica bem!",
+   "rd": "피까 벵!",
+   "ko": "잘 지내!",
+   "sid": "s179"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Vai com cuidado.",
+   "rd": "바이 꽁 꾸이다두.",
+   "ko": "조심해서 가.",
+   "sid": "s180"
+  }
+ ]
+}

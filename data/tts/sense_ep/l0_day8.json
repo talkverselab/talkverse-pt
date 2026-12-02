@@ -1,0 +1,169 @@
+{
+ "id": "l0_day8",
+ "title": "L0 자주 쓰는 문장 8일차",
+ "speakers": {
+  "A": "나"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Porque é que não vens?",
+   "rd": "뿌르끄 에 끄 나웅 벵쉬?",
+   "ko": "왜 안 와?",
+   "sid": "s141"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Porque não posso.",
+   "rd": "뿌르끄 나웅 뽀쑤.",
+   "ko": "못 가니까.",
+   "sid": "s142"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Não vou porque tenho de ficar em casa.",
+   "rd": "나웅 보우 뿌르끄 뗑유 드 피까르 앵 까자.",
+   "ko": "집에 있어야 해서 안 가.",
+   "sid": "s143"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Se não quiseres, não faz mal.",
+   "rd": "쓰 나웅 끼제르쉬, 나웅 파쉬 말.",
+   "ko": "원하지 않으면 괜찮아.",
+   "sid": "s144"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Se puder, eu vou.",
+   "rd": "쓰 뿌데르, 에우 보우.",
+   "ko": "갈 수 있으면 갈게.",
+   "sid": "s145"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Se eu fosse a ti, não ia.",
+   "rd": "쓰 에우 포쓰 아 띠, 나웅 이아.",
+   "ko": "내가 너라면 안 갈 거야.",
+   "sid": "s146"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Eu vou, mas só se tu fores.",
+   "rd": "에우 보우, 마쉬 쏘 쓰 뚜 포르쉬.",
+   "ko": "갈게, 근데 네가 가야만.",
+   "sid": "s147"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Tu é que sabes.",
+   "rd": "뚜 에 끄 싸브쉬.",
+   "ko": "네가 알아서 해.",
+   "sid": "s148"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Para mim, tanto faz.",
+   "rd": "빠라 밍, 딴뚜 파쉬.",
+   "ko": "나는 아무래도 상관없어.",
+   "sid": "s149"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Por mim, está tudo bem.",
+   "rd": "뽀르 밍, 이쉬따 뚜두 벵.",
+   "ko": "나는 다 괜찮아.",
+   "sid": "s150"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Como queiras.",
+   "rd": "꼬무 께이라쉬.",
+   "ko": "너 좋을 대로.",
+   "sid": "s151"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "É como tu dizes.",
+   "rd": "에 꼬무 뚜 디즈쉬.",
+   "ko": "네 말대로야.",
+   "sid": "s152"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Não é bem assim.",
+   "rd": "나웅 에 벵 아씽.",
+   "ko": "꼭 그렇지는 않아.",
+   "sid": "s153"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "tl": "Mas isso já é outra coisa.",
+   "rd": "마즈 이쑤 자 에 오우트라 꼬이자.",
+   "ko": "근데 그건 또 다른 얘기야.",
+   "sid": "s154"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "É por isso que eu não queria vir.",
+   "rd": "에 뽀르 이쑤 끄 에우 나웅 께리아 비르.",
+   "ko": "그래서 내가 오기 싫었던 거야.",
+   "sid": "s155"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "tl": "Não foi por mal.",
+   "rd": "나웅 포이 뽀르 말.",
+   "ko": "나쁜 뜻으로 그런 게 아니었어.",
+   "sid": "s156"
+  },
+  {
+   "num": 17,
+   "speaker": "A",
+   "tl": "Foi sem querer.",
+   "rd": "포이 쎙 께레르.",
+   "ko": "일부러 그런 게 아니야.",
+   "sid": "s157"
+  },
+  {
+   "num": 18,
+   "speaker": "A",
+   "tl": "Não tem nada a ver comigo.",
+   "rd": "나웅 땡 나다 아 베르 꾸미구.",
+   "ko": "나랑은 아무 상관 없어.",
+   "sid": "s158"
+  },
+  {
+   "num": 19,
+   "speaker": "A",
+   "tl": "Isso não se faz.",
+   "rd": "이쑤 나웅 쓰 파쉬.",
+   "ko": "그러면 안 되지.",
+   "sid": "s159"
+  },
+  {
+   "num": 20,
+   "speaker": "A",
+   "tl": "Está tudo dito.",
+   "rd": "이쉬따 뚜두 디뚜.",
+   "ko": "할 말은 다 했어.",
+   "sid": "s160"
+  }
+ ]
+}
