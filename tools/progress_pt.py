@@ -184,6 +184,9 @@ for name, end in lv:
 out_n = len(FULL) - END
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{fmt(END + 1)}위~ · {fmt(out_n)}개 · 지우지 않고 둠(앞 400개만 보임)</span></summary><ul class="tiles">' + ''.join(f'<li class="x"><span class="rk">{i + 1}</span><span class="vi" lang="pt">{e(words[i])}</span></li>' for i in range(END, min(END + 400, len(FULL)))) + '</ul></details>'
 
+rv_rows = f'<tr><th>{dot("L0")}L0</th><td>문장 {len(l0s)}개</td><td>— (리뷰 없이 게시)</td><td>문장 {len(l0s)}개</td><td class="tx">없음 — 리뷰 없이 게시</td></tr>'
+for l in ('L1', 'L2', 'L3'):
+    rv_rows += f'<tr><th>{dot(l)}{l}</th><td>0 / {GOAL[l][2]}</td><td>0</td><td>0</td><td class="tx">리뷰 페이지 없음 — 초안 0편</td></tr>'
 now = datetime.datetime.now()
 CSS = '''<style>
 /* 배치: 위에 레벨의 뜻·낱말 목표, 그 아래 「낱말 수 대 덮는 몫」 두 줄 막대와 구간 표, 그래프 세 장, 구간별 낱말 타일(베트남어 페이지와 같은 틀) */
@@ -224,10 +227,11 @@ summary:focus-visible{outline:2px solid var(--c3);outline-offset:3px}
 .rd{font-size:12px;color:var(--mut)} .ko{font-size:12px;overflow-wrap:anywhere}
 svg{width:100%;height:auto;display:block}.g{stroke:var(--line);stroke-width:1}.cut{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3}.ax{fill:var(--mut);font-size:11px;font-family:var(--kr)}.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}.fig{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}.tiles li.x{opacity:.55;border-style:dashed}.tiles li.x .vi{text-decoration:line-through;text-decoration-thickness:1px}</style>'''
 E4 = ' · '.join(f'{n} ~{fmt(x)}' for n, x in (('L1', ENDS[2]), ('L2', ENDS[3]), ('L3', ENDS[4]), ('L4', ENDS[5])))
-page = f'''<title>포르투갈어 절벽구간과 진행률</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+page = f'''<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포르투갈어 절벽구간과 진행률</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
-{CSS}<main>
+{CSS}</head><body><main>
 <header><h1>포르투갈어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 절벽구간 다섯 단계(L0 1~{fmt(ENDS[1])}위 · {E4}위, 기본형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 유럽 포르투갈어 {len(eps)}편입니다.</p>
 <p class="note" style="margin-top:10px"><b>구간은 아직 확정 전입니다.</b> 이 페이지는 임시로 「위 {fmt(POP)}개를 모집단으로 · 12-02 방식」으로 채웠습니다. 아래 「고를 안」 표에서 모집단과 끊는 법을 고르면 그 값으로 다시 만듭니다.</p></header>
@@ -237,6 +241,9 @@ page = f'''<title>포르투갈어 절벽구간과 진행률</title>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{r2}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. 뜻풀이가 아직 없는 학습 낱말이 {fmt(nomean)}개 있습니다.</p></section>
+<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th>쓴 편 / 목표</th><th>사용자 리뷰 마친 편</th><th>앱에 넣은 편</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rv_rows}</tbody></table></div>
+<p class="mut" style="margin-top:10px">새 회화는 아직 쓰지 않았습니다(언어 세션의 Grok 은 사용자가 풀 때까지 정지). 리뷰 페이지가 생기면 편마다 판정·메모 칸을 두고 이 표에 링크를 겁니다. L0 문장은 사용자 지시(12-02)로 리뷰 없이 바로 앱에 넣었습니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 <div class="bars" style="margin-top:6px"><span class="lab">낱말 수</span><div class="bar">{bars_n}</div><span class="lab">덮는 몫</span><div class="bar">{bars_s}</div></div>
@@ -255,7 +262,7 @@ page = f'''<title>포르투갈어 절벽구간과 진행률</title>
 <section><h2>낱말 목록 — {fmt(END)}위가 기준</h2>
 <p class="mut">학습 범위 안에서 가르치지 않을 낱말 {nex}개는 지우지 않고 「○○로 제외」라고 적었고, {fmt(END + 1)}위부터는 「학습범위 밖」으로 두었습니다. 제외 표시는 음향 자막 낱말과 영어·외국어 표기를 고른 것뿐이라, 12세 기준으로 뺄 낱말은 아직 고르지 않았습니다. 독음은 규칙으로 만든 것입니다. 뜻이 비어 있는 낱말은 아직 뜻풀이를 만들지 않은 것입니다.</p>
 <div style="margin-top:14px">{lists}</div></section>
-</main>
+</main></body></html>
 '''
 dst = ROOT / 'data/review/cliff_progress_pt.html'
 dst.write_text(page, encoding='utf-8')

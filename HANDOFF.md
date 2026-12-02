@@ -35,7 +35,7 @@
 - 그림: 그리지 않음(사용자가 pt 창에서 직접 말할 때까지). 독음은 규칙으로 만든 것이라 사람이 다 보지는 않았다.
 
 ## ▶ 12-02 지금 상태 — 구간 결정 대기
-- 아티팩트는 언어마다 한 개 「포르투갈어 절벽구간과 진행률」 = https://claude.ai/artifact/NowDF74BuStHFY3bgVJhma (진행률 아티팩트를 따로 만들지 않음). 12-02 낮 베트남어 페이지와 같은 형식으로 다시 만듦(사용자 지시): 생성 도구 `~/.venvs/pt_nlp/bin/python tools/progress_pt.py [모집단]` → `data/review/cliff_progress_pt.html` 을 같은 주소에 올린다(`url` 지정). 임시 안 = 위 2,500개·12-02 방식(32·45·260·454·863·2,063), 「확정 전」 표시. 옛 회화 65편 임시 분류 `data/review/cliff_classify_pt.json`(L1 8 · L2 0 · L3 3 · L4 54 — vi 기준). 사용자가 요청했던 「낱말 누적 단위」 표·회화 단계별 표는 형식을 맞추면서 빠짐(값은 `data/review/cliff_levels_pt.json`).
+- 아티팩트는 언어마다 한 개 「포르투갈어 절벽구간과 진행률」 = **https://claude.ai/artifact/Etpq7awAtX5umzj5U66DrS**(12-02 저녁 계정이 바뀌어 새로 게시, slug 708335fa-7e30-44b5-963a-afcd3a91e7db. 옛 주소 NowDF74BuStHFY3bgVJhma 는 옛 계정에만 있음) (진행률 아티팩트를 따로 만들지 않음). 12-02 낮 베트남어 페이지와 같은 형식으로 다시 만듦(사용자 지시): 생성 도구 `~/.venvs/pt_nlp/bin/python tools/progress_pt.py [모집단]` → `data/review/cliff_progress_pt.html` 을 새 주소에 올린다(claude-artifacts publish_files, slug 지정). 「새 회화 리뷰 진행」 구역 있음(12-02 저녁 공지). 임시 안 = 위 2,500개·12-02 방식(32·45·260·454·863·2,063), 「확정 전」 표시. 옛 회화 65편 임시 분류 `data/review/cliff_classify_pt.json`(L1 8 · L2 0 · L3 3 · L4 54 — vi 기준). 사용자가 요청했던 「낱말 누적 단위」 표·회화 단계별 표는 형식을 맞추면서 빠짐(값은 `data/review/cliff_levels_pt.json`).
 - **사용자 결정 대기: pt 모집단(표 전부·3,000·2,500·2,000)과 끊는 법(12-02 vi 방식 30·60%+1,200개 / 12-01 방식 60·70·80%)**. 여덟 가지 값은 아티팩트 「고를 안」 표와 `data/review/cliff_levels_pt.json` 의 `options`. 이탈리아어는 위 2,500개·12-01 방식.
 - 정해지면: ① 아티팩트 전체를 그 값으로 다시 ② 같은 페이지 앞쪽에 레벨의 뜻과 회화 목표·레벨별 낱말 목표(회화별=편마다 커버율은 넣지 않음 — 사용자 12-02. 차례: 레벨의 뜻·회화 목표 → 레벨별 낱말 목표 → 절벽구간 표·끊는 법 → 그래프 → 낱말 목록) — NOTICES 「12-02 레벨의 뜻과 회화 다시 쓰기」·「12-02 아티팩트는 언어마다 한 개」.
 - 기다릴 것: 새 회화 Grok 작성, 앱 화면(레벨별 회화·절벽 단어·소개 글) 바꾸기 — uk 공지 뒤.
