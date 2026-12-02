@@ -39,7 +39,7 @@
 - Claude 초안 **200문장**(하루 20문장 × 10일, 뒤로 갈수록 길어짐): 원본 `data/review/l0/l0_src.txt`(포르투갈어 | 뜻), 묶음 `data/review/l0/l0_sentences_pt.json`(독음은 `rd_pt` 규칙). 만들기·재기 `~/.venvs/pt_nlp/bin/python tools/l0_sentences_pt.py`.
 - L0 낱말(빈도 1~55위) **55/55 = 100%** 가 문장에 나옴(목표 95%). 문장 낱말의 약 85%가 L0 낱말.
 - **12-02 저녁 바로 게시(사용자 「L0는 리뷰없이 바로 게시, 음성도 바로 반영」)**: 스스로 한 번 훑어 3곳 고침(connosco, querer·estas 독음). 앱 화면 `lib/screens/l0_course_screen.dart`(vi 틀: 하루 20문장, 2일차부터 누적 복습 플래시카드·달성률·칭찬만), 홈 「기초」 첫 칸 「L0 자주 쓰는 문장」, 묶음 `assets/data/sentences/l0_sentences_pt.json`, 무료. 열람 기록 `l0/day1`~`l0/day10`, 화면 목록 86개(free 43·pro 43).
-- 음성: 지금은 기기 TTS. 녹음은 uk 가 만듦(음성에 시간창 없음 — 12-02 사용자, 3090 순서 짐프리 → 문법 영상 → 음성에서 비면 시작) — 문장 목록 = `assets/data/sentences/l0_sentences_pt.json`(id s001~s200, `tl`). 녹음 연결 끝: 서버 음성 목록에서 편 id `l0_day<N>` 줄을 문장 글자로 찾아 있으면 녹음, 없으면 기기 TTS(`DialogueAudio.sentenceLine`·`speakSentence`). 녹음 시작은 시각이 아니라 3090 이 빌 때.
+- 음성: 지금은 기기 TTS. 녹음은 uk 가 만듦(음성에 시간창 없음 — 12-02 사용자, 3090 순서 짐프리 → 문법 영상 → 음성에서 비면 시작) — 문장 목록 = `assets/data/sentences/l0_sentences_pt.json`(id s001~s200, `tl`). 녹음 연결 끝: 서버 음성 목록에서 편 id `l0_day<N>` 줄을 문장 글자로 찾아 있으면 녹음, 없으면 기기 TTS(`DialogueAudio.sentenceLine`·`speakSentence`). **녹음 끝(12-03 06:54~07:39, 3090)**: 10편 400조각(남·여) 서버 목록에 올라감, 재생성 2차 뒤 미달 9조각은 가장 나은 판(qa.json ok=false). 다시 만들기 = `python3 tools/tts/l0_ep.py` → `TTS_ONLY=l0_ TTS_TRIES=2 ~/.venvs/tts_zh/bin/python tools/tts/run_all.py ~/tts_work/pt 5`(done.txt 의 l0_ 줄을 지우고).
 - 그림: 그리지 않음(사용자가 pt 창에서 직접 말할 때까지). 독음은 규칙으로 만든 것이라 사람이 다 보지는 않았다.
 
 ## ▶ 12-02 지금 상태 — 구간 결정 대기
