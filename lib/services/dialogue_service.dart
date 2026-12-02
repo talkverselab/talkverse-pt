@@ -130,7 +130,7 @@ class Dialogue {
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }
 
-  /// 목소리 성별 — 지금 회화는 화자 이름·성별이 정해진 이야기(A Minjun 남 · B Inês 여)라 데이터의 성별을 따른다.
+  /// 목소리 성별 — 지금 회화는 화자 이름·성별이 정해진 이야기(A 학습자 남 · B Inês 여)라 데이터의 성별을 따른다.
   String voiceGender(String sp) => genders[sp] ?? LearnerPrefs.voiceGender(sp);
 }
 

@@ -25,6 +25,8 @@
 - **안 한 것**: §6 맞춤 회화(메뉴 꺼 둠 `kCustomScriptLive=false`, 사용자가 켜라고 한 언어 아님 — 해당 없음). 옛 「이야기」 5편(DB 시드, 내부 레벨 L1)은 화면에 `INICIANTE 1`·「이야기」로만 보여 손대지 않음. 맞춤 회화 화면의 단계 단추는 숨김 상태.
 - **지움**: 시험이 만든 `build/`·`.dart_tool/`(내장 여유 18GB 라서).
 
+- **12-02 저녁 학습자 이름 Alex(남)·Stella(여), 출신 문장 금지(전 언어, uk 전달)**: L0 2문장 고침(Eu sou a Ana → Chamo-me Alex · Sou da Coreia → Não sou daqui), 앱 「Minjun & Inês 스토리」→「Alex & Inês」, 이름 입력 예시 「Alex, Stella」, Grok 작성 규칙(write/rewrite_grok_pt.md 7번)에 같은 줄. 옛 회화 대사는 그대로(사용자 말 있을 때).
+
 ## 12-02 L0 「자주 쓰는 문장」 초안(사용자 지시, uk 전달)
 - Claude 초안 **200문장**(하루 20문장 × 10일, 뒤로 갈수록 길어짐): 원본 `data/review/l0/l0_src.txt`(포르투갈어 | 뜻), 묶음 `data/review/l0/l0_sentences_pt.json`(독음은 `rd_pt` 규칙). 만들기·재기 `~/.venvs/pt_nlp/bin/python tools/l0_sentences_pt.py`.
 - L0 낱말(빈도 1~55위) **55/55 = 100%** 가 문장에 나옴(목표 95%). 문장 낱말의 약 85%가 L0 낱말.

@@ -12,7 +12,7 @@
    - 접속법은 R4 부터(굳은 표현 desculpe·se calhar·vá lá·quando quiseres 는 어디서나), 동사 사이 접어(dir-te-ei)는 R5 에서만.
 5. 낱말: 초보 단계일수록 아주 흔한 낱말만. 원래 편에 없던 어려운 낱말은 한 편에 1개까지, 그 줄 note 에 뜻. `expressions:` 의 표현은 대사에 그대로 남긴다.
 6. 굴절 되풀이(가장 중요): 한 편 안에서 같은 동사·형용사가 여러 인칭·시제·성으로 되풀이되게(「Estou cansad{o|a}. — Tu estás? Eu também estou. Ela está pior.」). 묻고 답하기·되묻기·제3자에게 옮기기로 자연스럽게.
-7. 표시: 학습자 A 는 `{name}` 그대로(국적·도시 고정 금지). A 의 성별로 바뀌는 낱말은 `{남|여}` 로 한 벌에 쓴다(obrigad{o|a}, cansad{o|a}, {o|a} {name}, {O senhor|A senhora}). 실존 작품·브랜드·인물 금지, 12세 이상.
+7. 표시: 학습자 A 는 `{name}` 그대로(국적·도시 고정 금지 — 이름을 글자로 써야 하면 남 Alex · 여 Stella, 한국 이름·「한국에서 왔다」 같은 출신 문장 금지, 사용자 12-02). A 의 성별로 바뀌는 낱말은 `{남|여}` 로 한 벌에 쓴다(obrigad{o|a}, cansad{o|a}, {o|a} {name}, {O senhor|A senhora}). 실존 작품·브랜드·인물 금지, 12세 이상.
 8. 줄 형식: `화자 | 포르투갈어 | 한국어 | note | emotion=… | tags=…` (칸 구분은 앞뒤 공백 있는 ` | `).
    - 한국어 칸은 새 대사에 맞는 자연스러운 한국어 구어(번역투 「하지만 나는」 금지), 말투도 맞춘다. ` // ` 는 포르투갈어 칸에만. note 는 그 줄 핵심 하나 「x = 뜻」.
    - emotion: neutral polite stiff cheerful amused teasing excited surprised shout tsukkomi annoyed sad worried flustered shy gentle 중에서. 한 줄 안에서 감정이 바뀌면 대사를 ` // ` 로 나누고 감정도 같은 수만큼 `+` 로 잇는다(예: `Fala. // Ela está à porta! | … | emotion=stiff+worried`).
