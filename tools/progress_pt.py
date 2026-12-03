@@ -26,6 +26,8 @@ rows = list(csv.DictReader(open(ROOT / 'data/cliff/pt_PT_lemma_freq.csv', encodi
 FULL = [int(r['freq']) for r in rows]
 f = FULL[:POP]; words = [r['word'] for r in rows]
 lv = CL.levels(f); ENDS = [x for _, x in lv]; END = ENDS[-1]
+if len(ENDS) == 5:  # vi 공용 모듈이 L0A·L0B 를 L0 하나로 합침(12-03) — 옛 6칸 자리에 맞춰 L0 끝을 두 번 둔다
+    ENDS = [ENDS[0]] + ENDS
 T = CL.table(f)
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']
 BAND = {'L0': (0, ENDS[1]), 'L1': (ENDS[1], ENDS[2]), 'L2': (ENDS[2], ENDS[3]), 'L3': (ENDS[3], ENDS[4]), 'L4': (ENDS[4], ENDS[5])}
