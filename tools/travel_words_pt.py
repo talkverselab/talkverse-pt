@@ -99,7 +99,7 @@ for uid, title, emoji, words in UNITS:
 dst = ROOT / 'assets/data/wordsets/travel_pt.json'
 dst.parent.mkdir(exist_ok=True)
 meta = '여행 포르투갈어 — 포르투갈 여행에 꼭 쓰는 낱말(유럽 포르투갈어). Claude 가 씀 2026-12-03. 20낱말 × 10묶음. 독음은 규칙으로 만든 것.'
-json.dump({'_meta': meta, 'units': units}, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+json.dump({'_meta': meta, 'written_by': 'c', 'units': units}, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'{sum(len(u["words"]) for u in units)}낱말 · {len(units)}묶음 → {dst.relative_to(ROOT)}')
 for u in units[:2]:
     print(' ', ' / '.join(f'{w["tl"]}={w["rd"]}' for w in u['words'][:8]))

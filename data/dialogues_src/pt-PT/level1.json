@@ -1,5 +1,5 @@
 [
- {"id":"r1_life_a1",
+ {"id":"r1_life_a1","written_by":"x", 
   "region":"R1",
   "island":"life",
   "kind":"short",
@@ -26,7 +26,7 @@
    {"speaker": "A", "tl": "À porta?! Agora? A sala está assim!", "ko": "문 앞?! 지금? 거실 이 꼴인데!", "note": "está = 상태다 · sala = 거실", "tags": ["form:estar"], "emotion": "shout"},
    {"speaker": "B", "tl": "Pois é. Ajuda-me, vá lá! Ela acha que sou arrumado.", "ko": "그러니까. 좀 도와줘, 제발! 엄마는 내가 깔끔한 줄 알아.", "note": "pois é = 그러니까 · vá lá = 제발 · ajuda-me = 도와줘", "tags": ["expr:pois é", "expr:vá lá"], "emotion": "flustered"}
   ]},
- {"id":"r1_love_c1",
+ {"id":"r1_love_c1","written_by":"x", 
   "region":"R1",
   "island":"love",
   "kind":"chat",
@@ -53,7 +53,7 @@
    {"speaker": "B", "tl": "Não! Era para o Pedro.", "ko": "아니! 페드로한테 보낸 거였어.", "note": "", "tags": ["twist"], "ui": "bubble", "at": "22:50", "emotion": "flustered"},
    {"speaker": "B", "tl": "Disseste \"também\"? Está perfeito.", "ko": "\"나도\"라고 했어? 완벽해.", "note": "disseste = 네가 말했다", "tags": ["form:perfeito"], "ui": "bubble", "at": "22:51", "segs": [["surprised", "Disseste \"também\"?"], ["teasing", " Está perfeito."]]}
   ]},
- {"id":"r1_friends_c1",
+ {"id":"r1_friends_c1","written_by":"x", 
   "region":"R1",
   "island":"friends",
   "kind":"chat",
@@ -80,7 +80,7 @@
    {"speaker": "B", "tl": "Sei! Já estou na tua casa. 😎", "ko": "알지! 벌써 너희 집이야. 😎", "note": "sei = (나) 안다 · estou = (나) 있다", "tags": ["twist", "form:saber", "form:estar"], "ui": "bubble", "at": "08:11", "emotion": "teasing"},
    {"speaker": "B", "tl": "O Duarte vem comigo também!", "ko": "Duarte도 나랑 같이 가!", "note": "vem = (그) 오다", "tags": ["form:vir"], "ui": "bubble", "at": "08:12", "emotion": "amused"}
   ]},
- {"id":"r1_love_a2",
+ {"id":"r1_love_a2","written_by":"x", 
   "region":"R1",
   "island":"love",
   "kind":"short",
@@ -107,7 +107,7 @@
    {"speaker": "B", "tl": "És tu. Eu disse o teu nome sem pensar.", "ko": "너야. 생각 없이 네 이름을 말해 버렸어.", "note": "disse = 내가 말했다 (dizer 완료과거)", "tags": ["twist", "form:perfeito"], "segs": [["flustered", "És tu."], ["shy", " Eu disse o teu nome sem pensar."]]},
    {"speaker": "A", "tl": "Pronto. Achas que amanhã também posso ser?", "ko": "알았어. 내일도 내가 해도 된다고 생각해?", "note": "achas que = 너는 ~라고 생각해? (acho ↔ achas), posso = 나는 ~할 수 있다", "tags": ["expr:pronto", "form:achar que", "form:poder"], "emotion": "gentle"}
   ]},
- {"id":"r1_life_a2",
+ {"id":"r1_life_a2","written_by":"x", 
   "region":"R1",
   "island":"life",
   "kind":"short",
@@ -134,7 +134,7 @@
    {"speaker": "A", "tl": "Desculpa. Vem cá. Eu fico contigo.", "ko": "미안. 이리 와. 내가 너랑 있을게.", "note": "fico = 남을게 (ficar)", "tags": ["form:ficar"], "emotion": "gentle"},
    {"speaker": "B", "tl": "Obrigad{o|a}... Espera. Estás animad{o|a}? Tu és do outro clube!", "ko": "고마워… 잠깐. 신났어? 너 상대 팀이야!", "note": "animad{o|a} = 신난, do = de+o 축약", "tags": ["twist", "form:gender-adj", "form:contraction"], "segs": [["gentle", "Obrigad{o|a}..."], ["tsukkomi", " Espera. Estás animad{o|a}? Tu és do outro clube!"]]}
   ]},
- {"id":"r1_love_a3",
+ {"id":"r1_love_a3","written_by":"x", 
   "region":"R1",
   "island":"love",
   "kind":"short",

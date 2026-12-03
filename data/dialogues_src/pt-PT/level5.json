@@ -1,5 +1,5 @@
 [
- {"id":"r5_work_b1",
+ {"id":"r5_work_b1","written_by":"x", 
   "region":"R5",
   "island":"work",
   "kind":"long",
@@ -32,7 +32,7 @@
    {"speaker": "B", "tl": "Pronto, desculpe. Ainda está fresco em casa.", "ko": "됐어요, 미안해요. 아직 집에 신선해요.", "note": "fresco = 신선한", "tags": ["expr:pronto", "vocab:fresco"], "segs": [["flustered", "Pronto, desculpe."], ["teasing", " Ainda está fresco em casa."]]},
    {"speaker": "A", "tl": "De certeza que não comeu já?", "ko": "이미 안 드신 거 확실해요?", "note": "", "tags": ["expr:de certeza"], "emotion": "flustered"}
   ]},
- {"id":"r5_travel_b1",
+ {"id":"r5_travel_b1","written_by":"x", 
   "region":"R5",
   "island":"travel",
   "kind":"long",
@@ -65,7 +65,7 @@
    {"speaker": "B", "tl": "Vá lá, há um autocarro daqui a pouco.", "ko": "에이, 곧 버스 있어.", "note": "autocarro = 버스", "tags": ["expr:vá lá", "vocab:autocarro"], "emotion": "excited"},
    {"speaker": "A", "tl": "Mesmo maluco, este plano também.", "ko": "진짜 미친 거야, 이 계획도.", "note": "maluco = 미친", "tags": ["expr:mesmo", "vocab:maluco"], "emotion": "amused"}
   ]},
- {"id":"r5_life_b1",
+ {"id":"r5_life_b1","written_by":"x", 
   "region":"R5",
   "island":"life",
   "kind":"long",
@@ -98,7 +98,7 @@
    {"speaker": "C", "tl": "Pois, a da parede do corredor. Desculpem.", "ko": "그렇지, 복도 벽의 그거요. 미안해요.", "note": "parede = 벽", "tags": ["expr:pois", "vocab:parede"], "emotion": "polite"},
    {"speaker": "A", "tl": "Afinal era só a luz. Podemos mudar.", "ko": "결국 그냥 조명이었네. 바꿀 수 있어.", "note": "", "tags": ["expr:afinal"], "segs": [["cheerful", "Afinal era só a luz."], ["gentle", " Podemos mudar."]]}
   ]},
- {"id":"r5_friends_c1",
+ {"id":"r5_friends_c1","written_by":"x", 
   "region":"R5",
   "island":"friends",
   "kind":"chat",

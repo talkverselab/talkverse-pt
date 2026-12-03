@@ -1,5 +1,5 @@
 [
- {"id":"r3_life_b2",
+ {"id":"r3_life_b2","written_by":"x", 
   "region":"R3",
   "island":"life",
   "kind":"long",
@@ -32,7 +32,7 @@
    {"speaker": "B", "tl": "Eles pagam no fim. O senhor também.", "ko": "다들 나중에 내요. 손님도요.", "note": "", "tags": ["twist", "form:eles"], "segs": [["polite", "Eles pagam no fim."], ["teasing", " O senhor também."]]},
    {"speaker": "A", "tl": "Pois...", "ko": "그렇군요...", "note": "pois = 그렇군요", "tags": ["expr:pois"], "emotion": "tsukkomi"}
   ]},
- {"id":"r3_travel_b1",
+ {"id":"r3_travel_b1","written_by":"x", 
   "region":"R3",
   "island":"travel",
   "kind":"long",
@@ -65,7 +65,7 @@
    {"speaker": "C", "tl": "Os senhores têm o mesmo número.", "ko": "손님들 번호가 같아요.", "note": "", "tags": ["twist"], "emotion": "surprised"},
    {"speaker": "B", "tl": "Pronto, afinal é o mesmo.", "ko": "됐어, 결국 같은 거야.", "note": "pronto = 됐어", "tags": ["expr:pronto", "expr:afinal"], "emotion": "amused"}
   ]},
- {"id":"r3_friends_b1",
+ {"id":"r3_friends_b1","written_by":"x", 
   "region":"R3",
   "island":"friends",
   "kind":"long",

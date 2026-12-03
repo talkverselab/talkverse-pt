@@ -1,5 +1,5 @@
 [
- {"id":"r4_love_c1",
+ {"id":"r4_love_c1","written_by":"x", 
   "region":"R4",
   "island":"love",
   "kind":"chat",
@@ -32,7 +32,7 @@
    {"speaker": "A", "tl": "Se fores, eu gostaria de ir contigo.", "ko": "너가 가면 나도 같이 가고 싶어.", "note": "fores = 미래 가정법", "tags": ["heart", "form:futuro-conjuntivo"], "ui": "bubble", "at": "23:48", "emotion": "gentle"},
    {"speaker": "B", "tl": "...Tá bem, se calhar.", "ko": "...알겠어, 그럴지도.", "note": "", "tags": [], "ui": "bubble", "at": "23:50", "emotion": "shy"}
   ]},
- {"id":"r4_culture_b1",
+ {"id":"r4_culture_b1","written_by":"x", 
   "region":"R4",
   "island":"culture",
   "kind":"long",
@@ -65,7 +65,7 @@
    {"speaker": "A", "tl": "Se quiseres, vamos buscá-lo.", "ko": "원하면 데리러 가자.", "note": "", "tags": ["form:futuro-conjuntivo"], "emotion": "tsukkomi"},
    {"speaker": "C", "tl": "Estou a divertir-me!", "ko": "나 재미있어!", "note": "", "tags": ["form:estar-a"], "emotion": "amused"}
   ]},
- {"id":"r4_study_b1",
+ {"id":"r4_study_b1","written_by":"x", 
   "region":"R4",
   "island":"study",
   "kind":"long",

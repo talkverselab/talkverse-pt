@@ -1,5 +1,5 @@
 [
- {"id":"r0_life_a2",
+ {"id":"r0_life_a2","written_by":"x", 
   "region":"R0",
   "island":"life",
   "kind":"short",
@@ -25,7 +25,7 @@
    {"speaker": "A", "tl": "Pronto... Doze?!", "ko": "자... 열두 개?!", "note": "pronto = 자; doze = 열둘", "tags": ["expr:pronto", "twist"], "segs": [["surprised", "Pronto..."], ["shout", " Doze?!"]]},
    {"speaker": "B", "tl": "Metade é minha. Obrigada!", "ko": "절반은 내 거야. 고마워!", "note": "obrigada = 고마워", "tags": [], "emotion": "amused"}
   ]},
- {"id":"r0_friends_a2",
+ {"id":"r0_friends_a2","written_by":"x", 
   "region":"R0",
   "island":"friends",
   "kind":"chat",
@@ -50,7 +50,7 @@
    {"speaker": "B", "tl": "Espera. Eu também.", "ko": "잠깐. 나도 거기야.", "note": "espera = 잠깐", "tags": ["expr:espera"], "ui": "bubble", "at": "19:06", "emotion": "surprised"},
    {"speaker": "A", "tl": "Olha atrás!", "ko": "뒤 봐!", "note": "olha = 봐", "tags": ["expr:olha", "twist"], "ui": "bubble", "at": "19:07", "emotion": "amused"}
   ]},
- {"id":"r0_love_a3",
+ {"id":"r0_love_a3","written_by":"x", 
   "region":"R0",
   "island":"love",
   "kind":"short",
@@ -76,7 +76,7 @@
    {"speaker": "B", "tl": "Bebes sempre isso.", "ko": "너 항상 그거 마시잖아.", "note": "sempre = 항상", "tags": ["twist"], "emotion": "teasing"},
    {"speaker": "A", "tl": "A sério? Obrigad{o|a}.", "ko": "진짜? 고마워.", "note": "a sério? = 진짜?", "tags": ["expr:a sério?", "expr:obrigad{o|a}"], "segs": [["flustered", "A sério?"], ["shy", " Obrigad{o|a}."]]}
   ]},
- {"id":"r0_culture_a1",
+ {"id":"r0_culture_a1","written_by":"x", 
   "region":"R0",
   "island":"culture",
   "kind":"short",
@@ -102,7 +102,7 @@
    {"speaker": "A", "tl": "Desculpa...", "ko": "죄송해요...", "note": "desculpa = 미안", "tags": [], "emotion": "flustered"},
    {"speaker": "B", "tl": "Pronto, agora és {famoso|famosa}.", "ko": "자, 이제 너 유명해.", "note": "pronto = 자", "tags": ["expr:pronto"], "emotion": "teasing"}
   ]},
- {"id":"r1_life_a3",
+ {"id":"r1_life_a3","written_by":"x", 
   "region":"R1",
   "island":"life",
   "kind":"short",
@@ -129,7 +129,7 @@
    {"speaker": "B", "tl": "Esqueci-me da melancia!", "ko": "수박을 깜빡했어!", "note": "esqueci-me = 깜빡했어", "tags": ["form:pretérito", "twist"], "emotion": "surprised"},
    {"speaker": "A", "tl": "Pronto. Levo eu.", "ko": "자. 내가 들 게.", "note": "levo = 든다; pronto = 자", "tags": ["expr:pronto", "form:presente"], "emotion": "sad"}
   ]},
- {"id":"r1_life_a4",
+ {"id":"r1_life_a4","written_by":"x", 
   "region":"R1",
   "island":"life",
   "kind":"short",
@@ -156,7 +156,7 @@
    {"speaker": "B", "tl": "Dez pastéis de nata. A sério.", "ko": "에그타르트 열 개. 진짜.", "note": "dez = 열; a sério? = 진짜?", "tags": ["expr:a sério?", "twist"], "emotion": "flustered"},
    {"speaker": "A", "tl": "Coitado. Bebe água.", "ko": "불쌍해. 물이나 마셔.", "note": "coitado = 불쌍한; água = 물", "tags": ["expr:coitado"], "emotion": "amused"}
   ]},
- {"id":"r1_friends_a1",
+ {"id":"r1_friends_a1","written_by":"x", 
   "region":"R1",
   "island":"friends",
   "kind":"short",
@@ -183,7 +183,7 @@
    {"speaker": "A", "tl": "E a aula?", "ko": "수업은?", "note": "aula = 수업", "tags": [], "emotion": "worried"},
    {"speaker": "B", "tl": "Hoje a praia é a aula.", "ko": "오늘은 바다가 수업이야.", "note": "hoje = 오늘", "tags": [], "emotion": "teasing"}
   ]},
- {"id":"r1_friends_c2",
+ {"id":"r1_friends_c2","written_by":"x", 
   "region":"R1",
   "island":"friends",
   "kind":"chat",
@@ -210,7 +210,7 @@
    {"speaker": "A", "tl": "O gato fica mais giro.", "ko": "고양이가 더 멋져.", "note": "mais giro = 더 멋져", "tags": ["form:presente"], "ui": "bubble", "at": "15:26", "emotion": "amused"},
    {"speaker": "B", "tl": "O gato também acha, pá.", "ko": "고양이도 그렇게 생각해, 야.", "note": "pá = 야", "tags": ["expr:pá"], "ui": "bubble", "at": "15:27", "emotion": "teasing"}
   ]},
- {"id":"r1_love_a4",
+ {"id":"r1_love_a4","written_by":"x", 
   "region":"R1",
   "island":"love",
   "kind":"short",
@@ -237,7 +237,7 @@
    {"speaker": "B", "tl": "Vamos no próximo.", "ko": "다음 버스 타자.", "note": "o próximo = 다음 것", "tags": ["twist"], "emotion": "shy"},
    {"speaker": "A", "tl": "Tá bem.", "ko": "좋아.", "note": "tá bem = 좋아", "tags": ["expr:tá bem"], "emotion": "shy"}
   ]},
- {"id":"r1_love_c2",
+ {"id":"r1_love_c2","written_by":"x", 
   "region":"R1",
   "island":"love",
   "kind":"chat",
@@ -264,7 +264,7 @@
    {"speaker": "A", "tl": "O dedo escorregou...", "ko": "손가락이 미끄러졌어...", "note": "dedo = 손가락", "tags": [], "ui": "bubble", "at": "22:11", "emotion": "flustered"},
    {"speaker": "B", "tl": "Amanhã às seis na praia. Agora pergunto.", "ko": "내일 6시에 해변. 이제 물어.", "note": "às seis = 6시에", "tags": [], "ui": "bubble", "at": "22:12", "emotion": "teasing"}
   ]},
- {"id":"r1_culture_a1",
+ {"id":"r1_culture_a1","written_by":"x", 
   "region":"R1",
   "island":"culture",
   "kind":"short",
@@ -291,7 +291,7 @@
    {"speaker": "A", "tl": "Mais um, então.", "ko": "그럼 하나 더.", "note": "mais = 더", "tags": [], "emotion": "annoyed"},
    {"speaker": "B", "tl": "Calma, pá. Já és português.", "ko": "진정해, 야. 이제 진짜 포르투갈 사람이야.", "note": "calma = 진정; pá = 야", "tags": ["expr:calma", "expr:pá"], "emotion": "teasing"}
   ]},
- {"id":"r1_travel_a1",
+ {"id":"r1_travel_a1","written_by":"x", 
   "region":"R1",
   "island":"travel",
   "kind":"short",
@@ -318,7 +318,7 @@
    {"speaker": "B", "tl": "Espera, vamos ao contrário!", "ko": "잠깐, 우리 반대 방향으로 가고 있어!", "note": "ao contrário = 반대로", "tags": ["form:ir twist", "twist"], "emotion": "surprised"},
    {"speaker": "A", "tl": "Pois, mas a vista é igual.", "ko": "그렇지, 그래도 경치는 똑같아.", "note": "pois = 그렇지", "tags": ["expr:pois"], "emotion": "amused"}
   ]},
- {"id":"r2_life_c1",
+ {"id":"r2_life_c1","written_by":"x", 
   "region":"R2",
   "island":"life",
   "kind":"chat",
@@ -347,7 +347,7 @@
    {"speaker": "A", "tl": "Tira já!", "ko": "당장 벗어!", "note": "tira = 벗어", "tags": [], "ui": "bubble", "at": "14:20", "emotion": "shout"},
    {"speaker": "B", "tl": "Desculpa, mas servem perfeitamente.", "ko": "미안, 근데 사이즈 딱 맞아.", "note": "desculpa = 미안, servem = 맞다", "tags": ["expr:desculpa"], "ui": "bubble", "at": "14:21", "emotion": "teasing"}
   ]},
- {"id":"r2_life_c2",
+ {"id":"r2_life_c2","written_by":"x", 
   "region":"R2",
   "island":"life",
   "kind":"chat",
@@ -375,7 +375,7 @@
    {"speaker": "B", "tl": "Estou à porta. É com gás.", "ko": "문 앞에 있어. 탄산수야.", "note": "com gás = 탄산 있는", "tags": [], "ui": "bubble", "at": "08:08", "emotion": "amused"},
    {"speaker": "A", "tl": "Arde na cabeça!", "ko": "머리에 따가워!", "note": "arde = 따갑다", "tags": [], "ui": "bubble", "at": "08:09", "emotion": "shout"}
   ]},
- {"id":"r2_friends_c4",
+ {"id":"r2_friends_c4","written_by":"x", 
   "region":"R2",
   "island":"friends",
   "kind":"chat",
@@ -404,7 +404,7 @@
    {"speaker": "C", "tl": "Vá lá, à frente então.", "ko": "이왕이면 앞줄로 해줘.", "note": "vá lá = 제발/이왕이면, à frente = 앞에", "tags": ["expr:vá lá"], "ui": "bubble", "at": "20:38", "emotion": "teasing"},
    {"speaker": "A", "tl": "Pronto, escolhemos os três juntos.", "ko": "그래, 그럼 셋이 같이 고르자.", "note": "pronto = 그래/됐어", "tags": ["expr:pronto"], "ui": "bubble", "at": "20:39", "emotion": "amused"}
   ]},
- {"id":"r2_love_c3",
+ {"id":"r2_love_c3","written_by":"x", 
   "region":"R2",
   "island":"love",
   "kind":"chat",
@@ -432,7 +432,7 @@
    {"speaker": "A", "tl": "Pois. Da próxima entra.", "ko": "그렇지. 다음엔 그냥 들어와.", "note": "entra = 들어와", "tags": ["expr:pois"], "ui": "bubble", "at": "23:17", "emotion": "gentle"},
    {"speaker": "B", "tl": "Amanhã no mesmo sítio. Desta vez dentro.", "ko": "내일 같은 카페에서. 이번엔 안에서.", "note": "amanhã = 내일", "tags": [], "ui": "bubble", "at": "23:18", "emotion": "shy"}
   ]},
- {"id":"r2_love_c4",
+ {"id":"r2_love_c4","written_by":"x", 
   "region":"R2",
   "island":"love",
   "kind":"chat",
@@ -461,7 +461,7 @@
    {"speaker": "A", "tl": "O fumo era teu?", "ko": "아까 연기 그거였어?", "note": "fumo = 연기", "tags": [], "ui": "bubble", "at": "19:53", "emotion": "surprised"},
    {"speaker": "B", "tl": "Vá lá, vem antes que arrefeça.", "ko": "빨리 나와, 식기 전에.", "note": "vá lá = 빨리/제발", "tags": ["expr:vá lá"], "ui": "bubble", "at": "19:54", "emotion": "cheerful"}
   ]},
- {"id":"r2_study_c1",
+ {"id":"r2_study_c1","written_by":"x", 
   "region":"R2",
   "island":"study",
   "kind":"chat",
@@ -490,7 +490,7 @@
    {"speaker": "B", "tl": "Epá, vi o email outra vez. Era ontem.", "ko": "에파, 이메일 다시 봤어. 어제였어.", "note": "era = 이었다", "tags": ["twist", "expr:epá", "form:imperfeito"], "ui": "bubble", "at": "16:11", "emotion": "surprised"},
    {"speaker": "A", "tl": "Epá...", "ko": "에파...", "note": "epá = 에파", "tags": ["expr:epá"], "ui": "bubble", "at": "16:12", "emotion": "tsukkomi"}
   ]},
- {"id":"r2_travel_c1",
+ {"id":"r2_travel_c1","written_by":"x", 
   "region":"R2",
   "island":"travel",
   "kind":"chat",
@@ -519,7 +519,7 @@
    {"speaker": "B", "tl": "Olha a praia. Vem tu para cá.", "ko": "해변 봐. 네가 여기로 와.", "note": "vem tu = 네가 와", "tags": ["expr:olha"], "ui": "bubble", "at": "09:18", "emotion": "teasing"},
    {"speaker": "A", "tl": "Pronto... vou ver os bilhetes.", "ko": "하... 기차표 찾아볼게.", "note": "pronto = 됐다/하", "tags": [], "ui": "bubble", "at": "09:19", "emotion": "sad"}
   ]},
- {"id":"r2_culture_c1",
+ {"id":"r2_culture_c1","written_by":"x", 
   "region":"R2",
   "island":"culture",
   "kind":"chat",
@@ -548,7 +548,7 @@
    {"speaker": "A", "tl": "Ouvi e chorei. Gostaste?", "ko": "듣다가 울었어. 너는 좋았어?", "note": "ouvi = 들었다, gostaste = 좋았어", "tags": ["form:pretérito"], "ui": "bubble", "at": "18:38", "emotion": "sad"},
    {"speaker": "B", "tl": "Pois. Então correu bem, a sério?", "ko": "그렇지. 그럼 오늘 공연은 성공이지, 진짜?", "note": "pois = 그렇지, correu bem = 잘 됐다", "tags": ["expr:pois expr:a sério?"], "ui": "bubble", "at": "18:39", "emotion": "gentle"}
   ]},
- {"id":"r2_friends_c5",
+ {"id":"r2_friends_c5","written_by":"x", 
   "region":"R2",
   "island":"friends",
   "kind":"chat",
@@ -577,7 +577,7 @@
    {"speaker": "B", "tl": "Estou na pastelaria em frente.", "ko": "맞은편 빵집에서 기다릴게.", "note": "pastelaria = 빵집", "tags": [], "ui": "bubble", "at": "07:08", "emotion": "cheerful"},
    {"speaker": "A", "tl": "Epá, e o cartão de um ano?", "ko": "야, 1년 회원권은 어쩌고?", "note": "um ano = 1년", "tags": ["expr:epá"], "ui": "bubble", "at": "07:09", "emotion": "worried"}
   ]},
- {"id":"r2_life_c3",
+ {"id":"r2_life_c3","written_by":"x", 
   "region":"R2",
   "island":"life",
   "kind":"chat",
@@ -606,7 +606,7 @@
    {"speaker": "A", "tl": "Não acredito. O segredo saiu.", "ko": "믿을 수가 없네. 비밀 들켰어.", "note": "segredo = 비밀", "tags": ["expr:não acredito"], "ui": "bubble", "at": "22:08", "emotion": "amused"},
    {"speaker": "B", "tl": "Vá lá, não digo a ninguém.", "ko": "제발, 아무한테도 말 안 할게.", "note": "não digo = 말 안 한다", "tags": ["expr:vá lá"], "ui": "bubble", "at": "22:09", "emotion": "teasing"}
   ]},
- {"id":"r3_survival_b1",
+ {"id":"r3_survival_b1","written_by":"x", 
   "region":"R3",
   "island":"survival",
   "kind":"long",
@@ -640,7 +640,7 @@
    {"speaker": "C", "tl": "Mas o jantar de hoje é marisco.", "ko": "그런데 오늘 저녁 메뉴가 해산물이에요.", "note": "jantar = 저녁", "tags": [], "emotion": "sad"},
    {"speaker": "B", "tl": "As melhoras.", "ko": "빨리 나으세요.", "note": "as melhoras = 쾌유를 빌어요", "tags": ["expr:as melhoras"], "emotion": "gentle"}
   ]},
- {"id":"r3_love_b1",
+ {"id":"r3_love_b1","written_by":"x", 
   "region":"R3",
   "island":"love",
   "kind":"long",
@@ -673,7 +673,7 @@
    {"speaker": "A", "tl": "Tiago, três cafés, por favor.", "ko": "Tiago, 커피 세 잔 부탁해.", "note": "três cafés = 커피 세 잔", "tags": [], "emotion": "flustered"},
    {"speaker": "C", "tl": "Nem pensar. Não fujas.", "ko": "절대 안 돼. 도망가지 마.", "note": "não fujas = 도망가지 마", "tags": ["expr:nem pensar"], "emotion": "teasing"}
   ]},
- {"id":"r3_work_b1",
+ {"id":"r3_work_b1","written_by":"x", 
   "region":"R3",
   "island":"work",
   "kind":"long",
@@ -706,7 +706,7 @@
    {"speaker": "B", "tl": "Com todos.", "ko": "세 명 다요.", "note": "todos = 모두", "tags": [], "emotion": "cheerful"},
    {"speaker": "A", "tl": "Pronto. João 1, 2 e 3.", "ko": "됐어요. João 1, 2, 3.", "note": "pronto = 됐다", "tags": [], "emotion": "flustered"}
   ]},
- {"id":"r3_culture_b1",
+ {"id":"r3_culture_b1","written_by":"x", 
   "region":"R3",
   "island":"culture",
   "kind":"long",
@@ -740,7 +740,7 @@
    {"speaker": "B", "tl": "Depois ficam para o jantar também.", "ko": "저녁도 먹고 가세요.", "note": "jantar = 저녁", "tags": [], "emotion": "cheerful"},
    {"speaker": "C", "tl": "Olha, já são seis horas.", "ko": "봐, 벌써 6시야.", "note": "seis = 여섯", "tags": [], "emotion": "surprised"}
   ]},
- {"id":"r3_life_b3",
+ {"id":"r3_life_b3","written_by":"x", 
   "region":"R3",
   "island":"life",
   "kind":"long",
@@ -774,7 +774,7 @@
    {"speaker": "B", "tl": "Ele diz que eu tenho de lavar a loiça hoje.", "ko": "오늘 설거지는 내가 해야 한대.", "note": "lavar = 씻다", "tags": [], "emotion": "sad"},
    {"speaker": "C", "tl": "Então nós ajudamos.", "ko": "그럼 우리가 도와줄게.", "note": "ajudamos = 돕는다", "tags": ["form:presente"], "emotion": "cheerful"}
   ]},
- {"id":"r4_life_b2",
+ {"id":"r4_life_b2","written_by":"x", 
   "region":"R4",
   "island":"life",
   "kind":"long",
@@ -808,7 +808,7 @@
    {"speaker": "C", "tl": "Prometo que só vejo futebol três vezes por semana.", "ko": "축구는 일주일에 세 번만 크게 볼게요.", "note": "só = 만", "tags": [], "emotion": "flustered"},
    {"speaker": "A", "tl": "Então alugo. Mas o bilhete é contigo.", "ko": "그럼 계약할게요. 대신 경기 표는 네가 사.", "note": "bilhete = 표", "tags": [], "emotion": "teasing"}
   ]},
- {"id":"r4_travel_b1",
+ {"id":"r4_travel_b1","written_by":"x", 
   "region":"R4",
   "island":"travel",
   "kind":"long",
@@ -841,7 +841,7 @@
    {"speaker": "C", "tl": "E agora onde meto a prancha?", "ko": "그럼 보드는 어디에 넣지?", "note": "onde = 어디", "tags": [], "emotion": "sad"},
    {"speaker": "A", "tl": "Nem pensar.", "ko": "절대 안 돼.", "note": "nem pensar = 절대 안 돼", "tags": [], "emotion": "annoyed"}
   ]},
- {"id":"r4_friends_b1",
+ {"id":"r4_friends_b1","written_by":"x", 
   "region":"R4",
   "island":"friends",
   "kind":"long",
@@ -874,7 +874,7 @@
    {"speaker": "A", "tl": "Quem comprou este bilhete?", "ko": "이 복권 누가 샀어?", "note": "quem = 누구", "tags": [], "emotion": "surprised"},
    {"speaker": "B", "tl": "Pois... se calhar não fui eu.", "ko": "글쎄... 내가 아닐지도.", "note": "pois = 글쎄; se calhar = 어쩌면", "tags": ["expr:pois", "expr:se calhar"], "emotion": "flustered"}
   ]},
- {"id":"r5_love_b1",
+ {"id":"r5_love_b1","written_by":"x", 
   "region":"R5",
   "island":"love",
   "kind":"long",
@@ -907,7 +907,7 @@
    {"speaker": "B", "tl": "Queres ir a pé hoje?", "ko": "오늘은 걸어서 가지 않을래?", "note": "a pé = 걸어서", "tags": [], "emotion": "shy"},
    {"speaker": "A", "tl": "Deixa-o. Vamos a pé.", "ko": "그냥 보내자. 같이 걷자.", "note": "vamos = 가자", "tags": ["form:imperativo"], "emotion": "gentle"}
   ]},
- {"id":"r5_culture_b1",
+ {"id":"r5_culture_b1","written_by":"x", 
   "region":"R5",
   "island":"culture",
   "kind":"long",
@@ -940,7 +940,7 @@
    {"speaker": "B", "tl": "{Traidor|Traidora}!", "ko": "배신자!", "note": "traidor = 배신자", "tags": [], "emotion": "teasing"},
    {"speaker": "A", "tl": "Só hoje.", "ko": "오늘만이야.", "note": "só = 단지", "tags": [], "emotion": "amused"}
   ]},
- {"id":"r5_study_b1",
+ {"id":"r5_study_b1","written_by":"x", 
   "region":"R5",
   "island":"study",
   "kind":"long",

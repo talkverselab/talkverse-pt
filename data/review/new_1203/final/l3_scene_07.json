@@ -1,5 +1,6 @@
 {
  "id": "l3_scene_07",
+ "written_by": "cg",
  "level": "L3",
  "model": "gemma4:31b-it-qat",
  "lines": [

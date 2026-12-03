@@ -1,5 +1,5 @@
 [
- {"id":"r2_love_c1",
+ {"id":"r2_love_c1","written_by":"x", 
   "region":"R2",
   "island":"love",
   "kind":"chat",
@@ -30,7 +30,7 @@
    {"speaker": "B", "tl": "Se calhar vamos tomar um café? 😊", "ko": "혹시 커피 한잔할까? 😊", "note": "se calhar = 혹시", "tags": ["expr:se calhar", "heart"], "ui": "bubble", "at": "22:16", "segs": [["amused", "Se calhar vamos tomar um café?"], ["shy", " 😊"]]},
    {"speaker": "A", "tl": "Vamos! Quando?", "ko": "가자! 언제?", "note": "", "tags": [], "ui": "bubble", "at": "22:16", "segs": [["excited", "Vamos!"], ["amused", " Quando?"]]}
   ]},
- {"id":"r2_friends_c2",
+ {"id":"r2_friends_c2","written_by":"x", 
   "region":"R2",
   "island":"friends",
   "kind":"chat",
@@ -61,7 +61,7 @@
    {"speaker": "B", "tl": "Não! Mudei para o Porto.", "ko": "아니! 포르투로 바꿨어.", "note": "mudei = 내가 바꿨다", "tags": ["form:perfeito", "twist"], "ui": "bubble", "at": "19:41", "segs": [["cheerful", "Não!"], ["flustered", " Mudei para o Porto."]]},
    {"speaker": "C", "tl": "Pá, estás doida!", "ko": "야, 너 미쳤어!", "note": "pá = 야", "tags": ["expr:pá"], "ui": "bubble", "at": "19:41", "stamp": "😂", "emotion": "shout"}
   ]},
- {"id":"r2_friends_c3",
+ {"id":"r2_friends_c3","written_by":"x", 
   "region":"R2",
   "island":"friends",
   "kind":"chat",
@@ -92,7 +92,7 @@
    {"speaker": "A", "tl": "Mandaste o quê?", "ko": "뭘 보냈다고?", "note": "mandaste = 네가 보냈다", "tags": ["form:perfeito"], "ui": "bubble", "at": "23:46", "emotion": "tsukkomi"},
    {"speaker": "B", "tl": "Pronto, compro outro.", "ko": "됐다, 다른 거 살게.", "note": "pronto = 됐다", "tags": ["expr:pronto"], "ui": "bubble", "at": "23:46", "emotion": "teasing"}
   ]},
- {"id":"r2_love_c2",
+ {"id":"r2_love_c2","written_by":"x", 
   "region":"R2",
   "island":"love",
   "kind":"chat",

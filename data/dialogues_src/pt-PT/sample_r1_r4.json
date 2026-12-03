@@ -1,5 +1,5 @@
 [
- {"id":"r1_love_a1",
+ {"id":"r1_love_a1","written_by":"x", 
   "region":"R1",
   "island":"love",
   "kind":"short",
@@ -26,7 +26,7 @@
    {"speaker": "B", "tl": "Ah! Afinal falas! Que atrevid{o|a}!", "ko": "어머! 알고 보니 말하네! 대담한데!", "note": "afinal = 알고 보니, atrevid{o|a} = 대담한", "tags": ["expr:afinal", "form:gender-adj"], "emotion": "surprised"},
    {"speaker": "A", "tl": "Só sei essa. Treinei em casa.", "ko": "그거만 알아. 집에서 연습했어.", "note": "só = ~만, sei = 나는 안다", "tags": ["expr:só", "form:saber"], "emotion": "shy"}
   ]},
- {"id":"r2_friends_b1",
+ {"id":"r2_friends_b1","written_by":"x", 
   "region":"R2",
   "island":"friends",
   "kind":"chat",
@@ -57,7 +57,7 @@
    {"speaker": "A", "tl": "Para mim?! Mas eu faço anos em março!", "ko": "나를?! 나 생일 3월인데!", "note": "fazer anos = 생일이다", "tags": ["expr:fazer anos"], "ui": "bubble", "at": "21:07", "segs": [["shout", "Para mim?! Mas eu faço anos em março!"]]},
    {"speaker": "B", "tl": "Beatriz... tu disseste que era hoje.", "ko": "Beatriz… 네가 오늘이라며.", "note": "disseste = 네가 말했다 (dizer 과거)", "tags": ["form:perfeito"], "ui": "bubble", "at": "21:07", "stamp": "😂", "emotion": "annoyed"}
   ]},
- {"id":"r4_life_b1",
+ {"id":"r4_life_b1","written_by":"x", 
   "region":"R4",
   "island":"life",
   "kind":"long",
@@ -92,7 +92,7 @@
    {"speaker": "B", "tl": "Se calhar, coitad{o|a}.", "ko": "아마 그랬을 거예요, 불쌍해요.", "note": "se calhar = 아마", "tags": ["expr:se calhar", "expr:coitado"], "emotion": "teasing"},
    {"speaker": "A", "tl": "Acabei de o achar.", "ko": "방금 찾았어요.", "note": "acabar de = 방금 ~했다", "tags": ["form:acabar-de"], "emotion": "amused"}
   ]},
- {"id":"r4_work_b1",
+ {"id":"r4_work_b1","written_by":"x", 
   "region":"R4",
   "island":"work",
   "kind":"long",

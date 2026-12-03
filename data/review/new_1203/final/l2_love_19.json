@@ -1,5 +1,6 @@
 {
  "id": "l2_love_19",
+ "written_by": "cg",
  "level": "L2",
  "model": "gemma4:31b-it-qat",
  "lines": [

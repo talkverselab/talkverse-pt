@@ -1,5 +1,6 @@
 {
  "id": "l1_chat_29",
+ "written_by": "cg",
  "level": "L1",
  "model": "gemma4:31b-it-qat",
  "lines": [

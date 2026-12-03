@@ -215,11 +215,11 @@ hit = [w for w in L0 if seen[w]]
 n = sum(len(s['sentences']) for s in sets)
 meta = (f'L0 자주 쓰는 문장(유럽 포르투갈어) — 2026-12-02 Claude 초안(리뷰 없이 게시 — 사용자 지시), 2026-12-03 상황 {len(sets)}묶음으로 다시 묶음'
         f'(베트남어앱 구조). 문장 id·글은 처음 판 그대로(녹음이 글자로 찾아진다). L0 낱말 = 빈도 1~{L0_END}위. 독음은 규칙으로 만든 것.')
-out = {'_meta': meta, 'l0_words': len(L0), 'l0_covered': len(hit), 'l0_missing': [w for w in L0 if not seen[w]],
+out = {'_meta': meta, 'written_by': 'c', 'l0_words': len(L0), 'l0_covered': len(hit), 'l0_missing': [w for w in L0 if not seen[w]],
        'places': PLACES, 'v1_days': [[x['id'] for x in d] for d in days], 'sets': sets}
 json.dump(out, open(ROOT / 'data/review/l0/l0_sentences_pt.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 (ROOT / 'assets/data/sentences').mkdir(exist_ok=True)
-app = {k: out[k] for k in ('_meta', 'places', 'v1_days', 'sets')}
+app = {k: out[k] for k in ('_meta', 'written_by', 'places', 'v1_days', 'sets')}  # written_by: c=Claude 만 씀(uk 12-03 밤, 화면에 안 보임)
 json.dump(app, open(ROOT / 'assets/data/sentences/l0_sentences_pt.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(f'문장 {n} · 상황 {len(sets)}묶음 ({", ".join(str(len(s["sentences"])) for s in sets)}) · L0 낱말 {len(hit)}/{len(L0)} = {len(hit) / len(L0) * 100:.1f}% · 빠진 낱말 {out["l0_missing"]}')
 print(f'문장 낱말 {ntok} 중 L0 낱말 {sum(seen[w] for w in L0) / ntok * 100:.1f}% · L0 밖 낱말 {len(beyond)}종: {beyond.most_common(20)}')
