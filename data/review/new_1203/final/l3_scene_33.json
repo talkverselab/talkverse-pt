@@ -1,0 +1,184 @@
+{
+ "id": "l3_scene_33",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Bom dia. Sou o canalizador. O que é que se passa?",
+   "ko": "안녕하세요. 배관공이에요. 무슨 일이에요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Bom dia. Sou o canalizador. O que é que se passa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Bom dia, entre. Não tenho água quente desde ontem.",
+   "ko": "안녕하세요, 들어오세요. 어제부터 온수가 안 나와요.",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Bom dia, entre. Não tenho água quente desde ontem.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Desde ontem? E água fria há?",
+   "ko": "어제부터요? 찬물은 나와요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Desde ontem? E água fria há?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Fria há. Tomei banho frio hoje de manhã. Foi horrível.",
+   "ko": "찬물은 나와요. 오늘 아침에 찬물로 샤워했어요. 끔찍했어요.",
+   "emo": "sad",
+   "alts": [],
+   "tl": "Fria há. Tomei banho frio hoje de manhã. Foi horrível.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Imagino. Onde está o esquentador?",
+   "ko": "그랬겠네요. 온수기가 어디 있어요?",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Imagino. Onde está o esquentador?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Está na cozinha, ao lado do frigorífico.",
+   "ko": "부엌에요, 냉장고 옆에요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Está na cozinha, ao lado do frigorífico.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Hum… e a garrafa de gás?",
+   "ko": "음… 가스통은요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Hum… e a garrafa de gás?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Que garrafa?",
+   "ko": "무슨 통이요?",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Que garrafa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Esta, aqui em baixo. Está vazia. Não tem nem uma gota.",
+   "ko": "이거요, 여기 아래. 비었어요. 한 방울도 없네요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Esta, aqui em baixo. Está vazia. Não tem nem uma gota.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Vazia? Então descobriu o problema num minuto?",
+   "ko": "비었다고요? 그럼 1분 만에 문제를 찾아내신 거예요?",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Vazia? Então descobriu o problema num minuto?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Pois. Compra-se uma nova na loja da esquina e fica resolvido.",
+   "ko": "네. 모퉁이 가게에서 새 걸 사면 해결돼요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Pois. Compra-se uma nova na loja da esquina e fica resolvido.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Desculpe o incómodo. O senhor veio cá por nada.",
+   "ko": "번거롭게 해서 죄송해요. 괜히 오시게 했네요.",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Desculpe o incómodo. O senhor veio cá por nada.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Não faz mal. Mas a visita custa vinte euros.",
+   "ko": "괜찮아요. 근데 출장비가 20유로예요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Não faz mal. Mas a visita custa vinte euros.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Vinte euros… pronto, aprendi a lição.",
+   "ko": "20유로라… 그래요, 교훈 얻었네요.",
+   "emo": "sad",
+   "alts": [],
+   "tl": "Vinte euros… pronto, aprendi a lição.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Faço-lhe um desconto: dez euros e um café.",
+   "ko": "할인해 드릴게요. 10유로에 커피 한 잔이요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Faço-lhe um desconto: dez euros e um café.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 16,
+   "speaker": "A",
+   "draft": "Combinado! Mas o café vai ter de esperar pelo gás novo.",
+   "ko": "좋아요! 근데 커피는 새 가스통 올 때까지 기다리셔야 해요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Combinado! Mas o café vai ter de esperar pelo gás novo.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

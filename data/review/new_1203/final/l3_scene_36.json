@@ -1,0 +1,162 @@
+{
+ "id": "l3_scene_36",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá, boa tarde! Já escolheu?",
+   "ko": "안녕하세요! 고르셨어요?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Olá, boa tarde! Já escolheu?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Já. Um cone com duas bolas: chocolate e limão.",
+   "ko": "네. 콘에 두 스쿱이요. 초콜릿이랑 레몬.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Já. Um cone com duas bolas: chocolate e limão.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Chocolate e melão. É para já!",
+   "ko": "초콜릿이랑 멜론이요. 바로 드릴게요!",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Chocolate e melão. É para já!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. Hum… isto é limão?",
+   "ko": "고맙습니다. 음… 이거 레몬 맞아요?",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Obrigad{o|a}. Hum… isto é limão?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não, é melão. Pediu melão, não pediu?",
+   "ko": "아니요, 멜론이에요. 멜론 시키셨잖아요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Não, é melão. Pediu melão, não pediu?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Não, eu disse limão. Li-mão.",
+   "ko": "아니요, 레몬이라고 했어요. 리-망.",
+   "emo": "annoyed",
+   "alts": [],
+   "tl": "Não, eu disse limão. Li-mão.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Ai, que confusão! Melão, limão… parecem iguais.",
+   "ko": "아, 헷갈렸네요! 멜랑, 리망… 똑같이 들려요.",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Ai, que confusão! Melão, limão… parecem iguais.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pois parecem. Mas… o melão até é bom.",
+   "ko": "그러네요. 근데… 멜론도 은근 맛있네요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Pois parecem. Mas… o melão até é bom.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Quer trocar? É num instante.",
+   "ko": "바꿔 드릴까요? 금방이에요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Quer trocar? É num instante.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Não, fico com este. Foi um bom engano.",
+   "ko": "아니요, 이걸로 할게요. 잘된 실수네요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Não, fico com este. Foi um bom engano.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Então ofereço-lhe uma bola de limão também. É por conta da casa.",
+   "ko": "그럼 레몬도 한 스쿱 드릴게요. 서비스예요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Então ofereço-lhe uma bola de limão também. É por conta da casa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Três bolas? Que maravilha!",
+   "ko": "세 스쿱이요? 최고예요!",
+   "emo": "excited",
+   "alts": [],
+   "tl": "Três bolas? Que maravilha!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Mas coma depressa. Está muito calor hoje.",
+   "ko": "근데 빨리 드세요. 오늘 엄청 더워요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "Mas coma depressa. Está muito calor hoje.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Não se preocupe. Isso eu sei fazer!",
+   "ko": "걱정 마세요. 그건 자신 있어요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Não se preocupe. Isso eu sei fazer!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "l3_scene_35",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Bom dia! Diga lá, o que vai querer?",
+   "ko": "안녕하세요! 말씀하세요, 뭐 드릴까요?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Bom dia! Diga lá, o que vai querer?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Bom dia. Vou fazer um jantar para quatro amigos.",
+   "ko": "안녕하세요. 친구 네 명 저녁을 차리려고요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Bom dia. Vou fazer um jantar para quatro amigos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Que bom! Frango, porco, vaca?",
+   "ko": "좋네요! 닭, 돼지, 소?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Que bom! Frango, porco, vaca?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Pensei em frango assado. Um frango grande chega?",
+   "ko": "통닭구이 생각했어요. 큰 닭 한 마리면 충분할까요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Pensei em frango assado. Um frango grande chega?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Para quatro? Leve dois. Os portugueses comem bem!",
+   "ko": "네 명이요? 두 마리 가져가세요. 포르투갈 사람들 잘 먹어요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Para quatro? Leve dois. Os portugueses comem bem!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Dois, então. E… espere um momento.",
+   "ko": "그럼 두 마리요. 그리고… 잠깐만요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Dois, então. E… espere um momento.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Esqueceu-se de alguma coisa?",
+   "ko": "뭐 잊으셨어요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Esqueceu-se de alguma coisa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Acabei de me lembrar: dois dos meus amigos são vegetarianos!",
+   "ko": "방금 생각났어요. 친구 둘이 채식주의자예요!",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Acabei de me lembrar: dois dos meus amigos são vegetarianos!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Vegetarianos? Então estamos mal!",
+   "ko": "채식주의자요? 그럼 곤란한데요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Vegetarianos? Então estamos mal!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Pois é. Então só um frango, para os outros dois.",
+   "ko": "그러게요. 그럼 닭은 한 마리만요, 나머지 두 명 거.",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Pois é. Então só um frango, para os outros dois.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "E para os vegetarianos? Aqui só tenho carne, como vê.",
+   "ko": "채식하시는 분들은요? 보시다시피 여긴 고기밖에 없어요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "E para os vegetarianos? Aqui só tenho carne, como vê.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Pois… onde é que compro bons legumes?",
+   "ko": "그렇죠… 채소는 어디서 좋은 걸 사요?",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Pois… onde é que compro bons legumes?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Na loja ao lado. A dona é a minha mulher. Diga que vem da minha parte.",
+   "ko": "바로 옆 가게요. 주인이 제 아내예요. 저 통해서 왔다고 하세요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Na loja ao lado. A dona é a minha mulher. Diga que vem da minha parte.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Assim fica tudo em família!",
+   "ko": "그러면 다 한 가족 안에서 해결되네요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Assim fica tudo em família!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Pois fica. Casámos há vinte anos e ela faz desconto aos meus clientes.",
+   "ko": "그렇죠. 결혼한 지 20년인데, 제 손님들은 할인해 줘요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Pois fica. Casámos há vinte anos e ela faz desconto aos meus clientes.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "l3_scene_34",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Boa tarde. O meu professor de português mandou-me ler. Pode recomendar-me um livro?",
+   "ko": "안녕하세요. 포르투갈어 선생님이 책을 읽으래요. 책 한 권 추천해 주실래요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Boa tarde. O meu professor de português mandou-me ler. Pode recomendar-me um livro?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Claro. Que nível tem?",
+   "ko": "그럼요. 어느 정도 하세요?",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Claro. Que nível tem?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Médio, acho. Percebo bastante, mas ler ainda é difícil.",
+   "ko": "중간 정도요. 꽤 알아듣는데, 읽기는 아직 어려워요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Médio, acho. Percebo bastante, mas ler ainda é difícil.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Então experimente este. Não é longo e tem desenhos.",
+   "ko": "그럼 이거 읽어 보세요. 길지 않고 그림도 있어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Então experimente este. Não é longo e tem desenhos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Desenhos? Mas isto é um livro para crianças!",
+   "ko": "그림이요? 근데 이건 어린이 책이잖아요!",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Desenhos? Mas isto é um livro para crianças!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "É para crianças… e para adultos inteligentes.",
+   "ko": "어린이 책이죠… 그리고 똑똑한 어른 책이기도 하고요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "É para crianças… e para adultos inteligentes.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Hum. E é interessante?",
+   "ko": "음. 재미있어요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Hum. E é interessante?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Na minha opinião, é ótimo. Leia em voz alta, é o melhor treino.",
+   "ko": "제 생각엔 아주 좋아요. 소리 내서 읽어 보세요, 그게 최고의 연습이에요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Na minha opinião, é ótimo. Leia em voz alta, é o melhor treino.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "A senhora fala com muita certeza. Já leu?",
+   "ko": "아주 확신하시네요. 읽어 보셨어요?",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "A senhora fala com muita certeza. Já leu?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Li… e escrevi.",
+   "ko": "읽었죠… 그리고 썼어요.",
+   "emo": "shy",
+   "alts": [],
+   "tl": "Li… e escrevi.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Escreveu? Está a dizer que é a autora?",
+   "ko": "쓰셨다고요? 작가시라는 말씀이세요?",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Escreveu? Está a dizer que é a autora?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Sou. Olhe a fotografia atrás.",
+   "ko": "네. 뒤에 사진 보세요.",
+   "emo": "shy",
+   "alts": [],
+   "tl": "Sou. Olhe a fotografia atrás.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "É mesmo a senhora! Então compro, mas com uma condição.",
+   "ko": "진짜 맞네요! 그럼 살게요, 근데 조건이 하나 있어요.",
+   "emo": "excited",
+   "alts": [],
+   "tl": "É mesmo a senhora! Então compro, mas com uma condição.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Qual?",
+   "ko": "뭔데요?",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Qual?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "Assina-me o livro?",
+   "ko": "사인해 주실래요?",
+   "emo": "shy",
+   "alts": [],
+   "tl": "Assina-me o livro?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "draft": "Com todo o gosto. Como se escreve o seu nome?",
+   "ko": "기꺼이요. 이름을 어떻게 써요?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Com todo o gosto. Como se escreve o seu nome?",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

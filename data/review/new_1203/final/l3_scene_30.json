@@ -1,0 +1,162 @@
+{
+ "id": "l3_scene_30",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Desculpe, a senhora sabe como funciona esta máquina?",
+   "ko": "실례합니다, 이 기계 어떻게 쓰는지 아세요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Desculpe, a senhora sabe como funciona esta máquina?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Sei, sim. Põe as moedas aqui e escolhe o programa.",
+   "ko": "알죠. 여기 동전 넣고 코스를 고르면 돼요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Sei, sim. Põe as moedas aqui e escolhe o programa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. Já lavei uma vez, mas olhe o resultado.",
+   "ko": "고맙습니다. 한 번 빨았는데, 결과 좀 보세요.",
+   "emo": "sad",
+   "alts": [],
+   "tl": "Obrigad{o|a}. Já lavei uma vez, mas olhe o resultado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Ai! As camisas brancas ficaram cor-de-rosa!",
+   "ko": "어머! 흰 셔츠가 분홍색이 됐네요!",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Ai! As camisas brancas ficaram cor-de-rosa!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Pois ficaram. Não sei porquê.",
+   "ko": "그러니까요. 왜 그런지 모르겠어요.",
+   "emo": "sad",
+   "alts": [],
+   "tl": "Pois ficaram. Não sei porquê.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Deixe-me ver… está aqui o culpado! Uma meia vermelha.",
+   "ko": "어디 봐요… 범인이 여기 있네요! 빨간 양말 하나.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Deixe-me ver… está aqui o culpado! Uma meia vermelha.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "A minha meia da sorte! Traiu-me. Nunca lhe vou perdoar.",
+   "ko": "내 행운의 양말이! 날 배신했어요. 절대 용서 못 해.",
+   "emo": "annoyed",
+   "alts": [],
+   "tl": "A minha meia da sorte! Traiu-me. Nunca lhe vou perdoar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Acontece a toda a gente, até a mim.",
+   "ko": "누구나 그래요, 나도 그랬어요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Acontece a toda a gente, até a mim.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "E agora? As camisas estão perdidas?",
+   "ko": "이제 어떡해요? 셔츠 다 버린 거예요?",
+   "emo": "worried",
+   "alts": [],
+   "tl": "E agora? As camisas estão perdidas?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Não. Lave outra vez com água quente e um pouco de lixívia.",
+   "ko": "아니요. 뜨거운 물에 표백제 조금 넣고 다시 빠세요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Não. Lave outra vez com água quente e um pouco de lixívia.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Lixívia? Não tenho.",
+   "ko": "표백제요? 없어요.",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Lixívia? Não tenho.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Eu tenho aqui. Fique com ela.",
+   "ko": "나한테 있어요. 가져가요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Eu tenho aqui. Fique com ela.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "A senhora é muito querida. Obrigad{o|a}!",
+   "ko": "정말 다정하시네요. 고맙습니다!",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "A senhora é muito querida. Obrigad{o|a}!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "De nada. E a meia vermelha… lave-a sozinha!",
+   "ko": "천만에요. 그리고 빨간 양말은… 따로 빠세요!",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "De nada. E a meia vermelha… lave-a sozinha!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "l3_scene_37",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Bom dia. Queria inscrever-me no curso de português para principiantes.",
+   "ko": "안녕하세요. 포르투갈어 초급반에 등록하고 싶어요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Bom dia. Queria inscrever-me no curso de português para principiantes.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Bom dia. Muito bem. Há quanto tempo está em Lisboa?",
+   "ko": "안녕하세요. 좋아요. 리스본에 오신 지 얼마나 됐어요?",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Bom dia. Muito bem. Há quanto tempo está em Lisboa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Há seis meses. Vim trabalhar para uma empresa daqui.",
+   "ko": "6개월이요. 여기 회사에 일하러 왔어요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Há seis meses. Vim trabalhar para uma empresa daqui.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "E o que faz nos tempos livres?",
+   "ko": "쉴 때는 뭐 하세요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "E o que faz nos tempos livres?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Ando de bicicleta, vou ao mercado e às vezes vejo os jogos de futebol no café.",
+   "ko": "자전거 타고, 시장 가고, 가끔 카페에서 축구 경기 봐요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Ando de bicicleta, vou ao mercado e às vezes vejo os jogos de futebol no café.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Futebol no café! É uma boa escola.",
+   "ko": "카페에서 축구라! 좋은 학교죠.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Futebol no café! É uma boa escola.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "É verdade. Aprendi muitas palavras… algumas não posso repetir aqui.",
+   "ko": "맞아요. 단어 많이 배웠어요… 몇 개는 여기서 말 못 하지만요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "É verdade. Aprendi muitas palavras… algumas não posso repetir aqui.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Imagino bem. E qual é o seu prato português preferido?",
+   "ko": "짐작이 가네요. 그럼 제일 좋아하는 포르투갈 음식은요?",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Imagino bem. E qual é o seu prato português preferido?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Bacalhau com natas. Mas o arroz de pato também é muito bom.",
+   "ko": "바칼라우 콩 나타스요. 근데 오리고기 밥도 정말 맛있어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Bacalhau com natas. Mas o arroz de pato também é muito bom.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Pronto. Já tenho a minha resposta.",
+   "ko": "됐어요. 이제 답이 나왔네요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Pronto. Já tenho a minha resposta.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Resposta? Mas ainda não me inscrevi.",
+   "ko": "답이요? 아직 등록도 안 했는데요.",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Resposta? Mas ainda não me inscrevi.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Estivemos a conversar: era o teste de nível.",
+   "ko": "방금 나눈 대화가 레벨 테스트였어요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "Estivemos a conversar: era o teste de nível.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "O teste? Ninguém me avisou!",
+   "ko": "테스트요? 아무도 말 안 해 줬는데요!",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "O teste? Ninguém me avisou!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "É melhor assim, sem nervos. E o curso de principiantes não é para si.",
+   "ko": "이게 나아요, 긴장 안 하니까. 그리고 초급반은 안 맞으세요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "É melhor assim, sem nervos. E o curso de principiantes não é para si.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "Não? Então qual é?",
+   "ko": "아니에요? 그럼 어디요?",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Não? Então qual é?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "draft": "O intermédio. Parabéns! As aulas começam segunda-feira.",
+   "ko": "중급반이요. 축하해요! 수업은 월요일에 시작해요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "O intermédio. Parabéns! As aulas começam segunda-feira.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

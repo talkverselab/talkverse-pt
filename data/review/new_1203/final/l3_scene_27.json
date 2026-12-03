@@ -1,0 +1,173 @@
+{
+ "id": "l3_scene_27",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Boa tarde. Venho devolver este livro.",
+   "ko": "안녕하세요. 이 책 반납하러 왔어요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Boa tarde. Venho devolver este livro.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Boa tarde. Deixe-me ver… está com dez dias de atraso.",
+   "ko": "안녕하세요. 어디 보자… 열흘 연체네요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Boa tarde. Deixe-me ver… está com dez dias de atraso.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Dez dias? Ai, desculpe! Pensei que era só uma semana.",
+   "ko": "열흘이요? 아, 죄송해요! 일주일인 줄 알았어요.",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Dez dias? Ai, desculpe! Pensei que era só uma semana.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "São cinquenta cêntimos por dia. Cinco euros.",
+   "ko": "하루 50센트씩이에요. 5유로요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "São cinquenta cêntimos por dia. Cinco euros.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Está bem, é justo. Aqui tem.",
+   "ko": "네, 그럴 만하죠. 여기요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Está bem, é justo. Aqui tem.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Ah, e estava este papel dentro do livro. É seu?",
+   "ko": "아, 그리고 책 안에 이 종이가 있었어요. 손님 거예요?",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Ah, e estava este papel dentro do livro. É seu?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Que papel? Deixe ver…",
+   "ko": "무슨 종이요? 좀 볼게요…",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Que papel? Deixe ver…",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Começa assim: \"Querida Rita, há meses que…\"",
+   "ko": "이렇게 시작하네요. \"히타에게, 몇 달 전부터…\"",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "Começa assim: \"Querida Rita, há meses que…\"",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Ai, não leia! Isso é privado!",
+   "ko": "아, 읽지 마세요! 그건 개인적인 거예요!",
+   "emo": "flustered",
+   "alts": [],
+   "tl": "Ai, não leia! Isso é privado!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Desculpe, só li a primeira linha. Juro.",
+   "ko": "죄송해요, 첫 줄만 읽었어요. 맹세해요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Desculpe, só li a primeira linha. Juro.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Ainda bem. É uma carta que nunca enviei, cheia de sentimentos.",
+   "ko": "다행이다. 한 번도 못 보낸 편지예요, 마음이 가득 담긴.",
+   "emo": "shy",
+   "alts": [],
+   "tl": "Ainda bem. É uma carta que nunca enviei, cheia de sentimentos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Pois… e se calhar devia enviar.",
+   "ko": "그러게요… 어쩌면 보내셔야 할지도 몰라요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Pois… e se calhar devia enviar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Acha que sim? Não sei se ainda há esperança.",
+   "ko": "그렇게 생각하세요? 아직 희망이 있는지 모르겠어요.",
+   "emo": "shy",
+   "alts": [],
+   "tl": "Acha que sim? Não sei se ainda há esperança.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Acho. Quem escreve uma carta assim merece uma resposta.",
+   "ko": "네. 이런 편지를 쓰는 사람은 답장 받을 자격이 있죠.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Acho. Quem escreve uma carta assim merece uma resposta.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "Então vou pensar nisso… e pagar os cinco euros.",
+   "ko": "그럼 생각해 볼게요… 그리고 5유로 낼게요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Então vou pensar nisso… e pagar os cinco euros.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

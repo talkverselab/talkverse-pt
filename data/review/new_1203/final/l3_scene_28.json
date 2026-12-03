@@ -1,0 +1,184 @@
+{
+ "id": "l3_scene_28",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa tarde. Para onde vamos?",
+   "ko": "안녕하세요. 어디로 모실까요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Boa tarde. Para onde vamos?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Para o aeroporto, por favor. O meu avião sai às sete.",
+   "ko": "공항으로 가 주세요. 비행기가 일곱 시에 떠요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Para o aeroporto, por favor. O meu avião sai às sete.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Temos tempo. Ainda são cinco e um quarto.",
+   "ko": "시간 충분해요. 아직 다섯 시 15분이에요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Temos tempo. Ainda são cinco e um quarto.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ótimo. Gostei muito de Lisboa. Passou a correr.",
+   "ko": "좋네요. 리스본 정말 좋았어요. 시간이 금방 갔어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Ótimo. Gostei muito de Lisboa. Passou a correr.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Volte sempre! Tem tudo? Passaporte, bilhete?",
+   "ko": "또 오세요! 다 챙기셨어요? 여권, 티켓?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Volte sempre! Tem tudo? Passaporte, bilhete?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Tenho tudo aqui na mala… espere.",
+   "ko": "다 가방에 있… 잠깐만요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Tenho tudo aqui na mala… espere.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Está tudo bem?",
+   "ko": "괜찮으세요?",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Está tudo bem?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Não encontro o passaporte!",
+   "ko": "여권이 안 보여요!",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Não encontro o passaporte!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Procure com calma. Nos bolsos?",
+   "ko": "천천히 찾아보세요. 주머니는요?",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Procure com calma. Nos bolsos?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Não está. Ficou no cofre do quarto do hotel!",
+   "ko": "없어요. 호텔 방 금고에 두고 왔어요!",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Não está. Ficou no cofre do quarto do hotel!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Não há problema. Voltamos ao hotel, são dez minutos.",
+   "ko": "문제없어요. 호텔로 돌아가요, 10분이면 돼요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Não há problema. Voltamos ao hotel, são dez minutos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "E vamos chegar a tempo? Ainda tenho de passar pela segurança.",
+   "ko": "제시간에 도착할까요? 보안 검색도 받아야 하는데요.",
+   "emo": "worried",
+   "alts": [],
+   "tl": "E vamos chegar a tempo? Ainda tenho de passar pela segurança.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Vamos. Conheço os atalhos todos.",
+   "ko": "그럼요. 지름길은 제가 다 알아요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Vamos. Conheço os atalhos todos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "O senhor é um anjo.",
+   "ko": "기사님은 천사세요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "O senhor é um anjo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Não sou anjo, conduzo este táxi há trinta anos. Já vi isto mil vezes!",
+   "ko": "천사는 아니고, 이 택시 30년 몰았어요. 이런 거 천 번은 봤죠!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Não sou anjo, conduzo este táxi há trinta anos. Já vi isto mil vezes!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 16,
+   "speaker": "A",
+   "draft": "Mil vezes? Então não sou {o único|a única}!",
+   "ko": "천 번이요? 그럼 저만 그런 게 아니네요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Mil vezes? Então não sou {o único|a única}!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "l3_scene_31",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Bom dia! Está à procura de alguma coisa especial?",
+   "ko": "안녕하세요! 특별히 찾으시는 거 있으세요?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Bom dia! Está à procura de alguma coisa especial?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Estou. A minha amiga faz anos hoje. Queria um ramo.",
+   "ko": "네. 친구가 오늘 생일이라서요. 꽃다발 하나 사고 싶어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Estou. A minha amiga faz anos hoje. Queria um ramo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Que bom! Já tem alguma ideia?",
+   "ko": "좋네요! 생각해 두신 거 있어요?",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Que bom! Já tem alguma ideia?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Tenho. Estes crisântemos brancos são lindos.",
+   "ko": "네. 이 흰 국화가 예쁘네요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Tenho. Estes crisântemos brancos são lindos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Crisântemos? Para os anos? Hum… não é boa ideia.",
+   "ko": "국화요? 생일에요? 음… 좋은 생각은 아니에요.",
+   "emo": "worried",
+   "alts": [],
+   "tl": "Crisântemos? Para os anos? Hum… não é boa ideia.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Porquê? São tão bonitos. Que beleza!",
+   "ko": "왜요? 이렇게 예쁜데요. 너무 아름다워요!",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Porquê? São tão bonitos. Que beleza!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Aqui em Portugal são as flores do cemitério, para os mortos.",
+   "ko": "여기 포르투갈에선 묘지 꽃이에요, 돌아가신 분들께 드리는.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Aqui em Portugal são as flores do cemitério, para os mortos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Do cemitério? Ainda bem que me disse!",
+   "ko": "묘지요? 말씀해 주셔서 다행이에요!",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Do cemitério? Ainda bem que me disse!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "A sua amiga ia ficar assustada.",
+   "ko": "친구분이 깜짝 놀랐을 거예요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "A sua amiga ia ficar assustada.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Ou zangada! Então o que me aconselha?",
+   "ko": "아니면 화가 났겠죠! 그럼 뭘 추천하세요?",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Ou zangada! Então o que me aconselha?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Girassóis. Trazem alegria e duram muito.",
+   "ko": "해바라기요. 기분이 밝아지고 오래가요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Girassóis. Trazem alegria e duram muito.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Perfeito. Ela adora amarelo. Quanto custa um ramo?",
+   "ko": "완벽해요. 친구가 노란색을 엄청 좋아해요. 한 다발에 얼마예요?",
+   "emo": "excited",
+   "alts": [],
+   "tl": "Perfeito. Ela adora amarelo. Quanto custa um ramo?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Doze euros. E ponho um laço sem pagar mais.",
+   "ko": "12유로예요. 리본은 무료로 달아 드릴게요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Doze euros. E ponho um laço sem pagar mais.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}! A senhora salvou a festa.",
+   "ko": "고맙습니다! 파티를 살려 주셨어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Obrigad{o|a}! A senhora salvou a festa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "E salvei a vossa amizade também!",
+   "ko": "두 분 우정도 지켜 드렸죠!",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "E salvei a vossa amizade também!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

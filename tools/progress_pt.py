@@ -228,7 +228,7 @@ _st = json.load(open(ROOT / 'data/review/app_status_pt.json', encoding='utf-8'))
 app_sec = f"""<section><h2>앱 현황</h2>
 <div class="tw"><table><thead><tr><th>항목</th><th style="text-align:left">지금</th></tr></thead><tbody>
 <tr><th>회화 — 앱에 든 것</th><td class="tx">옛 회화 {len(_mb)}편 {fmt(len(_turns))}턴(남·여판), L1~L4 로 나눔 · L0 문장 {len(l0s)}개(17묶음)</td></tr>
-<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 {len(_g.glob(f'{_N}/src/*.txt'))}편 · 본문 확정 {len(_g.glob(f'{_N}/final/*.json'))}편 {fmt(len(_fin))}줄(모델 문장 그대로 {_fc['gemma']} · Claude 가 고침 {_fc['gemma_edit']} · 밑글 {_fc['draft']}) · 남은 {len(_g.glob(f'{_N}/src/*.txt')) - len(_g.glob(f'{_N}/final/*.json'))}편은 바꿔쓰기 차례 대기 · 사용자 검토 전 · 앱에 아직 안 넣음</td></tr>
+<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 {len(_g.glob(f'{_N}/src/*.txt'))}편 · 본문 확정 {len(_g.glob(f'{_N}/final/*.json'))}편 {fmt(len(_fin))}줄(모델 문장 그대로 {_fc['gemma']} · Claude 가 고침 {_fc['gemma_edit']} · 밑글 {_fc['draft']}) · 바꿔쓰기는 89편에서 그만두고(사용자 12-03 밤) 남은 L3 11편은 밑글을 본문으로 확정 · 사용자 검토 전 · 앱에 아직 안 넣음</td></tr>
 <tr><th>무료 범위</th><td class="tx">L0 전부 · L1 절반 · L2~L4 다섯 편씩 · 언어감각 S5 까지 — 잠금은 편을 여는 화면에서</td></tr>
 <tr><th>화면 목록</th><td class="tx">{len(_uc)}개(무료 {_uf} · 이용권 {len(_uc) - _uf}) · 시험 화면은 과정 안 레벨 시험으로 따로 세지 않음</td></tr>
 <tr><th>화면 언어</th><td class="tx">지금 한국어 1개 · 화면 문구 약 {fmt(_trn)}개 · {_st['ui']}</td></tr>

@@ -1,0 +1,173 @@
+{
+ "id": "l3_scene_32",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa tarde. Qual é o filme?",
+   "ko": "안녕하세요. 어떤 영화 보세요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Boa tarde. Qual é o filme?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa tarde. Queria ver um filme em português. Há algum?",
+   "ko": "안녕하세요. 포르투갈어로 된 영화 보고 싶어요. 있어요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Boa tarde. Queria ver um filme em português. Há algum?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Os filmes estrangeiros aqui têm legendas. Ouve-se a língua original.",
+   "ko": "여기 외국 영화는 자막이 나와요. 소리는 원래 언어 그대로고요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Os filmes estrangeiros aqui têm legendas. Ouve-se a língua original.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ah. E não há nenhum dobrado em português, como na televisão?",
+   "ko": "아. 텔레비전처럼 포르투갈어 더빙된 건 하나도 없어요?",
+   "emo": "sad",
+   "alts": [],
+   "tl": "Ah. E não há nenhum dobrado em português, como na televisão?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Há um. Mas é um filme de animação… para crianças.",
+   "ko": "하나 있어요. 근데 애니메이션이에요… 어린이용.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Há um. Mas é um filme de animação… para crianças.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Para crianças? Tanto faz. Quero treinar o ouvido.",
+   "ko": "어린이용이요? 상관없어요. 듣기 연습하고 싶어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Para crianças? Tanto faz. Quero treinar o ouvido.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "É a sessão das quatro. O público é todo de miúdos.",
+   "ko": "네 시 상영이에요. 관객이 전부 꼬마들이에요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "É a sessão das quatro. O público é todo de miúdos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Melhor ainda. Os miúdos falam devagar.",
+   "ko": "더 좋네요. 애들은 천천히 말하잖아요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Melhor ainda. Os miúdos falam devagar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Estes não. Gritam o filme todo!",
+   "ko": "이 애들은 아니에요. 영화 내내 소리 질러요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Estes não. Gritam o filme todo!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Faz parte. Um bilhete, por favor.",
+   "ko": "그것도 경험이죠. 한 장 주세요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Faz parte. Um bilhete, por favor.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Com pipocas? Na sessão das crianças vêm com um brinquedo.",
+   "ko": "팝콘도요? 어린이 상영 땐 장난감도 같이 나와요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "Com pipocas? Na sessão das crianças vêm com um brinquedo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Um brinquedo? Então quero, claro!",
+   "ko": "장난감이요? 그럼 당연히 주세요!",
+   "emo": "excited",
+   "alts": [],
+   "tl": "Um brinquedo? Então quero, claro!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "São nove euros com tudo. Sala três, fila cinco.",
+   "ko": "다 해서 9유로예요. 3관, 다섯째 줄이요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "São nove euros com tudo. Sala três, fila cinco.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. Amanhã volto e conto-lhe o fim.",
+   "ko": "고맙습니다. 내일 와서 결말 말씀드릴게요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Obrigad{o|a}. Amanhã volto e conto-lhe o fim.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Não é preciso. Já o vi sete vezes, com os meus sobrinhos!",
+   "ko": "안 그러셔도 돼요. 조카들이랑 일곱 번 봤어요!",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Não é preciso. Já o vi sete vezes, com os meus sobrinhos!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

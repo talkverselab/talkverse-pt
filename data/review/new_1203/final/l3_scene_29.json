@@ -1,0 +1,162 @@
+{
+ "id": "l3_scene_29",
+ "level": "L3",
+ "model": null,
+ "note": "바꿔쓰기 그만둠(사용자 12-03 밤) — 밑글을 다시 읽고 본문으로 확정",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Bom dia. Queria alugar uma bicicleta elétrica para o dia todo.",
+   "ko": "안녕하세요. 전기 자전거를 하루 종일 빌리고 싶어요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Bom dia. Queria alugar uma bicicleta elétrica para o dia todo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Bom dia. Lamento, as elétricas já acabaram. Só temos normais.",
+   "ko": "안녕하세요. 죄송하지만 전기 자전거는 다 나갔어요. 일반 자전거만 있어요.",
+   "emo": "polite",
+   "alts": [],
+   "tl": "Bom dia. Lamento, as elétricas já acabaram. Só temos normais.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Não faz mal. Quero ir até ao castelo e depois a Alfama.",
+   "ko": "괜찮아요. 성까지 갔다가 알파마로 가고 싶어요.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Não faz mal. Quero ir até ao castelo e depois a Alfama.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "De bicicleta normal? Ao castelo?",
+   "ko": "일반 자전거로요? 성까지요?",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "De bicicleta normal? Ao castelo?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Sim. Estou em forma. Sou capaz de tudo!",
+   "ko": "네. 저 몸 좋아요. 뭐든 할 수 있어요!",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Sim. Estou em forma. Sou capaz de tudo!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Lisboa é a cidade das sete colinas. Boa sorte com isso.",
+   "ko": "리스본은 일곱 언덕의 도시예요. 행운을 빌게요.",
+   "emo": "teasing",
+   "alts": [],
+   "tl": "Lisboa é a cidade das sete colinas. Boa sorte com isso.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Sete? Pensava que eram só uma ou duas.",
+   "ko": "일곱 개요? 한두 개인 줄 알았어요.",
+   "emo": "surprised",
+   "alts": [],
+   "tl": "Sete? Pensava que eram só uma ou duas.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano.",
+   "ko": "하나 제안해도 될까요? 강변 따라 벨렝까지 가세요. 다 평지예요.",
+   "emo": "gentle",
+   "alts": [],
+   "tl": "Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "E é bonito? Não há muito vento?",
+   "ko": "예뻐요? 바람이 많이 불지는 않아요?",
+   "emo": "polite",
+   "alts": [],
+   "tl": "E é bonito? Não há muito vento?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Muito. Rio, sol, barcos, e pastéis de nata no fim.",
+   "ko": "아주요. 강, 햇살, 배, 그리고 마지막엔 에그타르트.",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Muito. Rio, sol, barcos, e pastéis de nata no fim.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Assim já me convence. Quanto custa?",
+   "ko": "그렇게 말씀하시니 끌리네요. 얼마예요?",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Assim já me convence. Quanto custa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Quinze euros por dia, com capacete e cadeado.",
+   "ko": "하루 15유로예요, 헬멧이랑 자물쇠 포함이요.",
+   "emo": "neutral",
+   "alts": [],
+   "tl": "Quinze euros por dia, com capacete e cadeado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Perfeito. E o castelo fica para amanhã… de elétrico.",
+   "ko": "완벽해요. 성은 내일로… 트램 타고요.",
+   "emo": "amused",
+   "alts": [],
+   "tl": "Perfeito. E o castelo fica para amanhã… de elétrico.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Essa é a melhor ideia do dia!",
+   "ko": "오늘 들은 것 중 최고의 생각이네요!",
+   "emo": "cheerful",
+   "alts": [],
+   "tl": "Essa é a melhor ideia do dia!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}
