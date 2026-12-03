@@ -89,7 +89,7 @@ r1 = ''
 for l in LV:
     g = GOAL[l]
     if l == 'L0':
-        r1 += f'<tr><th>{dot(l)}L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {len(l0s)}개</td><td class="m">—</td><td class="tx">기기 음성 · 녹음은 만드는 중</td></tr>'
+        r1 += f'<tr><th>{dot(l)}L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {len(l0s)}개</td><td class="m">—</td><td class="tx">녹음 200문장(남·여)</td></tr>'
     else:
         goal = meter(0, g[2], col[l]) if g[2] else '—'
         r1 += f'<tr><th>{dot(l)}{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{N[l]}편<span class="sub">옛 {N[l]} · 새 0</span></td><td class="m">{goal}</td><td class="tx">녹음 {N[l]}편</td></tr>'
@@ -190,7 +190,7 @@ import glob as _g
 _N = ROOT / 'data/review/new_1203'
 for l, pre in (('L1', 'l1_'), ('L2', 'l2_'), ('L3', 'l3_')):
     n_src = len(_g.glob(f'{_N}/src/{pre}*.txt')); n_fin = len(_g.glob(f'{_N}/final/{pre}*.json'))
-    rv_rows += f'<tr><th>{dot(l)}{l}</th><td>{n_src} / {GOAL[l][2]}</td><td>0</td><td>0</td><td class="tx">밑글 {n_src}편 · 젬마 바꿔 말하기로 본문 확정 {n_fin}편 — 리뷰 페이지 준비 중</td></tr>'
+    rv_rows += f'<tr><th>{dot(l)}{l}</th><td>{n_src} / {GOAL[l][2]}</td><td>0</td><td>0</td><td class="tx">밑글 {n_src}편 · 바꿔쓰기 모델로 본문 확정 {n_fin}편 — 리뷰 페이지 준비 중</td></tr>'
 # 새 회화 구간별 커버률(tools/new_cover_pt.py → cover_src.json · cover_final.json)
 _cv = {m: json.load(open(_N / f'cover_{m}.json', encoding='utf-8')) for m in ('src', 'final') if (_N / f'cover_{m}.json').exists()}
 cov_rows = ''
@@ -200,6 +200,44 @@ for l in ('L0', 'L1', 'L2', 'L3', 'L4'):
     a, b = c[0]['range'] if isinstance(c[0]['range'], (list, tuple)) else (None, None)
     cov_rows += f'<tr><th>{dot(l)}{l}</th><td>{c[0]["range"] if a is None else f"{a}~{fmt(b)}"}</td><td>{fmt(c[0]["words"])}</td>' + ''.join(f'<td>{fmt(x["seen"])} · <b>{x["pct"]:.1f}%</b></td>' for x in c) + '</tr>'
 _srcfin = {m: (_g.glob(f'{_N}/final/*.json') if m == 'final' else _g.glob(f'{_N}/src/*.txt')) for m in ('src', 'final')}
+# 앱 현황(uk 12-03 공지 6655a24e: 무료 범위·화면 언어·음성·낱말 그림·빌드·사용자 결정)
+import urllib.request as _u
+def _get(url):
+    try: return json.load(_u.urlopen(_u.Request(url, headers={'User-Agent': 'curl/8'}), timeout=20))
+    except Exception: return None
+_nm = lambda t: re.sub(r'\s+', ' ', re.sub(r'[«»"“”]', '', t)).strip()
+_am = (_get('https://auth.talkverse.uk/art/pt/audio/manifest') or {}).get('items') or []
+_ai = {(x['episode'], int(x['turn']), x['voice']): _nm(x.get('text') or '') for x in _am}
+_at = {_nm(x.get('text') or '') for x in _am if x['voice'] == 'm'}
+_mb = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8')); _mb = _mb if isinstance(_mb, list) else _mb.get('dialogues') or _mb.get('episodes')
+_turns = [(x['id'], t) for x in _mb for t in x['turns']]
+_rec = sum(1 for i, t in _turns if _ai.get((i, t['num'], 'm')) == _nm(t['tl']))
+_l0rec = sum(1 for x in l0s if _nm(x['tl']) in _at)
+_fin = [l for q in _g.glob(f'{_N}/final/*.json') for l in json.load(open(q, encoding='utf-8'))['lines']]
+_fc = Counter(l['src'] for l in _fin)
+_pics = {x['word'].lower() for x in ((_get('https://auth.talkverse.uk/art/pt/manifest') or {}).get('items') or [])}
+_cw = json.load(open(ROOT / 'assets/data/cliff/words_pt.json', encoding='utf-8'))['words']
+_pic_rows, _pv = '', 0
+for _n, _e in zip(('L0', 'L1', 'L2', 'L3', 'L4'), ENDS[1:]):
+    _ws = [x['word'].lower() for x in _cw[_pv:_e]]; _h = sum(w in _pics for w in _ws); _pv = _e
+    _pic_rows += f'<tr><th>{dot(_n)}{_n}</th><td>{fmt(len(_ws))}</td><td>{fmt(_h)}</td><td>{fmt(len(_ws) - _h)}</td></tr>'
+_uc = json.load(open(ROOT / 'tool/usage_catalog.json', encoding='utf-8'))['pages']
+_uf = sum(1 for x in _uc if x['tier'] == 'free')
+_trn = len(set(re.findall(r"\btrf?\('([^']+)'", ''.join(open(q, encoding='utf-8').read() for q in _g.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)))))
+_st = json.load(open(ROOT / 'data/review/app_status_pt.json', encoding='utf-8'))
+app_sec = f"""<section><h2>앱 현황</h2>
+<div class="tw"><table><thead><tr><th>항목</th><th style="text-align:left">지금</th></tr></thead><tbody>
+<tr><th>회화 — 앱에 든 것</th><td class="tx">옛 회화 {len(_mb)}편 {fmt(len(_turns))}턴(남·여판), L1~L4 로 나눔 · L0 문장 {len(l0s)}개(17묶음)</td></tr>
+<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 {len(_g.glob(f'{_N}/src/*.txt'))}편 · 본문 확정 {len(_g.glob(f'{_N}/final/*.json'))}편 {fmt(len(_fin))}줄(모델 문장 그대로 {_fc['gemma']} · Claude 가 고침 {_fc['gemma_edit']} · 밑글 {_fc['draft']}) · 남은 {len(_g.glob(f'{_N}/src/*.txt')) - len(_g.glob(f'{_N}/final/*.json'))}편은 바꿔쓰기 차례 대기 · 사용자 검토 전 · 앱에 아직 안 넣음</td></tr>
+<tr><th>무료 범위</th><td class="tx">L0 전부 · L1 절반 · L2~L4 다섯 편씩 · 언어감각 S5 까지 — 잠금은 편을 여는 화면에서</td></tr>
+<tr><th>화면 목록</th><td class="tx">{len(_uc)}개(무료 {_uf} · 이용권 {len(_uc) - _uf}) · 시험 화면은 과정 안 레벨 시험으로 따로 세지 않음</td></tr>
+<tr><th>화면 언어</th><td class="tx">지금 한국어 1개 · 화면 문구 약 {fmt(_trn)}개 · {_st['ui']}</td></tr>
+<tr><th>음성</th><td class="tx">녹음 있는 줄: 회화 {fmt(_rec)}턴 · L0 {_l0rec}문장(남·여) / 기기 음성: 회화 {fmt(len(_turns) - _rec)}턴(학습자 이름 자리) · 낱말·여행 표현·언어감각 / 녹음 대기: 확정 줄 0 — 새 회화 {fmt(len(_fin))}줄은 앱에 넣은 뒤</td></tr>
+<tr><th>마지막 빌드</th><td class="tx">{_st['build']}</td></tr>
+</tbody></table></div>
+<h2 style="margin-top:22px">낱말 그림 — 절벽 단어 L0~L4</h2>
+<div class="tw"><table><thead><tr><th>구간</th><th>낱말</th><th>그림 있음</th><th>그림 없음</th></tr></thead><tbody>{_pic_rows}</tbody></table></div>
+<h2 style="margin-top:22px">사용자가 정할 것</h2><ul>{''.join(f'<li>{html.escape(x)}</li>' for x in _st['decide'])}</ul></section>"""
 now = datetime.datetime.now()
 CSS = '''<style>
 /* 배치: 위에 레벨의 뜻·낱말 목표, 그 아래 「낱말 수 대 덮는 몫」 두 줄 막대와 구간 표, 그래프 세 장, 구간별 낱말 타일(베트남어 페이지와 같은 틀) */
@@ -248,15 +286,16 @@ page = f'''<!DOCTYPE html>
 <header><h1>포르투갈어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 절벽구간 다섯 단계(L0 1~{fmt(ENDS[1])}위 · {E4}위, 기본형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 유럽 포르투갈어 {len(eps)}편입니다.</p>
 <p class="note" style="margin-top:10px"><b>구간 확정(사용자 12-03)</b>: 위 {fmt(POP)}개를 모집단으로 · 베트남어 방식, L0 는 하나로 합침.</p></header>
+{app_sec}
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{r1}</tbody></table></div>
-<p class="mut" style="margin-top:10px">옛 회화 {len(eps)}편은 문법 단계를 먼저 정하고 쓴 것이라, 쓸 만한 편만 L1~L3에 남기고 나머지는 L4에 두었습니다. 남긴 기준은 베트남어와 같습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 새 회화는 아직 쓰지 않았습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 앱에서는 아직 옛 단계 이름(입문 · L1~L5)으로 보입니다.</p></section>
+<p class="mut" style="margin-top:10px">옛 회화 {len(eps)}편은 문법 단계를 먼저 정하고 쓴 것이라, 쓸 만한 편만 L1~L3에 남기고 나머지는 L4에 두었습니다. 남긴 기준은 베트남어와 같습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 앱 홈은 정규과정(언어감각 → L0 → 회화 L1~L4 → 절벽 단어) 차례로 바뀌었습니다(다음 빌드부터 보임).</p></section>
 <section><h2>레벨별 낱말 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>{r2}</tbody></table></div>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. 뜻풀이가 아직 없는 학습 낱말이 {fmt(nomean)}개 있습니다.</p></section>
 <section><h2>새 회화 리뷰 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>쓴 편 / 목표</th><th>사용자 리뷰 마친 편</th><th>앱에 넣은 편</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rv_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">새 회화는 Claude 가 밑글 100편(L1 {len(_srcfin['src']) and len(_g.glob(f'{_N}/src/l1_*.txt'))} · L2 {len(_g.glob(f'{_N}/src/l2_*.txt'))} · L3 {len(_g.glob(f'{_N}/src/l3_*.txt'))})을 쓰고, 젬마가 줄마다 바꿔 말한 문장에서 본문을 골랐습니다. 줄마다 「젬마 그대로 · 젬마를 Claude 가 고침 · 밑글」 셋 중 하나로 표시합니다(핵심 표현이나 구간 낱말을 잃었거나 레벨 밖 낱말이 생긴 변형은 Claude 가 고쳐 살림). 젬마 답을 아직 못 받은 편은 밑글로 셉니다. 앱·음성에는 아직 넣지 않았습니다. L0 문장은 사용자 지시(12-02)로 리뷰 없이 바로 앱에 넣었습니다.</p>
+<p class="mut" style="margin-top:10px">새 회화는 Claude 가 밑글 {len(_g.glob(f'{_N}/src/*.txt'))}편(L1 {len(_g.glob(f'{_N}/src/l1_*.txt'))} · L2 {len(_g.glob(f'{_N}/src/l2_*.txt'))} · L3 {len(_g.glob(f'{_N}/src/l3_*.txt'))})을 쓰고, 바꿔쓰기 모델이 줄마다 바꿔 말한 문장에서 본문을 골랐습니다. 줄마다 「모델 문장 그대로 · 모델 문장을 Claude 가 고침 · 밑글」 셋 중 하나로 표시합니다(핵심 표현이나 구간 낱말을 잃었거나 레벨 밖 낱말이 생긴 변형은 Claude 가 고쳐 살림). 아직 바꿔 쓰지 않은 편은 밑글로 셉니다. 앱·음성에는 아직 넣지 않았습니다. L0 문장은 사용자 지시(12-02)로 리뷰 없이 바로 앱에 넣었습니다.</p>
 <h2 style="margin-top:22px">구간별 커버률 — L0 문장 + 남긴 옛 회화 + 새 회화</h2>
 <div class="tw"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>학습 낱말</th><th>밑글로 만난 낱말</th><th>확정 본문으로 만난 낱말</th></tr></thead><tbody>{cov_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">목표는 L1~L3 각 95%입니다. L3는 새 회화 37편만으로는 모자라 보충 편이 필요합니다(사용자 결정 대기). L4는 주제별 회화로 채웁니다.</p></section>
