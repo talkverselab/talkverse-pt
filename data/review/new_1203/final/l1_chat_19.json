@@ -1,0 +1,268 @@
+{
+ "id": "l1_chat_19",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Amanhã mudo de casa. Dás-me uma mão?",
+   "ko": "나 내일 이사해. 좀 도와줄래?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Amanhã mudo-me. Podes dar-me uma ajuda?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Dás-me uma mão?"
+     ],
+     "out": [
+      "ajuda"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Amanhã vou mudar de casa. Dás-me um jeito?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Dás-me uma mão?"
+     ],
+     "out": [
+      "jeito"
+     ]
+    }
+   ],
+   "tl": "Amanhã mudo-me. Dás-me uma mão?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Amanhã? Hum… tenho muito que fazer.",
+   "ko": "내일? 음… 할 일이 많은데.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Amanhã? Hum... estou cheio de coisas para fazer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tenho muito que fazer."
+     ],
+     "out": [
+      "cheio"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Amanhã? Epá... tenho imensa coisa para fazer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tenho muito que fazer."
+     ],
+     "out": [
+      "epá",
+      "imenso"
+     ]
+    }
+   ],
+   "tl": "Amanhã? Hum… tenho muito que fazer.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "É só um sofá. E umas caixas.",
+   "ko": "소파 하나야. 상자 몇 개랑.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É só levar um sofá e umas caixas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É só um sofá e algumas caixas, nada mais.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É só levar um sofá e umas caixas.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "O sofá grande? Estás a gozar?",
+   "ko": "그 큰 소파? 장난해?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aquele sofá grande? Estás a brincar comigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a gozar?"
+     ],
+     "out": [
+      "brincar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O sofá enorme? Estás a gozar, não estás?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "enorme"
+     ]
+    }
+   ],
+   "tl": "O sofá grande? Estás a gozar, não estás?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "No fim, há pizza e gelado para todos.",
+   "ko": "끝나면 다 같이 피자랑 아이스크림 먹어.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Depois há pizza e gelados para a malta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "malta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "No final, pago pizza e gelados para todos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "final"
+     ]
+    }
+   ],
+   "tl": "Depois há pizza e gelados para todos.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Pizza? A que horas começamos?",
+   "ko": "피자? 몇 시에 시작해?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pizza? A que horas é que começamos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pizza? A que horas é que me encontro contigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "encontro"
+     ]
+    }
+   ],
+   "tl": "Pizza? A que horas é que começamos?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Às oito. Já sabia que vinhas.",
+   "ko": "여덟 시. 올 줄 알았지.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às oito. Sabia que não resistias.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já sabia"
+     ],
+     "out": [
+      "resistio"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Às oito. Já estava a ver que vinhas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já sabia"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Às oito. Já sabia que vinhas.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Eu só vou pela pizza, atenção!",
+   "ko": "난 피자 때문에 가는 거다, 알았지!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olha que eu só vou por causa da pizza!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "atenção"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Atenção que eu só vou para comer a pizza!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Atenção que eu só vou para comer a pizza!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

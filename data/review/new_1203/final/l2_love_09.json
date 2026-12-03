@@ -1,0 +1,358 @@
+{
+ "id": "l2_love_09",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Amanhã é o jantar com os teus amigos, certo?",
+   "ko": "내일 네 친구들이랑 저녁이지, 맞지?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Amanhã tens o jantar com os teus amigos, não é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Amanhã é o jantar com o teu grupo, certo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "grupo"
+     ]
+    }
+   ],
+   "tl": "Amanhã tens o jantar com os teus amigos, não é?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Sim, às oito. Estás nervoso?",
+   "ko": "응, 여덟 시. 긴장돼?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim, às oito. Estás ansioso?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás nervoso?"
+     ],
+     "out": [
+      "ansioso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim, às oito. Estás com nervos?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás nervoso?"
+     ],
+     "out": [
+      "nervo"
+     ]
+    }
+   ],
+   "tl": "Sim, às oito. Estás nervoso?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Um bocadinho. Acho que não vão gostar de mim.",
+   "ko": "좀. 걔네가 나 안 좋아할 것 같아.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um pouco. Tenho medo que não gostem de mim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Um bocadinho. Acho que não vou cair-lhes bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Um pouco. Tenho medo que não gostem de mim.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não te preocupes. Eles são bué simpáticos.",
+   "ko": "걱정 마. 애들 엄청 착해.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não stresses. Eles são super simpáticos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não te preocupes.",
+      "preocupes"
+     ],
+     "out": [
+      "stresses",
+      "super"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não te preocupes. Eles são mesmo fixes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fixe"
+     ]
+    }
+   ],
+   "tl": "Não te preocupes. Eles são mesmo simpáticos.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "O que é que levo? Flores? Sobremesa? Não sou capaz de decidir.",
+   "ko": "뭐 가져가? 꽃? 디저트? 못 정하겠어.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O que é que eu levo? Vinho? Sobremesa? Não consigo decidir-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "capaz"
+     ],
+     "out": [
+      "vinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O que é que eu levo? Vinho ou sobremesa? Não sei o que escolher.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "capaz",
+      "decidir"
+     ],
+     "out": [
+      "vinho"
+     ]
+    }
+   ],
+   "tl": "O que é que eu levo? Flores? Sobremesa? Não sou capaz de decidir.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Leva só boa disposição. O resto não importa.",
+   "ko": "기분 좋은 얼굴만 가져와. 나머지는 상관없어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Leva só a tua boa disposição. O resto é secundário.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "importar"
+     ],
+     "out": [
+      "secundário"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Leva só boa disposição. O resto não interessa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "importar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Leva só boa disposição. O resto não importa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Isso não se compra na loja.",
+   "ko": "그건 가게에서 안 팔잖아.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso não se compra no supermercado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "supermercado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Isso não se vende em lado nenhum.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Isso não se vende em lado nenhum.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Tens razão. Então leva aquele bolo de chocolate que fazes.",
+   "ko": "맞네. 그럼 너 만드는 그 초코 케이크 가져와.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tens razão. Então leva aquele bolo de chocolate que tu fazes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade. Então leva aquele teu bolo de chocolate.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tens razão."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tens razão. Então leva aquele bolo de chocolate que tu fazes.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "O bolo? Ficou queimado da última vez!",
+   "ko": "케이크? 지난번에 탔잖아!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O bolo? A última vez queimou-se!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "queimar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O bolo? Da última vez ficou todo queimado!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "queimar"
+     ]
+    }
+   ],
+   "tl": "O bolo? Da última vez ficou todo queimado!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Pois, e eu comi tudo. Foi aí que me apaixonei.",
+   "ko": "응, 그리고 내가 다 먹었지. 그때 반했어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois, e eu comi aquilo tudo. Foi aí que me apaixonei por ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, e eu comi tudo. Foi nesse momento que me apaixonei.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foi aí que me apaixonei."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pois, e eu comi aquilo tudo. Foi aí que me apaixonei por ti.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "…Pronto, faço outro hoje à noite.",
+   "ko": "…알았어, 오늘 밤에 하나 더 구울게.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "...Pronto, vou fazer outro logo à noite.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "...Está bem, faço outro hoje à noite.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "...Pronto, vou fazer outro logo à noite.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

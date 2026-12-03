@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Comédia ou terror? Tu escolhes.",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Comédia. Não gosto nada de terror, tenho um medo de morte.",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Que medricas!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Espera… a sessão da comédia já esgotou.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Que pena. Então só sobrou o terror: zombies e mortos.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "12": {
+  "text": "Está bem, convenceste-me. Dois bilhetes, por favor.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

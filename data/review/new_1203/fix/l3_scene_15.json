@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Boa tarde! Faça favor de entrar.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "É pequeno, mas é rio! E o chão é todo novo.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "11": {
+  "text": "São novecentos euros, com a água já incluída. E tem imenso espaço.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "12": {
+  "text": "Novecentos? É um bocado puxado.",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "id": "l2_love_29",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Ontem foi bué fixe. Passou tão depressa.",
+   "ko": "어제 진짜 좋았어. 시간 엄청 빨리 갔어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ontem foi brutal. O tempo voou.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Passou tão depressa."
+     ],
+     "out": [
+      "brutal",
+      "voar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ontem foi espetacular. Passou num instante.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Passou tão depressa."
+     ],
+     "out": [
+      "espetacular",
+      "instante",
+      "passou"
+     ]
+    }
+   ],
+   "tl": "Ontem foi bué fixe. Passou tão depressa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Também achei. Já tenho saudades.",
+   "ko": "나도. 벌써 보고 싶어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu também. Já sinto a tua falta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já tenho saudades.",
+      "saudade"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Concordo. Já estou com saudades.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já tenho saudades."
+     ],
+     "out": [
+      "concordar"
+     ]
+    }
+   ],
+   "tl": "Também achei. Já tenho saudades.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Ai, sim? Então vamos repetir.",
+   "ko": "아, 그래? 그럼 또 하자.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Então temos de repetir.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É mesmo? Então vamos marcar outro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "repetir"
+     ],
+     "out": [
+      "marcar"
+     ]
+    }
+   ],
+   "tl": "A sério? Então temos de repetir.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Quando?",
+   "ko": "언제?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quando é que podes?",
+     "st": "drop",
+     "why": "길이 2.7배",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para quando?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Para quando?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Sábado. Mas desta vez escolho eu.",
+   "ko": "토요일. 근데 이번엔 내가 고를래.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sábado. Mas agora sou eu que escolho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "escolho eu"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "No sábado. Só que desta vez eu é que decido.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "escolho eu"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Sábado. Mas desta vez escolho eu.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Está bem. Onde é que vamos?",
+   "ko": "좋아. 어디 가?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ok. Para onde é que vamos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo bem. Onde é que nos encontramos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ok. Para onde é que vamos?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Surpresa. Só te digo isto: traz sapatilhas.",
+   "ko": "비밀. 하나만 말해 줄게, 운동화 신고 와.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É surpresa. Só te aviso: leva sapatilhas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aviso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Segredo. Só te digo que tens de trazer sapatilhas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Segredo. Só te digo que tens de trazer sapatilhas.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Sapatilhas? Não me digas que é para correr!",
+   "ko": "운동화? 설마 달리기 하는 거 아니지!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sapatilhas? Não me digas que vamos correr!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sapatilhas? Não me digas que isso envolve corrida!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "corrida",
+      "envolver"
+     ]
+    }
+   ],
+   "tl": "Sapatilhas? Não me digas que vamos correr!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Quase. Vamos andar de bicicleta junto ao rio.",
+   "ko": "비슷해. 강 따라 자전거 탈 거야.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mais ou menos. Vamos dar um passeio de bike junto ao rio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "passeio"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Quase isso. Vamos andar de bicicleta à beira-rio.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "junto"
+     ],
+     "out": [
+      "beira-rio"
+     ]
+    }
+   ],
+   "tl": "Quase isso. Vamos andar de bicicleta junto ao rio.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Eu não ando de bicicleta há dez anos! Na minha idade…",
+   "ko": "나 자전거 안 탄 지 10년 됐어! 내 나이에…",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não monto numa bicicleta há dez anos! Com a minha idade…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "montor"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já não ando de bicicleta há dez anos! Nesta idade…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Já não ando de bicicleta há dez anos! Nesta idade…",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Não há problema. Vou ao teu lado o tempo todo.",
+   "ko": "문제없어. 내가 내내 옆에서 같이 갈게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não stresses. Vou estar ao teu lado o tempo inteiro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há problema."
+     ],
+     "out": [
+      "inteiro",
+      "stresses"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não te preocupes. Vou acompanhar-te o caminho todo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há problema."
+     ],
+     "out": [
+      "acompanhar",
+      "preocupes"
+     ]
+    }
+   ],
+   "tl": "Não há problema. Vou ao teu lado o tempo todo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Pronto, convenceste-me. Deseja-me sorte!",
+   "ko": "알았어, 넘어갔어. 행운을 빌어 줘!",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ok, convenceste-me. Deseja-me boa sorte!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto, ganhaste. Deseja-me sorte então!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ok, convenceste-me. Deseja-me boa sorte!",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "id": "l2_love_18",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Desculpa, este elétrico vai para Belém?",
+   "ko": "저기, 미안한데 이 트램 벨렝 가?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa, este elétrico vai para Belém?",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Com licença, este elétrico vai para Belém?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "licença"
+     ]
+    }
+   ],
+   "tl": "Desculpa, este elétrico vai para Belém?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Vai, sim. Eu também vou para lá. Segue-me.",
+   "ko": "응, 가. 나도 거기 가. 따라와.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vai, sim. Eu também vou para lá. Vem comigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "seguir"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vai, sim. Vou para o mesmo sítio. Segue-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sítio"
+     ]
+    }
+   ],
+   "tl": "Vai, sim. Eu também vou para lá. Segue-me.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Ainda bem! Estou um bocado perdida.",
+   "ko": "다행이다! 나 좀 길을 잃었거든.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda bem! Estou um bocado baralhada.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou um bocado perdida."
+     ],
+     "out": [
+      "baralhar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que bom! Estou um bocado perdida.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Que bom! Estou um bocado perdida.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não és de Lisboa? Julgava que sim.",
+   "ko": "리스본 사람 아니야? 그런 줄 알았는데.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não és de Lisboa? Achei que fosses.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "julgar"
+     ],
+     "out": [
+      "fosses"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não és daqui? Julgava que sim.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "julgar"
+     ],
+     "out": [
+      "julgava"
+     ]
+    }
+   ],
+   "tl": "Não és de Lisboa? Julgava que sim.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Sou do Porto. Vim cá por uma semana.",
+   "ko": "포르투 사람이야. 일주일 놀러 왔어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sou do Porto. Estou cá por uma semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sou do Porto. Vim passar aqui uma semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sou do Porto. Estou cá por uma semana.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+   "ko": "기념물 말고 거기서 제일 맛있는 빵집도 보여 줄 수 있어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Posso levar-te à melhor pastelaria de lá, para além dos monumentos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "mostrar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "A sério? Era ótimo!",
+   "ko": "진짜? 그럼 너무 좋지!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Era espetacular!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Era ótimo!"
+     ],
+     "out": [
+      "espetacular"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A sério? Gostava imenso!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Era ótimo!"
+     ],
+     "out": [
+      "imenso"
+     ]
+    }
+   ],
+   "tl": "A sério? Era ótimo!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então saímos na mesma paragem.",
+   "ko": "그럼 같은 정거장에서 내리자.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então saímos na mesma paragem.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então descemos na mesma paragem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "descer"
+     ]
+    }
+   ],
+   "tl": "Então saímos na mesma paragem.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Espera, tens o meu número? Para não me perder outra vez.",
+   "ko": "잠깐, 내 번호 있어? 또 길 안 잃게.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera, tens o meu número? Para eu não me perder outra vez.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espera, tens o meu contacto? Para não me perder mais.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "contacto"
+     ]
+    }
+   ],
+   "tl": "Espera, tens o meu número? Para eu não me perder outra vez.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Boa desculpa.",
+   "ko": "좋은 핑계네.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bela desculpa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Boa desculpa."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa essa desculpa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Boa desculpa."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Boa desculpa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Não é desculpa nenhuma. É estratégia.",
+   "ko": "핑계 아니야. 전략이야.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não é desculpa nenhuma. É pura estratégia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "puro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não é desculpa. É estratégia.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não é desculpa nenhuma."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não é desculpa nenhuma. É estratégia.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Pronto, gosto da estratégia. Dá cá o telemóvel.",
+   "ko": "좋아, 그 전략 마음에 들어. 폰 줘 봐.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, gosto da estratégia. Passa-me aí o telemóvel.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Dá cá"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok, gosto da estratégia. Dá-me aqui o telemóvel.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Dá cá"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, gosto da estratégia. Dá cá o telemóvel.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

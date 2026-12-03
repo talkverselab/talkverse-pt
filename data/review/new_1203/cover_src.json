@@ -68,11 +68,12 @@
 863
 ],
 "words": 409,
-"seen": 280,
-"pct": 68.5,
+"seen": 278,
+"pct": 68.0,
 "missing": [
 "colar",
 "presidente",
+"vinho",
 "crer",
 "desejo",
 "portanto",
@@ -100,6 +101,7 @@
 "abandonar",
 "rezar",
 "majestade",
+"copo",
 "exemplo",
 "relação",
 "sexo",
@@ -208,8 +210,8 @@
 2063
 ],
 "words": 1196,
-"seen": 232,
-"pct": 19.4,
+"seen": 231,
+"pct": 19.3,
 "missing": [
 "gritar",
 "milagre",
@@ -245,6 +247,7 @@
 "voar",
 "boxe",
 "disser",
+"cerveja",
 "gaja",
 "ilha",
 "almoçar",

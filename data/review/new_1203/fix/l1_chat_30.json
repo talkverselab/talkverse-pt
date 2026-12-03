@@ -1,0 +1,17 @@
+{
+ "2": {
+  "text": "Sim! Em que praça? Há muitas.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "3": {
+  "text": "A do… tenho pouca bateria!",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Depressa! Diz só o nome!",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "id": "l2_love_21",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Criei uma playlist só para ti. Já te mandei o link.",
+   "ko": "너 위해서 플레이리스트 만들었어. 링크 보냈어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fiz uma playlist só para ti. Já te enviei o link.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "criar"
+     ],
+     "out": [
+      "enviar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Montei uma playlist só para ti. Já te mandei o link.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "criar"
+     ],
+     "out": [
+      "montar"
+     ]
+    }
+   ],
+   "tl": "Criei uma playlist só para ti. Já te mandei o link.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Para mim? Que querida!",
+   "ko": "나한테? 너무 다정하다!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para mim? És um amor!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que querida!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para mim? Que meiga!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que querida!"
+     ],
+     "out": [
+      "meigo"
+     ]
+    }
+   ],
+   "tl": "Para mim? Que querida!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Ouve pela ordem, tá? Não saltes nenhuma.",
+   "ko": "순서대로 들어, 알았지? 하나도 건너뛰지 마.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ouve por ordem, ok? Não saltes nenhuma.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ouve na ordem, tá? Não passes nenhuma.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "saltar"
+     ],
+     "out": [
+      "passe"
+     ]
+    }
+   ],
+   "tl": "Ouve por ordem, ok? Não saltes nenhuma.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Está bem. Estou a ouvir a primeira. É bué calma.",
+   "ko": "알았어. 첫 곡 듣는 중. 엄청 잔잔하다.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ok. Estou a ouvir a primeira. É super calma.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "super"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está bem. Estou a ouvir a primeira. É mesmo calma.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está bem. Estou a ouvir a primeira. É mesmo calma.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "E a terceira?",
+   "ko": "세 번째는?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E a número três?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E a terceira música?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E a número três?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Espera… é a música do nosso primeiro café!",
+   "ko": "잠깐… 우리 첫 커피 때 나온 노래잖아!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera aí… é a música do nosso primeiro café!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espera… é a música de quando fomos ao primeiro café!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "nosso"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Espera aí… é a música do nosso primeiro café!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Lembras-te? Achei que não te ias lembrar.",
+   "ko": "기억해? 기억 못 할 줄 알았어.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Lembras-te? Achei que já não te lembras.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Lembras-te? Pensei que não te fosses lembrar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fosses"
+     ]
+    }
+   ],
+   "tl": "Lembras-te? Achei que já não te lembras.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Claro que me lembro. Cantaste o refrão baixinho.",
+   "ko": "당연히 기억하지. 너 후렴 작게 따라 불렀잖아.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro que sim. Cantaste o refrão quase a sussurrar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sussurrar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Claro que me lembro. Cantaste o refrão bem baixinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Claro que me lembro. Cantaste o refrão bem baixinho.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Ai, não! Ouviste? Não tem graça nenhuma!",
+   "ko": "아, 안 돼! 들었어? 하나도 안 웃겨!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, não! Ouviste mesmo? Que vergonha!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "graça"
+     ],
+     "out": [
+      "vergonha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, não! Ouviste? Não tem piada nenhuma!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "graça"
+     ],
+     "out": [
+      "piada"
+     ]
+    }
+   ],
+   "tl": "Ai, não! Ouviste? Não tem graça nenhuma!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Ouvi. E a última música, qual é?",
+   "ko": "들었지. 그럼 마지막 곡은 뭐야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ouvi, sim. E a última música, qual é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ouvi. E qual é a última música?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ouvi, sim. E a última música, qual é?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "É segredo. Ouve até ao fim e depois liga-me.",
+   "ko": "비밀이야. 끝까지 듣고 전화해.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É segredo. Ouve até ao fim e depois telefona-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "ligar"
+     ],
+     "out": [
+      "telefonar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É segredo. Ouve tudo e depois liga-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É segredo. Ouve tudo e depois liga-me.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Já estou a ligar.",
+   "ko": "벌써 전화 거는 중이야.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já te estou a ligar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já estou a ligar."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vou ligar-te agora mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já estou a ligar."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Já estou a ligar.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

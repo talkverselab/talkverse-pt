@@ -1,0 +1,12 @@
+{
+ "1": {
+  "text": "Pronto, eu pago hoje. Ai… Não pode ser.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Não faz mal. Hoje pago eu, não sou ric{o|a} mas chega.",
+  "from": "draft",
+  "base": null
+ }
+}

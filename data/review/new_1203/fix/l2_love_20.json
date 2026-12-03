@@ -1,0 +1,27 @@
+{
+ "4": {
+  "text": "Não te armes em engraçado.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Afonso… que cheiro é aquilo?",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "O arroz! Esqueci-me completamente! Pobre do arroz.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "10": {
+  "text": "Pronto, adeus arroz. Hoje jantamos pizza.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Eu pago. É o mínimo.",
+  "from": "draft",
+  "base": null
+ }
+}

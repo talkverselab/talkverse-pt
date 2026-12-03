@@ -1,0 +1,359 @@
+{
+ "id": "l2_love_16",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Estás aí parad{o|a} há meia hora. Não danças? Pareces um padre.",
+   "ko": "30분째 거기 서 있네. 춤 안 춰? 무슨 신부님 같아.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás aí plantad{o|a} há meia hora. Não vais dançar? Pareces um padre.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "dançar",
+      "plantar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estás aí parado{a} há imenso tempo. Não danças? Pareces um padre.",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    }
+   ],
+   "tl": "Estás aí parad{o|a} há meia hora. Não danças? Pareces um padre.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Eu? Tenho dois pés esquerdos. Desde que nasci.",
+   "ko": "나? 나 완전 몸치야. 태어날 때부터.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu? Tenho dois pés esquerdos. Sempre tive.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "nascer"
+     ],
+     "out": [
+      "esquerdo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu? Não sei dançar nada. Desde que nasci.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tenho dois pés esquerdos."
+     ],
+     "out": [
+      "dançar"
+     ]
+    }
+   ],
+   "tl": "Eu? Tenho dois pés esquerdos. Desde que nasci.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Toda a gente tem. Anda, pega na minha mão.",
+   "ko": "다 그래. 와, 내 손 잡아.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Toda a gente tem. Anda lá, dá-me a mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pegar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Toda a gente é assim. Anda, agarra-me a mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pegar"
+     ],
+     "out": [
+      "agarrar"
+     ]
+    }
+   ],
+   "tl": "Toda a gente tem. Anda, pega na minha mão.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não sei não. Vou passar vergonha. Não me obrigues!",
+   "ko": "글쎄. 망신당할 거야. 억지로 시키지 마!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não sei... Vou passar uma vergonha. Não me forces!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não sei não."
+     ],
+     "out": [
+      "forçar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não sei se quero. Vou passar vergonha. Deixa-me estar!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não sei não."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não sei não. Vou passar vergonha. Deixa-me estar!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Então passamos vergonha os dois. Despacha-te!",
+   "ko": "그럼 둘이 같이 망신당하자. 빨리!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então passamos vergonha juntos. Anda lá!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Despacha-te!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então passamos vergonha os dois. Bora, despacha-te!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "bora",
+      "despachar"
+     ]
+    }
+   ],
+   "tl": "Então passamos vergonha juntos. Despacha-te!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Pronto… Ai, desculpa! Pisei-te o pé.",
+   "ko": "알았어… 아, 미안! 네 발 밟았어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto... Ai, desculpa! Pisei-te o pé.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está bem... Ai, desculpa! Pisei-te o pé.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pronto... Ai, desculpa! Pisei-te o pé.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Não faz mal. Olha para mim, não para os pés.",
+   "ko": "괜찮아. 발 말고 나를 봐.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem problema. Olha para mim e não para os pés.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo bem. Olha para mim, esquece os pés.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não faz mal. Olha para mim e não para os pés.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Assim é mais fácil. Ou mais difícil.",
+   "ko": "이게 더 쉽네. 아니면 더 어렵거나.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Assim é melhor. Ou talvez pior.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Assim é mais simples. Ou mais difícil.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "simples"
+     ]
+    }
+   ],
+   "tl": "Assim é melhor. Ou talvez pior.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Porquê mais difícil?",
+   "ko": "왜 더 어려워?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Como assim, mais difícil?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Por que é que é mais difícil?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Como assim, mais difícil?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Porque fico nervos{o|a} a olhar para ti.",
+   "ko": "너 보고 있으면 떨려서.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É que fico nervos{o|a} quando olho para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Porque fico nervos{o|a} ao olhar para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É que fico nervos{o|a} quando olho para ti.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Ainda bem. Era essa a ideia.",
+   "ko": "다행이다. 그게 내 계획이었거든.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda bem. Era mesmo esse o objetivo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Era essa a ideia."
+     ],
+     "out": [
+      "objetivo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Boa. Era exatamente isso que eu queria.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Era essa a ideia."
+     ],
+     "out": [
+      "exatamente"
+     ]
+    }
+   ],
+   "tl": "Ainda bem. Era essa a ideia.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

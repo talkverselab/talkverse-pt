@@ -1,0 +1,460 @@
+{
+ "id": "l3_scene_15",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa tarde! Faça favor de entrar.",
+   "ko": "안녕하세요! 들어오세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde! Pode entrar, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Faça favor de entrar."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde! Entre, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Faça favor de entrar."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde! Faça favor de entrar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa tarde. Então este é o apartamento do anúncio?",
+   "ko": "안녕하세요. 여기가 광고에 나온 집이죠?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Então é este o apartamento do anúncio?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Este é o apartamento que vi no anúncio?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde. Então é este o apartamento do anúncio?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "É, sim. Dois quartos, cozinha nova e vista para o rio.",
+   "ko": "네, 맞아요. 방 두 개, 새 주방, 그리고 강이 보여요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim, é este. Tem dois quartos, cozinha nova e vista para o rio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim. São dois quartos, a cozinha é nova e tem vista para o rio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim, é este. Tem dois quartos, cozinha nova e vista para o rio.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Que bom! Onde é a vista? Na sala? Da janela?",
+   "ko": "좋네요! 경치는 어디서 보여요? 거실에서요? 창문으로요?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que ótimo! De onde se vê? Da sala? Da janela?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espetáculo! E a vista, onde é? Na sala? Pela janela?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "espetáculo"
+     ]
+    }
+   ],
+   "tl": "Que ótimo! De onde se vê? Da sala? Da janela?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não exatamente… na casa de banho.",
+   "ko": "꼭 그렇진 않고요… 화장실에서요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não bem... é na casa de banho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não precisamente... é na casa de banho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "precisamente"
+     ]
+    }
+   ],
+   "tl": "Não bem... é na casa de banho.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Na casa de banho?",
+   "ko": "화장실에서요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Na casa de banho?",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Como é que é? Na casa de banho?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Como é que é? Na casa de banho?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Sim. Sobe-se para cima da banheira e vê-se o rio entre os prédios.",
+   "ko": "네. 욕조 위에 올라서면 건물 사이로 강이 보여요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim. Se subir para cima da banheira, consegue ver o rio entre os prédios.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim. Basta subir para cima da banheira e vê-se o rio entre os prédios.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim. Se subir para cima da banheira, consegue ver o rio entre os prédios.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Hum… estou a ver. Um bocadinho azul, sim.",
+   "ko": "음… 보이네요. 파란 게 쪼끔요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... estou a perceber. Vê-se um bocadinho de azul, sim.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "estou a ver."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum... ya, estou a ver. Dá para ver um bocadinho de azul.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum... ya, estou a ver. Dá para ver um bocadinho de azul.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "É pequenino, mas é rio! E o chão é todo novo.",
+   "ko": "조그맣지만 강은 강이에요! 그리고 바닥은 전부 새거예요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É pequeno, mas é rio! E o chão foi todo trocado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "trocado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É só um bocadinho, mas é rio! E o chão é novinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "novinho"
+     ]
+    }
+   ],
+   "tl": "É pequeno, mas é rio! E o chão é todo novo.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "E a renda? Quanto é por mês?",
+   "ko": "월세는요? 한 달에 얼마예요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E quanto é a renda mensal?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "mensal"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "E a renda, quanto é por mês?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E a renda, quanto é por mês?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Novecentos euros, com a água incluída. E há muito espaço.",
+   "ko": "900유로요, 수도세 포함이에요. 그리고 공간이 넓어요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "São novecentos euros, com a água já incluída. E tem imenso espaço.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "novecento"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Novecentos euros, incluindo a água. E há bastante espaço.",
+     "st": "hold",
+     "why": "브라질 의심 incluindo",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "São novecentos euros, com a água já incluída. E tem imenso espaço.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Novecentos? É um bocado puxado.",
+   "ko": "900유로요? 좀 부담되네요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Novecentos? É um bocado caro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É um bocado puxado."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Novecentos? Acho isso um bocado puxado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É um bocado puxado."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Novecentos? É um bocado puxado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Para si posso fazer oitocentos e cinquenta. O prédio está em ótimo estado.",
+   "ko": "손님한텐 850유로로 해 드릴 수 있어요. 건물 상태도 아주 좋아요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para o senhor/a senhora posso fazer oitocentos e cinquenta. O prédio está impecável.",
+     "st": "hold",
+     "why": "말투 바뀜?",
+     "lost": [
+      "estado"
+     ],
+     "out": [
+      "impecável"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Posso fazer oitocentos e cinquenta para si. O prédio está num estado ótimo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Posso fazer oitocentos e cinquenta para si. O prédio está num estado ótimo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "E se eu não usar a vista da banheira, faz oitocentos?",
+   "ko": "욕조 전망은 안 쓸 테니 800유로 해 주실래요?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E se eu ignorar a vista da banheira, faz oitocentos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ignorar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "E se eu não contar com a vista da banheira, consegue fazer oitocentos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E se eu não contar com a vista da banheira, consegue fazer oitocentos?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Que piada! Está bem, vou pensar nisso.",
+   "ko": "재밌으시네! 알겠어요, 생각해 볼게요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que engraçado! Está bem, vou pensar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que piada!",
+      "piada"
+     ],
+     "out": [
+      "engraçado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que piada! Ok, vou pensar no assunto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Que piada! Ok, vou pensar no assunto.",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

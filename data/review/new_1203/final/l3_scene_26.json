@@ -1,0 +1,459 @@
+{
+ "id": "l3_scene_26",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Bom dia. Faça favor de se sentar.",
+   "ko": "안녕하세요. 앉으세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Sente-se, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Faça favor de se sentar."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. Pode sentar-se, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Faça favor de se sentar."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Bom dia. Faça favor de se sentar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Bom dia. Queria abrir uma conta neste banco.",
+   "ko": "안녕하세요. 이 은행에서 계좌를 하나 만들고 싶어요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Gostaria de abrir uma conta neste banco.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. Vim abrir uma conta aqui no banco.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Bom dia. Gostaria de abrir uma conta neste banco.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Com certeza. Trouxe o passaporte e o número de contribuinte?",
+   "ko": "네. 여권이랑 납세자 번호 가져오셨어요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com certeza. Tem consigo o passaporte e o número de contribuinte?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, claro. Trouxe o passaporte e o NIF?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Com certeza. Tem consigo o passaporte e o número de contribuinte?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Trouxe. Estão aqui os dois.",
+   "ko": "네. 여기 둘 다 있어요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim, trouxe. Aqui estão os dois.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Trouxe, sim. Tenho os dois aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim, trouxe. Aqui estão os dois.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Ótimo. Agora é necessário um comprovativo de morada.",
+   "ko": "좋아요. 이제 주소 증명 서류가 필요해요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ótimo. Agora preciso de um comprovativo de morada.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "necessário"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Perfeito. Agora faz-se necessário um comprovativo de morada.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Perfeito. Agora faz-se necessário um comprovativo de morada.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Trouxe isto: uma fotografia da porta da minha casa.",
+   "ko": "이거 가져왔어요. 우리 집 현관문 사진이요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Trouxe isto: tirei uma fotografia à porta da minha casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tenho isto: é uma foto da porta da minha casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foto"
+     ]
+    }
+   ],
+   "tl": "Trouxe isto: tirei uma fotografia à porta da minha casa.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Uma fotografia da porta?",
+   "ko": "현관문 사진이요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Uma foto da porta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Uma fotografia da porta, a sério?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Uma fotografia da porta, a sério?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Sim! Olhe, até se vê o número.",
+   "ko": "네! 보세요, 번지수도 보여요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim! Veja, até dá para ver o número.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim! Olhe bem, o número até aparece.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim! Veja, até dá para ver o número.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "É uma porta muito bonita, mas não serve.",
+   "ko": "아주 예쁜 문이긴 한데, 이건 안 돼요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A porta é muito gira, mas não serve.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "giro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É uma porta bem bonita, mas não serve para isto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É uma porta bem bonita, mas não serve para isto.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Não serve? Então o que é preciso?",
+   "ko": "안 돼요? 그럼 뭐가 필요해요?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não serve? E o que é que é preciso então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não serve? Então o que é que eu preciso de trazer?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não serve? E o que é que é preciso então?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Uma conta da luz ou da água, ou o contrato da casa.",
+   "ko": "전기나 수도 요금 고지서, 아니면 집 계약서요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Uma fatura da luz ou da água, ou então o contrato da casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fatura"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Uma conta de luz, de água ou o contrato de arrendamento.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "arrendamento"
+     ]
+    }
+   ],
+   "tl": "Uma conta da luz ou da água, ou o contrato da casa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Ah, tenho o contrato no e-mail! Pode ser?",
+   "ko": "아, 계약서 메일에 있어요! 그걸로 될까요?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, tenho o contrato no meu e-mail! Serve?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pode ser?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, o contrato está no e-mail! Pode ser assim?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah, o contrato está no e-mail! Pode ser assim?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Pode. Mande para este endereço e eu imprimo.",
+   "ko": "돼요. 이 주소로 보내 주시면 제가 출력할게요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pode ser. Envie para este endereço que eu imprimo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, pode. Mande para este e-mail e eu trato de imprimir.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "e-mail",
+      "imprimir",
+      "trato"
+     ]
+    }
+   ],
+   "tl": "Pode ser. Envie para este endereço que eu imprimo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Já está! E desculpe a fotografia…",
+   "ko": "보냈어요! 그리고 사진은 죄송해요…",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Prontinho! E peço desculpa pela fotografia...",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "prontinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já enviei! E desculpe lá a foto...",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foto"
+     ]
+    }
+   ],
+   "tl": "Já enviei! E desculpe lá a fotografia…",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Não faz mal. Foi a melhor coisa do meu dia.",
+   "ko": "괜찮아요. 오늘 제일 재밌는 일이었어요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem problema. Foi a melhor parte do meu dia.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foi a melhor coisa do meu dia."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não faça mal. Foi a coisa mais engraçada do meu dia.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foi a melhor coisa do meu dia."
+     ],
+     "out": [
+      "engraçado"
+     ]
+    }
+   ],
+   "tl": "Não faz mal. Foi a melhor coisa do meu dia.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "id": "l1_chat_31",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Vens ao arraial hoje à noite?",
+   "ko": "오늘 밤 동네 축제 올래?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vais ao arraial logo à noite?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Apareces no arraial hoje à noite?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vais ao arraial logo à noite?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "O de Alfama? Claro que sim!",
+   "ko": "알파마 거? 당연하지!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O de Alfama? Com certeza!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Claro que sim!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O de Alfama? Claro que vou!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Claro que sim!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "O de Alfama? Claro que sim!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Vai haver sardinhas e música até tarde.",
+   "ko": "정어리 구이랑 음악이 늦게까지 있대.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Haverá sardinhas e música até altas horas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "alto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vai estar a haver sardinhas e música até tarde.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vai estar a haver sardinhas e música até tarde.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Adoro sardinhas! Mas não sei dançar.",
+   "ko": "정어리 완전 좋아! 근데 나 춤 못 춰.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Adoro sardinhas! Mas não me sei mexer.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "mexer"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sardinhas são o meu ponto fraco! Mas não sei dançar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fraco",
+      "ponto"
+     ]
+    }
+   ],
+   "tl": "Adoro sardinhas! Mas não sei dançar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não há crise. Eu ensino-te.",
+   "ko": "걱정 마. 내가 가르쳐 줄게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não problemas. Eu ensino-te.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há crise."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não stresses. Eu ensino-te.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há crise."
+     ],
+     "out": [
+      "stresses"
+     ]
+    }
+   ],
+   "tl": "Não há crise. Eu ensino-te.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Tu sabes dançar? Desde quando?",
+   "ko": "너 춤출 줄 알아? 언제부터?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sabes dançar? Desde quando é que sabes?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tu sabes dançar? Quando é que aprendeste?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Desde quando?"
+     ],
+     "out": [
+      "aprender"
+     ]
+    }
+   ],
+   "tl": "Sabes dançar? Desde quando é que sabes?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Desde ontem. Vi uns vídeos.",
+   "ko": "어제부터. 영상 몇 개 봤어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desde ontem. Estive a ver uns vídeos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Desde ontem. Vi uns vídeos no YouTube.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Desde ontem. Estive a ver uns vídeos.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então vamos os dois fazer figuras tristes!",
+   "ko": "그럼 둘이 같이 망신당하자!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então vamos os dois fazer figuras ridículas!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fazer figuras tristes"
+     ],
+     "out": [
+      "ridículo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então vamos os dois passar figuras!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fazer figuras tristes"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então vamos os dois fazer figuras tristes!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

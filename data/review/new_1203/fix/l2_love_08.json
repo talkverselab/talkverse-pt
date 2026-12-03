@@ -1,0 +1,27 @@
+{
+ "2": {
+  "text": "Hum. Tenho apenas dez minutos.",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Ontem passei das marcas. Desculpa.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Eu sei. Estava cansad{o|a} e descarreguei em ti.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Trouxe-te isto para fazermos as pazes. Não é grande coisa, mas…",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "10": {
+  "text": "Tu sabes mesmo como me ganhar.",
+  "from": "draft",
+  "base": null
+ }
+}

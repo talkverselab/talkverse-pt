@@ -1,0 +1,17 @@
+{
+ "1": {
+  "text": "Bom dia! O que vai ser?",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Claro que sim. Eu levo-lhe tudo para a mesa.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "10": {
+  "text": "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer palavra.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

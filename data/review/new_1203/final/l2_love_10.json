@@ -1,0 +1,351 @@
+{
+ "id": "l2_love_10",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Que vista! Nunca tinha visto Lisboa tão bela à noite.",
+   "ko": "경치 봐! 밤의 리스본이 이렇게 예쁜 줄 몰랐어.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que vista! Nunca tinha visto Lisboa assim tão bonita à noite.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "belo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espetáculo de vista! Nunca vi Lisboa tão linda à noite.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que vista!",
+      "belo"
+     ],
+     "out": [
+      "espetáculo",
+      "vista"
+     ]
+    }
+   ],
+   "tl": "Que vista! Nunca tinha visto Lisboa assim tão bela à noite.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "É o meu sítio preferido no país todo.",
+   "ko": "온 나라에서 내가 제일 좋아하는 곳이야.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É o meu lugar favorito de todo o país.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "preferir"
+     ],
+     "out": [
+      "favorito"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É o sítio que eu mais gosto em Portugal.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "país",
+      "preferir"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "É o meu sítio preferido de todo o país.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Trazes cá todas as raparigas com quem sais?",
+   "ko": "만나는 여자마다 여기 데려와?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Trazes todas as raparigas aqui quando sais com elas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Trazes todas as raparigas aqui, é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Trazes todas as raparigas aqui quando sais com elas?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não! És a primeira. Juro por tudo.",
+   "ko": "아니! 네가 처음이야. 진짜 맹세해.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não! És a primeira pessoa. Juro-te mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Juro por tudo."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Nada disso! És a primeira. Juro por tudo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Nada disso! És a primeira. Juro por tudo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Hum, vou fingir que acredito.",
+   "ko": "흠, 믿는 척해 줄게.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum, vou fingir que acredito em ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum, vou fazer de conta que acredito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vou fingir que acredito"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Hum, vou fingir que acredito em ti.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Está um bocado frio. Queres o meu casaco?",
+   "ko": "좀 춥다. 내 재킷 입을래?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está aqui um bocado de frio. Queres o meu casaco?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está fresco. Queres que te empreste o meu casaco?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "empreste",
+      "fresco"
+     ]
+    }
+   ],
+   "tl": "Está aqui um bocado de frio. Queres o meu casaco?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Não, obrigada. Mas podes ficar mais perto.",
+   "ko": "아니, 괜찮아. 근데 좀 더 가까이 와도 돼.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não, obrigada. Mas podes chegar-te mais perto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não, obrigada. Mas podes aproximar-te mais.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aproximar"
+     ]
+    }
+   ],
+   "tl": "Não, obrigada. Mas podes chegar-te mais perto.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Assim?",
+   "ko": "이렇게?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desta maneira?",
+     "st": "drop",
+     "why": "길이 2.3배",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Assim está bom?",
+     "st": "drop",
+     "why": "길이 2.5배",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Assim?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Assim está bem. Estava a ver que não.",
+   "ko": "이 정도면 됐어. 안 오는 줄 알았네.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Assim está ótimo. Já estava a ver que não.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Assim está perfeito. Já estava a achar que não.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estava a ver que não."
+     ],
+     "out": [
+      "perfeito"
+     ]
+    }
+   ],
+   "tl": "Assim está ótimo. Já estava a ver que não.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Estiveste à espera disto a noite toda?",
+   "ko": "밤새 이거 기다렸어?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estiveste a desejar isto a noite toda?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Passaste a noite toda à espera disto?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estiveste a desejar isto a noite toda?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Desde o primeiro café. Demoraste bué.",
+   "ko": "첫 커피 때부터. 너 엄청 오래 걸렸어.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desde o primeiro café. Demoraste imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Demoraste bué."
+     ],
+     "out": [
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Desde que bebemos o primeiro café. Demoraste totil.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Demoraste bué."
+     ],
+     "out": [
+      "totil"
+     ]
+    }
+   ],
+   "tl": "Desde o primeiro café. Demoraste bué.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

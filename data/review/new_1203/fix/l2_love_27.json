@@ -1,0 +1,22 @@
+{
+ "2": {
+  "text": "Estou. Não consigo dormir. E tu?",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "No museu? Foi giro, não foi? Aquelas armas antigas!",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Ah, foi só para tu não caíres!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "10": {
+  "text": "…Pois não. Não me apeteceu largar.",
+  "from": "draft",
+  "base": null
+ }
+}

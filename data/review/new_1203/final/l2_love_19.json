@@ -1,0 +1,339 @@
+{
+ "id": "l2_love_19",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Posso perguntar uma coisa séria? É sobre o nosso futuro.",
+   "ko": "진지한 거 하나 물어봐도 돼? 우리 미래에 관한 거야.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Posso perguntar-te algo sério? É sobre o nosso futuro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Posso fazer uma pergunta séria? É sobre o nosso futuro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Posso perguntar-te algo sério? É sobre o nosso futuro.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Claro. Assustaste-me. O que foi?",
+   "ko": "당연하지. 놀랐잖아. 무슨 일이야?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro. Dei um salto. O que se passa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Assustaste-me."
+     ],
+     "out": [
+      "salto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Claro. Assustaste-me. O que é que aconteceu?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Claro. Assustaste-me. O que é que aconteceu?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Saímos há dois meses. O que é que nós somos?",
+   "ko": "우리 두 달째 만나잖아. 우리 무슨 사이야?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Andamos a sair há dois meses. O que é que nós somos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Saímos há dois meses. O que é que nós somos agora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Andamos a sair há dois meses. O que é que nós somos?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Hum… boa pergunta. O que achas tu?",
+   "ko": "음… 좋은 질문이네. 넌 어떻게 생각해?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... boa pergunta. E tu, o que achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum... pergunta difícil. O que é que tu achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "boa pergunta"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Hum... boa pergunta. E tu, o que achas?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não. Não me devolvas a pergunta.",
+   "ko": "아니. 질문 나한테 넘기지 마.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não. Não me faças a pergunta de volta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não me devolvas a pergunta."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não. Não me respondas com outra pergunta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não me devolvas a pergunta."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não. Não me devolvas a pergunta.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Está bem. Eu… só saio contigo. Mais ninguém.",
+   "ko": "알았어. 나… 너만 만나. 다른 사람 없어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está bem. Eu... só ando contigo. Com mais ninguém.",
+     "st": "hold",
+     "why": "브라질 의심 ando",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto. Eu... só saio contigo. Não saio com mais ninguém.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pronto. Eu... só saio contigo. Não saio com mais ninguém.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Eu também. Então?",
+   "ko": "나도. 그래서?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu também. E então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Eu também. E agora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu também. E então?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então… queres ser minha namorada?",
+   "ko": "그럼… 내 여자 친구 할래?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então... queres ser a minha namorada?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "queres ser minha namorada"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então... queres namorar comigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "queres ser minha namorada"
+     ],
+     "out": [
+      "namorar"
+     ]
+    }
+   ],
+   "tl": "Então… queres ser minha namorada?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Demoraste dois meses para isso! Para seres meu marido, vinte anos?",
+   "ko": "그 말 하는 데 두 달 걸렸네! 남편 되려면 20년 걸리겠다?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Demoraste dois meses para dizeres isso! Para seres meu marido, levas vinte anos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "levas"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Demoraste dois meses para isto! Para seres meu marido, vais levar vinte anos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Demoraste dois meses para isto! Para seres meu marido, vais levar vinte anos?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Mais vale tarde do que nunca.",
+   "ko": "늦어도 안 하는 것보단 낫잖아.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mais vale tarde do que nunca, não é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tarde, mas chegou.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Mais vale tarde do que nunca."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Mais vale tarde do que nunca, não é?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Sim. A resposta é sim, do fundo da alma.",
+   "ko": "응. 대답은 응이야, 진심으로.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim. A resposta é sim, do fundo do coração.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "alma"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim. É sim, com toda a minha alma.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fundo"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Sim. A resposta é sim, do fundo da alma.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

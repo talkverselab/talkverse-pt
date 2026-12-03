@@ -1,0 +1,37 @@
+{
+ "1": {
+  "text": "Estás aí parad{o|a} há meia hora. Não danças? Pareces um padre.",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Eu? Tenho dois pés esquerdos. Desde que nasci.",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Toda a gente tem. Anda, pega na minha mão.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Não sei não. Vou passar vergonha. Deixa-me estar!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Então passamos vergonha juntos. Despacha-te!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Não faz mal. Olha para mim e não para os pés.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "11": {
+  "text": "Ainda bem. Era essa a ideia.",
+  "from": "draft",
+  "base": null
+ }
+}

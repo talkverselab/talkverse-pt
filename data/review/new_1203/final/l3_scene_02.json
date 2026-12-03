@@ -1,0 +1,451 @@
+{
+ "id": "l3_scene_02",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Boa tarde! Ainda há pão?",
+   "ko": "안녕하세요! 아직 빵 있어요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde! Ainda têm pão?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde! Ainda resta pão?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "restar"
+     ]
+    }
+   ],
+   "tl": "Boa tarde! Ainda têm pão?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Há, sim. Diga, faz favor.",
+   "ko": "있어요. 말씀하세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Há, sim. O que deseja?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Diga, faz favor."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, há. Diga-me, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Diga, faz favor."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Sim, há. Diga, faz favor.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Queria seis papo-secos e um pão de forma.",
+   "ko": "파푸세쿠 여섯 개랑 식빵 하나 주세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Queria seis papo-secos e um de forma.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Dê-me seis papo-secos e um pão de forma, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Queria seis papo-secos e um de forma.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Dezasseis? Vai preparar uma festa?",
+   "ko": "열여섯 개요? 파티 준비하세요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Dezasseis? Vai fazer uma festa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "preparar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Dezasseis? Está a organizar uma festa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "preparar"
+     ],
+     "out": [
+      "organizar"
+     ]
+    }
+   ],
+   "tl": "Dezasseis? Está a preparar uma festa?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Não, não! Seis. Só seis. Sou uma pessoa simples.",
+   "ko": "아니, 아니에요! 여섯 개요. 딱 여섯 개. 전 소박한 사람이에요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não, não! Seis. Apenas seis. Sou simples.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não, não! São seis. Só seis. Não preciso de muito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "simples"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não, não! Seis. Apenas seis. Sou simples.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Ah, peço desculpa. Já tinha colocado dez no saco.",
+   "ko": "아, 죄송해요. 벌써 봉지에 열 개 넣어 버렸네요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, desculpe. Já tinha posto dez no saco.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "peço desculpa.",
+      "colocar"
+     ],
+     "out": [
+      "posto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Oh, peço desculpa. Já tinha colocado dez.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Oh, peço desculpa. Já tinha colocado dez.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Não faz mal. Vivo sozinh{o|a}, não consigo comer tanto pão.",
+   "ko": "괜찮아요. 혼자 살아서 빵을 그렇게 많이 못 먹어요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem problema. Moro sozinh{o|a}, não como tanto pão.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vivo"
+     ],
+     "out": [
+      "morar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não faça mal. Vivo sozinh{o|a}, não aguento comer tanto pão.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não faça mal. Vivo sozinh{o|a}, não aguento comer tanto pão.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Pois, mas seis nunca são suficientes. O pão daqui desaparece depressa.",
+   "ko": "그래도 여섯 개로는 절대 모자라요. 여기 빵은 금방 없어지거든요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois, mas seis é pouco. O pão daqui acaba num instante.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "desaparecer",
+      "suficiente"
+     ],
+     "out": [
+      "instante"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É verdade, mas seis não chegam. O pão daqui voa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "desaparecer",
+      "suficiente"
+     ],
+     "out": [
+      "voar"
+     ]
+    }
+   ],
+   "tl": "É verdade, mas seis nunca são suficientes. O pão daqui desaparece depressa.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Isso é verdade. Ontem comi três ao pequeno-almoço.",
+   "ko": "그건 맞아요. 어제 아침에 세 개 먹었거든요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É verdade. Ontem comi três ao pequeno-almoço.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tens razão. Ontem comi três ao pequeno-almoço.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade. Ontem comi três ao pequeno-almoço.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Então leve oito. Fica para amanhã.",
+   "ko": "그럼 여덟 개 가져가세요. 남은 건 내일 드시면 되죠.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então leve oito. Guarde para amanhã.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica para amanhã."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então leve oito. Ficam para amanhã.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica para amanhã."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então leve oito. Fica para amanhã.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Está bem, oito. Quanto é tudo?",
+   "ko": "알겠어요, 여덟 개요. 다 해서 얼마예요?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, oito. Quanto é no total?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "total"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está bem, oito. Quanto é que fica?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está bem, oito. Quanto é que fica?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "São três euros e vinte.",
+   "ko": "3유로 20센트예요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fica em três euros e vinte.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "São três euros e vinte cêntimos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cêntimo"
+     ]
+    }
+   ],
+   "tl": "Fica em três euros e vinte.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Aqui tem. E o pão de forma é de hoje?",
+   "ko": "여기 있어요. 그리고 식빵은 오늘 거예요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tome aqui. O pão de forma é fresco?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fresco"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Aqui está. E o pão de forma é de hoje?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aqui está. E o pão de forma é de hoje?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Saiu agora mesmo do forno. Ainda está quente. Infelizmente para a sua dieta!",
+   "ko": "방금 오븐에서 나왔어요. 아직 따뜻해요. 다이어트에는 안됐지만요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Acabou de sair do forno. Ainda está quente. Pena para a sua dieta!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Saiu agora mesmo do forno.",
+      "infelizmente"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Saiu agora do forno. Está quentinho. Azar para a sua dieta!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Saiu agora mesmo do forno.",
+      "infelizmente"
+     ],
+     "out": [
+      "azar",
+      "quentinho"
+     ]
+    }
+   ],
+   "tl": "Saiu agora mesmo do forno. Ainda está quente. Infelizmente para a sua dieta!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

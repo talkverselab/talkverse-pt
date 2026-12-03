@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Vens jantar cá a casa hoje? Eu cozinho!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "2": {
+  "text": "Que bom! O que é que vais fazer?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "3": {
+  "text": "É surpresa. Confia em mim.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Com certeza… espera um segundo.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "Não há problema. O frango fica todo para ti!",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

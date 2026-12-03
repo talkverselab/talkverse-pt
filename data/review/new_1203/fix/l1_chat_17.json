@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Olá, {name}. Posso perguntar uma coisa?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Sim, à vontade, diz lá.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Gosto muito. Porque é que perguntas?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Se calhar sim. O que achas?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Acho que sim. Amanhã às cinco pode ser?",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

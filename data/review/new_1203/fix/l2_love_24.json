@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Não. De manhã o sol apareceu e enganou-me.",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Anda cá, cabemos os dois.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Tens a certeza? Vais ficar todo molhado.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Não faz mal nenhum. Para onde vais?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "12": {
+  "text": "Que lamechas! Mas pronto, chega-te mais para cá.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

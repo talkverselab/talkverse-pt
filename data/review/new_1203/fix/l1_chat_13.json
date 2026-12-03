@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Gonçalo, sabes fazer bacalhau com natas?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Com certeza! É fácil, é a receita da minha avó.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Vá lá! A sério que não digo a ninguém.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Ela convida-te para vir jantar. É sempre assim.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

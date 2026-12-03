@@ -20,11 +20,11 @@ texts = [x['tl'] for st in json.load(open(ROOT / 'assets/data/sentences/l0_sente
 texts += [t['tl'] for x in eps if cls.get(x['id']) in ('L1', 'L2', 'L3') for t in x['turns']]
 LINE = re.compile(r'^(\d+) \| ([A-D]) \| (.+?) \| (.+?) \| ([a-z+]+)\s*$')
 new = []
-if MODE == 'final':
-    for p in sorted(glob.glob(f'{ROOT}/data/review/new_1203/final/*.json')):
-        new += [l['tl'] for l in json.load(open(p, encoding='utf-8'))['lines']]
-else:
-    for p in sorted(glob.glob(f'{ROOT}/data/review/new_1203/src/*.txt')):
+for p in sorted(glob.glob(f'{ROOT}/data/review/new_1203/src/*.txt')):
+    fin = Path(p.replace('/src/', '/final/').replace('.txt', '.json'))
+    if MODE == 'final' and fin.exists():   # 젬마 답을 아직 못 받은 편은 밑글로 센다
+        new += [l['tl'] for l in json.load(open(fin, encoding='utf-8'))['lines']]
+    else:
         for ln in open(p, encoding='utf-8'):
             m = LINE.match(ln.strip())
             if m: new.append(m[3].replace('**', ''))

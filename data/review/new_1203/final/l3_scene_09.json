@@ -1,0 +1,449 @@
+{
+ "id": "l3_scene_09",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Bom dia. Queria trocar este casaco, se for possível.",
+   "ko": "안녕하세요. 이 재킷 교환하고 싶은데, 가능할까요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Gostava de trocar este casaco, se for possível.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. Queria fazer uma troca deste casaco, se puder.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "possível"
+     ],
+     "out": [
+      "troca"
+     ]
+    }
+   ],
+   "tl": "Bom dia. Gostava de trocar este casaco, se for possível.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Bom dia. Claro. Qual é o problema?",
+   "ko": "안녕하세요. 그럼요. 무슨 문제가 있으세요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Com certeza. O que é que aconteceu?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Qual é o problema?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. Claro. Qual é o motivo da troca?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Qual é o problema?"
+     ],
+     "out": [
+      "troca"
+     ]
+    }
+   ],
+   "tl": "Bom dia. Com certeza. Qual é o problema?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Foi um presente, mas é grande demais. A minha mãe acha que ainda estou a crescer.",
+   "ko": "선물받은 건데 너무 커요. 엄마는 제가 아직 크는 중인 줄 아세요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ganhei isto, mas é demasiado grande. A minha mãe acha que ainda vou crescer.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Foi um presente, mas ficou-me grande. A minha mãe diz que eu ainda estou a crescer.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ganhei isto, mas é demasiado grande. A minha mãe acha que ainda vou crescer.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Tem o talão?",
+   "ko": "영수증 있으세요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Traz o talão?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tem o recibo consigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "recibo"
+     ]
+    }
+   ],
+   "tl": "Traz o talão?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Tenho, está aqui. Há um tamanho mais pequeno? Ou outra cor?",
+   "ko": "있어요, 여기요. 더 작은 사이즈 있어요? 아니면 다른 색이라도요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho, aqui está. Têm um tamanho menor? Ou talvez outra cor?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, aqui tem. Há um tamanho mais pequeno? Ou noutra cor?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tenho, aqui está. Têm um tamanho menor? Ou talvez outra cor?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Há. Mas posso dizer uma coisa? Este modelo é para usar largo.",
+   "ko": "있어요. 근데 한 가지 말씀드려도 될까요? 이건 원래 넉넉하게 입는 거예요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Há, sim. Mas posso dar-lhe uma sugestão? Este modelo é para ser usado largo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sugestão"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Temos. Mas posso dizer-lhe algo? Este corte é para ficar largo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "corte"
+     ]
+    }
+   ],
+   "tl": "Temos. Mas posso dizer-lhe algo? Este modelo é para ficar largo.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Largo? Mas as mangas chegam-me aos dedos!",
+   "ko": "넉넉하게요? 근데 소매가 손가락까지 오는데요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Largo? Mas as mangas tapam-me os dedos!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "tapar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Largo? Mas as mangas são tão compridas que chegam aos dedos!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "comprido"
+     ]
+    }
+   ],
+   "tl": "Largo? Mas as mangas chegam-me aos dedos!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Vista um bocadinho. Dobre as mangas assim.",
+   "ko": "잠깐 입어 보세요. 소매를 이렇게 접으시고요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Experimente só um momento. Dobre as mangas desta maneira.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "experimentar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vista-o só um pouco. Dobre as mangas assim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vista-o só um pouco. Dobre as mangas assim.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Hum… até fica bem.",
+   "ko": "음… 은근 괜찮네요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum… na verdade, até fica jeitoso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "até fica bem."
+     ],
+     "out": [
+      "jeitoso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum… até que fica bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "até fica bem."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Hum… até fica bem.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Fica muito bem. Está na moda este ano, com saia ou com calças.",
+   "ko": "아주 잘 어울려요. 올해 유행이에요, 치마에도 바지에도요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fica-lhe lindamente. Este ano a moda é assim, com saia ou calças.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "lindamente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fica ótimo. Agora usa-se assim, tanto com saia como com calças.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Fica ótimo. Agora usa-se assim, tanto com saia como com calças.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Então, afinal, não troco?",
+   "ko": "그럼, 결국 교환 안 하는 거예요?",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então, afinal, não vou trocar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então, quer dizer que não troco?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então, afinal, não vou trocar?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "A decisão é sua. Mas se trocar, eu fico triste.",
+   "ko": "결정은 손님 몫이에요. 근데 바꾸시면 저 서운할 거예요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A escolha é sua. Mas se decidir trocar, eu fico triste.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "A decisão é sua.",
+      "decisão"
+     ],
+     "out": [
+      "escolha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fica ao seu critério. Mas se trocar, vou ficar triste.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "A decisão é sua.",
+      "decisão"
+     ],
+     "out": [
+      "critério"
+     ]
+    }
+   ],
+   "tl": "A decisão é sua. Mas se decidir trocar, eu fico triste.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Vim para trocar e… pronto, convenceu-me.",
+   "ko": "바꾸러 왔는데… 알겠어요, 설득당했어요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vim para fazer a troca e... pronto, convenceu-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "troca"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tinha vindo trocar e... pronto, acabou por me convencer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pronto, convenceu-me."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tinha vindo trocar e… pronto, convenceu-me.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Ótimo! E diga a quem deu o presente que tem bom gosto.",
+   "ko": "좋아요! 선물 주신 분한테 안목이 좋다고 전해 주세요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espetáculo! E diga a quem lhe deu o presente que tem imenso gosto.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tem bom gosto."
+     ],
+     "out": [
+      "espetáculo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Perfeito! E diga a pessoa que lhe deu o presente que tem muito bom gosto.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tem bom gosto."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Perfeito! E diga à pessoa que lhe deu o presente que tem bom gosto.",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

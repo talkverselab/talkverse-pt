@@ -1,0 +1,17 @@
+{
+ "2": {
+  "text": "Às sete da manhã? Nem pensar!",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Anda lá, é bom para a saúde!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Pronto, convenceste-me. Mas só corro dez minutos.",
+  "from": "draft",
+  "base": null
+ }
+}

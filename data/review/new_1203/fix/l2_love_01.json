@@ -1,0 +1,22 @@
+{
+ "4": {
+  "text": "Ah, então estava contigo! Procurei-o pelo mundo todo.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Desculpa. Se calhar posso devolver-to hoje à tarde?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "9": {
+  "text": "Para ser sincera… não foi sem querer.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "A sério? Então até às cinco. Também tenho algo para te contar.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

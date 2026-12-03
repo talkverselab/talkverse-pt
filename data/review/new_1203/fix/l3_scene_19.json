@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Boa tarde. Vi o anúncio ali na montra. Ainda precisam de alguém?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "3": {
+  "text": "Estive dois anos num café. Sei tirar cafés e servir às mesas.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "É muita simpatia sua, mas ainda erro imenso.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "11": {
+  "text": "Agora? Como assim?",
+  "from": "draft",
+  "base": null
+ },
+ "15": {
+  "text": "Está bem, vamos lá! Que entrevista mais rápida!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "16": {
+  "text": "Não há entrevista melhor: mãos à obra!",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

@@ -1,0 +1,388 @@
+{
+ "id": "l2_love_06",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Só mais uma loja, prometo!",
+   "ko": "가게 하나만 더, 약속해!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só mais esta loja, juro!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "juro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só mais uma, prometo!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só mais uma, prometo!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Disseste isso há três lojas. Já não posso mais.",
+   "ko": "세 가게 전에도 그 말 했어. 나 더는 못 하겠어.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já disseste isso há três lojas. Não aguento mais.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já não posso mais."
+     ],
+     "out": [
+      "aguentar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Disseste o mesmo há três lojas. Já estou exausto{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já não posso mais."
+     ],
+     "out": [
+      "exaustoo"
+     ]
+    }
+   ],
+   "tl": "Já disseste isso há três lojas. Já não posso mais.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Vá lá, é só ver umas calças.",
+   "ko": "에이, 바지 좀 보기만 하는 거야.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Anda lá, é só dar uma vista de olhos nunsas calças.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "nunso",
+      "vista"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vá, é só ver umas calças rapidinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "rapidinho"
+     ]
+    }
+   ],
+   "tl": "Vá lá, é só ver umas calças.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Sofia, estou de rastos. Preciso de ar.",
+   "ko": "소피아, 나 완전 녹초야. 바람 좀 쐬어야겠어.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "S",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "estou de rastos",
+      "ar"
+     ],
+     "out": [
+      "s"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "o",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "estou de rastos",
+      "ar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Sofia, estou de rastos. Preciso de ar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Coitadinh{o|a}. Senta-te ali, eu sou rápida.",
+   "ko": "불쌍해라. 저기 앉아 있어, 나 금방 해.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Coitadinho{o|a}. Senta-te ali que eu não demoro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "demorar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Pobrezinho{o|a}. Senta-te ali, sou num instante.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "instante"
+     ]
+    }
+   ],
+   "tl": "Coitadinh{o|a}. Senta-te ali, eu sou rápida.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Rápida como da última vez? Uma hora?",
+   "ko": "저번처럼 금방? 한 시간?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Rápida como daquela vez? Demoraste uma hora!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "demorar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tão rápida como da última? Uma hora inteira?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "inteiro",
+      "rápido"
+     ]
+    }
+   ],
+   "tl": "Rápida como daquela vez? Uma hora?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Isso foi diferente! Eram sapatos para a minha prima, que vai casar.",
+   "ko": "그건 달랐지! 결혼하는 사촌 언니 신발이었잖아.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aquilo foi diferente! Eram uns sapatos para a minha prima que se vai casar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso foi diferente!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Isso não conta! Eram sapatos para a minha prima, que vai casar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso foi diferente!",
+      "diferente"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Isso foi diferente! Eram uns sapatos para a minha prima, que se vai casar.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pronto. Espero aqui com os teus sacos enquanto vais.",
+   "ko": "알았어. 너 갔다 올 동안 여기서 쇼핑백 들고 기다릴게.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está bem. Fico aqui com os teus sacos enquanto vais.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto. Espero aqui com os sacos enquanto tu vais.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está bem. Fico aqui com os teus sacos enquanto vais.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Já está! E olha… isto é para ti.",
+   "ko": "다 됐어! 그리고 봐… 이거 네 거야.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Prontinho! E olha… isto é para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "prontinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já voltei! E olha… trouxe isto para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Já voltei! E olha… trouxe isto para ti.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Para mim? Uma camisola?",
+   "ko": "나한테? 스웨터?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para mim? É uma camisola?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para mim? Uma camisola, a sério?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Para mim? É uma camisola?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Andava à procura dela desde manhã. Valeu a pena, não valeu?",
+   "ko": "아침부터 이거 찾고 있었어. 보람 있었지, 그치?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estava à procura dela desde que acordei. Valeu a pena, não?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Andava a procurá-la desde manhã. Valeu a pena, pois não?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estava à procura dela desde que acordei. Valeu a pena, não?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Retiro tudo o que disse.",
+   "ko": "내가 한 말 다 취소할게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tiro tudo o que disse.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Retiro tudo o que disse."
+     ],
+     "out": [
+      "tiro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Esquece tudo o que eu disse.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Retiro tudo o que disse."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Retiro tudo o que disse.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "id": "l3_scene_21",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Bom dia. Perdi um guarda-chuva ontem no metro. O guarda disse para vir cá.",
+   "ko": "안녕하세요. 어제 지하철에서 우산을 잃어버렸어요. 역 직원이 여기 가 보라고 해서요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Esqueci-me de um guarda-chuva ontem no metro. O guarda mandou-me vir aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. Deixei cair um guarda-chuva ontem no metro. O guarda disse que era para vir aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Bom dia. Esqueci-me de um guarda-chuva ontem no metro. O guarda mandou-me vir aqui.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Um guarda-chuva? Boa sorte. Temos mais de cem.",
+   "ko": "우산이요? 행운을 빌어요. 백 개도 넘게 있거든요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um guarda-chuva? Boa sorte com isso. Temos aqui mais de cem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Um guarda-chuva? Vai ser difícil. Temos mais de cem por aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Boa sorte."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Um guarda-chuva? Boa sorte com isso. Temos aqui mais de cem.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Cem? O meu é azul, com bolinhas brancas.",
+   "ko": "백 개요? 제 건 파란색에 하얀 물방울무늬예요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Cem? O meu é azul e tem bolinhas brancas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Cem? O meu é azul com uns pontinhos brancos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pontinho"
+     ]
+    }
+   ],
+   "tl": "Cem? O meu é azul e tem bolinhas brancas.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Azul com bolinhas… deixe-me ver nesta caixa.",
+   "ko": "파란색에 물방울무늬라… 이 상자 좀 볼게요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Azul com bolinhas… deixe-me dar uma vista de olhos nesta caixa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Azul com bolinhas… deixe-me procurar nesta caixa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Azul com bolinhas… deixe-me dar uma vista de olhos nesta caixa.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "E tem um nome escrito por dentro: {name}.",
+   "ko": "그리고 안쪽에 이름이 쓰여 있어요. {name}.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E tem o nome escrito no interior: {name}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "interior"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "E está escrito o nome lá dentro: {name().",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [],
+     "out": [
+      "escrito",
+      "name"
+     ]
+    }
+   ],
+   "tl": "E tem um nome escrito por dentro: {name}.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Não… aqui não está. Lamento imenso.",
+   "ko": "아니요… 여기엔 없네요. 정말 유감이에요.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não… não está por aqui. Peço imensa desculpa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Lamento imenso.",
+      "lamento"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não… não o encontro aqui. Sinto muito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Lamento imenso.",
+      "imenso",
+      "lamento"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não… não está por aqui. Lamento imenso.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Que pena. Era um presente da minha mãe.",
+   "ko": "아쉽다. 엄마가 준 선물이었는데.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que chatice. Tinha sido um presente da minha mãe.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "chatice"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que azar. A minha mãe é que mo tinha oferecido.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "azar"
+     ]
+    }
+   ],
+   "tl": "Que pena. Era um presente da minha mãe.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Espere… azul com bolinhas brancas, disse?",
+   "ko": "잠깐만요… 파란색에 하얀 물방울무늬라고 하셨죠?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espere aí… disse que era azul com bolinhas brancas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aguarde… azul com bolinhas brancas, foi isso que disse?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Espere aí… disse que era azul com bolinhas brancas?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Sim. Porquê?",
+   "ko": "네. 왜요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim. Aconteceu alguma coisa?",
+     "st": "drop",
+     "why": "길이 2.3배",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim. Porque é que pergunta?",
+     "st": "drop",
+     "why": "길이 2.2배",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim. Porquê?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Esta manhã choveu e eu… usei um da caixa para vir trabalhar.",
+   "ko": "오늘 아침에 비가 와서 제가… 출근하려고 상자에서 하나 썼거든요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hoje de manhã choveu e eu… peguei num da caixa para vir para o trabalho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Esta manhã choveu e eu… acabei por usar um da caixa para vir trabalhar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hoje de manhã choveu e eu… peguei num da caixa para vir para o trabalho.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Não me diga! E onde está?",
+   "ko": "설마요! 그럼 어디 있어요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não acredito! E onde é que ele está?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não me diga!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A sério? E onde é que o pôs?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não me diga!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não me diga! E onde é que ele está?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Está aqui, atrás da minha cadeira. Tem o seu nome, olhe.",
+   "ko": "여기요, 제 의자 뒤에요. 이름 있네요, 보세요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está aqui, atrás da cadeira. Veja, tem o seu nome.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está aqui atrás da minha cadeira. Olhe, tem o seu nome escrito.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "escrito"
+     ]
+    }
+   ],
+   "tl": "Está aqui, atrás da cadeira. Veja, tem o seu nome.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "É mesmo o meu! Que alívio!",
+   "ko": "진짜 제 거예요! 휴, 다행이다!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É mesmo esse! Ainda bem!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que alívio!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É mesmo o meu! Que sorte!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que alívio!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "É mesmo o meu! Que alívio!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Peço desculpa. E hoje à tarde vai chover outra vez, sabe?",
+   "ko": "죄송해요. 그런데 오늘 오후에 또 비 온대요, 아세요?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpe lá. E olhe que hoje à tarde vai chover outra vez.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Peço imensa desculpa. Sabia que hoje à tarde volta a chover?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Peço imensa desculpa. Sabia que hoje à tarde volta a chover?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "Então hoje fica com ele. Amanhã venho buscá-lo.",
+   "ko": "그럼 오늘은 쓰세요. 내일 가지러 올게요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então pode ficar com ele hoje. Eu venho buscá-lo amanhã.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então fique com ele por hoje. Amanhã passo aqui para o levantar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então pode ficar com ele hoje. Eu venho buscá-lo amanhã.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "draft": "A sério? É muito simpátic{o|a}. Obrigado!",
+   "ko": "정말요? 정말 친절하시네요. 고마워요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? É mesmo muito simpátic{o|a}. Obrigad{o|a}!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não brinca? É muito gentil. Obrigad{o|a}!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "gentil"
+     ]
+    }
+   ],
+   "tl": "A sério? É mesmo muito simpátic{o|a}. Obrigad{o|a}!",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

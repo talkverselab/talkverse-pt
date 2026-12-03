@@ -1,0 +1,27 @@
+{
+ "4": {
+  "text": "A melhor? Isso é o que todos dizem.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Então prova e depois dizes-me.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "6": {
+  "text": "Estás a convidar-me?",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Talvez. Sábado de manhã pode ser?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Está combinado! Mas pagas tu os pastéis.",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "2": {
+  "text": "Sim, há. Diga, faz favor.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Dezasseis? Está a preparar uma festa?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "É verdade, mas seis nunca são suficientes. O pão daqui desaparece depressa.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "10": {
+  "text": "Então leve oito. Fica para amanhã.",
+  "from": "draft",
+  "base": null
+ },
+ "14": {
+  "text": "Saiu agora mesmo do forno. Ainda está quente. Infelizmente para a sua dieta!",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,447 @@
+{
+ "id": "l3_scene_05",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Desculpe, este elétrico vai para a Baixa?",
+   "ko": "실례합니다, 이 트램 바이샤로 가나요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com licença, este elétrico vai para a Baixa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Desculpe, este elétrico segue para a Baixa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Com licença, este elétrico vai para a Baixa?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Para a Baixa? Não, este vai para o castelo, no sentido contrário.",
+   "ko": "바이샤요? 아니요, 이건 반대 방향, 성 쪽으로 가요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para a Baixa? Não, este segue para o castelo, vai no sentido oposto.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "contrário"
+     ],
+     "out": [
+      "oposto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Para a Baixa? Não, este vai para o castelo, na direção contrária.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "sentido"
+     ],
+     "out": [
+      "direção"
+     ]
+    }
+   ],
+   "tl": "Para a Baixa? Não, este segue para o castelo, no sentido contrário.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "A sério? Apanhei o elétrico errado!",
+   "ko": "정말요? 트램을 잘못 탔네요!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Entrei no elétrico errado!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Apanhei o elétrico errado!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não acredito! Apanhei o elétrico errado!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não acredito! Apanhei o elétrico errado!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Acontece a toda a gente. Tem pressa?",
+   "ko": "누구나 그래요. 급하세요?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Acontece a qualquer pessoa. Tem pressa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "acontece"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É normal, acontece a todos. Está com pressa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É normal, acontece a todos. Está com pressa?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Um bocadinho. Tenho um jantar às oito.",
+   "ko": "조금요. 여덟 시에 저녁 약속이 있어요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um pouco. Tenho um jantar marcado para as oito.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "marcar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim, um bocadinho. Tenho de ir a um jantar às oito.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim, um bocadinho. Tenho de ir a um jantar às oito.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Ainda são seis e meia. Tem tempo de sobra.",
+   "ko": "아직 여섯 시 반이에요. 시간 넉넉해요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "Tem tempo de sobra."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "i",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "Tem tempo de sobra."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ainda são seis e meia. Tem tempo de sobra.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Então o que faço? Saio na paragem seguinte?",
+   "ko": "그럼 어떡하죠? 다음 정류장에서 내릴까요?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então o que é que eu faço? Saio na próxima paragem?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "seguinte"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E agora, o que faço? Saio na paragem que vem a seguir?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "seguinte"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então o que é que eu faço? Saio na paragem seguinte?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Eu ficava. O pôr do sol lá em cima é lindo, o céu fica cor de laranja.",
+   "ko": "저라면 그냥 타고 가요. 위에서 보는 해 질 녘이 예쁘거든요, 하늘이 주황색이 돼요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu ficava. O pôr do sol lá em cima é maravilhoso, o céu fica laranja.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "cor",
+      "lindo"
+     ],
+     "out": [
+      "maravilhoso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu ficava. A vista do pôr do sol lá em cima é linda, o céu fica cor de laranja.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu ficava. A vista do pôr do sol lá em cima é linda, o céu fica cor de laranja.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "E depois desço a pé? Tenho de atravessar muitas ruas?",
+   "ko": "그다음엔 걸어서 내려가요? 길을 많이 건너야 하나요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E depois volto a pé? Tenho de passar por muitas ruas?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "atravessar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E depois desço a pé? Tenho de caminhar por muitas ruas?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "atravessar"
+     ],
+     "out": [
+      "caminhar"
+     ]
+    }
+   ],
+   "tl": "E depois desço a pé? Tenho de atravessar muitas ruas?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "São quinze minutos sempre a descer até ao centro. Não custa nada.",
+   "ko": "시내까지 쭉 내리막으로 15분이에요. 하나도 안 힘들어요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "São quinze minutos só a descer até ao centro. É muito fácil.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não custa nada."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Leva uns quinze minutos sempre a descer até ao centro. Não é nada cansativo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não custa nada."
+     ],
+     "out": [
+      "cansativo"
+     ]
+    }
+   ],
+   "tl": "São quinze minutos só a descer até ao centro. Não custa nada.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "O senhor conhece bem a zona.",
+   "ko": "이 동네 잘 아시네요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O senhor conhece a zona muito bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O senhor deve conhecer bem esta zona.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O senhor conhece a zona muito bem.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Moro aqui há cinquenta anos. Desde jovem que apanho este elétrico.",
+   "ko": "여기 50년 살았어요. 젊었을 때부터 이 트램을 탔죠.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vivo aqui há cinquenta anos. Apanho este elétrico desde que era jovem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Moro aqui há cinquenta anos. Uso este elétrico desde a minha juventude.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "jovem"
+     ],
+     "out": [
+      "juventude",
+      "uso"
+     ]
+    }
+   ],
+   "tl": "Vivo aqui há cinquenta anos. Apanho este elétrico desde que era jovem.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Então vou confiar em si. Vamos a isso!",
+   "ko": "그럼 믿고 갈게요. 가 보죠!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então vou acreditar no senhor. Vamos a isso!",
+     "st": "hold",
+     "why": "말투 바뀜?",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então confio no senhor. Bora lá!",
+     "st": "hold",
+     "why": "말투 바뀜?",
+     "lost": [
+      "Vamos a isso!"
+     ],
+     "out": [
+      "bora"
+     ]
+    }
+   ],
+   "tl": "Então vou acreditar em si. Vamos a isso!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Boa! E ao jantar diga que se atrasou por causa da vista.",
+   "ko": "좋아요! 저녁 자리에선 경치 때문에 늦었다고 하세요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso! E no jantar diga que se atrasou por causa da vista.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa! E quando chegar ao jantar, diga que se atrasou por causa da vista.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Isso! E no jantar diga que se atrasou por causa da vista.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

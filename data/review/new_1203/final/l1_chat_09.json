@@ -1,0 +1,265 @@
+{
+ "id": "l1_chat_09",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Rui, onde estás? Estou à tua espera.",
+   "ko": "후이, 어디야? 나 너 기다리고 있어.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Rui, onde andas? Estou aqui à tua espera.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou à tua espera."
+     ],
+     "out": [
+      "andas"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Rui, onde é que estás? Estou a esperares por ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou à tua espera."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Rui, onde estás? Estou à tua espera.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Estou a chegar! Cinco minutos.",
+   "ko": "거의 다 왔어! 오 분.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já estou a chegar! Cinco minutinhos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "minutinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estou quase aí! Cinco minutos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou a chegar!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Já estou a chegar! Cinco minutos.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "No teu áudio ouço um chuveiro.",
+   "ko": "네 음성 메시지에 샤워 소리가 들리는데.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou a ouvir um chuveiro no teu áudio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Dá para ouvir um chuveiro no teu áudio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estou a ouvir um chuveiro no teu áudio.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Chuveiro? Não, é… a chuva.",
+   "ko": "샤워? 아니, 그건… 비 소리야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Chuveiro? Não, é... a chuva que está.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Chuveiro? Não, é... o barulho da chuva.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "barulho"
+     ]
+    }
+   ],
+   "tl": "Chuveiro? Não, é... a chuva que está.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Aqui está sol, Rui.",
+   "ko": "여기 해 쨍쨍한데, 후이.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aqui está um solão, Rui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "solão"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está sol aqui, Rui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está sol aqui, Rui.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Pronto, fui apanhado. Acordei agora.",
+   "ko": "그래, 걸렸다. 방금 일어났어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, apanhaste-me. Acabei de acordar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fui apanhado"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto, já me viste. Acordei agora mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fui apanhado"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, fui apanhado. Acabei de acordar.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "És impossível. Tens vinte minutos.",
+   "ko": "너 진짜 못 말린다. 이십 분 준다.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tens jeito nenhum. Tens vinte minutos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És impossível.",
+      "impossível"
+     ],
+     "out": [
+      "jeito"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "És incrível. Tens vinte minutos para chegar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És impossível.",
+      "impossível"
+     ],
+     "out": [
+      "incrível"
+     ]
+    }
+   ],
+   "tl": "És impossível. Tens vinte minutos para chegar.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Quinze! E pago eu o almoço.",
+   "ko": "십오 분! 그리고 점심은 내가 살게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quinze! E o almoço é por minha conta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pago eu"
+     ],
+     "out": [
+      "conta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Quinze! E eu pago o almoço.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pago eu"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Quinze! E o almoço pago eu.",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

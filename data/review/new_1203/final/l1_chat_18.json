@@ -1,0 +1,262 @@
+{
+ "id": "l1_chat_18",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Vi a tua foto na praia. Que bonita!",
+   "ko": "바닷가 사진 봤어. 예쁘다!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vi a tua fotografia na praia. Que gira!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que bonita!"
+     ],
+     "out": [
+      "fotografia",
+      "girar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vi a foto que puseste da praia. Está linda!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que bonita!"
+     ],
+     "out": [
+      "lindo"
+     ]
+    }
+   ],
+   "tl": "Vi a foto que puseste da praia. Que bonita!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}! Foi no fim de semana.",
+   "ko": "고마워! 주말에 찍었어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}! Foi no último fim de semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}! Tirei-a no fim de semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Obrigad{o|a}! Foi no último fim de semana.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "E quem é o rapaz ao teu lado?",
+   "ko": "근데 네 옆에 남자 누구야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E quem é aquele rapaz ao teu lado?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Quem é que está aí ao teu lado na foto?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "rapaz"
+     ],
+     "out": [
+      "foto"
+     ]
+    }
+   ],
+   "tl": "E quem é aquele rapaz ao teu lado?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ah, esse? Porque queres saber?",
+   "ko": "아, 그 사람? 왜 알고 싶은데?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, aquele? Por que é que queres saber?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Porque queres saber?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, estás a falar dele? Por que a pergunta?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Porque queres saber?"
+     ],
+     "out": [
+      "pergunta"
+     ]
+    }
+   ],
+   "tl": "Ah, aquele? Porque queres saber?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Por nada. Só curiosidade.",
+   "ko": "그냥. 궁금해서.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Por nada. É só curiosidade.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Nada, é só porque fiquei curiosa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Por nada."
+     ],
+     "out": [
+      "curioso"
+     ]
+    }
+   ],
+   "tl": "Por nada. É só curiosidade.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "É o meu irmão, Mariana.",
+   "ko": "내 동생이야, 마리아나.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É o meu irmão, Mariana.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É apenas o meu irmão, Mariana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É apenas o meu irmão, Mariana.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "O teu irmão? Ainda bem! Ele é solteiro?",
+   "ko": "동생? 다행이다! 걔 싱글이야?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O teu irmão? Que bom! Ele é solteiro?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ainda bem!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O teu irmão? Ah, ok! Ele está solteiro?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ainda bem!"
+     ],
+     "out": [
+      "ok"
+     ]
+    }
+   ],
+   "tl": "O teu irmão? Ainda bem! Ele é solteiro?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Ah, então a curiosidade era por ele!",
+   "ko": "아, 그러니까 궁금했던 게 걔였구나!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, então era dele que estavas curiosa!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "curioso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ah, então a curiosidade era por causa dele!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah, então a curiosidade era por causa dele!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "id": "l1_chat_22",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Hoje não vou à aula. Estou doente.",
+   "ko": "오늘 수업 안 가. 아파.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não vou à aula hoje. Estou mal.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou doente.",
+      "doente"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hoje não consigo ir à aula. Estou doente.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "consigo"
+     ]
+    }
+   ],
+   "tl": "Não vou à aula hoje. Estou doente.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Oh, coitada! O que é que tens?",
+   "ko": "아, 어떡해! 어디 아파?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Oh, que pena! O que é que tens?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pena"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Coitada de ti! O que é que se passa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "coitada"
+     ]
+    }
+   ],
+   "tl": "Oh, coitada! O que é que tens?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Febre e dores de cabeça. Estou de rastos.",
+   "ko": "열 나고 머리 아파. 완전 녹초야.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho febre e a cabeça a doer. Estou na miséria.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou de rastos.",
+      "dor"
+     ],
+     "out": [
+      "doer",
+      "miséria"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Febre e dor de cabeça. Estou feita num oito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou de rastos."
+     ],
+     "out": [
+      "feito",
+      "oito"
+     ]
+    }
+   ],
+   "tl": "Febre e dor de cabeça. Estou de rastos.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Levo-te uma sopa, pode ser?",
+   "ko": "수프 가져다줄게, 괜찮지?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Queres que te leve uma sopa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Levo-te uma sopa, que achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "achas"
+     ]
+    }
+   ],
+   "tl": "Queres que te leve uma sopa?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não é preciso. Não te quero dar trabalho.",
+   "ko": "안 그래도 돼. 귀찮게 하기 싫어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não precisas. Não quero dar-te trabalho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não é preciso."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não vale a pena. Não quero chatear-te.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não é preciso."
+     ],
+     "out": [
+      "chatear",
+      "pena",
+      "valer"
+     ]
+    }
+   ],
+   "tl": "Não é preciso. Não quero dar-te trabalho.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Não é trabalho nenhum. Daqui a uma hora?",
+   "ko": "하나도 안 귀찮아. 한 시간 뒤 어때?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não é trabalho nenhum. Passo aí daqui a uma hora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "passo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não é nada. Pode ser daqui a uma hora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não é nada. Pode ser daqui a uma hora?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "És um amor. Obrigada, {name}.",
+   "ko": "너 진짜 다정하다. 고마워, {name}.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "És um querido. Obrigada, {name}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És um amor.",
+      "amor"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "És demais. Obrigada, {name}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És um amor.",
+      "amor"
+     ],
+     "out": [
+      "demais"
+     ]
+    }
+   ],
+   "tl": "És um amor. Obrigada, {name}.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Melhoras! E fica na cama, tá?",
+   "ko": "빨리 나아! 그리고 누워 있어, 알았지?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "As melhoras! E não saias da cama, ok?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "melhora",
+      "ok",
+      "saia"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Melhoras! Fica descansada na cama, tá?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "descansado"
+     ]
+    }
+   ],
+   "tl": "Melhoras! E fica na cama, tá?",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "O teu português está ótimo!",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Usas palavras bem difíceis. Estou impressionado.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Pois… tenho de te dizer uma coisa.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Diz lá, o que é que se passa?",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

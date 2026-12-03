@@ -1,0 +1,374 @@
+{
+ "id": "l2_love_15",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Obrigado pela conversa de hoje! Aprendi bué.",
+   "ko": "오늘 대화 고마워! 엄청 많이 배웠어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a} pelo chat de hoje! Aprendi imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "conversa"
+     ],
+     "out": [
+      "chat",
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Valeu a conversa de hoje! Aprendi totil.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "totil",
+      "valeu"
+     ]
+    }
+   ],
+   "tl": "Obrigado pela conversa de hoje! Aprendi bué.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Eu também. Foste uma ajuda enorme.",
+   "ko": "나도. 진짜 큰 도움 됐어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu também. Ajudaste-me imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foste uma ajuda enorme.",
+      "enorme"
+     ],
+     "out": [
+      "ajudaste",
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Igualmente. Foste uma ajuda preciosa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foste uma ajuda enorme.",
+      "enorme"
+     ],
+     "out": [
+      "igualmente",
+      "precioso"
+     ]
+    }
+   ],
+   "tl": "Eu também. Foste uma ajuda enorme.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Para a semana, à mesma hora?",
+   "ko": "다음 주에, 같은 시간?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sexta que vem, à mesma hora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sexta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Na próxima semana, à mesma hora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "próximo"
+     ]
+    }
+   ],
+   "tl": "Para a semana, à mesma hora?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Pode ser. Ou… se te interessar, sábado à noite?",
+   "ko": "좋아. 아니면… 괜찮으면, 토요일 밤?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pode ser. Ou... se quiseres, sábado à noite?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "interessar"
+     ],
+     "out": [
+      "quiser"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tudo bem. Mas... se te apetecer, sábado à noite?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "interessar"
+     ],
+     "out": [
+      "apetecer"
+     ]
+    }
+   ],
+   "tl": "Pode ser. Ou… se te interessar, sábado à noite?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Sábado? Para praticar?",
+   "ko": "토요일? 연습하려고?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sábado? Para darmos prática?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "prática"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sábado? Para estudarmos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "estudar"
+     ]
+    }
+   ],
+   "tl": "Sábado? Para praticar?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Para jantar. Sem livros, sem exercícios.",
+   "ko": "저녁 먹으려고. 책도 연습 문제도 없이.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para irmos jantar. Nada de livros nem exercícios.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para um jantar. Sem manuais, sem exercícios.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "manual"
+     ]
+    }
+   ],
+   "tl": "Para irmos jantar. Nada de livros nem exercícios.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Espera, isso é… um encontro?",
+   "ko": "잠깐, 그거… 데이트야?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera aí, isso é... um date?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "um encontro"
+     ],
+     "out": [
+      "date"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Para, isso é... um encontro?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Para, isso é... um encontro?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Se calhar é. O que achas?",
+   "ko": "그런가 봐. 어때?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Talvez seja. O que é que achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Se calhar é."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Se calhar sim. Que dizes?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Se calhar é."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Se calhar é. O que achas?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Acho que estou sem palavras. Em português e em inglês.",
+   "ko": "나 할 말을 잃었어. 포르투갈어로도 영어로도.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Acho que nem sei o que dizer. Nem em português, nem em inglês.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "estou sem palavras"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Estou sem palavras. Tanto em português como em inglês.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estou sem palavras. Tanto em português como em inglês.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Basta uma palavra. Sim ou não?",
+   "ko": "한 마디면 돼. 응이야 아니야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só preciso de uma palavra. Sim ou não?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "bastar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Chega uma palavra. Sim ou não?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "bastar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Basta uma palavra. Sim ou não?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Sim, claro que sim! Parece um sonho.",
+   "ko": "응, 당연하지! 꿈만 같아.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim, claro! Parece um sonho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sim, claro que sim!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, com certeza! Parece que estou a sonhar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sim, claro que sim!",
+      "sonho"
+     ],
+     "out": [
+      "sonhar"
+     ]
+    }
+   ],
+   "tl": "Sim, claro que sim! Parece um sonho.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

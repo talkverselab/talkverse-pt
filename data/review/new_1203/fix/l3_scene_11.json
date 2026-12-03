@@ -1,0 +1,47 @@
+{
+ "3": {
+  "text": "Cinquenta? É muito caro. Ofereço-lhe vinte.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Vinte? Está a brincar comigo! Ainda está a funcionar.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Funciona mesmo? Posso experimentar?",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Quarenta. É uma peça com muita história. O meu avô ficava triste.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "9": {
+  "text": "Trinta, e não se fala mais nisso.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Trinta e cinco, e ofereço a capa.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Está combinado! Negócio fechado.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "13": {
+  "text": "Espere aí… o senhor tem outra igual ali na caixa?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "15": {
+  "text": "Tinha muitas máquinas o seu avô… ou o senhor está a mentir-me?",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

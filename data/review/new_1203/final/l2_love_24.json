@@ -1,0 +1,387 @@
+{
+ "id": "l2_love_24",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?",
+   "ko": "비 엄청 온다! 우산 안 가져왔어?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está a chover imenso! Não trouxeste guarda-chuva?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "cair",
+      "enorme"
+     ],
+     "out": [
+      "chover",
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que chuvada! Não estás com guarda-chuva?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "cair",
+      "enorme"
+     ],
+     "out": [
+      "chuvada"
+     ]
+    }
+   ],
+   "tl": "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Não. De manhã o sol apareceu e enganou-me.",
+   "ko": "아니. 아침에 해가 떠서 속았어.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não. O sol estava a brilhar de manhã e enganou-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aparecer"
+     ],
+     "out": [
+      "brilhar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não. De manhã parecia que ia estar sol e enganei-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aparecer"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não. De manhã o sol apareceu e enganou-me.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Anda cá, cabemos os dois.",
+   "ko": "이리 와, 둘이 들어갈 수 있어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vem cá, cabemos os dois.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Anda cá"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aproxima-te, cabemos nós os dois.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Anda cá"
+     ],
+     "out": [
+      "aproximar"
+     ]
+    }
+   ],
+   "tl": "Anda cá, cabemos os dois.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Tens a certeza? Vais ficar molhado.",
+   "ko": "확실해? 너 젖을 거야.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás certo? Vais acabar por te molhar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tens a certeza?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A sério? Vais ficar todo molhado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tens a certeza?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tens a certeza? Vais ficar todo molhado.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não faz mal. Para onde vais?",
+   "ko": "괜찮아. 어디 가?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem problema. Para onde é que vais?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não faz mal nenhum. Aonde vais?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aonde"
+     ]
+    }
+   ],
+   "tl": "Não faz mal nenhum. Para onde vais?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Para a estação. Fica a dez minutos.",
+   "ko": "역. 10분 거리야.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vou para a estação. São dez minutos a pé.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para a estação. Fica ali a dez minutos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vou para a estação. São dez minutos a pé.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Que coincidência. Eu também. Afinal, as coincidências existem.",
+   "ko": "우연이네. 나도야. 우연이란 게 있긴 하네.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que coincidência. Eu também vou. Afinal, as coincidências acontecem.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "existir"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olha que coincidência, eu também. Afinal, as coincidências existem mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Olha que coincidência, eu também. Afinal, as coincidências existem mesmo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "A sério? Tu não moras do outro lado?",
+   "ko": "진짜? 너 반대편에 살지 않아?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Não moras do outro lado da cidade?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade? Tu não moras do outro lado?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A sério? Não moras do outro lado da cidade?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Moro. Apanhaste-me.",
+   "ko": "응. 들켰네.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Moro. Apanhaste-me bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Moro sim. Descobriste-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Apanhaste-me."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Moro. Apanhaste-me bem.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Então porque é que vens comigo?",
+   "ko": "그럼 왜 나랑 같이 가?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então porque é que estás a vir comigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então qual é a razão de vires comigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então porque é que estás a vir comigo?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Dez minutos contigo valem a chuva toda.",
+   "ko": "너랑 10분이면 비 좀 맞아도 괜찮아.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Dez minutos ao teu lado valem a chuva toda.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Passar dez minutos contigo vale a pena a chuva.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Dez minutos ao teu lado valem a chuva toda.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Que lamechas! Mas pronto, chega-te mais.",
+   "ko": "느끼하긴! 근데 뭐, 더 붙어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que romântico! Mas pronto, chega-te mais para cá.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que lamechas!"
+     ],
+     "out": [
+      "romântico"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que meloso! Mas pronto, aproxima-te mais.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que lamechas!"
+     ],
+     "out": [
+      "aproximar",
+      "meloso"
+     ]
+    }
+   ],
+   "tl": "Que lamechas! Mas pronto, chega-te mais para cá.",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

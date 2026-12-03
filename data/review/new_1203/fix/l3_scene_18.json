@@ -1,0 +1,27 @@
+{
+ "6": {
+  "text": "Roupa velha? Que espécie de festa é essa?",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Bem… ainda tenho trinta caixas para subir ao terceiro andar. Algumas pesam como pedras.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Já estou a perceber. Isto não é uma festa, é uma mudança!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Às nove da noite? Eu levo uma sobremesa.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "9": {
+  "text": "É uma festa de caixas! No fim há pizza e sumos.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

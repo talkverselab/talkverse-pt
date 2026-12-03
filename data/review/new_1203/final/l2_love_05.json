@@ -1,0 +1,398 @@
+{
+ "id": "l2_love_05",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá! Acho que somos do mesmo ginásio. Sou a Beatriz.",
+   "ko": "안녕! 우리 같은 헬스장 다니는 것 같아. 나 베아트리쉬야.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá! Acho que andamos no mesmo ginásio. Sou a Beatriz.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olá! Parece-me que vamos ao mesmo ginásio. Chamo-me Beatriz.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Olá! Acho que andamos no mesmo ginásio. Sou a Beatriz.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Olá! Sim, a das aulas de terça?",
+   "ko": "안녕! 응, 화요일 수업 듣는 사람?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá! Sim, és a rapariga das aulas de terça?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olá! Sim, andas nas aulas de terça, certo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "andas"
+     ]
+    }
+   ],
+   "tl": "Olá! Sim, és a rapariga das aulas de terça?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Essa mesma. Não faz mal escrever-te assim?",
+   "ko": "바로 그 사람. 이렇게 연락해도 괜찮지?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Essa mesma. Não te importas que te escreva por aqui?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, sou eu. Não é chato escrever-te assim?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal"
+     ],
+     "out": [
+      "chato"
+     ]
+    }
+   ],
+   "tl": "Essa mesma. Não faz mal escrever-te por aqui?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Nada! Até fico feliz.",
+   "ko": "전혀! 오히려 기뻐.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Nada! Fico até contente.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "feliz"
+     ],
+     "out": [
+      "contente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "De nada! Fico até feliz por isso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "De nada! Fico até feliz por isso.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Ainda bem. Tu ris-te sempre durante os exercícios difíceis.",
+   "ko": "다행이다. 넌 어려운 운동 하는 동안 맨날 웃더라.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda bem. Tu estás sempre a rir nos exercícios mais difíceis.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "durante"
+     ],
+     "out": [
+      "rir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que bom. Tu ris-te sempre quando os exercícios são difíceis.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "durante"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ainda bem. Tu ris-te sempre durante os exercícios difíceis.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "É dos nervos! Quando me dói o corpo todo, rio-me.",
+   "ko": "긴장해서 그래! 온몸이 아프면 웃음이 나.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "S",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "corpo"
+     ],
+     "out": [
+      "s"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "ã",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "corpo"
+     ],
+     "out": [
+      "ã"
+     ]
+    }
+   ],
+   "tl": "É dos nervos! Quando me dói o corpo todo, rio-me.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Tem piada. Também reparei noutra coisa…",
+   "ko": "재밌네. 나 다른 것도 봤어…",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É engraçado. Também notei outra coisa…",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tem piada.",
+      "piada"
+     ],
+     "out": [
+      "engraçado",
+      "notar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tem graça. Também reparei numa coisa…",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tem piada.",
+      "piada"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tem piada. Também reparei noutra coisa…",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Ai é? O quê?",
+   "ko": "그래? 뭔데?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? O quê?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ai é?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, é? O que é?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ai é?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ai é? O quê?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Olhas sempre para o espelho… mas para o meu lado.",
+   "ko": "너 맨날 거울 보더라… 근데 내 쪽으로.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás sempre a olhar para o espelho… mas na minha direção.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "direção"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Olhas sempre para o espelho… mas para onde eu estou.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Olhas sempre para o espelho… mas para onde eu estou.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Que vergonha! Não sabia que se notava tanto.",
+   "ko": "창피해라! 그렇게 티 나는 줄 몰랐어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Q",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "Que vergonha!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "u",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "Que vergonha!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Que vergonha! Não sabia que se notava tanto.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Notava-se bué. Terça, depois da aula, um sumo?",
+   "ko": "엄청 티 났어. 화요일 수업 끝나고 주스 한잔?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Notava-se imenso. Queres ir beber um sumo na terça, depois da aula?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso",
+      "notar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Era super óbvio. Terça, depois da aula, vamos beber um sumo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "super",
+      "óbvio"
+     ]
+    }
+   ],
+   "tl": "Notava-se bué. Queres ir beber um sumo na terça, depois da aula?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Contigo, sempre.",
+   "ko": "너랑이면 언제든.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Contigo, com certeza.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Contigo, sempre."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Contigo, claro que sim.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Contigo, sempre."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Contigo, sempre.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

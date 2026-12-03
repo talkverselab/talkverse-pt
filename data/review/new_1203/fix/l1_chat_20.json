@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Então? Não reparaste em nada?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Hum… mudaste de telemóvel?",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Não! Olha bem para a foto.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Já sei! Cortaste o cabelo!",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Fica-te muito bem. A sério.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Hum… estás a dizer isso só para me agradar?",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

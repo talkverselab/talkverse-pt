@@ -1,0 +1,32 @@
+{
+ "3": {
+  "text": "Estou com febre e dói-me tudo.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Coitadinh{o|a}! Já foste ao médico?",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Não, bebi só um chá. Não te preocupes, fica para a próxima.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Está bem. Força! As melhoras!",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Obrigad{o|a}. Vou deitar-me um bocado.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Trouxe-te a sopa da minha avó. Cura tudo.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

@@ -1,0 +1,391 @@
+{
+ "id": "l2_love_11",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Ai, não! Mandei-te um áudio sem querer.",
+   "ko": "아, 안 돼! 실수로 음성 메시지 보냈어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, que erro! Enviei-te um áudio por engano.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "engano",
+      "enviar",
+      "erro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, não! Mandei-te um áudio sem querer.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ai, não! Mandei-te um áudio sem querer.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Já ouvi. Tarde demais.",
+   "ko": "벌써 들었어. 너무 늦었어.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já ouvi. Já não há volta a dar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tarde demais."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já ouvi. Agora é tarde demais.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Já ouvi. Agora é tarde demais.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Não! Ouviste tudo? Responde!",
+   "ko": "안 돼! 다 들었어? 대답해!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não! Ouviste tudo? Diz alguma coisa!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não! Ouviste tudo? Responde-me!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não! Ouviste tudo? Diz alguma coisa!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Tudo. Estavas a falar com a tua irmã sobre alguém…",
+   "ko": "다. 언니한테 누구 얘기하고 있더라…",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo. Estavas a falar com a tua irmã de alguém…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo. Estavas a comentar alguém com a tua irmã…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "comentar"
+     ]
+    }
+   ],
+   "tl": "Tudo. Estavas a falar com a tua irmã de alguém…",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não faço ideia do que estás a falar.",
+   "ko": "무슨 말인지 하나도 모르겠는데.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não faço a mínima ideia do que estás a dizer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faço ideia"
+     ],
+     "out": [
+      "mínimo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não sei do que é que estás a falar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faço ideia"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não faço ideia do que estás a falar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "\"Tem uns olhos lindos e ri-se bué.\" Quem é?",
+   "ko": "\"눈이 예쁘고 엄청 잘 웃어.\" 누구야?",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "\"Tem uns olhos lindos e ri-se imenso.\" Quem é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "\"Tem olhos lindos e ri-se bué.\" De quem é que falas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fala"
+     ]
+    }
+   ],
+   "tl": "\"Tem uns olhos lindos e ri-se bué.\" Quem é?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Um colega. Não tem nada a ver contigo.",
+   "ko": "그냥 동기야. 너랑은 아무 상관 없어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É um colega. Não tem nada a ver contigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Um colega. Não tem nada que ver contigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não tem nada a ver contigo."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "É um colega. Não tem nada a ver contigo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pena. Eu também me rio bué.",
+   "ko": "아쉽다. 나도 엄청 잘 웃는데.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que pena. Eu também me rio imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Pena. Eu também me rio bué.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pena. Eu também me rio bué.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "…Está bem, eras tu. Pronto, já disse.",
+   "ko": "…그래, 너였어. 됐지, 말했어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "…Está bem, eras tu. Pronto, já admiti.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pronto, já disse."
+     ],
+     "out": [
+      "admitir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "…Pronto, eras tu. Já disse, está satisfeito{o|a}?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pronto, já disse."
+     ],
+     "out": [
+      "satisfeitoo"
+     ]
+    }
+   ],
+   "tl": "…Está bem, eras tu. Pronto, já disse.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Eu sei. Ouvi o meu nome no fim.",
+   "ko": "알아. 마지막에 내 이름 들었거든.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu sei. Ouvi o meu nome no final.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "final"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu sei. No fim, ouvi o meu nome.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu sei. No fim, ouvi o meu nome.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Que vergonha! Quero desaparecer da face da terra.",
+   "ko": "창피해! 지구상에서 사라지고 싶어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que moca! Quero desaparecer da face da terra.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que vergonha!"
+     ],
+     "out": [
+      "moca"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que vergonha! Quero enfiar-me num buraco.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "desaparecer",
+      "terra"
+     ],
+     "out": [
+      "buraco",
+      "enfiar"
+     ]
+    }
+   ],
+   "tl": "Que vergonha! Quero desaparecer da face da terra.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Não vale. Amanhã quero ouvir isso da tua boca.",
+   "ko": "그건 반칙이야. 내일 네 입으로 직접 듣고 싶어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não vale. Amanhã quero que me digas isso ao vivo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "boca"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não vale. Amanhã quero ouvir isso diretamente de ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "boca"
+     ],
+     "out": [
+      "diretamente"
+     ]
+    }
+   ],
+   "tl": "Não vale. Amanhã quero ouvir isso da tua boca.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

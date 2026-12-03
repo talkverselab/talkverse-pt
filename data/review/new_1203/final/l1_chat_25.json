@@ -1,0 +1,256 @@
+{
+ "id": "l1_chat_25",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "{name}, tenho uma notícia! Adivinha!",
+   "ko": "{name}, 나 소식 있어! 맞혀 봐!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "{name}, tenho novidades! Adivinha lá!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "notícia"
+     ],
+     "out": [
+      "adivinhar",
+      "novidade"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "{name}, tenho uma coisa para te contar! Adivinha!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "notícia"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "{name}, tenho uma notícia para te contar! Adivinha!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Hum… arranjaste namorada?",
+   "ko": "음… 여자친구 생겼어?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... arranjaste namorada?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum... tens namorada agora?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "arranjar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Hum... arranjaste namorada?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Não! Consegui o trabalho no hotel!",
+   "ko": "아니! 호텔에 붙었어!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não! Fiquei com o trabalho no hotel!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não! Conseguia a vaga no hotel!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "vaga"
+     ]
+    }
+   ],
+   "tl": "Não! Fiquei com o trabalho no hotel!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Parabéns! Sabia que ias conseguir!",
+   "ko": "축하해! 될 줄 알았어!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Parabéns! Sabia que ias conseguir!",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Muitos parabéns! Eu sabia que conseguias!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "ias conseguir"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Muitos parabéns! Eu sabia que ias conseguir!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Começo na segunda. Estou nervoso.",
+   "ko": "월요일부터 출근이야. 떨려.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Começo na segunda-feira. Estou todo nervoso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou nervoso."
+     ],
+     "out": [
+      "segunda-feira"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Entro na segunda. Estou com os nervos todos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou nervoso."
+     ],
+     "out": [
+      "nervo"
+     ]
+    }
+   ],
+   "tl": "Começo na segunda. Estou nervoso.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Vai correr bem, vais ver.",
+   "ko": "잘될 거야, 두고 봐.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vai correr tudo bem, vais ver.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Vai correr bem"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vai correr bem, vais ver que sim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vai correr bem, vais ver que sim.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "E a namorada… se calhar arranjo lá também.",
+   "ko": "그리고 여자친구도… 거기서 생길지도.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E a namorada... se calhar arranjo uma lá também.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E quanto à namorada... se calhar arranjo lá alguma.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E a namorada... se calhar arranjo uma lá também.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Primeiro o trabalho, André!",
+   "ko": "일이 먼저야, 안드레!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Foca-te primeiro no trabalho, André!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foca"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Primeiro tens de tratar do trabalho, André!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Primeiro tens de tratar do trabalho, André!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

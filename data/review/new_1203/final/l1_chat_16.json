@@ -1,0 +1,260 @@
+{
+ "id": "l1_chat_16",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Leonor, levaste o meu guarda-chuva?",
+   "ko": "레오노르, 너 내 우산 가져갔어?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Leonor, ficaste com o meu guarda-chuva?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Leonor, pegaste no meu guarda-chuva?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pegastir"
+     ]
+    }
+   ],
+   "tl": "Leonor, ficaste com o meu guarda-chuva?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "O azul? Pensei que era o meu!",
+   "ko": "파란 거? 내 건 줄 알았어!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O azul? Achei que fosse o meu!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pensei que era o meu!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O azul? Pensei que fosse meu!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pensei que era o meu!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "O azul? Pensei que era o meu!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "O teu é verde, Leonor.",
+   "ko": "네 건 초록색이잖아, 레오노르.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O teu é que é verde, Leonor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mas o teu é verde, Leonor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O teu é que é verde, Leonor.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Ai, que vergonha! Estás a apanhar chuva?",
+   "ko": "아, 창피해! 너 비 맞고 있어?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, que moca! Estás a levar com a chuva?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "moca"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, que seca! Estás a apanhar chuva?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "seca"
+     ]
+    }
+   ],
+   "tl": "Ai, que vergonha! Estás a levar com a chuva?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Estou mesmo encharcad{o|a}!",
+   "ko": "나 완전 홀딱 젖었어!",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou completamente ensopad{o|a}!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou mesmo encharcad{o|a}!"
+     ],
+     "out": [
+      "completamente",
+      "ensopado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estou todo{a} molhad{o|a}!",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [
+      "Estou mesmo encharcad{o|a}!"
+     ],
+     "out": [
+      "molhar"
+     ]
+    }
+   ],
+   "tl": "Estou mesmo encharcad{o|a}!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Desculpa! Vou já ter contigo.",
+   "ko": "미안! 지금 바로 너한테 갈게.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa! Vou já aí ter contigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Vou já ter contigo."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Desculpa! Vou já ter aí.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Vou já ter contigo."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Desculpa! Vou já ter contigo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Traz também um café quente, por favor.",
+   "ko": "따뜻한 커피도 가져와 줘.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Traz-me também um café quente, sff.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sff"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Traz um café quente também, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Traz um café quente também, por favor.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Café e guarda-chuva. Fica por minha conta!",
+   "ko": "커피랑 우산. 내가 쏜다!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Café e guarda-chuva. Eu pago!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica por minha conta!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Café e guarda-chuva. É por minha conta!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica por minha conta!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Café e guarda-chuva. Fica por minha conta!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

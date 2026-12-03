@@ -1,0 +1,387 @@
+{
+ "id": "l2_love_26",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Este fim de semana vamos a Sintra. Já está decidido.",
+   "ko": "이번 주말에 신트라 가. 이미 정했어.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Este fim de semana vamos a Sintra. Já está combinado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já está decidido."
+     ],
+     "out": [
+      "combinado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vamos a Sintra este fim de semana. Já está tudo decidido.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já está decidido."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Vamos a Sintra este fim de semana. Já está decidido.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Já está? E eu não tenho voto?",
+   "ko": "벌써? 난 투표권 없어?",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já está? E eu não posso opinar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "opinar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já está? E eu não tenho palavra?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Já está? E eu não tenho palavra?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Tens. Podes escolher a hora do comboio.",
+   "ko": "있지. 기차 시간은 네가 골라.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tens. Podes escolher a hora do comboio.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Claro que tens. Escolhes tu a hora do comboio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Claro que tens. Escolhes tu a hora do comboio.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Que generosa! Então às onze.",
+   "ko": "너그러우시네! 그럼 열한 시.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que generosa! Então que seja às onze.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Que bondade! Então vamos às onze.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que generosa!"
+     ],
+     "out": [
+      "bondade"
+     ]
+    }
+   ],
+   "tl": "Que generosa! Então que seja às onze.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Às onze? Não, às oito. Há muita gente nessa altura.",
+   "ko": "열한 시? 아니, 여덟 시. 그때쯤엔 사람 많아.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às onze? Nada disso, às oito. Fica cheio a essa hora.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "altura"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Às onze? Não, melhor às oito. Há demasiada gente a essa altura.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "demasiado"
+     ]
+    }
+   ],
+   "tl": "Às onze? Não, melhor às oito. Há muita gente a essa altura.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Oito ao sábado? Isso é que não.",
+   "ko": "토요일 여덟 시? 그건 절대 안 돼.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Oito ao sábado? Isso é impossível.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso é que não."
+     ],
+     "out": [
+      "impossível"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Às oito ao sábado? Nem pensar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso é que não."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Às oito ao sábado? Isso é que não.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Pronto, às nove. Último preço.",
+   "ko": "알았어, 아홉 시. 더는 안 깎아 줘.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, às nove. É a minha última oferta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Último preço."
+     ],
+     "out": [
+      "oferta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ok, às nove. É o meu limite.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Último preço."
+     ],
+     "out": [
+      "limite"
+     ]
+    }
+   ],
+   "tl": "Pronto, às nove. Último preço.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Feito. E dormimos lá?",
+   "ko": "콜. 그럼 거기서 자고 와?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado. E vamos dormir lá?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "combinado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está feito. E ficamos a dormir lá?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está feito. E ficamos a dormir lá?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Já reservei um quarto perto do palácio. Vamos dormir como reis.",
+   "ko": "벌써 궁전 근처에 방 예약했어. 왕처럼 자는 거야.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já reservei um quarto ao pé do palácio. Vamos dormir como reis.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já marquei um quarto perto do palácio. Vamos dormir como a realeza.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "rei"
+     ],
+     "out": [
+      "marcar",
+      "realeza"
+     ]
+    }
+   ],
+   "tl": "Já reservei um quarto ao pé do palácio. Vamos dormir como reis.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Já reservaste? Quando?",
+   "ko": "벌써 예약했어? 언제?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já reservaste? Quando é que fizeste isso?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já marqueaste? Quando foi?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "marqueaste"
+     ]
+    }
+   ],
+   "tl": "Já reservaste? Quando é que fizeste isso?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Há um mês. Estava só à espera do momento certo.",
+   "ko": "한 달 전에. 딱 좋은 때만 기다리고 있었어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Há um mês. Só estava à espera da altura certa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Há um mês. Estava só a aguardar o momento ideal.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aguardar",
+      "ideal"
+     ]
+    }
+   ],
+   "tl": "Há um mês. Só estava à espera da altura certa.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Estás sempre um passo à frente.",
+   "ko": "넌 항상 한발 앞서 있네.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás sempre um passo à frente de tudo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Estás sempre um passo à frente da malta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "malta"
+     ]
+    }
+   ],
+   "tl": "Estás sempre um passo à frente de tudo.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "3": {
+  "text": "Ias sempre. Há três dias que ias.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Ok, tens toda a razão. Deixa que eu lavo, que tal?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "E eu seco. Assim é mais rápido.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Vês? Juntos somos uma equipa contra a loiça.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Não mudes de assunto.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Ora, não mudo. Amanhã faço eu o jantar.",
+  "from": "draft",
+  "base": null
+ }
+}

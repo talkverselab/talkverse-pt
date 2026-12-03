@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Boa tarde. Precisa de ajuda?",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Já. Tentei com três. Acho que vou ter de comprar um telefone novo.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "13": {
+  "text": "Nada, não é nada. Mas da próxima vez deixe-o em casa.",
+  "from": "draft",
+  "base": null
+ },
+ "15": {
+  "text": "Então compre uma capa para o proteger. Temos aqui várias, por acaso.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

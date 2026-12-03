@@ -1,0 +1,431 @@
+{
+ "id": "l3_scene_04",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa tarde. Em que posso ajudar?",
+   "ko": "안녕하세요. 뭘 도와드릴까요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Como posso ajudar?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Em que posso ajudar?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. O que é que precisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Em que posso ajudar?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde. Em que posso ajudar?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa tarde. Tem alguma coisa para a pele queimada do sol?",
+   "ko": "안녕하세요. 햇볕에 탄 피부에 바르는 거 있어요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Tem algo para queimaduras de sol?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pele",
+      "queimar"
+     ],
+     "out": [
+      "queimadura"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Tem algum produto para a pele queimada do sol?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "produto"
+     ]
+    }
+   ],
+   "tl": "Boa tarde. Tem alguma coisa para a pele queimada do sol?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Tenho, sim. Deixe-me ver… Ai, está mesmo vermelh{o|a}!",
+   "ko": "있어요. 어디 봐요… 아이고, 정말 빨갛네요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho, sim. Deixe-me ver… Uau, está mesmo vermelh{o|a}!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tenho. Deixe-me ver… Nossa, está tudo muito vermelh{o|a}!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tenho, sim. Deixe-me ver… Uau, está mesmo vermelh{o|a}!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Pois. Ontem adormeci na praia.",
+   "ko": "네. 어제 해변에서 잠들어 버렸어요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois é. Ontem fiquei adormecid{o|a} na praia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "adormecido"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim. É que ontem adormeci na praia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim. É que ontem adormeci na praia.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Quanto tempo esteve ao sol?",
+   "ko": "햇볕에 얼마나 계셨어요?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quanto tempo é que ficou ao sol?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Esteve quanto tempo ao sol?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Quanto tempo é que ficou ao sol?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Três horas, mais ou menos. Foi sem querer.",
+   "ko": "세 시간쯤이요. 일부러 그런 건 아니에요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mais ou menos três horas. Não foi por querer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foi sem querer."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Três horas, mais ou menos. Foi sem querer.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mais ou menos três horas. Foi sem querer.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Três horas! Isso é perigoso. E pôs protetor?",
+   "ko": "세 시간이요! 그거 위험해요. 선크림은 바르셨어요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Três horas! É perigoso. Usou protetor?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "usou"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Três horas! Isso é arriscado. E pôs protetor solar?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "perigoso"
+     ],
+     "out": [
+      "arriscar",
+      "solar"
+     ]
+    }
+   ],
+   "tl": "Três horas! É perigoso. E pôs protetor?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pus… mas só na cara.",
+   "ko": "발랐죠… 근데 얼굴에만요.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pus… mas apenas na cara.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Usei… mas só na cara.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pus… mas apenas na cara.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Então a cara está ótima e o resto não.",
+   "ko": "그럼 얼굴은 멀쩡하고 나머지가 문제네요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então a cara está bem e o resto não.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então a cara ficou ótima, mas o resto não.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então a cara está bem e o resto não.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Exatamente. As costas e as pernas doem muito. É grave?",
+   "ko": "맞아요. 등이랑 다리가 너무 아파요. 심각한가요?",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Exatamente. Sinto muita dor nas costas e nas pernas. É grave?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Isso mesmo. As costas e as pernas doem imenso. É grave?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Exatamente. Sinto muita dor nas costas e nas pernas. É grave?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Não precisa de ir ao hospital. Ponha este creme três vezes por dia e beba muita água.",
+   "ko": "병원 갈 정도는 아니에요. 이 크림 하루 세 번 바르시고 물 많이 드세요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem de ir ao hospital. Use este creme três vezes por dia e beba muita água.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não é preciso ir ao hospital. Aplique este creme três vezes por dia e beba muita água.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aplique"
+     ]
+    }
+   ],
+   "tl": "Não tem de ir ao hospital. Use este creme três vezes por dia e beba muita água.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "E posso ir à praia amanhã?",
+   "ko": "내일 해변 가도 돼요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E amanhã já posso ir à praia?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E posso voltar à praia amanhã?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E amanhã já posso ir à praia?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Nem pensar! Pelo menos dois dias à sombra, a descansar.",
+   "ko": "절대 안 돼요! 최소 이틀은 그늘에서 쉬셔야 해요.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "De nada! Pelo menos dois dias à sombra, a descansar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem pensar!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Nada disso! Fique pelo menos dois dias à sombra, a descansar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem pensar!"
+     ],
+     "out": [
+      "fique"
+     ]
+    }
+   ],
+   "tl": "Nem pensar! Pelo menos dois dias à sombra, a descansar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Está bem, senhora doutora. Fica prometido.",
+   "ko": "알겠어요, 약사님. 약속할게요.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está bem, senhora doutora. Prometo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica prometido."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo bem, senhora doutora. Fica prometido.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tudo bem, senhora doutora. Fica prometido.",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

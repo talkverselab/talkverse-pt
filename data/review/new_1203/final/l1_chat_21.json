@@ -1,0 +1,251 @@
+{
+ "id": "l1_chat_21",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Nuno, recebi um áudio teu. Estavas a cantar?",
+   "ko": "누누, 너한테 음성 메시지 왔어. 노래 불렀어?",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Nuno, chegou-me um áudio teu. Estavas a cantar?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "receber"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Nuno, mandaste-me um áudio. Estavas a cantar?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "receber"
+     ],
+     "out": [
+      "mandaste"
+     ]
+    }
+   ],
+   "tl": "Nuno, recebi um áudio teu. Estavas a cantar?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "O quê? Não mandei nada!",
+   "ko": "뭐? 나 아무것도 안 보냈는데!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Como assim? Não mandei nada!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O quê? Eu não mandei nada!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Como assim? Não mandei nada!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Mandaste. Três minutos a cantar na cozinha.",
+   "ko": "보냈어. 부엌에서 삼 분 동안 노래하던데.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mandaste sim. São três minutos a cantar na cozinha.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mandaste. Estás aí três minutos a cantar na cozinha.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mandaste sim. São três minutos a cantar na cozinha.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Ai, não! Apaga isso, por favor!",
+   "ko": "아, 안 돼! 그거 지워 줘, 제발!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, não! Apaga isso, faz favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não acredito! Apaga isso, por favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ai, não!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ai, não! Apaga isso, faz favor!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Não apago nada. Cantas mesmo bem!",
+   "ko": "절대 안 지워. 너 노래 진짜 잘하더라!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não vou apagar nada. Cantas mesmo bem!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não apago. Cantas mesmo muito bem!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "mesmo bem"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não vou apagar nada. Cantas mesmo bem!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "A sério? Não estás a gozar?",
+   "ko": "진짜? 놀리는 거 아니지?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Não estás a brincar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "brincar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É verdade? Não estás a gozar comigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade? Não estás a gozar comigo?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "A sério. Mas desafinaste um bocadinho no fim.",
+   "ko": "진짜. 근데 마지막에 음이 살짝 나갔어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério. Mas desafinaste um pouco no final.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "desafinaste um bocadinho"
+     ],
+     "out": [
+      "final"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É verdade. Só que desafinaste um bocadinho no fim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade. Só que desafinaste um bocadinho no fim.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Pronto, nunca mais canto na cozinha.",
+   "ko": "알았어, 다시는 부엌에서 노래 안 해.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, já não canto mais na cozinha.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "nunca mais"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto, nunca mais volto a cantar na cozinha.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cantar"
+     ]
+    }
+   ],
+   "tl": "Pronto, nunca mais canto na cozinha.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

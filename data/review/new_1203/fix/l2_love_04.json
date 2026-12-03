@@ -1,0 +1,32 @@
+{
+ "2": {
+  "text": "Tanto faz. Escolhe tu.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Está muito frio para sushi, não achas?",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Disseste \"tanto faz\"! Decide-te lá!",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Era mesmo o que eu queria dizer.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Era só um jogo, para ver se me conheces. Passaste no teste.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "12": {
+  "text": "Que malandro! Vá, a minha barriga já não se cala.",
+  "from": "draft",
+  "base": null
+ }
+}

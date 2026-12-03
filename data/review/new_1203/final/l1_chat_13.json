@@ -1,0 +1,266 @@
+{
+ "id": "l1_chat_13",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Gonçalo, sabes fazer bacalhau com natas?",
+   "ko": "곤살루, 바칼랴우 크림 요리 만들 줄 알아?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Gonçalo, sabes preparar bacalhau com natas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "preparar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Gonçalo, dominas a receita do bacalhau com natas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "domina",
+      "receita"
+     ]
+    }
+   ],
+   "tl": "Gonçalo, sabes fazer bacalhau com natas?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Claro! É fácil, é a receita da minha avó.",
+   "ko": "당연하지! 쉬워, 우리 할머니 레시피야.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro! É canja, é a receita da minha avó.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É fácil"
+     ],
+     "out": [
+      "canja"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Com certeza! É simples, é a receita da minha avó.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É fácil"
+     ],
+     "out": [
+      "simples"
+     ]
+    }
+   ],
+   "tl": "Com certeza! É fácil, é a receita da minha avó.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Dás-me a receita? Por favorzinho!",
+   "ko": "레시피 알려 줄래? 제발~!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Passas-me a receita? Por favorzinho!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Dás-me a receita? Faz esse favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Por favorzinho!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Passas-me a receita? Por favorzinho!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Hum… a receita é segredo de família.",
+   "ko": "음… 그 레시피는 집안 비밀이야.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum… essa receita é um segredo de família.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum… a receita é secreta na minha família.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "secreto"
+     ]
+    }
+   ],
+   "tl": "Hum… essa receita é um segredo de família.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Vá lá! Eu não digo a ninguém.",
+   "ko": "에이, 좀! 아무한테도 말 안 할게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vá lá! Prometo que não digo a ninguém.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "prometer"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Anda lá! Eu guardo segredo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Vá lá!"
+     ],
+     "out": [
+      "guardar",
+      "segredo"
+     ]
+    }
+   ],
+   "tl": "Vá lá! A sério que não digo a ninguém.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Pronto. Primeiro, ligas à minha avó.",
+   "ko": "알았어. 먼저 우리 할머니한테 전화해.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está bem. Primeiro, tens de ligar à minha avó.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok. Primeiro, fazes uma chamada para a minha avó.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "chamado",
+      "ok"
+     ]
+    }
+   ],
+   "tl": "Está bem. Primeiro, tens de ligar à minha avó.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "À tua avó? E depois?",
+   "ko": "너희 할머니한테? 그다음엔?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "À tua avó? E o que faço depois?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ligar à tua avó? E depois disso?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "À tua avó? E o que faço depois?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Ela convida-te para jantar. É sempre assim.",
+   "ko": "할머니가 저녁 먹으러 오라고 하셔. 항상 그래.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ela convida-te para vir jantar. É sempre desta maneira.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É sempre assim."
+     ],
+     "out": [
+      "maneira"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ela convida-te para o jantar. É assim que funciona.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É sempre assim."
+     ],
+     "out": [
+      "funcionar"
+     ]
+    }
+   ],
+   "tl": "Ela convida-te para vir jantar. É sempre assim.",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

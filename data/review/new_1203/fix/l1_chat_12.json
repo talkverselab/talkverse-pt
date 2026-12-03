@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Vamos ver um filme cá em casa logo à noite?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "2": {
+  "text": "Boa ideia! Qual é o filme?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "3": {
+  "text": "Um de terror. Dizem que dá muito medo.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Terror? Hum… não sou grande fã.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Tens medo, {name}?",
+  "from": "draft",
+  "base": null
+ }
+}

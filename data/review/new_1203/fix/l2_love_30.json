@@ -1,0 +1,27 @@
+{
+ "3": {
+  "text": "Faz o que te digo. Pronto, abre.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Da minha casa. Assim já tens a tua própria chave e não precisas de esperar à porta.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Eu sei. Estás sempre por cá, de qualquer maneira.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "Isso é verdade. Mas e o Zé?",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Já calculava! Isto era uma armadilha.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

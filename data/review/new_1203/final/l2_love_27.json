@@ -1,0 +1,384 @@
+{
+ "id": "l2_love_27",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Estás acordad{o|a}?",
+   "ko": "안 자?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda estás acordad{o|a}?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "acordado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não estás a dormir?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não estás a dormir?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Estou. Não consigo dormir. E tu?",
+   "ko": "응. 잠이 안 와. 너는?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou. Não me consegue dar sono. E tu?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não consigo dormir."
+     ],
+     "out": [
+      "sono"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim. Não estou a conseguir dormir. E tu?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não consigo dormir."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Estou. Não consigo dormir. E tu?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Também não. Estava a pensar em hoje.",
+   "ko": "나도. 오늘 생각하고 있었어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu também não. Estava aqui a pensar no dia de hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Igual. Estava a pensar no que aconteceu hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "igual"
+     ]
+    }
+   ],
+   "tl": "Eu também não. Estava aqui a pensar no dia de hoje.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "No museu? Foi giro, não foi? Aquelas armas antigas!",
+   "ko": "박물관? 재밌었지, 그치? 그 옛날 무기들!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "No museu? Foi fixe, não foi? Aquelas armas antigas!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foi giro"
+     ],
+     "out": [
+      "fixe"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "No museu? Foi engraçado, não foi? Aquelas armas antigas!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Foi giro"
+     ],
+     "out": [
+      "engraçado"
+     ]
+    }
+   ],
+   "tl": "No museu? Foi giro, não foi? Aquelas armas antigas!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Foi. Mas não estava a pensar no museu.",
+   "ko": "응. 근데 박물관 생각한 건 아니야.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Foi. Mas não era no museu que estava a pensar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, foi. Mas não estava a pensar nisso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Foi. Mas não era no museu que estava a pensar.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Então em quê? Na guerra dos romanos?",
+   "ko": "그럼 뭐? 로마 전쟁?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então em quê? Naquela guerra dos romanos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então no quê? Na parte dos romanos?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "guerra"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então em quê? Naquela guerra dos romanos?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Em quando me deste a mão nas escadas.",
+   "ko": "계단에서 네가 내 손 잡았을 때.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Em quando me seguraste a mão nas escadas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "seguraste"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "No momento em que me deste a mão nas escadas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "No momento em que me deste a mão nas escadas.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Ah, isso foi para não caíres!",
+   "ko": "아, 그건 너 안 넘어지게 하려고!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, foi só para tu não caíres!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "caíresr"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ah, isso foi para evitar que caísses!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "caísses",
+      "evitar"
+     ]
+    }
+   ],
+   "tl": "Ah, foi só para tu não caíres!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Hum, tu é que sabes. Mas depois não a largaste.",
+   "ko": "흠, 네가 그렇다면야. 근데 그 뒤로 안 놓더라.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum, se tu dizes. Mas depois não soltaste a minha mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tu é que sabes"
+     ],
+     "out": [
+      "soltaste"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum, tu é que sabes. Mas depois não a largaste logo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum, tu é que sabes. Mas depois não a largaste logo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "…Pois não. Não me apeteceu largar.",
+   "ko": "…안 놨지. 놓기 싫었어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "...É verdade. Não me apetecia soltar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não me apeteceu largar.",
+      "largar"
+     ],
+     "out": [
+      "soltar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "...Pois. Não tive vontade de largar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não me apeteceu largar.",
+      "apetecer"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "…Pois não. Não me apeteceu largar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Ainda bem. Amanhã há mais escadas?",
+   "ko": "다행이다. 내일도 계단 있어?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda bem. Amanhã vamos encontrar mais escadas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa. Amanhã há mais escadas por aí?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ainda bem. Amanhã vamos encontrar mais escadas?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Arranjo umas. Boa noite, Hugo.",
+   "ko": "찾아볼게. 잘 자, 우구.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu trato de arranjar umas. Boa noite, Hugo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "trato"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu procuro umas. Boa noite, Hugo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu procuro umas. Boa noite, Hugo.",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

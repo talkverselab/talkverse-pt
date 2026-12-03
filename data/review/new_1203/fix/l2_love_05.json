@@ -1,0 +1,42 @@
+{
+ "3": {
+  "text": "Essa mesma. Não faz mal escrever-te por aqui?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Ainda bem. Tu ris-te sempre durante os exercícios difíceis.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "É dos nervos! Quando me dói o corpo todo, rio-me.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Tem piada. Também reparei noutra coisa…",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Ai é? O quê?",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Que vergonha! Não sabia que se notava tanto.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Notava-se bué. Queres ir beber um sumo na terça, depois da aula?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "12": {
+  "text": "Contigo, sempre.",
+  "from": "draft",
+  "base": null
+ }
+}

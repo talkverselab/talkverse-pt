@@ -1,0 +1,389 @@
+{
+ "id": "l2_love_14",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Outra vez a loiça por lavar?",
+   "ko": "또 설거지 안 했어?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A loiça continua por lavar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Toda a loiça aqui acumulada outra vez?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "acumular"
+     ]
+    }
+   ],
+   "tl": "A loiça continua por lavar?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Ia lavar agora mesmo!",
+   "ko": "지금 막 하려던 참이야!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estava mesmo a ir lavar!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vou lavar isso agora mesmo!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estava mesmo a ir lavar!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Ias sempre. Há três dias que ias.",
+   "ko": "맨날 하려던 참이지. 3일째 하려던 참이었어.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Dizes sempre isso. Há três dias que dizes o mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ias sempre."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Estás sempre a dizer que vais. Já passou três dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ias sempre."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ias sempre. Há três dias que ias.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ontem cheguei tarde do trabalho. Não é justo.",
+   "ko": "어제 회사에서 늦게 왔잖아. 그건 불공평해.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ontem cheguei tarde do serviço. Não é justo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "serviço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Cheguei tarde do trabalho ontem. Não é justo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Cheguei tarde do trabalho ontem. Não é justo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "E eu fiz o jantar todos os dias.",
+   "ko": "그리고 나는 매일 저녁 했어.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E fui eu que fiz o jantar todos os dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E eu tenho feito o jantar todos os dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E fui eu que fiz o jantar todos os dias.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Pronto, tens toda a razão. Lavo eu, que tal?",
+   "ko": "알았어, 네 말이 다 맞아. 내가 씻을게, 어때?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, tens razão. Eu lavo, pode ser?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tens toda a razão",
+      "tal"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok, tens toda a razão. Deixa que eu lavo, sim?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tal"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ok, tens toda a razão. Deixa que eu lavo, que tal?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "E eu seco. Assim é mais rápido.",
+   "ko": "그럼 난 닦을게. 그게 더 빨라.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu seco então. Assim despachamos isto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "despachar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu ajudo a secar. É mais rápido assim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "secar"
+     ]
+    }
+   ],
+   "tl": "E eu seco. Assim é mais rápido.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Vês? Juntos somos uma equipa contra a loiça.",
+   "ko": "봐? 우린 같이 설거지랑 싸우는 팀이야.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vês? Somos uma equipa contra a loiça.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "junto"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Viste? Juntos somos imbatíveis contra a loiça.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vês"
+     ],
+     "out": [
+      "imbatível"
+     ]
+    }
+   ],
+   "tl": "Vês? Juntos somos uma equipa contra a loiça.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Não mudes de assunto.",
+   "ko": "말 돌리지 마.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tentes mudar de assunto.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não mudes de assunto."
+     ],
+     "out": [
+      "tente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não comeces a mudar de conversa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não mudes de assunto.",
+      "assunto"
+     ],
+     "out": [
+      "conversa"
+     ]
+    }
+   ],
+   "tl": "Não mudes de assunto.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Ora, não mudo. Amanhã faço eu o jantar.",
+   "ko": "아니거든, 안 돌려. 내일은 내가 저녁 할게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "N",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "ora"
+     ],
+     "out": [
+      "n"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "ã",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "ora"
+     ],
+     "out": [
+      "ã"
+     ]
+    }
+   ],
+   "tl": "Ora, não mudo. Amanhã faço eu o jantar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Tu? Da última vez, os bombeiros quase vieram.",
+   "ko": "너? 지난번엔 소방관 거의 올 뻔했잖아.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tu? Da última vez quase que chamámos os bombeiros.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tu a cozinhar? Da última vez quase que vieram os bombeiros.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cozinhar"
+     ]
+    }
+   ],
+   "tl": "Tu? Da última vez quase que chamámos os bombeiros.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Foi só um bocadinho de fumo. Exageras sempre!",
+   "ko": "연기 쪼끔이었거든. 넌 맨날 과장해!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Foi só um pouco de fumo. Estás sempre a exagerar!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Exageras sempre!"
+     ],
+     "out": [
+      "exagerar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só saiu um bocadinho de fumo. Exageras sempre!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só saiu um bocadinho de fumo. Exageras sempre!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

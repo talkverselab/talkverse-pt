@@ -1,0 +1,255 @@
+{
+ "id": "l1_chat_15",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Diogo, perdi o autocarro!",
+   "ko": "디오구, 나 버스 놓쳤어!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Diogo, falhei o autocarro!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "perdi o autocarro"
+     ],
+     "out": [
+      "falhar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Diogo, perdi o bus!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "perdi o autocarro"
+     ],
+     "out": [
+      "bus"
+     ]
+    }
+   ],
+   "tl": "Diogo, perdi o autocarro!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Outra vez? O próximo é daqui a meia hora.",
+   "ko": "또? 다음 버스 삼십 분 뒤야.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "De novo? O próximo só passa daqui a meia hora.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Outra vez? O próximo vem daqui a meia hora.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "De novo? O próximo só passa daqui a meia hora.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Eu sei. Que azar. Vou chegar tarde.",
+   "ko": "알아. 운도 없지. 늦겠다.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu sei. Que seca. Vou chegar atrasad{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que azar."
+     ],
+     "out": [
+      "atrasado",
+      "seca"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ya, eu sei. Que azar. Vou chegar tarde.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ya"
+     ]
+    }
+   ],
+   "tl": "Eu sei. Que azar. Vou chegar tarde.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Espera… onde estás agora?",
+   "ko": "잠깐… 지금 어디야?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera aí… onde é que estás agora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espera… onde estás agora mesmo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Espera aí… onde é que estás agora?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Na paragem perto da escola.",
+   "ko": "학교 근처 정류장.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou na paragem ao lado da escola.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Na paragem que fica perto da escola.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estou na paragem ao lado da escola.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Estou de carro aqui ao lado. Vou buscar-te.",
+   "ko": "나 차 타고 바로 옆에 있어. 데리러 갈게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou aqui perto de carro. Vou buscar-te.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "perto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estou aqui ao lado com o carro. Vou buscar-te.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estou aqui ao lado com o carro. Vou buscar-te.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "A sério? Salvaste-me o dia!",
+   "ko": "진짜? 네가 오늘 날 살렸다!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Salvaste-me a vida!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Salvaste-me o dia!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mesmo? Salvaste-me o dia!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mesmo? Salvaste-me o dia!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Mas tu pagas o café, tá?",
+   "ko": "대신 커피는 네가 사는 거다?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mas pagas tu o café, ok?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ok",
+      "paga"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Mas depois pagas o café, combinado?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "combinar"
+     ]
+    }
+   ],
+   "tl": "Mas pagas tu o café, tá?",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

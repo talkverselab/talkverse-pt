@@ -1,0 +1,359 @@
+{
+ "id": "l2_love_02",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá outra vez! O costume? Um galão?",
+   "ko": "또 왔네! 늘 먹던 걸로? 갈랑?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá novamente! O de sempre? Um galão?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O costume?"
+     ],
+     "out": [
+      "novamente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Boas! O costume? Queres o galão?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "boas"
+     ]
+    }
+   ],
+   "tl": "Olá outra vez! O costume? Queres o galão?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Sim, o costume. E… posso fazer uma pergunta?",
+   "ko": "응, 늘 먹던 걸로. 그리고… 하나 물어봐도 돼?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim, o de sempre. E... posso perguntar-te uma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, o costume. Olha... posso fazer-te uma pergunta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim, o de sempre. E... posso perguntar-te uma coisa?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Claro. Diz lá.",
+   "ko": "그럼. 말해 봐.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro. Força, diz.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Com certeza. Diz lá.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Claro. Força, diz.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "A que horas é que sais hoje? É importante.",
+   "ko": "오늘 몇 시에 끝나? 중요한 거야.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A que horas é que acabas hoje? É que é importante.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "acabas"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A que horas é que sais daqui hoje? É importante.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A que horas é que sais daqui hoje? É importante.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Às seis, quando o patrão regressar. Porquê?",
+   "ko": "여섯 시, 사장님 돌아오면. 왜?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às seis, quando o patrão voltar. Porquê?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "regressar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Às seis, assim que o patrão chegar. Porque?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "regressar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Às seis, quando o patrão regressar. Porquê?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Queria convidar-te para beber qualquer coisa. Sem pressão, tá?",
+   "ko": "뭐 마시러 가자고 하고 싶어서. 부담 갖지 말고, 알았지?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Queria perguntar se queres ir beber alguma coisa. Sem pressões, ok?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sem pressão",
+      "qualquer"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Queria convidar-te para irmos beber um copo. Sem pressão, ya?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "qualquer"
+     ],
+     "out": [
+      "copo"
+     ]
+    }
+   ],
+   "tl": "Queria perguntar se queres ir beber qualquer coisa. Sem pressão, ok?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Estás a brincar? Há duas semanas que quero perguntar o mesmo.",
+   "ko": "장난해? 나 2주째 똑같은 거 물어보고 싶었는데.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás a gozar? Já quero perguntar o mesmo há duas semanas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar?"
+     ],
+     "out": [
+      "gozar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A sério? Há duas semanas que estou a querer perguntar o mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Estás a brincar? Há duas semanas que quero perguntar o mesmo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "A sério? Então porque é que não perguntaste?",
+   "ko": "진짜? 그럼 왜 안 물어봤어?",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Então porque é que não disseste nada?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mesmo? Então porque é que não perguntaste antes?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A sério? Então porque é que não disseste nada?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Fiquei com vergonha. E tu pedes e vais embora tão depressa!",
+   "ko": "부끄러웠지. 그리고 넌 주문하고 너무 빨리 가 버리잖아!",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tive vergonha. E tu pedes o café e vais embora num instante!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "café",
+      "instante"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fiquei com vergonha. É que tu pedes e sais logo a disparar!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "embora"
+     ],
+     "out": [
+      "disparar",
+      "sal"
+     ]
+    }
+   ],
+   "tl": "Tive vergonha. E tu pedes e vais embora tão depressa!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Pronto, às seis aqui à porta.",
+   "ko": "알았어, 여섯 시에 여기 문 앞에서.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado, às seis aqui à porta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "combinado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ok, então às seis aqui à porta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ok, então às seis aqui à porta.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Fica combinado. E o galão hoje é por minha conta.",
+   "ko": "그렇게 하자. 그리고 오늘 갈랑은 내가 쏠게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinadíssimo. E o galão hoje é por minha conta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica combinado."
+     ],
+     "out": [
+      "combinadíssimo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fica assim. E hoje o galão é oferta minha.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica combinado.",
+      "por minha conta"
+     ],
+     "out": [
+      "oferta"
+     ]
+    }
+   ],
+   "tl": "Fica combinado. E o galão hoje é por minha conta.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

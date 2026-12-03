@@ -1,0 +1,263 @@
+{
+ "id": "l1_chat_29",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Jantar cá em casa hoje? Eu cozinho!",
+   "ko": "오늘 우리 집에서 저녁 어때? 내가 요리할게!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Queres vir jantar cá hoje? Eu trato do jantar!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "trato"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vens jantar cá a casa hoje? Eu faço a comida!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "comida"
+     ]
+    }
+   ],
+   "tl": "Vens jantar cá a casa hoje? Eu cozinho!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Que bom! O que vais fazer?",
+   "ko": "좋다! 뭐 만들 건데?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa! O que é que vais preparar?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que bom!"
+     ],
+     "out": [
+      "preparar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A sério? E o que é que vais cozinhar?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que bom!"
+     ],
+     "out": [
+      "cozinhar"
+     ]
+    }
+   ],
+   "tl": "Que bom! O que é que vais fazer?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "É surpresa. Confia em mim.",
+   "ko": "비밀이야. 날 믿어.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É segredo. Confia!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Confia em mim."
+     ],
+     "out": [
+      "segredo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É surpresa. Acredita em mim.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Confia em mim."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "É surpresa. Confia em mim.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Lembras-te que não como carne, certo?",
+   "ko": "나 고기 안 먹는 거 기억하지?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Lembras-te que sou vegetariano{a}, não lembras?",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não te esqueceste que não como carne, pois não?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não te esqueceste que não como carne, pois não?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Claro que… espera um segundo.",
+   "ko": "당연히… 잠깐만 있어 봐.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro que sim… espera aí um bocadinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "espera um segundo"
+     ],
+     "out": [
+      "bocadinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Com certeza… espera lá um momento.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "espera um segundo"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Com certeza… espera um segundo.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Hugo… o que é que está no forno?",
+   "ko": "우구… 오븐에 뭐 들어 있어?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hugo… o que é que tens aí no forno?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hugo… o que é que está a assar no forno?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "assar"
+     ]
+    }
+   ],
+   "tl": "Hugo… o que é que tens aí no forno?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Era frango. Agora é… salada de batata.",
+   "ko": "닭이었어. 이제는… 감자 샐러드야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Era frango. Mas agora... passa a ser salada de batata.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Era frango, mas agora... digamos que é salada de batata.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Era frango. Mas agora... passa a ser salada de batata.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Não há problema. O frango é todo teu!",
+   "ko": "괜찮아. 닭은 전부 네 거야!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. O frango fica todo para ti!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há problema."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não faz mal. Podes comer o frango todo sozinho!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há problema."
+     ],
+     "out": [
+      "sozinho"
+     ]
+    }
+   ],
+   "tl": "Não há problema. O frango fica todo para ti!",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

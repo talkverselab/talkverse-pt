@@ -1,0 +1,17 @@
+{
+ "1": {
+  "text": "Boa noite, bem-vind{o|a}. Tem reserva?",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Isso mesmo. Ainda bem. Estou muito cansad{o|a}.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Junho? Não é possível! Deixe-me ver… Ai, é verdade!",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

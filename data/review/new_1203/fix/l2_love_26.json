@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Vamos a Sintra este fim de semana. Já está decidido.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Às onze? Não, melhor às oito. Há muita gente a essa altura.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Às oito ao sábado? Isso é que não.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Pronto, às nove. Último preço.",
+  "from": "draft",
+  "base": null
+ }
+}

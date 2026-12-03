@@ -1,0 +1,27 @@
+{
+ "2": {
+  "text": "Cinquenta euros? Não tenho, não. Não há hipótese.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Espere aí. Qual é o seu destino?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "A sério? É muito amável.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Agora é que estamos bem arranjados!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "15": {
+  "text": "Olhe, a próxima é a Graça! Pode parar, se faz favor.",
+  "from": "draft",
+  "base": null
+ }
+}

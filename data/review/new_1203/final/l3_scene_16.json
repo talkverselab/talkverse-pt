@@ -1,0 +1,436 @@
+{
+ "id": "l3_scene_16",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa tarde. Desculpe incomodar. Deixe-me apresentar-me: sou o vizinho de baixo, o Duarte.",
+   "ko": "안녕하세요. 귀찮게 해서 죄송해요. 제 소개부터 할게요, 아랫집 이웃 두아르트예요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Desculpe estar a incomodar. Deixe-me apresentar: sou o Duarte, o vizinho de baixo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Peço desculpa pelo incómodo. Eu sou o Duarte, moro no andar de baixo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "apresentar",
+      "incomodar"
+     ],
+     "out": [
+      "incómodo",
+      "morar"
+     ]
+    }
+   ],
+   "tl": "Boa tarde. Desculpe estar a incomodar. Deixe-me apresentar: sou o Duarte, o vizinho de baixo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa tarde! Muito prazer. Precisa de alguma coisa?",
+   "ko": "안녕하세요! 반갑습니다. 필요한 거 있으세요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde! Prazer em conhecê-lo. Queria alguma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Muito prazer."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde! Muito prazer. Posso ajudar em alguma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde! Muito prazer. Posso ajudar em alguma coisa?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Bem… todas as noites, às duas da manhã, há barulho no seu apartamento.",
+   "ko": "그게… 매일 밤 새벽 두 시에 댁에서 소리가 나서요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bem... todas as noites, por volta das duas, ouve-se barulho no seu apartamento.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então... todas as noites, às duas da manhã, vem barulho do seu apartamento.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Bem... todas as noites, por volta das duas, ouve-se barulho no seu apartamento.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Às duas? Mas eu trabalho de noite. Nunca estou em casa a essa hora.",
+   "ko": "두 시요? 근데 저 야간 근무해요. 그 시간엔 집에 없어요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às duas? Mas eu faço turno da noite. Nunca estou em casa a essa hora.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "turno"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Às duas? Mas eu trabalho à noite. A essa hora nunca estou em casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Às duas? Mas eu trabalho à noite. A essa hora nunca estou em casa.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Então quem é que anda aí a cantar? Fado, ainda por cima!",
+   "ko": "그럼 거기서 누가 노래를 하는 거죠? 그것도 파두를요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então quem é que está aí a cantar? E é fado, para ajudar!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então quem é que anda a cantar aí? E ainda por cima é fado!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então quem é que está aí a cantar? E é fado, para ajudar!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "A cantar? Não faço ideia. Eu vivo sozinh{o|a}.",
+   "ko": "노래요? 전혀 모르겠어요. 저 혼자 살아요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A cantar? Não faço a mínima ideia. Moro sozinh{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faço ideia.",
+      "viver"
+     ],
+     "out": [
+      "morar",
+      "mínimo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Cantar? Não sei do que está a falar. Vivo sozinh{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faço ideia.",
+      "viver"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Cantar? Não faço ideia. Vivo sozinh{o|a}.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Ai, agora fiquei com medo. Será algum espírito?",
+   "ko": "아이고, 이제 무서워졌네. 혹시 귀신인가?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, agora até fiquei com medo. Será que é um fantasma?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "espírito"
+     ],
+     "out": [
+      "fantasma"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, agora fiquei assustado. Será algum espírito?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "assustado"
+     ]
+    }
+   ],
+   "tl": "Ai, agora até fiquei com medo. Será que é algum espírito?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Espere… o senhor escuta isso pelo teto ou pela parede?",
+   "ko": "잠깐만요… 그 소리가 천장으로 들리세요, 벽으로 들리세요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espere... o senhor ouve isso pelo teto ou através da parede?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "escutar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espere lá... o senhor escuta isso pelo teto ou pela parede?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Espere lá... o senhor escuta isso pelo teto ou pela parede?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Pela parede, do lado da escada. Já ia chamar a polícia!",
+   "ko": "벽으로요, 계단 쪽에서요. 경찰을 부를 뻔했어요!",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pela parede, do lado das escadas. Já estava quase a ligar para a polícia!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "chamar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É pela parede, junto à escada. Já ia chamar a polícia!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É pela parede, junto à escada. Já ia chamar a polícia!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Então já sei o que é. É o apartamento ao lado, o do estudante.",
+   "ko": "그럼 뭔지 알겠어요. 옆집이에요, 대학생 사는 집.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, então já sei o que se passa. É o apartamento ao lado, onde mora o estudante.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "já sei o que é."
+     ],
+     "out": [
+      "morar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então agora já sei. É do apartamento ao lado, o do estudante.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "já sei o que é."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então agora já sei o que é. É do apartamento ao lado, o do estudante.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Ah, peço imensa desculpa! Bati à porta errada.",
+   "ko": "아, 정말 죄송해요! 문을 잘못 두드렸네요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, peço imensa desculpa! Enganei-me de porta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, desculpe imenso! Bati na porta errada.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "peço imensa desculpa!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ah, peço imensa desculpa! Enganei-me de porta.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Não faz mal. Pelo menos ficámos a conhecer-nos.",
+   "ko": "괜찮아요. 덕분에 서로 알게 됐잖아요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem problema. Pelo menos agora já nos conhecemos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não faz mal nenhum. Pelo menos ficámos a conhecer-nos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não tem problema. Pelo menos agora já nos conhecemos.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Isso é verdade. Venha tomar um café lá a casa um dia destes.",
+   "ko": "그건 그래요. 조만간 우리 집에 커피 마시러 오세요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É verdade. Apareça lá em casa para tomar um café um dia destes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tens razão. Venha tomar um café lá a casa um dia destes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade. Apareça lá em casa para tomar um café um dia destes.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Com todo o gosto. Mas não às duas da manhã!",
+   "ko": "기꺼이요. 근데 새벽 두 시는 말고요!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com certeza. Mas não às duas da manhã!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Terei todo o gosto. Mas não às duas da manhã!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Com certeza. Mas não às duas da manhã!",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

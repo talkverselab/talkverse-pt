@@ -1,0 +1,268 @@
+{
+ "id": "l1_chat_26",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "O plano para o Porto está feito!",
+   "ko": "포르투 여행 계획 다 짰어!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O plano para o Porto já está tratado!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "tratado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já organizei tudo para o Porto!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "plano"
+     ],
+     "out": [
+      "organizeir"
+     ]
+    }
+   ],
+   "tl": "O plano para o Porto já está feito!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Que fixe! A que horas é o comboio?",
+   "ko": "좋다! 기차 몇 시야?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espetáculo! A que horas sai o comboio?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que fixe!"
+     ],
+     "out": [
+      "espetáculo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que giro! A que horas é que é o comboio?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que fixe!"
+     ],
+     "out": [
+      "giro"
+     ]
+    }
+   ],
+   "tl": "Que fixe! A que horas sai o comboio?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Às seis da manhã.",
+   "ko": "아침 여섯 시.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às seis da matina.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "matina"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "São seis da manhã.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "São seis da manhã.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Às seis? Estás a brincar comigo!",
+   "ko": "여섯 시? 장난하지 마!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às seis? Estás a gozar comigo!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar comigo!"
+     ],
+     "out": [
+      "gozar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Às seis? Não estou a acreditar!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar comigo!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Às seis? Estás a brincar comigo!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "O bilhete era muito mais barato.",
+   "ko": "표가 훨씬 쌌단 말이야.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O bilhete estava muito mais barato.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É que o bilhete era bem mais barato.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O bilhete estava muito mais barato.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Pronto. Mas eu durmo no comboio todo.",
+   "ko": "알았어. 근데 나 기차에서 내내 잘 거야.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ok. Mas eu vou dormir a viagem toda.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ok",
+      "viagem"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Pronto. Mas eu durmo o comboio inteiro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "inteiro"
+     ]
+    }
+   ],
+   "tl": "Pronto. Mas eu durmo no comboio todo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Sem problema. Eu tiro fotos tuas a dormir.",
+   "ko": "문제없어. 너 자는 사진 찍어 줄게.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Na boa. Eu tiro-te fotos a dormir.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sem problema.",
+      "tiro"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não há problema. Eu tiro fotos tuas enquanto dormes.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sem problema."
+     ],
+     "out": [
+      "enquanto",
+      "tuas"
+     ]
+    }
+   ],
+   "tl": "Sem problema. Eu tiro-te fotos a dormir.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Nem te atrevas!",
+   "ko": "그러기만 해 봐!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Nem penses nisso!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem te atrevas!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Nem te atrevas a fazer isso!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Nem te atrevas a fazer isso!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

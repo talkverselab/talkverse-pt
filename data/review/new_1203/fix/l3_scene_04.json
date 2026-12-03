@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Boa tarde. Em que posso ajudar?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Boa tarde. Tem alguma coisa para a pele queimada do sol?",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Mais ou menos três horas. Foi sem querer.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Três horas! É perigoso. E pôs protetor?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "13": {
+  "text": "Nem pensar! Pelo menos dois dias à sombra, a descansar.",
+  "from": "draft",
+  "base": null
+ }
+}

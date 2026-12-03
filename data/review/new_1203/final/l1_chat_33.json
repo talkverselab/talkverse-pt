@@ -1,0 +1,270 @@
+{
+ "id": "l1_chat_33",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá! Qual é a tua comida preferida em Lisboa?",
+   "ko": "안녕! 리스본에서 제일 좋아하는 음식 뭐야?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá! O que é que mais gostas de comer em Lisboa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olá! Qual é o teu prato favorito aqui em Lisboa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "favorito",
+      "prato"
+     ]
+    }
+   ],
+   "tl": "Olá! O que é que mais gostas de comer em Lisboa?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Pastel de nata, sem dúvida!",
+   "ko": "에그타르트, 두말할 것도 없지!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pastel de nata, com certeza!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "sem dúvida",
+      "dúvida"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pastéis de nata, sem dúvida nenhuma!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pastéis de nata, sem dúvida nenhuma!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Eu também! Conheço a melhor padaria da cidade.",
+   "ko": "나도! 이 도시 최고의 빵집 알아.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu também! Sei onde fica a melhor pastelaria da cidade.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pastelaria"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu também! Conheço a melhor padaria de Lisboa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu também! Conheço a melhor padaria de Lisboa.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "A melhor? Isso é o que todos dizem.",
+   "ko": "최고? 다들 그렇게 말하던데.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A melhor? Toda a gente diz isso.",
+     "st": "drop",
+     "why": "브라질 말 a gente",
+     "lost": [
+      "Isso é o que todos dizem."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A melhor? É o que todos costumam dizer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso é o que todos dizem."
+     ],
+     "out": [
+      "costumar"
+     ]
+    }
+   ],
+   "tl": "A melhor? Isso é o que todos dizem.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Então prova e diz-me depois.",
+   "ko": "그럼 먹어 보고 나중에 말해 줘.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então experimenta e depois dizes-me.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "prova"
+     ],
+     "out": [
+      "experimentar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então prova e depois dás-me a tua opinião.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "opinião"
+     ]
+    }
+   ],
+   "tl": "Então prova e depois dizes-me.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Estás a convidar-me?",
+   "ko": "지금 나 초대하는 거야?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás a fazer-me um convite?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "convite"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Isso é um convite?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "convite"
+     ]
+    }
+   ],
+   "tl": "Estás a convidar-me?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Talvez. Sábado de manhã?",
+   "ko": "어쩌면. 토요일 아침 어때?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Se calhar. Sábado de manhã pode ser?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Talvez.",
+      "talvez"
+     ],
+     "out": [
+      "calhar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Talvez. Que tal sábado de manhã?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "tal"
+     ]
+    }
+   ],
+   "tl": "Talvez. Sábado de manhã pode ser?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Está combinado! Mas pagas tu os pastéis.",
+   "ko": "좋아, 그러자! 근데 에그타르트는 네가 사.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado! Mas os pastéis ficam por tua conta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Está combinado!"
+     ],
+     "out": [
+      "conta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está fechado! Mas pagas tu os pastéis.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Está combinado!"
+     ],
+     "out": [
+      "fechado"
+     ]
+    }
+   ],
+   "tl": "Está combinado! Mas pagas tu os pastéis.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

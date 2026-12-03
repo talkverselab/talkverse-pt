@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Não vou à aula hoje. Estou doente.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "2": {
+  "text": "Oh, coitada! O que é que tens?",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Febre e dor de cabeça. Estou de rastos.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Não é preciso. Não quero dar-te trabalho.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "És um amor. Obrigada, {name}.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Melhoras! E fica na cama, tá?",
+  "from": "draft",
+  "base": null
+ }
+}

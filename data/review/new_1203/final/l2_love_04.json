@@ -1,0 +1,382 @@
+{
+ "id": "l2_love_04",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Então, onde é que vamos jantar?",
+   "ko": "그래서, 저녁 어디서 먹을까?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então, onde vamos comer?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então, onde é que se janta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então, onde vamos comer?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Tanto faz. Escolhe tu.",
+   "ko": "아무 데나. 네가 골라.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para mim é igual. Escolhe tu.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tanto faz."
+     ],
+     "out": [
+      "igual"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tanto me serve. Decide tu.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tanto faz."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tanto faz. Escolhe tu.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Pizza?",
+   "ko": "피자?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Uma pizza?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Que tal pizza?",
+     "st": "drop",
+     "why": "길이 2.3배",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Uma pizza?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Hum… comi pizza ontem com a minha tia.",
+   "ko": "음… 어제 이모랑 피자 먹었어.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... ontem já comi pizza com a minha tia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum... comi pizza com a minha tia ontem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum... ontem já comi pizza com a minha tia.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Sushi, então?",
+   "ko": "그럼 스시?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então, sushi?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sushi, então?",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então, sushi?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Está muito frio para sushi, não achas?",
+   "ko": "스시 먹기엔 너무 춥지 않아?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está frio demais para sushi, não achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "demais"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está demasiado frio para sushi, não achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "demasiado"
+     ]
+    }
+   ],
+   "tl": "Está muito frio para sushi, não achas?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Disseste \"tanto faz\"! Decide-te lá!",
+   "ko": "\"아무 데나\"라며! 좀 정해!",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Disseste que era igual! Decide-te lá!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "igual"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Disseste \"tanto faz\"! Decide-te, anda!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Decide-te lá!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Disseste \"tanto faz\"! Decide-te lá!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pronto, pronto. Aquela tasca ao pé da tua casa?",
+   "ko": "알았어, 알았어. 너희 집 근처 그 작은 식당?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, pronto. Aquela tasca perto da tua casa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok, ok. Aquela tasca ali ao lado da tua casa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, pronto. Aquela tasca perto da tua casa?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Era mesmo o que eu queria dizer.",
+   "ko": "딱 내가 말하려던 거야.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Era exatamente isso que eu queria dizer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Era mesmo o que eu queria dizer."
+     ],
+     "out": [
+      "exatamente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Era mesmo isso que eu estava a pensar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Era mesmo o que eu queria dizer."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Era mesmo o que eu queria dizer.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Então porque é que perguntaste? Explica lá.",
+   "ko": "그럼 왜 물어봤어? 설명해 봐.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então porque é que perguntaste? Diz lá.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "explicar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então para que é que perguntaste? Explica lá.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então para que é que perguntaste? Explica lá.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Era um jogo, para ver se me conheces. Passaste no teste.",
+   "ko": "게임이었어, 네가 날 아는지 보려고. 테스트 통과야.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Era só um jogo, para ver se me conhecias. Passaste no teste.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "conhecias"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estava a jogar, para ver se me conheces. Passaste no teste.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "jogo"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Era só um jogo, para ver se me conheces. Passaste no teste.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Que malandro! Vá, a minha barriga já não se cala.",
+   "ko": "이 능구렁이! 가자, 배에서 꼬르륵 소리가 안 멈춰.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que ranhoso! Vá, já estou com uma fome terrível.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que malandro!",
+      "calar"
+     ],
+     "out": [
+      "fome",
+      "ranhoso",
+      "terrível"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que esperto! Vá, a minha barriga já está a reclamar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que malandro!",
+      "calar"
+     ],
+     "out": [
+      "esperto",
+      "reclamar"
+     ]
+    }
+   ],
+   "tl": "Que malandro! Vá, a minha barriga já não se cala.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

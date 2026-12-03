@@ -1,0 +1,255 @@
+{
+ "id": "l1_chat_30",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Encontramo-nos às oito na praça?",
+   "ko": "여덟 시에 광장에서 만날까?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Encontramo-nos na praça às oito?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vemo-nos às oito na praça?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Encontramo-nos na praça às oito?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Sim! Qual praça? Há muitas.",
+   "ko": "응! 어느 광장? 많잖아.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim! Em que praça? Há imensas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim! Qual delas? Há várias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "várias"
+     ]
+    }
+   ],
+   "tl": "Sim! Em que praça? Há muitas.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "A do… tenho pouca bateria!",
+   "ko": "그… 나 배터리 얼마 없어!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A do... estou quase sem bateria!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tenho pouca bateria"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A do... a minha bateria está a acabar!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tenho pouca bateria"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "A do… tenho pouca bateria!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Depressa! Diz só o nome!",
+   "ko": "빨리! 이름만 말해!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Rápido! Diz só o nome!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Depressa!"
+     ],
+     "out": [
+      "rápido"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Anda lá! Diz só o nome!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Depressa!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Depressa! Diz só o nome!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Praça do Com…",
+   "ko": "코메… 광장…",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Praça do Com...",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Praça do Com...",
+     "st": "drop",
+     "why": "두 변형이 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Praça do Com...",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Clara? Clara! Estás aí?",
+   "ko": "클라라? 클라라! 거기 있어?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Clara? Clara! Ainda estás aí?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Clara? Clara! Estás ligada?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás aí?"
+     ],
+     "out": [
+      "ligado"
+     ]
+    }
+   ],
+   "tl": "Clara? Clara! Ainda estás aí?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Voltei! Estou a carregar o telemóvel. Praça do Comércio!",
+   "ko": "돌아왔어! 핸드폰 충전 중이야. 코메르시우 광장!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já estou! Pus o telemóvel a carregar. Praça do Comércio!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou a carregar"
+     ],
+     "out": [
+      "pus"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já voltei! Estou a carregar o telemóvel. Praça do Comércio!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Já voltei! Estou a carregar o telemóvel. Praça do Comércio!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Ufa! Até às oito, então.",
+   "ko": "휴! 그럼 여덟 시에 봐.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda bem! Até às oito, então.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ufa!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ufa! Vemo-nos às oito, então.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ufa! Vemo-nos às oito, então.",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

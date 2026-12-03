@@ -5,7 +5,7 @@ scene: 밤 문자 — 내일 A 의 친구들과 처음 저녁 먹는 두아르�
 2 | A | Sim, às oito. **Estás nervoso?** | 응, 여덟 시. 긴장돼? | teasing
 3 | B | Um bocadinho. Acho que não vão gostar de mim. | 좀. 걔네가 나 안 좋아할 것 같아. | worried
 4 | A | **Não te preocupes.** Eles são bué simpáticos. | 걱정 마. 애들 엄청 착해. | gentle
-5 | B | O que é que levo? Vinho? Sobremesa? Não sou capaz de decidir. | 뭐 가져가? 와인? 디저트? 못 정하겠어. | worried
+5 | B | O que é que levo? Flores? Sobremesa? Não sou capaz de decidir. | 뭐 가져가? 꽃? 디저트? 못 정하겠어. | worried
 6 | A | Leva só **boa disposição**. O resto não importa. | 기분 좋은 얼굴만 가져와. 나머지는 상관없어. | cheerful
 7 | B | Isso não se compra na loja. | 그건 가게에서 안 팔잖아. | amused
 8 | A | **Tens razão.** Então leva aquele bolo de chocolate que fazes. | 맞네. 그럼 너 만드는 그 초코 케이크 가져와. | cheerful

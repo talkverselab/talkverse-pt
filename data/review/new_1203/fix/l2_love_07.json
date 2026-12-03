@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Quem é aquele gajo na tua foto de ontem?",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Sabes muito bem. A do jardim, com o gelado.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Eu? Nem pensar. Só estou curioso.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Pronto, está bem. Só quero entender. Quem é o rapaz?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "9": {
+  "text": "O teu primo… Que figura!",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Só um bocado. Mas até foi giro.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

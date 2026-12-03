@@ -1,0 +1,402 @@
+{
+ "id": "l2_love_23",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "A minha mãe quer conhecer-te. Almoço no domingo?",
+   "ko": "우리 엄마가 너 보고 싶대. 일요일 점심 어때?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A minha mãe quer conhecer-te. Almoças connosco no domingo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "almoças"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A minha mãe quer ver-te. Almoço no domingo, que dizes?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A minha mãe quer ver-te. Almoço no domingo, que dizes?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Já? Estou a tremer só de pensar.",
+   "ko": "벌써? 생각만 해도 떨려.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já? Fico logo nervoso só de pensar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou a tremer só de pensar."
+     ],
+     "out": [
+      "nervoso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já? Estou a ficar ansioso só de imaginar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou a tremer só de pensar."
+     ],
+     "out": [
+      "ansioso"
+     ]
+    }
+   ],
+   "tl": "Já? Estou a tremer só de pensar.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Calma, ela é simpática. O meu pai é que fala pouco.",
+   "ko": "진정해, 엄마는 착해. 말 없는 건 아빠야.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Relaxa, ela é fixe. É o meu pai que é mais calado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "calado",
+      "fixe",
+      "relaxa"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não stresses, ela é simpática. O meu pai é que não fala muito.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "stresses"
+     ]
+    }
+   ],
+   "tl": "Calma, ela é simpática. O meu pai é que não fala muito.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Isso é pior! O que é que eu digo?",
+   "ko": "그게 더 무섭잖아! 나 무슨 말 해?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda pior! O que é que eu vou dizer?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Isso é que é mau! O que é que eu falo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ainda pior! O que é que eu vou dizer?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Fala de futebol. Ele é doido por futebol.",
+   "ko": "축구 얘기 해. 아빠 축구에 미쳤어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fala de futebol. Ele é maluco por futebol.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "é doido por",
+      "doido"
+     ],
+     "out": [
+      "maluco"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tenta falar de futebol. Ele adora aquilo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "é doido por",
+      "doido"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tenta falar de futebol. Ele é doido por futebol.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Mas eu não percebo nada de futebol. Nem sei jogar.",
+   "ko": "근데 나 축구 하나도 몰라. 할 줄도 몰라.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mas eu não entendo nada de futebol. Nem sequer sei jogar.",
+     "st": "hold",
+     "why": "브라질 의심 entendo",
+     "lost": [],
+     "out": [
+      "sequer"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Mas eu não percebo nada daquilo. Nem sei jogar nada.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mas eu não percebo nada daquilo. Nem sei jogar nada.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Então come tudo e elogia a comida.",
+   "ko": "그럼 다 먹고 음식 칭찬해.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então come tudo e diz que a comida está ótima.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ótimo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então come tudo e faz elogios à comida.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "elogio"
+     ]
+    }
+   ],
+   "tl": "Então come tudo e elogia a comida.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Isso consigo. Deixa comigo.",
+   "ko": "그건 할 수 있어. 나한테 맡겨.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso é fácil. Deixa estar comigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Deixa comigo.",
+      "consigo"
+     ],
+     "out": [
+      "fácil"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Isso eu consigo fazer. Não te preocupes.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Deixa comigo.",
+      "consigo"
+     ],
+     "out": [
+      "preocupes"
+     ]
+    }
+   ],
+   "tl": "Isso consigo. Deixa comigo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Ah, e ela vai mostrar fotos de quando eu era menina.",
+   "ko": "아, 그리고 엄마가 내 어릴 때 사진 보여 줄 거야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, e ela vai tirar fotos de quando eu era pequena.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "menina",
+      "mostrar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, e ela vai mostrar-te fotos de quando eu era miúda.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "menina"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ah, e ela vai mostrar-te fotos de quando eu era menina.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Agora sim, quero mesmo ir!",
+   "ko": "이제야 진짜 가고 싶어졌어!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Agora é que eu quero mesmo ir!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Agora sim"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Agora sim, estou mesmo com vontade de ir!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Agora sim, estou mesmo com vontade de ir!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Nem penses em rir-te delas!",
+   "ko": "그거 보고 웃을 생각도 하지 마!",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Nem sequer penses em rir-te!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem penses"
+     ],
+     "out": [
+      "sequer"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não te atrevas a rir-te delas!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem penses"
+     ],
+     "out": [
+      "atrever"
+     ]
+    }
+   ],
+   "tl": "Nem penses em rir-te delas!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Prometo. Só um bocadinho.",
+   "ko": "약속. 아주 쪼끔만 웃을게.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Prometo. Só um bocadinho, juro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "juro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Prometo. Mas só rir um bocadinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "rir"
+     ]
+    }
+   ],
+   "tl": "Prometo. Só um bocadinho.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "id": "l2_love_01",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Bom dia! Sou a Inês, da festa de ontem. Lembras-te de mim?",
+   "ko": "좋은 아침! 나 이네쉬야, 어제 파티에서. 나 기억나?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia! Sou a Inês, da festa de ontem. Lembras-te de mim?",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olá! Sou a Inês, estive na festa ontem. Lembras-te de mim?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Olá! Sou a Inês, estive na festa ontem. Lembras-te de mim?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Claro que sim! Contaste-me a história do teu tio na varanda.",
+   "ko": "당연하지! 베란다에서 너희 삼촌 얘기 해 줬잖아.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro! Contaste-me aquela história do teu tio na varanda.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Com certeza! Lembro-me de me contares a história do teu tio na varanda.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Claro! Contaste-me aquela história do teu tio na varanda.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Pois. Olha, acho que fiquei com o teu casaco.",
+   "ko": "그치. 있잖아, 내가 네 재킷 가져온 것 같아.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois. Olha, acho que fiquei com o teu casaco por engano.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "engano"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim. Olha, acho que trouxe o teu casaco comigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim. Olha, acho que trouxe o teu casaco comigo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ah, então estava contigo! Procurei-o pelo mundo todo.",
+   "ko": "아, 너한테 있었구나! 온 세상을 다 뒤졌어.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, então estava contigo! Andei a procurá-lo por todo o lado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "mundo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, então estava contigo! Procurei-o em todo o lado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "mundo"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ah, então estava contigo! Procurei-o pelo mundo todo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Desculpa. Se calhar posso devolvê-lo hoje à tarde?",
+   "ko": "미안. 오늘 오후에 돌려줘도 될까?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa. Se calhar posso entregar-to hoje à tarde?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "entregar-to"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Desculpa. Queres que te devolva o casaco hoje à tarde?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Se calhar"
+     ],
+     "out": [
+      "casaco"
+     ]
+    }
+   ],
+   "tl": "Desculpa. Se calhar posso devolver-to hoje à tarde?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Pode ser. Onde é que nos encontramos?",
+   "ko": "좋아. 어디서 만날까?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. Onde é que nos encontramos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, pode ser. Onde é que nos vemos?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "encontrar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tudo bem. Onde é que nos encontramos?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "No café ao pé da faculdade, às cinco?",
+   "ko": "학교 앞 카페에서, 다섯 시?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "No café ao lado da faculdade, às cinco?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "No café perto da faculdade, às cinco?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "No café ao lado da faculdade, às cinco?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Combinado. Obrigad{o|a} por me escreveres.",
+   "ko": "그래. 연락해 줘서 고마워.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado. Obrigad{o|a} por me teres mandado mensagem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "mensagem"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está combinado. Obrigad{o|a} por me escreveres.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está combinado. Obrigad{o|a} por me escreveres.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Para ser sincera… não foi sem querer.",
+   "ko": "솔직히 말하면… 실수로 가져간 거 아니야.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para ser honesta… não foi por acaso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Para ser sincera"
+     ],
+     "out": [
+      "acaso",
+      "honesto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sinceramente… não foi sem querer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Para ser sincera"
+     ],
+     "out": [
+      "sinceramente"
+     ]
+    }
+   ],
+   "tl": "Para ser sincera… não foi sem querer.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "A sério? Então até às cinco. Também tenho algo para te dizer.",
+   "ko": "진짜? 그럼 다섯 시에 봐. 나도 할 말 있어.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Então até às cinco. Também tenho uma coisa para te dizer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "algo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mesmo? Então até às cinco. Também tenho algo para te contar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "A sério?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "A sério? Então até às cinco. Também tenho algo para te contar.",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "id": "l3_scene_22",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa noite, bem-vind{o|a}. Tem reserva?",
+   "ko": "안녕하세요, 어서 오세요. 예약하셨어요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa noite, bem-vindo{a}. Fez reserva?",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [
+      "Tem reserva?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa noite, bem-vind{o|a}. Tem alguma reserva?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tem reserva?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Boa noite, bem-vind{o|a}. Tem reserva?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa noite. Tenho, sim. Em nome de {name}.",
+   "ko": "안녕하세요. 네, 했어요. {name} 이름으로요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa noite. Tenho, sim. Está em nome de {name}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa noite. Sim, tenho. A reserva é para {name}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "reserva"
+     ]
+    }
+   ],
+   "tl": "Boa noite. Tenho, sim. Está em nome de {name}.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Um momento… Sim, aqui está. Quarto duplo, três noites.",
+   "ko": "잠시만요… 네, 여기 있네요. 더블룸, 3박이요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só um momento… Sim, já encontrei. Quarto duplo por três noites.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Um segundo… Sim, aqui está. Quarto duplo, durante três noites.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só um momento… Sim, já encontrei. Quarto duplo por três noites.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Isso mesmo. Ainda bem. Estou muito cansad{o|a}.",
+   "ko": "맞아요. 다행이다. 너무 피곤해요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Exatamente. Ainda bem. Estou exaust{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "exatamente",
+      "exausto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Isso mesmo. Que bom. Estou cansad{o|a} demais.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ainda bem."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Isso mesmo. Ainda bem. Estou muito cansad{o|a}.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Só há um pequeno problema.",
+   "ko": "근데 작은 문제가 하나 있어요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só que há aqui um pequeno problema.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Há apenas um pequeno problema.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só que há aqui um pequeno problema.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Problema?",
+   "ko": "문제요?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que problema?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Como assim, problema?",
+     "st": "drop",
+     "why": "길이 2.3배",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Que problema?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "A reserva é para doze de junho. Hoje é doze de maio.",
+   "ko": "예약이 6월 12일로 돼 있어요. 오늘은 5월 12일이고요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A reserva está marcada para doze de junho. Hoje é doze de maio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "marcado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A reserva é para o dia doze de junho, mas hoje é doze de maio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A reserva é para o dia doze de junho, mas hoje é doze de maio.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Junho? Não pode ser! Deixe-me ver… Ai, é verdade!",
+   "ko": "6월이요? 그럴 리가요! 잠깐만요… 아, 진짜네요!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Junho? Não é possível! Deixe-me ver… Ai, é mesmo!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ai, é verdade!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Junho? Não acredito! Deixe-me confirmar… Ai, é verdade!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "confirmar"
+     ]
+    }
+   ],
+   "tl": "Junho? Não é possível! Deixe-me ver… Ai, é verdade!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Acontece. Mas não se preocupe, nesta altura do ano ainda temos quartos livres.",
+   "ko": "그럴 수 있죠. 걱정 마세요, 이맘때는 아직 빈방이 있어요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso acontece. Mas não se preocupe, nesta época ainda temos quartos disponíveis.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "altura"
+     ],
+     "out": [
+      "disponível",
+      "época"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É normal acontecer. Mas não se preocupe, nesta altura do ano ainda há quartos livres.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É normal acontecer. Mas não se preocupe, nesta altura do ano ainda há quartos livres.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "A sério? E o preço é o mesmo?",
+   "ko": "정말요? 가격은 같아요?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? E mantém-se o preço?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade? E o preço continua a ser o mesmo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A sério? E mantém-se o preço?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Hoje é um pouco mais caro. Há um concerto no parque da cidade.",
+   "ko": "오늘은 조금 더 비싸요. 시내 공원에서 콘서트가 있거든요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hoje está um pouco mais caro. Está a haver um concerto no parque da cidade.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hoje o preço é um pouco mais alto. Há um concerto no parque da cidade.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "caro"
+     ],
+     "out": [
+      "preço"
+     ]
+    }
+   ],
+   "tl": "Hoje está um pouco mais caro. Está a haver um concerto no parque da cidade.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Mais quanto?",
+   "ko": "얼마나 더요?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quanto é a diferença?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "diferença"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Quanto é a mais?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Quanto é a mais?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Vinte euros por noite. Mas o quarto tem varanda.",
+   "ko": "1박에 20유로요. 대신 방에 발코니가 있어요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mais vinte euros por noite. Mas o quarto tem varanda.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vinte euros a mais por noite. Só que o quarto tem varanda.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mais vinte euros por noite. Mas o quarto tem varanda.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Com varanda? Então fico. E a reserva de junho?",
+   "ko": "발코니요? 그럼 묵을게요. 6월 예약은요?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tem varanda? Então aceito. E quanto à reserva de junho?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Com varanda? Então fico por aqui. E a reserva de junho?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tem varanda? Então aceito. E quanto à reserva de junho?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Fica para a próxima. Assim regressa a Lisboa!",
+   "ko": "다음으로 미루죠. 그럼 리스본에 또 오시는 거예요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fica para a próxima vez. Assim volta a Lisboa!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "regressar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Fica para a próxima. Assim tem de regressar a Lisboa!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Fica para a próxima. Assim tem de regressar a Lisboa!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 16,
+   "speaker": "A",
+   "draft": "Boa ideia. Duas viagens em vez de uma!",
+   "ko": "좋은 생각이네요. 여행 한 번이 두 번이 됐네요!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa ideia. Faço duas viagens em vez de uma!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "faço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É boa ideia. Duas viagens em vez de só uma!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É boa ideia. Duas viagens em vez de só uma!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

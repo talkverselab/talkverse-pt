@@ -1,0 +1,37 @@
+{
+ "2": {
+  "text": "Já disseste isso há três lojas. Já não posso mais.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "3": {
+  "text": "Vá lá, é só ver umas calças.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Sofia, estou de rastos. Preciso de ar.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Coitadinh{o|a}. Senta-te ali, eu sou rápida.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Rápida como daquela vez? Uma hora?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Isso foi diferente! Eram uns sapatos para a minha prima, que se vai casar.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "12": {
+  "text": "Retiro tudo o que disse.",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "2": {
+  "text": "Obrigad{o|a}. Hum… estão bem doces!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "São quatro euros. Mas prove primeiro esta pera, que é da árvore do meu quintal.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Já não posso mais! Já comi metade da sua banca.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Ai, não faz mal nenhum. É por conta da casa.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "10": {
+  "text": "Pronto, dê-me duas peras também. A senhora sabe vender!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "12": {
+  "text": "Nota-se, realmente! Quanto fica tudo?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "13": {
+  "text": "São seis euros e meio. E leve este limão, é oferta.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

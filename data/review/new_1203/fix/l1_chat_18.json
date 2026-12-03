@@ -1,0 +1,17 @@
+{
+ "1": {
+  "text": "Vi a foto que puseste da praia. Que bonita!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Ah, aquele? Porque queres saber?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "O teu irmão? Ainda bem! Ele é solteiro?",
+  "from": "draft",
+  "base": null
+ }
+}

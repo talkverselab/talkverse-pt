@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Boa tarde. Tem cartão de cliente?",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "As bananas… não foram pesadas.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Como assim, pesadas? Não percebi.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Ah, não fazia ideia! No meu bairro pesa-se na caixa.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Cada loja tem as suas regras. Não faz mal.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Não é preciso, eu vou lá. Num instante estou de volta.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

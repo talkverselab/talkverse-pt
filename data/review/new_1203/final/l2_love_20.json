@@ -1,0 +1,355 @@
+{
+ "id": "l2_love_20",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Tu cortas a cebola, eu faço o arroz.",
+   "ko": "넌 양파 썰어, 난 밥 할게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tu picas a cebola e eu trato do arroz.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pica",
+      "trato"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tu ficas com a cebola, eu faço o arroz.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tu ficas com a cebola, eu faço o arroz.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Combinado. Mas a cebola faz-me chorar.",
+   "ko": "좋아. 근데 양파 썰면 눈물 나.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fechado. Mas a cebola deixa-me a chorar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Combinado."
+     ],
+     "out": [
+      "fechado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está combinado. Mas eu fico sempre a chorar com a cebola.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está combinado. Mas eu fico sempre a chorar com a cebola.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Chorar? Por mim, espero.",
+   "ko": "울어? 나 때문이면 좋겠는데.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Chorar? Por mim, tudo bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A chorar? Eu não me importo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Chorar? Por mim, tudo bem.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não te armes em engraçado.",
+   "ko": "웃긴 척하지 마.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tente ser engraçado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não te armes em engraçado."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não te armes em cómico.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não te armes em engraçado."
+     ],
+     "out": [
+      "cómico"
+     ]
+    }
+   ],
+   "tl": "Não te armes em engraçado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Desculpa, não resisti.",
+   "ko": "미안, 참을 수가 없었어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa, não me aguentei.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "não resisti"
+     ],
+     "out": [
+      "aguentar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Foi mal, não resisti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Foi mal, não resisti.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Afonso… que cheiro é aquilo?",
+   "ko": "아폰수… 저거 무슨 냄새야?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Afonso… que cheiro é esse?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aquilo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Afonso… o que é que está a cheirar assim?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aquilo"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Afonso… que cheiro é aquilo?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "O arroz! Esqueci-me completamente! Pobre arroz.",
+   "ko": "밥! 완전 잊어버렸어! 불쌍한 밥.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O arroz! Esqueci-me todo! Coitado do arroz.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Esqueci-me completamente!",
+      "completamente",
+      "pobre"
+     ],
+     "out": [
+      "coitado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O arroz! Esqueci-me mesmo! Pobre do arroz.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Esqueci-me completamente!",
+      "completamente"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "O arroz! Esqueci-me completamente! Pobre do arroz.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Estavas a olhar para mim em vez de olhar para o tacho.",
+   "ko": "냄비 대신 나만 보고 있었잖아.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estavas a olhar para mim em vez de estares atento ao tacho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "atento"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estavas a olhar para mim e esqueceste-te do tacho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estavas a olhar para mim e esqueceste-te do tacho.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "A culpa é tua. És demasiado bonit{o|a}.",
+   "ko": "네 잘못이야. 네가 너무 멋져서 그래.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A culpa é tua. És demasiado lind{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É culpa tua. Estás demasiado bonit{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A culpa é tua. És demasiado lind{o|a}.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Pronto, adeus arroz. Hoje jantamos pizza.",
+   "ko": "그래, 잘 가 밥아. 오늘 저녁은 피자다.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, já foste, arroz. Hoje vamos comer pizza.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "adeus"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto, já era o arroz. Hoje o jantar é pizza.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "adeus"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, adeus arroz. Hoje jantamos pizza.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Eu pago. É o mínimo.",
+   "ko": "내가 낼게. 그 정도는 해야지.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu pago. É o menos que posso fazer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É o mínimo."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Eu trato da conta. É o mínimo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "trato"
+     ]
+    }
+   ],
+   "tl": "Eu pago. É o mínimo.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

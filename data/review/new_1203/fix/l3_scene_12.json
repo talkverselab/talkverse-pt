@@ -1,0 +1,42 @@
+{
+ "1": {
+  "text": "Olá! Pode sentar-se aqui. O que vamos fazer hoje?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "2": {
+  "text": "Só quero cortar as pontas. Sobretudo, que não fique muito curto.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "O quê? Ai, enganei-me na fotografia! É o meu gato.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Ah, isto é que é. Mais curto à frente e comprido atrás? Fica bem com o seu rosto.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "10": {
+  "text": "Isso mesmo. Confio em si.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "11": {
+  "text": "Vamos lavar primeiro. A água está boa?",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Está ótima. Que bom! Estou quase a adormecer.",
+  "from": "draft",
+  "base": null
+ },
+ "15": {
+  "text": "Não se preocupe. Os bigodes não fazem parte do serviço.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "5": {
+  "text": "E tem um nome escrito por dentro: {name}.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Não… não está por aqui. Lamento imenso.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Que pena. Era um presente da minha mãe.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Sim. Porquê?",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Não me diga! E onde é que ele está?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "13": {
+  "text": "É mesmo o meu! Que alívio!",
+  "from": "draft",
+  "base": null
+ }
+}

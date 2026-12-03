@@ -1,0 +1,497 @@
+{
+ "id": "l3_scene_20",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Próximo! Boa tarde, diga.",
+   "ko": "다음 분! 안녕하세요, 말씀하세요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Próximo! Boa tarde, pois diga.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Próximo! Boa tarde, em que posso ajudar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Próximo! Boa tarde, pois diga.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa tarde. Queria enviar esta encomenda para o Porto.",
+   "ko": "안녕하세요. 이 소포 포르투로 보내고 싶어요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Queria mandar esta encomenda para o Porto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Gostava de enviar esta encomenda para o Porto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde. Queria mandar esta encomenda para o Porto.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Normal ou registada?",
+   "ko": "일반으로요, 등기로요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quer normal ou registada?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vai ser normal ou registada?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Quer normal ou registada?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Registada, por favor. É um presente de anos.",
+   "ko": "등기로요. 생일 선물이에요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Registada, se faz favor. É um presente de aniversário.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aniversário"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Registada, por favor. É para um aniversário.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aniversário"
+     ]
+    }
+   ],
+   "tl": "Registada, por favor. É um presente de anos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Muito bem. Deixe-me ver a morada…",
+   "ko": "알겠어요. 주소 좀 볼게요…",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. Deixe-me ver o endereço…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "endereço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Certo. Deixe-me dar uma vista de olhos na morada…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Certo. Deixe-me dar uma vista de olhos na morada…",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Está tudo bem escrito? A minha letra é um bocado má.",
+   "ko": "다 제대로 썼나요? 제 글씨가 좀 엉망이라서요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está tudo legível? Tenho a letra um bocado má.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "legível"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Consegue ler tudo bem? A minha letra não é a melhor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "má"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Está tudo bem escrito? A minha letra é um bocado má.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Hum… a morada de cima e a de baixo são iguais.",
+   "ko": "음… 위 주소랑 아래 주소가 똑같은데요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum… a morada de cima é igual à de baixo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum… escreveu a mesma morada em cima e em baixo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum… a morada de cima é igual à de baixo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Iguais? Não pode ser!",
+   "ko": "똑같다고요? 그럴 리가요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Iguais? Não é possível!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A sério? Não pode ser!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Iguais? Não é possível!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Olhe: Rua das Flores, número dez, nas duas.",
+   "ko": "보세요. 플로르스 거리 10번지, 둘 다요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Veja: Rua das Flores, número dez, nas duas vezes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olhe aqui: Rua das Flores, número dez, está escrito nas duas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "escrito"
+     ]
+    }
+   ],
+   "tl": "Veja: Rua das Flores, número dez, nas duas vezes.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Que distração! Escrevi a minha morada duas vezes.",
+   "ko": "이런 정신 좀 봐! 제 주소를 두 번 썼네요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que cabeça! Pus a minha morada duas vezes.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que distração!"
+     ],
+     "out": [
+      "pus"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que esquecimento! Escrevi o meu endereço duas vezes.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que distração!"
+     ],
+     "out": [
+      "endereço",
+      "esquecimento"
+     ]
+    }
+   ],
+   "tl": "Que distração! Escrevi a minha morada duas vezes.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Assim o presente ia voltar para si.",
+   "ko": "이러면 선물이 손님한테 다시 돌아갔을 거예요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desta maneira, a encomenda voltava para si.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "encomenda"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Senão o presente acabava por voltar para si.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Senão o presente acabava por voltar para si.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "E eu ia pensar que alguém se lembrou dos meus anos!",
+   "ko": "그럼 저는 누가 제 생일 기억해 준 줄 알았겠네요!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E eu ainda ia pensar que alguém se tinha lembrado do meu aniversário!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aniversário"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "E eu ia achar que alguém se tinha lembrado dos meus anos!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E eu ia achar que alguém se tinha lembrado dos meus anos!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Tome, aqui tem uma etiqueta nova. Com calma.",
+   "ko": "자, 새 라벨이에요. 천천히 쓰세요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tome, aqui tem outra etiqueta. Sem pressa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Com calma."
+     ],
+     "out": [
+      "pressa"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Aqui tem uma etiqueta nova. Faça com calma.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aqui tem uma etiqueta nova. Faça com calma.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Pronto, agora está certo. Quanto é?",
+   "ko": "자, 이제 맞아요. 얼마예요?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, agora sim. Quanto é que fica?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já está, agora está correto. Qual é o valor?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "correto",
+      "valor"
+     ]
+    }
+   ],
+   "tl": "Pronto, agora sim. Quanto é que fica?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Quatro euros e cinquenta. Entregam amanhã ou depois.",
+   "ko": "4유로 50센트요. 내일이나 모레 배달돼요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quatro euros e cinquenta cêntimos. Chega amanhã ou depois.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "entregar"
+     ],
+     "out": [
+      "cêntimo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "São quatro euros e cinquenta. É entregue amanhã ou depois.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "São quatro euros e cinquenta. É entregue amanhã ou depois.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 16,
+   "speaker": "A",
+   "draft": "Ótimo. Ainda bem que reparou!",
+   "ko": "좋아요. 알아봐 주셔서 다행이에요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Perfeito. Ainda bem que viu isso!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ainda bem que reparou!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ótimo. Ainda bem que se apercebeu!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ainda bem que reparou!"
+     ],
+     "out": [
+      "aperceber"
+     ]
+    }
+   ],
+   "tl": "Perfeito. Ainda bem que reparou!",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

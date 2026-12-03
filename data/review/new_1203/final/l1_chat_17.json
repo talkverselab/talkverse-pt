@@ -1,0 +1,260 @@
+{
+ "id": "l1_chat_17",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá, {name}. Posso perguntar uma coisa?",
+   "ko": "안녕, {name}. 하나 물어봐도 돼?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá, {name}. Posso perguntar-te uma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Posso perguntar uma coisa?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olá, {name}. Queria perguntar-te uma coisa.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [
+      "Posso perguntar uma coisa?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Olá, {name}. Posso perguntar uma coisa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Claro, à vontade.",
+   "ko": "당연하지, 편하게 물어봐.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro, força.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "à vontade"
+     ],
+     "out": [
+      "força"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim, diz lá.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "à vontade"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Sim, à vontade, diz lá.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Tu gostas de café?",
+   "ko": "너 커피 좋아해?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Gostas de café?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Curtes café?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Gostas de café?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Gosto muito. Porquê?",
+   "ko": "엄청 좋아해. 왜?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Adoro. Porque é que perguntas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "adorar",
+      "pergunta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Gosto imenso. Porquê?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    }
+   ],
+   "tl": "Gosto muito. Porque é que perguntas?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Conheço um café giro perto do rio.",
+   "ko": "강 근처에 예쁜 카페 하나 알아.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sei de um café giro ali junto ao rio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Conheço um café fixe perto do rio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fixe"
+     ]
+    }
+   ],
+   "tl": "Sei de um café giro ali junto ao rio.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Hum… isso é um convite?",
+   "ko": "음… 그거 데이트 신청이야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... estás a convidar-me?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "convidar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum... isso foi um convite?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum... isso foi um convite?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Se calhar é. O que achas?",
+   "ko": "그럴지도. 어때?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Se calhar sim. O que é que achas?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O que achas?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pode ser. Alinhas?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O que achas?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Se calhar sim. O que achas?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Acho que sim. Amanhã às cinco?",
+   "ko": "좋은 것 같아. 내일 다섯 시?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Acho que sim. Amanhã às cinco serve?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "servir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Bora. Amanhã às cinco?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Acho que sim."
+     ],
+     "out": [
+      "bora"
+     ]
+    }
+   ],
+   "tl": "Acho que sim. Amanhã às cinco pode ser?",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

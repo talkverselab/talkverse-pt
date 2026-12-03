@@ -1,0 +1,421 @@
+{
+ "id": "l3_scene_01",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Bom dia! O que vai ser?",
+   "ko": "안녕하세요! 뭐로 드릴까요?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia! O que pretende?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O que vai ser?"
+     ],
+     "out": [
+      "pretender"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Bom dia! O que deseja?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O que vai ser?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Bom dia! O que vai ser?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Bom dia. Queria um galão e uma torrada, se faz favor.",
+   "ko": "안녕하세요. 갈랑 하나랑 토스트 하나 주세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Queria um galão e uma torrada, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. Vou querer um galão e uma torrada, se faz favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Bom dia. Queria um galão e uma torrada, por favor.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Para comer aqui ou para levar?",
+   "ko": "드시고 가세요, 가져가세요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É para comer aqui ou para levar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para aqui ou para levar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É para comer aqui ou para levar?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Para comer aqui. Posso sentar-me lá fora, ao pé da janela?",
+   "ko": "여기서 먹을게요. 밖에 창가 쪽에 앉아도 돼요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para comer aqui. Posso sentar-me ali fora, junto à janela?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para comer aqui. Posso pôr-me lá fora, ao pé da janela?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Para comer aqui. Posso sentar-me ali fora, junto à janela?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Claro que sim. Eu levo-lhe tudo à mesa.",
+   "ko": "물론이죠. 제가 테이블로 다 갖다 드릴게요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com certeza. Eu levo-lhe tudo para a mesa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Claro que sim."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Claro. Eu levo-lhe tudo para lá.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Claro que sim."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Claro que sim. Eu levo-lhe tudo para a mesa.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. Quanto é?",
+   "ko": "고맙습니다. 얼마예요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}. Quanto fica?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}. Qual é o total?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "total"
+     ]
+    }
+   ],
+   "tl": "Obrigad{o|a}. Quanto fica?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Ah, já está pago.",
+   "ko": "아, 이미 계산됐어요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, já está tudo pago.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, já pagaram.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah, já está tudo pago.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pago? Como assim? Ainda não paguei nada.",
+   "ko": "계산됐다고요? 무슨 말이에요? 저 아직 아무것도 안 냈는데요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pago? Como é que isso? Ainda não paguei nada.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pago? O que quer dizer? Eu ainda não paguei nada.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pago? Como é que isso? Ainda não paguei nada.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "O senhor da mesa do canto, o do jornal, pagou. Disse que é seu vizinho.",
+   "ko": "구석 테이블에서 신문 보시는 아저씨가 내셨어요. 이웃이라고 하시던데요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O senhor da mesa do canto, aquele do jornal, pagou. Disse que é seu vizinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O senhor que está ali no canto com o jornal pagou. Disse que é seu vizinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O senhor da mesa do canto, aquele do jornal, pagou. Disse que é seu vizinho.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer nada.",
+   "ko": "마누엘 아저씨요? 말도 안 돼요! 평소엔 저한테 아무 말 없이 지나가시는데.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer oi.",
+     "st": "hold",
+     "why": "브라질 의심 oi",
+     "lost": [],
+     "out": [
+      "oi"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O senhor Manuel? A sério? Ele costuma passar por mim sem dizer palavra.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não acredito!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer palavra.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Pois, mas hoje disse que fuma um cigarro à janela e ouve a sua música todas as noites.",
+   "ko": "그러게요, 근데 오늘은 밤마다 창가에서 담배 피우면서 손님 음악을 들으신대요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois, mas hoje disse que fuma um cigarro à janela e ouve a sua música todas as noites.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, mas hoje disse que costuma fumar um cigarro à janela e ouvir a sua música todas as noites.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim, mas hoje disse que costuma fumar um cigarro à janela e ouvir a sua música todas as noites.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Ai, ele ouve tudo? Que vergonha!",
+   "ko": "아, 다 들리신대요? 창피해라!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, ele ouve tudo? Que embaraço!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que vergonha!"
+     ],
+     "out": [
+      "embaraço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, ele ouve tudo? Que vergonha a minha!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ai, ele ouve tudo? Que vergonha a minha!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Ouve, sim. Mas parece que gosta. Diz que é a melhor companhia.",
+   "ko": "네, 다 들리신대요. 근데 좋아하시는 것 같아요. 제일 좋은 말동무래요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ouve, sim. Mas parece que ele gosta. Diz que é a melhor companhia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ouve, sim. Mas parece que gosta. Diz que é a melhor companhia que tem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ouve, sim. Mas parece que ele gosta. Diz que é a melhor companhia.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Então vou lá agradecer. E baixar o volume hoje à noite!",
+   "ko": "그럼 가서 고맙다고 해야겠네요. 그리고 오늘 밤엔 소리 좀 줄여야지!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então vou lá dar as graças. E baixar o volume logo à noite!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "agradecer"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então vou lá agradecer. E vou baixar o volume hoje à noite!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então vou lá agradecer. E vou baixar o volume hoje à noite!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

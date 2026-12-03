@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "O plano para o Porto já está feito!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "2": {
+  "text": "Que fixe! A que horas sai o comboio?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Às seis? Estás a brincar comigo!",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Pronto. Mas eu durmo no comboio todo.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Sem problema. Eu tiro-te fotos a dormir.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

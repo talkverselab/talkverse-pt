@@ -1,0 +1,382 @@
+{
+ "id": "l2_love_13",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Marta, desculpa. Hoje não posso ir ao jantar.",
+   "ko": "마르따, 미안. 오늘 저녁 못 가.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Marta, desculpa. Não consigo ir ao jantar hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Marta, desculpa lá. Hoje não dá para ir ao jantar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Marta, desculpa. Não consigo ir ao jantar hoje.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "O que é que aconteceu?",
+   "ko": "무슨 일 있어?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O que é que se passa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aconteceu alguma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O que é que se passa?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Estou com febre e dói-me tudo.",
+   "ko": "열 나고 온몸이 아파.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho febre e sinto tudo a doer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou com febre"
+     ],
+     "out": [
+      "doer"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estou com febre e sinto-me todo{a} mal.",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estou com febre e dói-me tudo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Coitadinh{o|a}! Já foste ao médico?",
+   "ko": "아이고! 병원은 갔어?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pobrezinho{a}! Já foste às urgências?",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [
+      "médico"
+     ],
+     "out": [
+      "urgência"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Coitado{a}! Já foste ver isso ao médico?",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Coitadinh{o|a}! Já foste ao médico?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Não, só bebi chá. Não te preocupes, fica para a próxima.",
+   "ko": "아니, 차만 마셨어. 걱정 마, 다음에 하자.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não, só tomei um chá. Não te preocupes, combinamos outra altura.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fica para a próxima"
+     ],
+     "out": [
+      "combinar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não, bebi só um chá. Não stresses, fica para a próxima.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "preocupes"
+     ],
+     "out": [
+      "stresses"
+     ]
+    }
+   ],
+   "tl": "Não, bebi só um chá. Não te preocupes, fica para a próxima.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Está bem. Força! As melhoras!",
+   "ko": "알았어. 힘내! 빨리 나아!",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. As melhoras! Fica bem.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [
+      "força"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok. Recupera depressa! As melhoras.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [
+      "força"
+     ],
+     "out": [
+      "depressa",
+      "recuperar"
+     ]
+    }
+   ],
+   "tl": "Está bem. Força! As melhoras!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. Vou deitar-me um bocado.",
+   "ko": "고마워. 좀 누워 있을게.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}. Vou descansar um pouco.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "deitar"
+     ],
+     "out": [
+      "descansar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}. Vou para a cama um bocado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "deitar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Obrigad{o|a}. Vou deitar-me um bocado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Antes disso… abre a porta.",
+   "ko": "그 전에… 문 열어.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mas antes… abre aí a porta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espera aí… abre a porta primeiro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "antes"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Mas antes… abre aí a porta.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "O quê? Estás aqui?",
+   "ko": "뭐? 여기 와 있어?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Como assim? Estás aí?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O quê?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O quê? Estás à porta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O quê? Estás à porta?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Trouxe a sopa da minha avó. Cura tudo.",
+   "ko": "우리 할머니 수프 가져왔어. 이거면 다 나아.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Trago a sopa da minha avó. Isto cura tudo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "curar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Trouxe-te a sopa da minha avó. É a cura para tudo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Cura tudo."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Trouxe-te a sopa da minha avó. Cura tudo.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Mas vais apanhar a minha febre!",
+   "ko": "근데 너 열 옮을 거야!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mas vais acabar por ficar doente!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mas vais apanhar a doença!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "doença"
+     ]
+    }
+   ],
+   "tl": "Mas vais acabar por ficar doente!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Então ficamos doentes os dois. Abre lá!",
+   "ko": "그럼 둘이 같이 아프면 되지. 얼른 열어!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então ficamos os dois doentes. Abre lá isso!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então ficamos doentes juntos. Abre a porta!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então ficamos os dois doentes. Abre lá isso!",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

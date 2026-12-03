@@ -1,0 +1,249 @@
+{
+ "id": "l1_chat_28",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Socorro! O meu cão fugiu!",
+   "ko": "도와줘! 우리 강아지가 도망갔어!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ajuda! O meu cão escapou!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Socorro!",
+      "fugir"
+     ],
+     "out": [
+      "ajuda",
+      "escapar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Socorro! O meu cão fugiu-se!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Socorro! O meu cão fugiu-se!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "O Bolinhas? Desde quando?",
+   "ko": "볼리냐스가? 언제부터?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O Bolinhas? Há quanto tempo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O Bolinhas? Desde que horas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O Bolinhas? Há quanto tempo?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Há uma hora. Já procurei por todo o lado.",
+   "ko": "한 시간 전에. 벌써 안 찾아본 데가 없어.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Há uma hora. Já andei a procurar em todo o lado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já procurei por todo o lado."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Há uma hora. Já procurei por todo o lado.",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Há uma hora. Já procurei por todo o lado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Calma. Eu ajudo-te a procurar.",
+   "ko": "진정해. 내가 같이 찾아 줄게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tem calma. Eu ajudo-te a procurá-lo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Calma. Eu vou ajudar-te a procurar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tem calma. Eu ajudo-te a procurá-lo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Obrigada, és um anjo.",
+   "ko": "고마워, 너 천사야.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigada, és um amor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "és um anjo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Obrigada, és demais.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "és um anjo"
+     ],
+     "out": [
+      "demais"
+     ]
+    }
+   ],
+   "tl": "Obrigada, és um anjo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Espera… está um cão à minha porta.",
+   "ko": "잠깐… 우리 집 문 앞에 강아지가 있어.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera aí… tenho um cão à porta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espera… há um cão aqui à minha porta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Espera aí… tenho um cão à porta.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Pequeno, branco, com uma orelha preta?",
+   "ko": "작고, 하얗고, 한쪽 귀가 까매?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É pequeno, branco e tem uma orelha preta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pequenino, branco, com uma orelha preta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pequenino"
+     ]
+    }
+   ],
+   "tl": "É pequeno, branco e tem uma orelha preta?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Esse mesmo. Está a comer o meu pequeno-almoço!",
+   "ko": "바로 걔야. 내 아침밥 먹고 있어!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Esse mesmo. Está a comer-me o pequeno-almoço!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É esse. Está a comer o meu pequeno-almoço!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Esse mesmo."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Esse mesmo. Está a comer-me o pequeno-almoço!",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

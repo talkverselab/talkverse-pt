@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Bom dia. Faça favor de se sentar.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Uma conta da luz ou da água, ou o contrato da casa.",
+  "from": "draft",
+  "base": null
+ },
+ "14": {
+  "text": "Já enviei! E desculpe lá a fotografia…",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "15": {
+  "text": "Não faz mal. Foi a melhor coisa do meu dia.",
+  "from": "draft",
+  "base": null
+ }
+}

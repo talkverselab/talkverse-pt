@@ -1,0 +1,498 @@
+{
+ "id": "l3_scene_24",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Boa tarde. Um bilhete, por favor. Tem troco para cinquenta?",
+   "ko": "안녕하세요. 표 한 장이요. 50유로 거스름돈 있으세요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Queria um bilhete, por favor. Tem troco de cinquenta?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tem troco para cinquenta?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Um bilhete, se faz favor. Tem troco para cinquenta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde. Um bilhete, se faz favor. Tem troco para cinquenta?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Cinquenta euros? Não tenho, não. Não há hipótese.",
+   "ko": "50유로요? 없어요. 그건 안 돼요.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Cinquenta euros? Não tenho, não. Não é possível.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há hipótese."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Cinquenta euros? Não tenho, não. Esqueça isso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não há hipótese."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Cinquenta euros? Não tenho, não. Não há hipótese.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Não tenho mais nada. Saio, então?",
+   "ko": "다른 건 없는데요. 그럼 내릴까요?",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tenho mais dinheiro. Vou sair, então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não tenho mais nada. Tenho de sair, então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não tenho mais dinheiro. Vou sair, então?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Espere. Qual é o seu destino?",
+   "ko": "잠깐만요. 어디까지 가세요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espere aí. Para onde é que vai?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "destino"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aguarde. Qual é a sua paragem?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "destino"
+     ],
+     "out": [
+      "paragem"
+     ]
+    }
+   ],
+   "tl": "Espere aí. Qual é o seu destino?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Para a Graça. É a quarta paragem, acho.",
+   "ko": "그라사요. 네 번째 정류장인 것 같아요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vou para a Graça. Acho que é a quarta paragem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para a Graça. É a quarta paragem, creio eu.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vou para a Graça. Acho que é a quarta paragem.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Pronto, sente-se. Paga da próxima vez.",
+   "ko": "됐어요, 앉으세요. 다음에 내세요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, ponha-se. Paga na próxima vez.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "paga",
+      "ponha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está bem, sente-se. Depois paga na próxima.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está bem, sente-se. Depois paga na próxima.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "A sério? É muito amável.",
+   "ko": "정말요? 정말 친절하시네요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? É muito simpático.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É muito amável."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mesmo? É muito gentil.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É muito amável."
+     ],
+     "out": [
+      "gentil"
+     ]
+    }
+   ],
+   "tl": "A sério? É muito amável.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Mas faça-me um favor: diga-me qual é a paragem da Graça.",
+   "ko": "근데 부탁 하나만요. 그라사 정류장이 어딘지 알려 주세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mas faça-me um favor: avise-me quando for a paragem da Graça.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mas faça-me um favor: diga-me onde é a paragem da Graça.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mas faça-me um favor: avise-me quando for a paragem da Graça.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Eu? Mas o senhor é o motorista!",
+   "ko": "제가요? 기사님이시잖아요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu? Mas o senhor é que é o motorista!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Eu? Mas o senhor é quem conduz!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "conduzir"
+     ]
+    }
+   ],
+   "tl": "Eu? Mas o senhor é que é o motorista!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Pois sou. Mas é o meu primeiro dia nesta linha.",
+   "ko": "그렇죠. 근데 이 노선은 오늘이 처음이에요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sou, sim. Mas é a minha primeira vez nesta linha.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pois sou. Mas estou no meu primeiro dia nesta rota.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "rota"
+     ]
+    }
+   ],
+   "tl": "Sou, sim. Mas é a minha primeira vez nesta linha.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Estamos bem arranjados!",
+   "ko": "우리 큰일 났네요!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estamos bem lixados!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estamos bem arranjados!",
+      "arranjar"
+     ],
+     "out": [
+      "lixar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Agora é que estamos bem!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estamos bem arranjados!",
+      "arranjar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Agora é que estamos bem arranjados!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Tenho o mapa aqui, mas não consigo ler e conduzir ao mesmo tempo.",
+   "ko": "지도는 있는데, 읽으면서 운전은 못 하겠어요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho o mapa aqui, mas não dá para ler e conduzir ao mesmo tempo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tenho o mapa aqui, mas não consigo ler enquanto conduzo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tenho o mapa aqui, mas não dá para ler e conduzir ao mesmo tempo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Está bem. Hoje sou o seu mapa. Olhos na estrada!",
+   "ko": "알겠어요. 오늘은 제가 기사님 지도예요. 길만 보세요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. Hoje eu sou o seu mapa. Atenção à estrada!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está bem. Hoje faço de mapa. Olhos na estrada!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tudo bem. Hoje eu sou o seu mapa. Atenção à estrada!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Combinado. Se nos perdemos, a culpa é dos dois.",
+   "ko": "좋아요. 길 잃으면 둘 다 책임이에요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado. Se nos perdermos, a culpa é nossa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Fechado. Se nos perdemos, a culpa é dos dois.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fechado"
+     ]
+    }
+   ],
+   "tl": "Combinado. Se nos perdermos, a culpa é nossa.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "Olhe, a próxima é a Graça! Pode parar, se faz favor.",
+   "ko": "저기요, 다음이 그라사예요! 세워 주세요.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olhe, a próxima paragem é a Graça! Pode parar, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pode parar, se faz favor."
+     ],
+     "out": [
+      "paragem"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Olhe, agora é a Graça! Pare aqui, se faz favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pode parar, se faz favor."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Olhe, a próxima é a Graça! Pode parar, se faz favor.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "draft": "Missão cumprida! E amanhã traga moedas.",
+   "ko": "임무 완수! 내일은 동전 가져오세요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Missão cumprida! E amanhã não se esqueça das moedas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Missão cumprida! Amanhã traga troco.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "troco"
+     ]
+    }
+   ],
+   "tl": "Missão cumprida! E amanhã não se esqueça das moedas.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

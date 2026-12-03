@@ -1,0 +1,27 @@
+{
+ "2": {
+  "text": "O azul? Pensei que era o meu!",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Ai, que vergonha! Estás a levar com a chuva?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Estou mesmo encharcad{o|a}!",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Desculpa! Vou já ter contigo.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Café e guarda-chuva. Fica por minha conta!",
+  "from": "draft",
+  "base": null
+ }
+}

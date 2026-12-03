@@ -1,0 +1,388 @@
+{
+ "id": "l2_love_07",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Quem é aquele gajo na tua foto de ontem?",
+   "ko": "어제 네 사진에 그 남자 누구야?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quem é aquele rapaz na foto que puseste ontem?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "gajo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Quem é aquele gajo na fotografia de ontem?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fotografia"
+     ]
+    }
+   ],
+   "tl": "Quem é aquele gajo na tua foto de ontem?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Que foto?",
+   "ko": "무슨 사진?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Qual foto?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "De que foto estás a falar?",
+     "st": "drop",
+     "why": "길이 2.9배",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Qual foto?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Sabes muito bem. A do jardim, com o gelado.",
+   "ko": "잘 알잖아. 공원에서 아이스크림 든 거.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sabes perfeitamente. Aquela do jardim, com o gelado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sabes muito bem."
+     ],
+     "out": [
+      "perfeitamente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não te faças. A do jardim, onde estás com o gelado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sabes muito bem."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Sabes muito bem. A do jardim, com o gelado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ah! Estás com ciúmes?",
+   "ko": "아! 질투하는 거야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah! Estás com ciúmes, não estás?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah! Estás com jealousy?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás com ciúmes?"
+     ],
+     "out": [
+      "jealousy"
+     ]
+    }
+   ],
+   "tl": "Ah! Estás com ciúmes, não estás?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Eu? Nem pensar. Só estou curioso.",
+   "ko": "내가? 말도 안 돼. 그냥 궁금한 거야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu? Nada disso. Estou só curioso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem pensar."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Eu? De maneira nenhuma. Só fiquei curioso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Nem pensar."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Eu? Nem pensar. Só estou curioso.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Curioso, pois. Mandaste três mensagens em dois minutos.",
+   "ko": "궁금한 거, 그래. 2분 만에 메시지 세 개 보냈어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Curioso, sim. Mandaste três mensagens num instante.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "instante"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Curioso, claro. Mandaste três mensagens em dois minutos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Curioso, claro. Mandaste três mensagens em dois minutos.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Pronto, está bem. Só quero entender. Quem é?",
+   "ko": "알았어, 됐어. 그냥 알고 싶어. 누군데?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, admito. Só quero perceber. Quem é?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "entender"
+     ],
+     "out": [
+      "admitir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ok, está bem. Só quero saber. Quem é o rapaz?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "entender"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, está bem. Só quero entender. Quem é o rapaz?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "É o meu primo Rui. Veio do Porto este fim de semana.",
+   "ko": "내 사촌 후이야. 이번 주말에 포르투에서 왔어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É o Rui, meu primo. Veio do Porto este fim de semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É o meu primo Rui. Está aqui do Porto este fim de semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É o Rui, meu primo. Veio do Porto este fim de semana.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "O teu primo… Que figura!",
+   "ko": "네 사촌… 나 완전 망신이네!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O teu primo... Que personagem!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que figura!"
+     ],
+     "out": [
+      "personagem"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O teu primo... Que cena!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que figura!"
+     ],
+     "out": [
+      "cena"
+     ]
+    }
+   ],
+   "tl": "O teu primo… Que figura!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Ele quer conhecer-te. Jantamos os três amanhã?",
+   "ko": "걔가 너 보고 싶대. 내일 셋이 저녁 먹을까?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ele quer conhecer-te. Vamos jantar os três amanhã?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ele quer ver-te. Jantamos os três amanhã?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ele quer conhecer-te. Vamos jantar os três amanhã?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Combinado. E desculpa, fiquei um bocado louco de ciúmes.",
+   "ko": "좋아. 그리고 미안, 질투 때문에 좀 정신 나갔었어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fechado. E desculpa, fiquei um bocado maluco com ciúmes.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "louco"
+     ],
+     "out": [
+      "fechado",
+      "maluco"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Combinado. Desculpa lá, dei em louco com ciúmes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Combinado. Desculpa lá, dei em louco com ciúmes.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Um bocado. Mas até foi giro.",
+   "ko": "좀. 근데 은근 귀여웠어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um bocado. Mas foi até engraçado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "até foi giro"
+     ],
+     "out": [
+      "engraçado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só um bocado. Mas achei giro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "até foi giro"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Só um bocado. Mas até foi giro.",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

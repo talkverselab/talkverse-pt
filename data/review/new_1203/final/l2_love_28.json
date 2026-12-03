@@ -1,0 +1,357 @@
+{
+ "id": "l2_love_28",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Pronto, hoje pago eu. Ai… Não pode ser.",
+   "ko": "자, 오늘은 내가 낼게. 아… 말도 안 돼.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, eu pago hoje. Ai... não acredito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não pode ser."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, eu pago hoje. Ai… Não pode ser.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "O que foi? Roubaram-te?",
+   "ko": "왜 그래? 뭐 도둑맞았어?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O que aconteceu? Roubaram-te a carteira?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "carteira"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "O que se passa? Roubaram-te?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O que se passa? Roubaram-te?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Deixei a carteira em casa. Que vergonha.",
+   "ko": "지갑을 집에 두고 왔어. 창피하다.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Esqueci-me da carteira em casa. Que mico.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que vergonha."
+     ],
+     "out": [
+      "mico"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Deixei a carteira em casa. Que vergonha, a sério.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Deixei a carteira em casa. Que vergonha, a sério.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não faz mal. Hoje pago eu, não sou ric{o|a} mas chega.",
+   "ko": "괜찮아. 오늘은 내가 낼게, 부자는 아니어도 그 정도는 돼.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não há problema. Eu pago hoje, não sou ric{o|a} mas dá.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo bem. Hoje pago eu, não sou ric{o|a} mas chega.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não faz mal. Hoje pago eu, não sou ric{o|a} mas chega.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não, fui eu que te convidei!",
+   "ko": "아니야, 내가 너 불렀잖아!",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não, eu é que te convidei!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não, fui eu que te chamei!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não, eu é que te convidei!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Então pagas no próximo jantar.",
+   "ko": "그럼 다음 저녁 때 네가 내.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então pagas no próximo jantar, então.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então ficas de pagar no próximo jantar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então pagas no próximo jantar, então.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Próximo jantar? Então há outro?",
+   "ko": "다음 저녁? 그럼 또 있는 거야?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Próximo jantar? Então vai haver outro?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Próximo jantar? Então há um segundo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Próximo jantar? Então vai haver outro?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Claro. Ficas a dever-me um.",
+   "ko": "당연하지. 너 나한테 한 번 빚진 거야.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro. Ficas a dever-me um jantar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Com certeza. Agora ficas-me a dever um.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ficas a dever-me um."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Claro. Ficas a dever-me um jantar.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Para ser sincero… a carteira está no bolso.",
+   "ko": "솔직히 말하면… 지갑 주머니에 있어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para ser honest{o|a}... a carteira está aqui no bolso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "honesto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "A verdade é que... a carteira está no bolso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A verdade é que... a carteira está no bolso.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Estás a gozar? Mentiste? Isso é crime!",
+   "ko": "장난해? 거짓말한 거야? 그거 범죄야!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás a brincar? Mentiste? Isso é crime!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a gozar?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Estás a gozar comigo? Mentiste? Que crime!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estás a gozar comigo? Mentiste? Que crime!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Só queria ter a certeza de que havia segundo encontro.",
+   "ko": "두 번째 데이트가 있는지 확인하고 싶었어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só queria garantir que haveria um segundo encontro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "garantir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só queria ter a certeza que havia outro encontro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só queria ter a certeza que havia outro encontro.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Pronto, então pagas hoje e no próximo.",
+   "ko": "좋아, 그럼 오늘도 내고 다음에도 내.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, então pagas hoje e no jantar seguinte.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "seguinte"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Pronto, então pagas hoje e no próximo também.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, então pagas hoje e no próximo também.",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

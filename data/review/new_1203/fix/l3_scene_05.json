@@ -1,0 +1,32 @@
+{
+ "2": {
+  "text": "Para a Baixa? Não, este segue para o castelo, no sentido contrário.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "6": {
+  "text": "Ainda são seis e meia. Tem tempo de sobra.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Então o que é que eu faço? Saio na paragem seguinte?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "9": {
+  "text": "E depois desço a pé? Tenho de atravessar muitas ruas?",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "São quinze minutos só a descer até ao centro. Não custa nada.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "13": {
+  "text": "Então vou acreditar em si. Vamos a isso!",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

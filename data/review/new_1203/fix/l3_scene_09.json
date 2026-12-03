@@ -1,0 +1,37 @@
+{
+ "2": {
+  "text": "Bom dia. Com certeza. Qual é o problema?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "6": {
+  "text": "Temos. Mas posso dizer-lhe algo? Este modelo é para ficar largo.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Largo? Mas as mangas chegam-me aos dedos!",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Hum… até fica bem.",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "A decisão é sua. Mas se decidir trocar, eu fico triste.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "13": {
+  "text": "Tinha vindo trocar e… pronto, convenceu-me.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "14": {
+  "text": "Perfeito! E diga à pessoa que lhe deu o presente que tem bom gosto.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

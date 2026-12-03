@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Desculpe, pode ajudar-me? Procuro o miradouro.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "11": {
+  "text": "Que figura! Estava de costas para a vista!",
+  "from": "draft",
+  "base": null
+ },
+ "15": {
+  "text": "Então amanhã faço esse caminho. Obrigad{o|a}, foi uma grande ajuda!",
+  "from": "draft",
+  "base": null
+ },
+ "16": {
+  "text": "Não tem de quê. E aproveite bem a vista!",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

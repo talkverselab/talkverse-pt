@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Bom dia. Pode sentar-se. Então, o que se passa?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Compreendo. É uma situação comum. Tem trabalhado muito?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "11": {
+  "text": "É pequeno, mas é forte. Tem de ter cuidado.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "14": {
+  "text": "Apenas dois… Vai ser difícil, mas vou tentar.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "l1_chat_11",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "O teu português está ótimo!",
+   "ko": "너 포르투갈어 진짜 잘한다!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O teu português está impecável!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "impecável"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estás com um português excelente!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "excelente"
+     ]
+    }
+   ],
+   "tl": "O teu português está ótimo!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "A sério? Obrigad{o|a}, estou a aprender.",
+   "ko": "진짜? 고마워, 배우는 중이야.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Obrigad{o|a}, ainda estou a aprender.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade? Obrigad{o|a}, estou a tentar aprender.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A sério? Obrigad{o|a}, ainda estou a aprender.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Usas muitas palavras difíceis. Estou impressionado.",
+   "ko": "어려운 단어 많이 쓰네. 감탄했어.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Usas palavras bem complicadas. Fiquei impressionado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou impressionado."
+     ],
+     "out": [
+      "complicado",
+      "impressionar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Usas vocabulário difícil. Estou surpreendido.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou impressionado."
+     ],
+     "out": [
+      "surpreendido",
+      "vocabulário"
+     ]
+    }
+   ],
+   "tl": "Usas palavras bem difíceis. Estou impressionado.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Pois… tenho de te dizer uma coisa.",
+   "ko": "음… 너한테 할 말이 있어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois… tenho que te confessar uma coisa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tenho de te dizer uma coisa"
+     ],
+     "out": [
+      "confessar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É... tenho de te contar uma coisa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "tenho de te dizer uma coisa"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pois… tenho de te dizer uma coisa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Diz lá, o que foi?",
+   "ko": "말해 봐, 뭔데?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Diz aí, o que é que se passa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Diz lá"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Força, o que é que aconteceu?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Diz lá"
+     ],
+     "out": [
+      "força"
+     ]
+    }
+   ],
+   "tl": "Diz lá, o que é que se passa?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Às vezes uso o tradutor.",
+   "ko": "가끔 번역기 써.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às vezes dou uma ajuda com o tradutor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ajuda"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Uso o tradutor de vez em quando.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Uso o tradutor de vez em quando.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Ah! Então falo com o tradutor?",
+   "ko": "아! 그럼 나 번역기랑 얘기한 거야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah! Então estou a falar com o tradutor?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah! Ou seja, estou a falar com o tradutor?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah! Então estou a falar com o tradutor?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Não! Esta escrevi eu sozinh{o|a}. Juro!",
+   "ko": "아니! 이건 나 혼자 썼어. 맹세해!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não! Esta frase escrevi eu sozinh{o|a}. Juro-te!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "frase"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não! Esta foi escrita por mim sozinh{o|a}. Juro!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não! Esta foi escrita por mim sozinh{o|a}. Juro!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

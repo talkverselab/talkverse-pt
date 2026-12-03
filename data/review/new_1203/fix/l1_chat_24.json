@@ -1,0 +1,22 @@
+{
+ "2": {
+  "text": "Está… como é que hei de dizer?",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Dei água todos os dias. Juro!",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Todos os dias? Era um cato, pá!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Deixa estar. Compro outro no sábado.",
+  "from": "draft",
+  "base": null
+ }
+}

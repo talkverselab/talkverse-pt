@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Amanhã mudo-me. Dás-me uma mão?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "2": {
+  "text": "Amanhã? Hum… tenho muito que fazer.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "O sofá grande? Estás a gozar, não estás?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Depois há pizza e gelados para todos.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Às oito. Já sabia que vinhas.",
+  "from": "draft",
+  "base": null
+ }
+}

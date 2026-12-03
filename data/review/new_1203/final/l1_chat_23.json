@@ -1,0 +1,263 @@
+{
+ "id": "l1_chat_23",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Qual levo hoje? A camisa amarela ou a laranja?",
+   "ko": "오늘 뭐 입을까? 노란 셔츠, 아니면 주황?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Qual é que uso hoje? A amarela ou a laranja?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "uso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Qual escolho para hoje? A camisa amarela ou a laranja?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "escolha"
+     ]
+    }
+   ],
+   "tl": "Qual é que levo hoje? A camisa amarela ou a laranja?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Hum… posso ser sincer{o|a}?",
+   "ko": "음… 솔직하게 말해도 돼?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... posso ser honest{o|a}?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "posso ser sincer{o|a}?"
+     ],
+     "out": [
+      "honesto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum... queres que seja sincer{o|a}?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "posso ser sincer{o|a}?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Hum… posso ser sincer{o|a}?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Claro. Para isso é que servem os amigos.",
+   "ko": "당연하지. 친구 좋다는 게 뭐야.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro. Para isso é que existem os amigos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Para isso é que servem os amigos."
+     ],
+     "out": [
+      "existir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Com certeza. É para isso que servem os amigos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Para isso é que servem os amigos."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Com certeza. Para isso é que servem os amigos.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "As duas são horríveis.",
+   "ko": "둘 다 별로야.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "As duas são péssimas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "horrível"
+     ],
+     "out": [
+      "péssima"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "São as duas horríveis.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "São as duas horríveis.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "O quê? Comprei as duas ontem!",
+   "ko": "뭐? 어제 둘 다 샀는데!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Como assim? Comprei as duas ontem!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Quê? Comprei as duas ontem!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Como assim? Comprei as duas ontem!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Ainda podes trocar, não podes?",
+   "ko": "아직 바꿀 수 있잖아, 그치?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda as podes trocar, não podes?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ainda consegues trocá-las, não consegues?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ainda as podes trocar, não podes?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Não posso. Estavam em promoção.",
+   "ko": "안 돼. 세일 상품이었어.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "N",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "Estavam em promoção."
+     ],
+     "out": [
+      "n"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "ã",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [
+      "Estavam em promoção."
+     ],
+     "out": [
+      "ã"
+     ]
+    }
+   ],
+   "tl": "Não posso. Estavam em promoção.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então leva a amarela. Pelo menos é alegre.",
+   "ko": "그럼 노란 거 입어. 적어도 밝잖아.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então usa a amarela. Pelo menos é alegre.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "usar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então leva a amarela. Sempre é alegre.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pelo menos"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então leva a amarela. Pelo menos é alegre.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

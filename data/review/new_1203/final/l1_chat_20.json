@@ -1,0 +1,274 @@
+{
+ "id": "l1_chat_20",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Então? Não reparaste em nada?",
+   "ko": "어때? 뭐 달라진 거 못 느꼈어?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então? Não notaste nada de diferente?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não reparaste em nada?"
+     ],
+     "out": [
+      "diferente",
+      "notaste"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então? Não viste nada de novo?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não reparaste em nada?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Então? Não reparaste em nada?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Hum… mudaste de telemóvel?",
+   "ko": "음… 핸드폰 바꿨어?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... compraste telemóvel novo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "comprar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum... trocaste de telemóvel?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "trocaste"
+     ]
+    }
+   ],
+   "tl": "Hum… mudaste de telemóvel?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Não! Olha bem para a foto.",
+   "ko": "아니! 사진 잘 봐.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não! Olha com atenção para a foto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "atenção"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não! Repara bem na foto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "reparar"
+     ]
+    }
+   ],
+   "tl": "Não! Olha bem para a foto.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Já sei! Cortaste o cabelo!",
+   "ko": "알았다! 머리 잘랐구나!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já percebi! Cortaste o cabelo!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já sei!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aha! Cortaste o cabelo!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já sei!"
+     ],
+     "out": [
+      "aha"
+     ]
+    }
+   ],
+   "tl": "Já sei! Cortaste o cabelo!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Finalmente! Cortei quinze centímetros.",
+   "ko": "드디어! 십오 센티나 잘랐어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Finalmente! Tirei quinze centímetros.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Até que enfim! Cortei quinze centímetros.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "finalmente"
+     ],
+     "out": [
+      "enfim"
+     ]
+    }
+   ],
+   "tl": "Finalmente! Tirei quinze centímetros.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Fica-te muito bem. A sério.",
+   "ko": "너한테 진짜 잘 어울려. 진심으로.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fica-te super bem. A sério.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica-te muito bem."
+     ],
+     "out": [
+      "super"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fica-te mesmo bem. Juro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fica-te muito bem."
+     ],
+     "out": [
+      "juro"
+     ]
+    }
+   ],
+   "tl": "Fica-te muito bem. A sério.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Hum… dizes isso só para me agradar?",
+   "ko": "흠… 나 기분 좋으라고 하는 말이지?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... estás a dizer isso só para seres simpátic{o|a}?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "só para me agradar",
+      "agradar"
+     ],
+     "out": [
+      "simpático"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum... dizes isso só para me dar confiança?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "só para me agradar",
+      "agradar"
+     ],
+     "out": [
+      "confiança"
+     ]
+    }
+   ],
+   "tl": "Hum… estás a dizer isso só para me agradar?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Não! Agora estás ainda mais gira.",
+   "ko": "아니야! 지금 더 예뻐졌어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não! Agora estás ainda mais bonita.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não! Agora estás mesmo mais gira.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não! Agora estás ainda mais bonita.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

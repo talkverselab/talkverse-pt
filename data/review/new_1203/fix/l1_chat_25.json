@@ -1,0 +1,17 @@
+{
+ "1": {
+  "text": "{name}, tenho uma notícia para te contar! Adivinha!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Muitos parabéns! Eu sabia que ias conseguir!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Começo na segunda. Estou nervoso.",
+  "from": "draft",
+  "base": null
+ }
+}

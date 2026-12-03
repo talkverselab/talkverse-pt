@@ -1,0 +1,17 @@
+{
+ "1": {
+  "text": "{name}? Estás por aí? Não dizes nada há dez minutos.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "2": {
+  "text": "Hã? Sim, sim! Estou a ouvir.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Só fechei os olhos um bocadinho.",
+  "from": "draft",
+  "base": null
+ }
+}

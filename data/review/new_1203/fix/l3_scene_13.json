@@ -1,0 +1,27 @@
+{
+ "7": {
+  "text": "Isso conta? Estás a gozar comigo.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Só dez? Isso é canja.",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Um minuto inteiro? Na minha idade? Não aguento isso!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "13": {
+  "text": "Ninguém morre por isso. Respira fundo. Vá lá, coragem!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "14": {
+  "text": "Está bem… mas se amanhã não conseguir andar, a culpa é tua.",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Rui, onde estás? Estou à tua espera.",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Já estou a chegar! Cinco minutos.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "6": {
+  "text": "Pronto, fui apanhado. Acabei de acordar.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "És impossível. Tens vinte minutos para chegar.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "Quinze! E o almoço pago eu.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

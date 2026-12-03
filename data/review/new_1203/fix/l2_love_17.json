@@ -1,0 +1,37 @@
+{
+ "3": {
+  "text": "Estás a brincar comigo.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Espera! Já sei! Faz um ano que nos conhecemos!",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "É surpresa. Logo vês.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Já descobri: não compraste nada.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Dá-me só uma hora, por favor.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "9": {
+  "text": "Calma. Faz um ano amanhã, não é hoje.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "12": {
+  "text": "És mesmo terrível. Mas gosto de ti.",
+  "from": "draft",
+  "base": null
+ }
+}

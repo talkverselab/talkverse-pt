@@ -1,0 +1,498 @@
+{
+ "id": "l3_scene_12",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá! Sente-se aqui. O que vamos fazer hoje?",
+   "ko": "안녕하세요! 여기 앉으세요. 오늘 어떻게 해 드릴까요?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá! Sente-se aqui, por favor. O que é que quer fazer hoje?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O que vamos fazer hoje?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olá! Pode sentar-se aqui. O que vamos fazer ao cabelo hoje?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "O que vamos fazer hoje?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Olá! Pode sentar-se aqui. O que vamos fazer hoje?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Quero cortar só as pontas. Sobretudo, não muito curto.",
+   "ko": "끝만 다듬고 싶어요. 무엇보다, 너무 짧지 않게요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quero só aparar as pontas. Mas não corte muito, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "cortar",
+      "sobretudo"
+     ],
+     "out": [
+      "aparar",
+      "corte"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só quero cortar as pontas. Principalmente, que não fique muito curto.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "sobretudo"
+     ],
+     "out": [
+      "principalmente"
+     ]
+    }
+   ],
+   "tl": "Só quero cortar as pontas. Sobretudo, que não fique muito curto.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Só as pontas. E tem alguma imagem do estilo que quer?",
+   "ko": "끝만요. 원하시는 스타일 사진 같은 거 있으세요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só as pontas, certo. Tem alguma foto do corte que pretende?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "imagem"
+     ],
+     "out": [
+      "corte",
+      "foto",
+      "pretender"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só as pontas. Tem alguma imagem do estilo que quer fazer?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só as pontas. Tem alguma imagem do estilo que quer fazer?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Tenho uma fotografia. Espere… aqui está.",
+   "ko": "사진이 있어요. 잠깐만요… 여기요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho aqui uma foto. Espere um segundo... aqui está.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tenho uma fotografia. Espere aí... já está.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tenho uma fotografia. Espere aí... já está.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Hum… isto é um gato.",
+   "ko": "음… 이건 고양이인데요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... isto é a foto de um gato.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum... mas isto é um gato.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum... mas isto é um gato.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "O quê? Ai, enganei-me na fotografia! É o meu gato.",
+   "ko": "네? 아, 사진 잘못 보여 드렸네요! 우리 고양이예요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O quê? Ai, enganei-me de foto! É o meu gato.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "enganei-me na fotografia!"
+     ],
+     "out": [
+      "foto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Como é? Ai, escolhi a foto errada! É o meu gato.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "enganei-me na fotografia!"
+     ],
+     "out": [
+      "foto"
+     ]
+    }
+   ],
+   "tl": "O quê? Ai, enganei-me na fotografia! É o meu gato.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "É muito giro. Mas o corte dele é um bocado difícil.",
+   "ko": "엄청 귀엽네요. 근데 이 친구 스타일은 좀 어려워요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É muito fofo. Mas o corte dele é um bocado complicado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "complicado",
+      "fofo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É muito giro. Mas fazer aquele corte é difícil.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É muito giro. Mas fazer aquele corte é difícil.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pois, ele tem pelo por todo o lado. Pronto, esta é a certa.",
+   "ko": "그렇죠, 털이 사방에 있으니까. 자, 이게 맞는 사진이에요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois, ele deixa pelos por todo o lado. Pronto, agora sim, esta é a foto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "foto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É verdade, ele tem pelos por todo o lado. Pronto, aqui está a certa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade, ele tem pelos por todo o lado. Pronto, aqui está a certa.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Ah, isto sim. Mais curto à frente e comprido atrás? Fica bem com o seu rosto.",
+   "ko": "아, 이거요. 앞은 짧게, 뒤는 길게요? 얼굴형에 잘 어울리겠네요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, agora sim. Mais curto na frente e comprido atrás? Fica bem com a sua cara.",
+     "st": "hold",
+     "why": "브라질 의심 cara",
+     "lost": [
+      "rosto"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, isto é que é. Mais curto à frente e comprido atrás? Combina com o seu rosto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "combinar"
+     ]
+    }
+   ],
+   "tl": "Ah, isto é que é. Mais curto à frente e comprido atrás? Fica bem com o seu rosto.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Isso. Confio em si.",
+   "ko": "네. 믿고 맡길게요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso mesmo. Confio no seu trabalho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Confio em si."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É isso. Fica ao seu critério.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Confio em si."
+     ],
+     "out": [
+      "critério"
+     ]
+    }
+   ],
+   "tl": "Isso mesmo. Confio em si.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Vamos lavar primeiro. A água está boa?",
+   "ko": "먼저 감을게요. 물 온도 괜찮으세요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vamos lavar o cabelo primeiro. A temperatura da água está boa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "temperatura"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Primeiro vamos lavar. A água não está nem muito quente nem fria?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "quente"
+     ]
+    }
+   ],
+   "tl": "Vamos lavar primeiro. A água está boa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Está ótima. Que bom! Estou quase a adormecer.",
+   "ko": "딱 좋아요. 아, 좋다! 거의 잠들 것 같아요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está perfeita. Que maravilha! Estou quase a cair no sono.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que bom!"
+     ],
+     "out": [
+      "maravilha",
+      "sono"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está ótima. Que relaxante! Estou quase a adormecer.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que bom!"
+     ],
+     "out": [
+      "relaxante"
+     ]
+    }
+   ],
+   "tl": "Está ótima. Que bom! Estou quase a adormecer.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Pode dormir à vontade. Eu acordo-{o|a} quando acabar.",
+   "ko": "편하게 주무세요. 끝나면 깨워 드릴게요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sinta-se à vontade para dormir. Eu acordo-{o|a} quando terminar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pode dormir descansada{o}. Eu aviso-{o|a} quando acabar.",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [
+      "acordo"
+     ],
+     "out": [
+      "aviso"
+     ]
+    }
+   ],
+   "tl": "Sinta-se à vontade para dormir. Eu acordo-{o|a} quando terminar.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Só não me corte como o gato, por favor!",
+   "ko": "고양이처럼만 자르지 말아 주세요!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só peço que não me corte o cabelo como o gato!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Só não me deixe com o corte do gato, por favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só peço que não me corte o cabelo como o gato!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Não se preocupe. Bigodes não estão incluídos.",
+   "ko": "걱정 마세요. 수염은 포함 안 돼 있어요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não se preocupe. Os bigodes não fazem parte do serviço.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "bigode"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fique descansada{o}. Bigodes não estão incluídos no preço.",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [
+      "Não se preocupe."
+     ],
+     "out": [
+      "fique",
+      "preço"
+     ]
+    }
+   ],
+   "tl": "Não se preocupe. Os bigodes não fazem parte do serviço.",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

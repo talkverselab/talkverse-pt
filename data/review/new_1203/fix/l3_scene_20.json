@@ -1,0 +1,22 @@
+{
+ "4": {
+  "text": "Registada, por favor. É um presente de anos.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Está tudo bem escrito? A minha letra é um bocado má.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Que distração! Escrevi a minha morada duas vezes.",
+  "from": "draft",
+  "base": null
+ },
+ "16": {
+  "text": "Perfeito. Ainda bem que reparou!",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

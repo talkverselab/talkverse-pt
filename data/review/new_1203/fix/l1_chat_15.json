@@ -1,0 +1,17 @@
+{
+ "1": {
+  "text": "Diogo, perdi o autocarro!",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Eu sei. Que azar. Vou chegar tarde.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Mas pagas tu o café, tá?",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

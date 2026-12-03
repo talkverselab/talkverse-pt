@@ -1,0 +1,456 @@
+{
+ "id": "l3_scene_17",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Rui, há um bolo na cozinha do escritório. Posso comer uma fatia?",
+   "ko": "후이, 사무실 탕비실에 케이크 있던데. 한 조각 먹어도 돼?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Rui, está um bolo na copa. Posso comer um bocado?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "escritório"
+     ],
+     "out": [
+      "copa"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Rui, há um bolo na cozinha. Importas-te que eu coma uma fatia?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "escritório"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Rui, há um bolo na cozinha do escritório. Importas-te que eu coma uma fatia?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Um bolo de chocolate, com velas?",
+   "ko": "초콜릿 케이크, 초 꽂힌 거?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aquele de chocolate, que tem velas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O bolo de chocolate com velas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aquele de chocolate, que tem velas?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Esse. Aliás, já comi. Estava ótimo.",
+   "ko": "그거. 사실 벌써 먹었어. 진짜 맛있더라.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Esse mesmo. Na verdade, já comi. Estava delicioso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aliás"
+     ],
+     "out": [
+      "delicioso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Esse. Já agora, já comi. Estava muito bom.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aliás"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Esse. Aliás, já comi. Estava muito bom.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Estás a brincar! É para os anos da chefe!",
+   "ko": "농담이지! 그거 팀장님 생일 케이크야!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás a gozar! É para o aniversário da chefe!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar!"
+     ],
+     "out": [
+      "aniversário",
+      "gozar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não digas! É para os anos da chefe!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Estás a brincar! É para os anos da chefe!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Para os anos da chefe? Ninguém me disse nada! Que cena!",
+   "ko": "팀장님 생일? 아무도 말 안 해 줬어! 이게 무슨 일이야!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para o aniversário da chefe? Ninguém me avisou! Que azar!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "cena"
+     ],
+     "out": [
+      "aniversário",
+      "azar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Para os anos da chefe? Não me disse ninguém! Que situação!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "cena"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Para os anos da chefe? Não me disse ninguém! Que cena!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Era surpresa. A festa é daqui a dez minutos, no final da reunião.",
+   "ko": "깜짝 파티였어. 10분 뒤에 회의 끝나고 해.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Era para ser surpresa. A festa é daqui a dez minutos, quando acabar a reunião.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "final"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Era surpresa. A festa começa daqui a dez minutos, depois da reunião.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "final"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Era surpresa. A festa começa daqui a dez minutos, no final da reunião.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Ai… comi uma fatia grande. E agora?",
+   "ko": "아… 큰 조각으로 먹었는데. 이제 어떡해?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai... comi um pedaço enorme. O que é que eu faço agora?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "E agora?"
+     ],
+     "out": [
+      "pedaço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai... comi uma fatia bem grande. E agora, como é que fica?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ai... comi uma fatia bem grande. E agora, como é que fica?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Calma. Viramos o bolo para o outro lado.",
+   "ko": "진정해. 케이크를 반대쪽으로 돌려 놓자.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Relaxa. É só virar o bolo para o lado oposto.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "oposto",
+      "relaxa"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não stresses. Viramos o bolo ao contrário.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "stresses"
+     ]
+    }
+   ],
+   "tl": "Calma. Viramos o bolo para o outro lado.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "E ela não vai reparar?",
+   "ko": "팀장님이 눈치 못 챌까?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E ela não vai notar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "notar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Achas que ela não percebe?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Achas que ela não percebe?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Com as velas acesas e todos a cantar? Ninguém repara.",
+   "ko": "촛불 켜고 다 같이 노래하는데? 아무도 몰라.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com as velas ligadas e toda a gente a cantar? Ninguém nota.",
+     "st": "drop",
+     "why": "브라질 말 a gente",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Com as velas acesas e todos a cantar? Não vai reparar ninguém.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Com as velas acesas e todos a cantar? Não vai reparar ninguém.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Tens razão. És um génio.",
+   "ko": "맞네. 너 천재다.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tens toda a razão. És um craque.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És um génio."
+     ],
+     "out": [
+      "craque"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É verdade. És um génio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade. És um génio.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Mas és tu que cortas o bolo. Assim ninguém vê o buraco.",
+   "ko": "근데 케이크는 네가 잘라. 그래야 구멍이 안 보이지.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mas és tu que vais cortar o bolo. Assim ninguém vê onde falta um pedaço.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pedaço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Mas cortas tu o bolo. Assim ninguém nota o buraco.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "corto"
+     ]
+    }
+   ],
+   "tl": "Mas cortas tu o bolo. Assim ninguém vê o buraco.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Combinado. E dou-te a fatia maior.",
+   "ko": "좋아. 너한테 제일 큰 조각 줄게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Está combinado. E dou-te o pedaço maior.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pedaço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fechado. E dou-te a maior fatia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fechado"
+     ]
+    }
+   ],
+   "tl": "Está combinado. E dou-te a fatia maior.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Fazes bem. O meu silêncio tem preço!",
+   "ko": "잘 생각했어. 내 침묵은 공짜가 아니거든!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás a fazer bem. O meu silêncio custa caro!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fazes bem."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É isso mesmo. O meu silêncio tem um preço!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fazes bem."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Fazes bem. O meu silêncio tem um preço!",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

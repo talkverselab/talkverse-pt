@@ -1,0 +1,27 @@
+{
+ "2": {
+  "text": "Sim, às oito. Estás nervoso?",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Não te preocupes. Eles são mesmo simpáticos.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "O que é que eu levo? Flores? Sobremesa? Não sou capaz de decidir.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "6": {
+  "text": "Leva só boa disposição. O resto não importa.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "O bolo? Da última vez ficou todo queimado!",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

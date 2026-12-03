@@ -1,0 +1,250 @@
+{
+ "id": "l1_chat_10",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Então? Não te esqueceste de nada?",
+   "ko": "저기요? 뭐 잊은 거 없어?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então? Não te esqueceste de nada, pois não?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então? Não te esqueceste de nada, pois?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então? Não te esqueceste de nada, pois não?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Hum… de quê? Dos livros?",
+   "ko": "음… 뭘? 책?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... de quê? Esqueci-me dos livros?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum... do quê? Dos livros?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum... de quê? Esqueci-me dos livros?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Hoje é dia vinte. Pensa bem.",
+   "ko": "오늘 이십 일이야. 잘 생각해 봐.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hoje é dia vinte. Pensa lá bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pensa bem."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hoje é dia vinte. Pensa um bocadinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Pensa bem."
+     ],
+     "out": [
+      "bocadinho"
+     ]
+    }
+   ],
+   "tl": "Hoje é dia vinte. Pensa bem.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ai, o teu aniversário! Desculpa mesmo!",
+   "ko": "아, 네 생일! 진짜 미안해!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, o teu aniversário! Desculpa mesmo, a sério!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ai, o teu aniversário! Mil desculpas!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Desculpa mesmo!"
+     ],
+     "out": [
+      "mil"
+     ]
+    }
+   ],
+   "tl": "Ai, o teu aniversário! Desculpa mesmo, a sério!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Estou muito triste. Não falo contigo.",
+   "ko": "나 엄청 서운해. 너랑 말 안 해.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou super triste. Já não falo contigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "super"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estou mesmo triste. Não vou falar contigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estou mesmo triste. Não vou falar contigo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Hoje pago eu o jantar. Por favor!",
+   "ko": "오늘 저녁은 내가 살게. 제발!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu pago o jantar hoje. Por favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O jantar hoje é por minha conta. Por favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "conta"
+     ]
+    }
+   ],
+   "tl": "Eu pago o jantar hoje. Por favor!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Jantar e bolo? Então estás perdoad{o|a}.",
+   "ko": "저녁이랑 케이크? 그럼 용서해 줄게.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Jantar e bolo? Pronto, estás perdoad{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Jantar e bolo? Então já estás perdoad{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Jantar e bolo? Pronto, estás perdoad{o|a}.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Parabéns, Joana! Muitos anos de vida!",
+   "ko": "생일 축하해, 조아나! 오래오래 행복해!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Parabéns, Joana! Muitas felicidades!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Muitos anos de vida!",
+      "vida"
+     ],
+     "out": [
+      "felicidade"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Parabéns, Joana! Muitos anos de vida para ti!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Parabéns, Joana! Muitos anos de vida para ti!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

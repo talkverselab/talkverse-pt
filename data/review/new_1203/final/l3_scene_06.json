@@ -1,0 +1,438 @@
+{
+ "id": "l3_scene_06",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Boa tarde. Dois bilhetes para Sintra, ida e volta, por favor.",
+   "ko": "안녕하세요. 신트라 왕복표 두 장 주세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Queria dois bilhetes para Sintra, ida e volta, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Dois bilhetes de ida e volta para Sintra, se faz favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde. Queria dois bilhetes para Sintra, ida e volta, por favor.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Com certeza. O comboio sai daqui a três minutos.",
+   "ko": "네. 기차는 3분 뒤에 출발해요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com certeza. O comboio parte daqui a três minutos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Claro. O comboio sai dentro de três minutos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Com certeza. O comboio parte daqui a três minutos.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Três minutos? Ai, meu Deus! A minha amiga ainda não chegou.",
+   "ko": "3분이요? 어머나! 제 친구가 아직 안 왔는데요.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Três minutos? Valha-me Deus! A minha amiga ainda não chegou.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ai, meu Deus!"
+     ],
+     "out": [
+      "valha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Três minutos? Ai, que stress! A minha amiga ainda não chegou.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ai, meu Deus!",
+      "deus"
+     ],
+     "out": [
+      "stress"
+     ]
+    }
+   ],
+   "tl": "Três minutos? Ai, meu Deus! A minha amiga ainda não chegou.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "O próximo é daqui a vinte minutos. Querem esse?",
+   "ko": "다음 건 20분 뒤예요. 그걸로 하실래요?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O próximo sai daqui a vinte minutos. Preferem esse?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O seguinte é daqui a vinte minutos. Querem esse?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O próximo sai daqui a vinte minutos. Preferem esse?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Espere, ela está a telefonar-me…",
+   "ko": "잠깐만요, 친구가 전화하네요…",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espere aí, ela está a ligar-me…",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "telefonar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aguarde um momento, ela está a telefonar-me…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aguarde um momento, ela está a telefonar-me…",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Esteja à vontade.",
+   "ko": "편하게 받으세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tenha pressa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Esteja à vontade."
+     ],
+     "out": [
+      "pressa"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fique à vontade.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Esteja à vontade."
+     ],
+     "out": [
+      "fique"
+     ]
+    }
+   ],
+   "tl": "Esteja à vontade.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Ela diz que já está dentro do comboio!",
+   "ko": "친구가 벌써 기차 안이래요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ela diz que já entrou no comboio!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ela diz que já está no comboio!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ela diz que já entrou no comboio!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Então quem está atrasad{o|a} é {o senhor|a senhora}.",
+   "ko": "그럼 늦은 건 손님이시네요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então quem se atrasou foi {o senhor|a senhora}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "atrasar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então quem está com atraso é {o senhor|a senhora}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "atraso"
+     ]
+    }
+   ],
+   "tl": "Então quem está atrasad{o|a} é {o senhor|a senhora}.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Pois é! E ela vai viajar sem bilhete.",
+   "ko": "그러니까요! 근데 걔는 표도 없이 가고 있어요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois é! E ela vai no comboio sem bilhete.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "viajar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade! E ela vai viajar sem bilhete.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade! E ela vai viajar sem bilhete.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Aqui estão os dois. São oito euros e oitenta.",
+   "ko": "여기 두 장이요. 8유로 80센트입니다.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aqui tem os dois. Fica em oito euros e oitenta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aqui estão. São oito euros e oitenta cêntimos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cêntimo"
+     ]
+    }
+   ],
+   "tl": "Aqui tem os dois. Fica em oito euros e oitenta.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Posso pagar com cartão? Estou mesmo à rasca!",
+   "ko": "카드로 돼요? 지금 진짜 급해요!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aceitam cartão? Estou mesmo sem dinheiro!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou mesmo à rasca!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Posso pagar com cartão? Estou mesmo apertad{o|a}!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou mesmo à rasca!"
+     ],
+     "out": [
+      "apertar"
+     ]
+    }
+   ],
+   "tl": "Posso pagar com cartão? Estou mesmo à rasca!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Pode. Pronto, já está. Linha dois, à esquerda, depois do balcão de informações.",
+   "ko": "네. 자, 됐습니다. 2번 선, 왼쪽이에요, 안내 데스크 지나서요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pode sim. Pronto, aqui tem. Linha dois, à esquerda, a seguir ao balcão de informações.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, pode. Já está. Linha dois, à esquerda, depois do balcão de informações.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pode sim. Pronto, aqui tem. Linha dois, à esquerda, a seguir ao balcão de informações.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}! Até à próxima!",
+   "ko": "고맙습니다! 다음에 또 봬요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Muito obrigad{o|a}! Até à próxima!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}! Fique bem!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Até à próxima!"
+     ],
+     "out": [
+      "fique"
+     ]
+    }
+   ],
+   "tl": "Muito obrigad{o|a}! Até à próxima!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Corra! E diga à sua amiga que da próxima vez compra ela.",
+   "ko": "뛰세요! 그리고 친구분한테 다음엔 친구분이 사라고 하세요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Despache-se! E diga à sua amiga que da próxima vez é ela que compra.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "despachar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Corra! E diga à sua amiga que da próxima compra ela o bilhete.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Corra! E diga à sua amiga que da próxima compra ela o bilhete.",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "id": "l2_love_25",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Estavas online há uma hora e não respondeste.",
+   "ko": "한 시간 전에 접속해 있었는데 답 안 했네.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estavas ligad{o|a} há uma hora e não disseste nada.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ligado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Há uma hora que estás online e não respondeste.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Há uma hora que estás online e não respondeste.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Desculpa! Estava nas compras com a minha irmã e a filha dela.",
+   "ko": "미안! 여동생이랑 조카랑 쇼핑하고 있었어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa! Fui fazer compras com a minha irmã e a sobrinha.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "filha"
+     ],
+     "out": [
+      "sobrinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Desculpa! Estava a fazer compras com a minha irmã e a filha dela.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Desculpa! Estava a fazer compras com a minha irmã e a filha dela.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Hum. Podias ter dito.",
+   "ko": "흠. 말이라도 해 주지.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum. Podias ter avisado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Podias ter dito."
+     ],
+     "out": [
+      "avisar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum. Bastava teres dito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Podias ter dito."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Hum. Podias ter dito.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Tens razão. Não volta a acontecer.",
+   "ko": "네 말 맞아. 다신 안 그럴게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tens razão. Não acontece mais.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não volta a acontecer."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tens razão. Não volto a fazer isso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não volta a acontecer."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tens razão. Não volta a acontecer.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Pronto. Desculpa também, fiquei a pensar coisas.",
+   "ko": "알았어. 나도 미안, 괜한 생각 했어.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto. Desculpa também, comecei a imaginar coisas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fiquei a pensar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto. Desculpa também, fiquei com ideias na cabeça.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "fiquei a pensar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pronto. Desculpa também, fiquei a pensar coisas.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Que coisas?",
+   "ko": "무슨 생각?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que coisas, pois?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O que é que pensaste?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Que coisas, pois?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Que já estavas fart{o|a} de mim.",
+   "ko": "네가 나한테 질렸나 하고.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que já não me suportavas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "suportavas"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que já estavas cansad{o|a} de mim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cansado"
+     ]
+    }
+   ],
+   "tl": "Que já estavas fart{o|a} de mim.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Que disparate! Comprei uma coisa para ti hoje.",
+   "ko": "말도 안 돼! 오늘 너 줄 거 샀어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que coisa! Comprei-te qualquer coisa hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que disparate!",
+      "disparate"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Estás a dizer asneiras! Comprei-te um presente hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que disparate!",
+      "disparate"
+     ],
+     "out": [
+      "asneira",
+      "presente"
+     ]
+    }
+   ],
+   "tl": "Que disparate! Comprei uma coisa para ti hoje.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "A sério? O quê?",
+   "ko": "진짜? 뭔데?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? O que é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Mesmo? O que compraste?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A sério? O que é?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Não digo. Mas é azul, como tu gostas.",
+   "ko": "말 안 할래. 근데 파란색이야, 너 좋아하는.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não vou dizer. Mas é azul, que é a tua cor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cor"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não conto. Mas é azul, como tu preferes.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "conto",
+      "preferir"
+     ]
+    }
+   ],
+   "tl": "Não vou dizer. Mas é azul, como tu gostas.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Agora vou ficar a noite toda a pensar nisso!",
+   "ko": "이제 밤새 그 생각만 하겠다!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Agora vou passar a noite toda a pensar nisso!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Agora não vou conseguir dormir a pensar nisso!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Agora vou passar a noite toda a pensar nisso!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Bem feito. Assim pensas em mim.",
+   "ko": "쌤통이다. 그러면 내 생각 하잖아.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bem feito. Agora pensas em mim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É para isso mesmo. Assim não me esqueces.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Bem feito."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Bem feito. Agora pensas em mim.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

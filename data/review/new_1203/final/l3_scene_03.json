@@ -1,0 +1,444 @@
+{
+ "id": "l3_scene_03",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olhe que morangos tão bonitos! Prove, prove!",
+   "ko": "이 딸기 좀 보세요! 드셔 보세요, 드셔 보세요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olhe que morangos lindos! Prove, prove!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "lindos"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Veja só estes morangos! Prove, prove!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Veja só estes morangos! Prove, prove!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. Hum… estão muito doces!",
+   "ko": "고맙습니다. 음… 엄청 달아요!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}. Hum... estão bem docinhos!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "doce"
+     ],
+     "out": [
+      "docinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}. Hum... estão super doces!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "super"
+     ]
+    }
+   ],
+   "tl": "Obrigad{o|a}. Hum… estão bem doces!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "São da minha aldeia, no Algarve. E prove também estas laranjas.",
+   "ko": "제 고향 마을, 알가르브에서 온 거예요. 이 오렌지도 드셔 보세요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vêm da minha aldeia, no Algarve. E prove também estas laranjas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "São da minha terra, no Algarve. Experimente também estas laranjas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aldeia"
+     ],
+     "out": [
+      "experimentar"
+     ]
+    }
+   ],
+   "tl": "Vêm da minha aldeia, no Algarve. E prove também estas laranjas.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Que sabor tão natural! Quanto custa o quilo dos morangos?",
+   "ko": "맛이 정말 자연 그대로네요! 딸기 1킬로에 얼마예요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que sabor tão natural! A quanto estão os morangos por quilo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Têm um sabor tão natural! Quanto é o quilo dos morangos?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Que sabor tão natural! A quanto estão os morangos por quilo?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Quatro euros. Mas prove primeiro esta pera, é da árvore do meu quintal.",
+   "ko": "4유로요. 근데 먼저 이 배 드셔 보세요, 우리 집 마당 나무에서 딴 거예요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quatro euros. Mas experimente primeiro esta pera, é da árvore do meu quintal.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "experimentar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "São quatro euros. Mas prove primeiro esta pera, que é do meu quintal.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "árvore"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "São quatro euros. Mas prove primeiro esta pera, que é da árvore do meu quintal.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Já não posso mais! Comi metade da sua banca.",
+   "ko": "이제 더는 못 먹겠어요! 가게 반은 먹은 것 같아요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já não aguento mais! Já comi metade da sua banca.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já não posso mais!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já estou cheio{a}! Comi metade da banca toda.",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [
+      "Já não posso mais!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Já não posso mais! Já comi metade da sua banca.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Ai, não faz mal. É por conta da casa.",
+   "ko": "아유, 괜찮아요. 그건 그냥 드리는 거예요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, não tem problema. É oferta da casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É por conta da casa."
+     ],
+     "out": [
+      "oferta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, não faz mal nenhum. É por minha conta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É por conta da casa."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ai, não faz mal nenhum. É por conta da casa.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então levo meio quilo de morangos e um quilo de laranjas.",
+   "ko": "그럼 딸기 반 킬로랑 오렌지 1킬로 살게요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então vou levar meio quilo de morangos e um quilo de laranjas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então dê-me meio quilo de morangos e um quilo de laranjas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então vou levar meio quilo de morangos e um quilo de laranjas.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "E peras? Gostou tanto…",
+   "ko": "배는요? 그렇게 맛있어 하시더니…",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E as peras? Gostou tanto delas...",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E não quer peras? Gostou tanto...",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "E as peras? Gostou tanto delas...",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Pronto, duas peras também. A senhora sabe vender!",
+   "ko": "알겠어요, 배도 두 개요. 장사 정말 잘하시네요!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, dê-me duas peras também. A senhora sabe mesmo vender!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "A senhora sabe vender!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto, levo duas peras também. A senhora é boa vendedora!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "A senhora sabe vender!",
+      "vender"
+     ],
+     "out": [
+      "vendedora"
+     ]
+    }
+   ],
+   "tl": "Pronto, dê-me duas peras também. A senhora sabe vender!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Quarenta anos neste mercado, querid{o|a}.",
+   "ko": "이 시장에서 40년이에요, 우리 손님.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "São quarenta anos neste mercado, querid{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tenho quarenta anos neste mercado, querid{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "São quarenta anos neste mercado, querid{o|a}.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Nota-se, realmente! Quanto é tudo?",
+   "ko": "정말 티가 나네요! 전부 얼마예요?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Nota-se mesmo! Quanto fica tudo?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "realmente"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Dá para notar, realmente! Quanto é no total?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "nota"
+     ],
+     "out": [
+      "notar",
+      "total"
+     ]
+    }
+   ],
+   "tl": "Nota-se, realmente! Quanto fica tudo?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Seis euros e meio. E leve este limão, é oferta.",
+   "ko": "6유로 50센트요. 이 레몬도 가져가요, 덤이에요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Seis euros e cinquenta. E leve este limão, é grátis.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cinquenta",
+      "grátis"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "São seis euros e meio. E leve este limão, é um miminho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "miminho"
+     ]
+    }
+   ],
+   "tl": "São seis euros e meio. E leve este limão, é oferta.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}! Amanhã volto, mas venho com fome.",
+   "ko": "고맙습니다! 내일 또 올게요, 배고플 때 올게요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}! Volto amanhã, mas venho com mais fome.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}! Amanhã volto cá, mas trago fome.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Obrigad{o|a}! Volto amanhã, mas venho com mais fome.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

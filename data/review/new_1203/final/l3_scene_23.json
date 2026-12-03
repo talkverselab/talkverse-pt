@@ -1,0 +1,493 @@
+{
+ "id": "l3_scene_23",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Desculpe, pode ajudar-me? Estou à procura do miradouro.",
+   "ko": "실례합니다, 좀 도와주시겠어요? 전망대를 찾고 있어요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Com licença, pode dar-me uma ajuda? Estou a tentar encontrar o miradouro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pode ajudar-me?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Desculpe, consegue ajudar-me? Procuro o miradouro.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pode ajudar-me?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Desculpe, pode ajudar-me? Procuro o miradouro.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "O miradouro? É fácil. Segue esta rua sempre a subir até ao fim.",
+   "ko": "전망대요? 쉬워요. 이 길 따라 끝까지 쭉 올라가세요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O miradouro? É simples. Siga por esta rua sempre a subir até ao fim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O miradouro? É fácil. Vá por esta rua sempre a subir até chegar ao fim.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "seguir"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "O miradouro? É simples. Siga por esta rua sempre a subir até ao fim.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Até ao fim. E depois?",
+   "ko": "끝까지요. 그다음엔요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Até ao fim. E depois do quê?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Até ao fim. E o que faço depois?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Até ao fim. E depois do quê?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Depois vira à direita, passa a igreja de Santo António e desce umas escadas.",
+   "ko": "그다음 오른쪽으로 돌아서 산투 안토니우 성당을 지나 계단을 내려가요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Depois vire à direita, passe a igreja de Santo António e desça umas escadas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Depois vira à direita, passa pela igreja de Santo António e desce umas escadinhas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "escadinha"
+     ]
+    }
+   ],
+   "tl": "Depois vire à direita, passe a igreja de Santo António e desça umas escadas.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Subo, viro, passo a igreja, desço… E fica longe?",
+   "ko": "올라가서, 돌고, 성당 지나서, 내려가고… 멀어요?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Subir, virar, passar a igreja, descer… É longe daqui?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "passo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Subo, viro, passo a igreja, desço… Fica muito longe?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Subo, viro, passo a igreja, desço… Fica muito longe?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Uns vinte minutos. Mas espere… deixe-me ver o seu mapa.",
+   "ko": "한 20분이요. 근데 잠깐만요… 지도 좀 볼게요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Mais ou menos vinte minutos. Mas espere aí… deixe-me ver o seu mapa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Uns vinte minutos. Mas espere um pouco… deixe-me ver o mapa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Mais ou menos vinte minutos. Mas espere aí… deixe-me ver o seu mapa.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Aqui está. Quero ir a este ponto azul.",
+   "ko": "여기요. 이 파란 점으로 가고 싶어요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aqui tem. Quero chegar a este ponto azul.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está aqui. É a este ponto azul que quero ir.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aqui tem. Quero chegar a este ponto azul.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Este ponto? Mas… vire-se para trás.",
+   "ko": "이 점이요? 근데… 뒤를 돌아보세요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Este ponto? Mas… olhe para trás.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Este ponto? Mas… vire-se para o outro lado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "trás"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Este ponto? Mas… olhe para trás.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Para trás? Ah!",
+   "ko": "뒤요? 아!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para trás? Ora pois!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para trás? Ah, sim!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Para trás? Ora pois!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "É aqui mesmo. Está mesmo à sua frente agora.",
+   "ko": "바로 여기예요. 지금 바로 앞에 있잖아요.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É mesmo aqui. Está mesmo diante de si agora.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É aqui mesmo. Agora está mesmo à sua frente.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É mesmo aqui. Está mesmo diante de si agora.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Que figura! Estava de costas para a vista!",
+   "ko": "이런 망신이! 전망을 등지고 서 있었네요!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que vergonha! Estava de costas para a vista!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que figura!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Que cena! Estava com as costas viradas para a vista!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que figura!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Que figura! Estava de costas para a vista!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Acontece. As pessoas olham para o telemóvel e esquecem-se de olhar para cima.",
+   "ko": "그럴 수 있어요. 다들 휴대폰 보느라 고개를 안 들어요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É normal. As pessoas ficam no telemóvel e esquecem-se de olhar para cima.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Acontece. O pessoal olha para o telemóvel e já não olha para cima.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É normal. As pessoas ficam no telemóvel e esquecem-se de olhar para cima.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "E as instruções de há bocado? Subir, virar, a igreja…",
+   "ko": "그럼 아까 그 길 안내는요? 올라가고, 돌고, 성당…",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E o que me disse há bocado? Subir, virar, a igreja…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "E as indicações de agora mesmo? Subir, virar, a igreja…",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "indicação"
+     ]
+    }
+   ],
+   "tl": "E o que me disse há bocado? Subir, virar, a igreja…",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Era o caminho mais bonito… para chegar ao mesmo sítio.",
+   "ko": "그건 제일 예쁜 길이었죠… 같은 곳으로 오는.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Era o percurso mais giro… para chegar ao mesmo lugar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "caminho"
+     ],
+     "out": [
+      "giro",
+      "percurso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Era o caminho mais bonito… para acabar no mesmo sítio.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Era o caminho mais bonito… para acabar no mesmo sítio.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "Então amanhã faço esse caminho. Obrigad{o|a}, foi uma grande ajuda!",
+   "ko": "그럼 내일 그 길로 와 볼게요. 고맙습니다, 큰 도움이 됐어요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então amanhã vou por aí. Obrigad{o|a}, ajudou-me imenso!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "foi uma grande ajuda!",
+      "caminho"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então amanhã faço esse trajeto. Obrigad{o|a}, foi uma ajuda preciosa!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "foi uma grande ajuda!",
+      "caminho"
+     ],
+     "out": [
+      "precioso",
+      "trajeto"
+     ]
+    }
+   ],
+   "tl": "Então amanhã faço esse caminho. Obrigad{o|a}, foi uma grande ajuda!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "draft": "Não tem de quê. E aproveite a vista!",
+   "ko": "천만에요. 경치 즐기세요!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem de quê. Desfrute da vista!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aproveitar"
+     ],
+     "out": [
+      "desfrute"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "De nada. E aproveite bem a vista!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não tem de quê."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não tem de quê. E aproveite bem a vista!",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "2": {
+  "text": "Já? Estou a tremer só de pensar.",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Calma, ela é simpática. O meu pai é que não fala muito.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Tenta falar de futebol. Ele é doido por futebol.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Então come tudo e elogia a comida.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Isso consigo. Deixa comigo.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Ah, e ela vai mostrar-te fotos de quando eu era menina.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "11": {
+  "text": "Nem penses em rir-te delas!",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Prometo. Só um bocadinho.",
+  "from": "draft",
+  "base": null
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "id": "l3_scene_13",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá! És nov{o|a} aqui, não és?",
+   "ko": "안녕! 여기 처음이지?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá! És nov{o|a} por aqui, certo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Oi! És nov{o|a} aqui, não és?",
+     "st": "hold",
+     "why": "브라질 의심 oi",
+     "lost": [],
+     "out": [
+      "oi"
+     ]
+    }
+   ],
+   "tl": "Olá! És nov{o|a} por aqui, certo?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Sou. Inscrevi-me ontem. Podes ajudar-me com as máquinas?",
+   "ko": "응. 어제 등록했어. 기구 쓰는 거 좀 도와줄래?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim. Inscrevi-me ontem. Podes dar-me uma ajuda com as máquinas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sou. Fiz a inscrição ontem. Consegues ajudar-me com as máquinas?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "inscrição"
+     ]
+    }
+   ],
+   "tl": "Sim. Inscrevi-me ontem. Podes dar-me uma ajuda com as máquinas?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Claro. Jogas futebol ou fazes outro desporto?",
+   "ko": "그럼. 축구 해, 아니면 다른 운동 해?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro. Jogas futebol ou praticas outro desporto?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pratica"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Com certeza. Jogas futebol ou fazes mais alguma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Com certeza. Jogas futebol ou fazes mais alguma coisa?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Faço. Corro todos os dias.",
+   "ko": "하지. 매일 뛰어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim. Vou correr todos os dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Faço. Costumo correr todos os dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim. Vou correr todos os dias.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Boa! Quantos quilómetros?",
+   "ko": "오, 좋은데! 몇 킬로나?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa! Quantos quilómetros fazes?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Fixe! Quantos quilómetros corres?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Boa!"
+     ],
+     "out": [
+      "fixe"
+     ]
+    }
+   ],
+   "tl": "Boa! Quantos quilómetros fazes?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Hum… da minha casa até à paragem do autocarro.",
+   "ko": "음… 우리 집에서 버스 정류장까지.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum… vou de casa até à paragem do autocarro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum… conto a distância de casa até à paragem do autocarro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "distância"
+     ]
+    }
+   ],
+   "tl": "Hum… vou de casa até à paragem do autocarro.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Isso conta? Estás a gozar comigo.",
+   "ko": "그것도 쳐줘? 나 놀리는 거지.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso conta? Estás a brincar comigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a gozar comigo."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A sério? Estás a gozar comigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "contar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Isso conta? Estás a gozar comigo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Conta! O autocarro nunca espera por mim.",
+   "ko": "쳐줘야지! 버스가 절대 안 기다려 주거든.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Conta, sim! O autocarro nunca me espera.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Conta! É que o autocarro nunca espera por mim.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Conta, sim! O autocarro nunca me espera.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Pronto, então começamos devagar. Dez minutos na bicicleta.",
+   "ko": "좋아, 그럼 천천히 시작하자. 자전거 10분.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, então vamos começar devagar. Dez minutos de bicicleta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok, então começamos com calma. Dez minutos na bicicleta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Pronto, então vamos começar devagar. Dez minutos de bicicleta.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Só dez? Isso é canja.",
+   "ko": "겨우 10분? 그건 식은 죽 먹기지.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só dez? Isso é mel.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso é canja."
+     ],
+     "out": [
+      "mel"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Só dez? Isso é super fácil.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Isso é canja."
+     ],
+     "out": [
+      "super"
+     ]
+    }
+   ],
+   "tl": "Só dez? Isso é canja.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Depois vinte agachamentos e um minuto de prancha, para ganhar força.",
+   "ko": "그다음 스쿼트 스무 개랑 플랭크 1분, 힘 기르게.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Depois fazem-se vinte agachamentos e um minuto de prancha, para dares força.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "ganhar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A seguir, vinte agachamentos e um minuto de prancha, para ganhares força.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "A seguir, vinte agachamentos e um minuto de prancha, para ganhares força.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Um minuto inteiro? Na minha idade? Não aguento!",
+   "ko": "1분 내내? 내 나이에? 못 버텨!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um minuto todo? Com a minha idade? Não consigo!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "aguentar",
+      "inteiro"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Um minuto completo? Na minha idade? Não aguento isso!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "inteiro"
+     ],
+     "out": [
+      "completo"
+     ]
+    }
+   ],
+   "tl": "Um minuto inteiro? Na minha idade? Não aguento isso!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Ninguém morre. Respira fundo. Vá lá, coragem!",
+   "ko": "아무도 안 죽어. 숨 깊이 쉬고. 자, 힘내!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não vais morrer. Respira fundo. Força nisso!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Vá lá, coragem!",
+      "coragem"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ninguém morre por isso. Respira fundo. Vá, coragem!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Vá lá, coragem!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Ninguém morre por isso. Respira fundo. Vá lá, coragem!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Está bem… mas se amanhã não conseguir andar, a culpa é tua.",
+   "ko": "알았어… 근데 내일 못 걸으면 네 탓이다.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "k",
+     "st": "drop",
+     "why": "길이 0.0배",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Está bem… mas se amanhã não conseguir andar, a culpa é tua.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Combinado. E amanhã vens a correr… até à paragem!",
+   "ko": "좋아. 그리고 내일은 뛰어서 와… 정류장까지!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado. E amanhã vens a correr... até à paragem!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Fechado. E amanhã vens a correr... até à paragem!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "fechado"
+     ]
+    }
+   ],
+   "tl": "Combinado. E amanhã vens a correr... até à paragem!",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Qual é que levo hoje? A camisa amarela ou a laranja?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "2": {
+  "text": "Hum… posso ser sincer{o|a}?",
+  "from": "draft",
+  "base": null
+ },
+ "3": {
+  "text": "Com certeza. Para isso é que servem os amigos.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Não posso. Estavam em promoção.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Então leva a amarela. Pelo menos é alegre.",
+  "from": "draft",
+  "base": null
+ }
+}

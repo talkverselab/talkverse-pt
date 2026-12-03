@@ -1,0 +1,37 @@
+{
+ "3": {
+  "text": "Excelente escolha. É o prato da casa.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "É um animal do mar com oito braços. Não conta como carne nem peixe.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "Ah, já percebi! Confundi os termos. Que estúpid{o|a}!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "9": {
+  "text": "Acontece muito. Prefere mudar para frango grelhado?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "14": {
+  "text": "Sem gás. E se eu não gostar do polvo, a culpa é sua!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "15": {
+  "text": "Está combinado. Mas vai adorar, garanto-lhe. Eu corro esse risco.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "12": {
+  "text": "Queria um sumo de laranja natural e uma garrafa de água, por favor.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

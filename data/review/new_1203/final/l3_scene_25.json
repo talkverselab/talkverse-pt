@@ -1,0 +1,469 @@
+{
+ "id": "l3_scene_25",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Boa tarde. Tem cartão de cliente?",
+   "ko": "안녕하세요. 회원 카드 있으세요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa tarde. Tem o cartão de cliente?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tem cartão de cliente?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boa tarde. Usa cartão de cliente?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tem cartão de cliente?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Boa tarde. Tem cartão de cliente?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Não tenho. Só isto, por favor.",
+   "ko": "없어요. 이것만 계산해 주세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tenho. É só isto, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não, não tenho. Só isto, se faz favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não tenho. É só isto, por favor.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "As bananas… não estão pesadas.",
+   "ko": "바나나가… 무게를 안 다셨네요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "As bananas… não foram pesadas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pesar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "As bananas… não têm peso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "peso"
+     ]
+    }
+   ],
+   "tl": "As bananas… não foram pesadas.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Pesadas? Não percebi.",
+   "ko": "무게요? 무슨 말인지 모르겠어요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pesadas? Não entendi.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não percebi."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Como assim, pesadas? Não percebi.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pesar"
+     ]
+    }
+   ],
+   "tl": "Como assim, pesadas? Não percebi.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Aqui a fruta pesa-se antes, na balança ao pé da fruta.",
+   "ko": "여기선 과일을 미리 달아요, 과일 옆 저울에서요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aqui tem de pesar a fruta antes, na balança ao lado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aqui a fruta é pesada antes, naquelas balanças ali ao pé.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aqui tem de pesar a fruta antes, na balança ao lado.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Ah, não sabia! No meu bairro é na caixa.",
+   "ko": "아, 몰랐어요! 우리 동네 마트에선 계산대에서 하거든요.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, não sabia! Onde eu moro é na caixa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "morar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ah, não fazia ideia! No meu bairro pesa-se na caixa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pesar"
+     ]
+    }
+   ],
+   "tl": "Ah, não fazia ideia! No meu bairro pesa-se na caixa.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Cada loja tem as suas regras. Não faz mal.",
+   "ko": "가게마다 규칙이 달라요. 괜찮아요.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Cada loja é de uma maneira. Não tem problema.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal.",
+      "regra"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Cada loja tem o seu sistema. Não worries.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não faz mal.",
+      "regra"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Cada loja tem as suas regras. Não faz mal.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Vou lá agora. Peço desculpa às pessoas da fila.",
+   "ko": "지금 가서 할게요. 줄 선 분들께 죄송하네요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vou já lá. Peço desculpa a quem está na fila.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Vou ali num instante. Desculpem, pessoal da fila.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "instante"
+     ]
+    }
+   ],
+   "tl": "Vou já lá. Peço desculpa a quem está na fila.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Não é preciso, eu vou. Num instante estou de volta.",
+   "ko": "안 가셔도 돼요, 제가 갈게요. 금방 올게요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não se preocupe, eu trato disso. Volto já.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Num instante",
+      "volta"
+     ],
+     "out": [
+      "trato"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não é preciso, eu vou lá. Num segundo estou aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Num instante",
+      "volta"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não é preciso, eu vou lá. Num instante estou de volta.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Que simpática! Obrigad{o|a}.",
+   "ko": "친절하시네요! 고맙습니다.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É muito simpática! Obrigad{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Que amável! Obrigad{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "amável"
+     ]
+    }
+   ],
+   "tl": "É muito simpática! Obrigad{o|a}.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Pronto. Um euro e dez de bananas. Mais alguma coisa?",
+   "ko": "됐어요. 바나나 1유로 10센트예요. 더 필요한 거 있으세요?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Prontinho. Um euro e dez das bananas. Quer mais alguma coisa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "prontinho"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Aqui está. As bananas são um euro e dez. Algo mais?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Aqui está. As bananas são um euro e dez. Algo mais?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Só um saco, por favor.",
+   "ko": "봉투 하나만 주세요.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só preciso de um saco, se faz favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Só queria um saco, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só preciso de um saco, se faz favor.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "São dez cêntimos. No total, quatro euros e trinta.",
+   "ko": "10센트예요. 합계 4유로 30센트예요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O saco são dez cêntimos. Fica tudo em quatro euros e trinta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "saco"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "São dez cêntimos. Dá quatro euros e trinta ao todo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "São dez cêntimos. Dá quatro euros e trinta ao todo.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Aqui tem. E para a próxima já sei como é.",
+   "ko": "여기요. 다음번엔 어떻게 하는지 알겠어요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aqui está. Da próxima vez já sei como funciona.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "já sei como é."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tome. Já sei como é para a próxima.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tome. Já sei como é para a próxima.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Não se esqueça: primeiro a balança, depois a caixa!",
+   "ko": "잊지 마세요. 먼저 저울, 그다음 계산대!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não se esqueça: primeiro pesa, depois paga!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pesar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Lembre-se: primeiro a balança e depois a caixa!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Lembre-se: primeiro a balança e depois a caixa!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

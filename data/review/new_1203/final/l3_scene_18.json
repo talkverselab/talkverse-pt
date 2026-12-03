@@ -1,0 +1,464 @@
+{
+ "id": "l3_scene_18",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "{name}, no sábado faço uma festa lá em casa. Estás livre?",
+   "ko": "{name}, 토요일에 우리 집에서 파티해. 시간 돼?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "{name}, vou fazer uma festa lá em casa no sábado. Estás disponível?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás livre?"
+     ],
+     "out": [
+      "disponível"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "{name}, no sábado vou ter uma festa em minha casa. Estás livre?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "{name}, no sábado vou ter uma festa em minha casa. Estás livre?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Estou! É a festa da casa nova?",
+   "ko": "돼! 집들이야?",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou! É para celebrar a casa nova?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "celebrar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sim! É a festa da casa nova?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Sim! É a festa da casa nova?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "É. Vem às nove.",
+   "ko": "응. 아홉 시에 와.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É. Aparece às nove.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim. Vem por volta das nove.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É. Aparece às nove.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Às nove da noite? Levo uma sobremesa.",
+   "ko": "밤 아홉 시? 디저트 가져갈게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às nove da noite? Eu levo um vinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Às nove da noite? Levo uma garrafa de vinho.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "garrafa"
+     ]
+    }
+   ],
+   "tl": "Às nove da noite? Eu levo uma sobremesa.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Não, às nove da manhã. E traz roupa velha.",
+   "ko": "아니, 아침 아홉 시. 그리고 헌 옷 입고 와.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não, às nove da manhã. E traz roupa que não importe sujar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "velho"
+     ],
+     "out": [
+      "importe",
+      "sujar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não, são nove da manhã. E traz roupa velha.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não, são nove da manhã. E traz roupa velha.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Roupa velha? Que espécie de festa é essa?",
+   "ko": "헌 옷? 그게 무슨 파티야?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Roupa velha? Que festa é essa, afinal?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "espécie"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Roupa velha? Que tipo de festa é essa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "espécie"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Roupa velha? Que espécie de festa é essa?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Bem… ainda tenho trinta caixas para levar ao terceiro andar. Algumas pesam como pedras.",
+   "ko": "음… 아직 3층으로 옮길 상자가 서른 개 있어. 몇 개는 돌처럼 무거워.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bem... ainda tenho trinta caixas para subir ao terceiro andar. Algumas pesam imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pedra"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Bem... ainda tenho trinta caixas para levar para o terceiro andar. Algumas são pesadíssimas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pedra"
+     ],
+     "out": [
+      "pesadíssimo"
+     ]
+    }
+   ],
+   "tl": "Bem… ainda tenho trinta caixas para subir ao terceiro andar. Algumas pesam como pedras.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Já estou a perceber. Não é uma festa, é uma mudança!",
+   "ko": "이제 알겠다. 파티가 아니라 이사구나!",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já percebi. Isto não é uma festa, é uma mudança!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já estou a perceber."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já estou a ver. Não é festa nenhuma, é uma mudança!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já estou a perceber."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Já estou a perceber. Isto não é uma festa, é uma mudança!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "É uma festa com caixas! No fim há pizza e sumos.",
+   "ko": "상자 있는 파티야! 끝나면 피자랑 주스도 있어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É uma festa de caixas! No fim há pizza e cerveja.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cerveja"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É uma festa com caixas! No final damos pizza e cerveja.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cerveja"
+     ]
+    }
+   ],
+   "tl": "É uma festa de caixas! No fim há pizza e sumos.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "E o prédio tem elevador?",
+   "ko": "건물에 엘리베이터는 있어?",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E o prédio tem elevador?",
+     "st": "drop",
+     "why": "원문과 같음",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O prédio tem elevador, não tem?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O prédio tem elevador, não tem?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Tem… mas está avariado desde março.",
+   "ko": "있는데… 3월부터 고장이야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tem... mas está estragado desde março.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "estragado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tem... mas não funciona desde março.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tem... mas não funciona desde março.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Que sorte a minha!",
+   "ko": "운도 좋지, 나!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que grande sorte a minha!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que sorte a minha!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olha que sorte a minha!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Olha que sorte a minha!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "draft": "Por favor, por favor! És {o meu melhor amigo|a minha melhor amiga}!",
+   "ko": "제발, 제발! 넌 내 베프잖아!",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Por favor, por favor! Tu és {o meu melhor amigo|a minha melhor amiga}!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Faz isso, por favor! És {o meu melhor amigo|a minha melhor amiga}!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Por favor, por favor!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Por favor, por favor! Tu és {o meu melhor amigo|a minha melhor amiga}!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "draft": "Está bem, eu vou. Mas quero duas fatias de pizza.",
+   "ko": "알았어, 갈게. 근데 피자 두 조각은 먹을 거야.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ok, eu vou. Mas quero duas fatias de pizza.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está bem, eu vou. Mas faço questão de duas fatias de pizza.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ok, eu vou. Mas quero duas fatias de pizza.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "draft": "Três! Prometido.",
+   "ko": "세 조각! 약속해.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Três! Está prometido.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Três! Fica prometido.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Três! Está prometido.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

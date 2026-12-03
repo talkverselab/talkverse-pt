@@ -1,0 +1,394 @@
+{
+ "id": "l2_love_12",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Comédia ou terror? Tu escolhes.",
+   "ko": "코미디 아니면 공포? 네가 골라.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Comédia ou terror? Tu que escolhas.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "escolha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Comédia ou terror? Fica ao teu critério.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "critério"
+     ]
+    }
+   ],
+   "tl": "Comédia ou terror? Tu escolhes.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Comédia. Não gosto nada de terror, tenho um medo de morte.",
+   "ko": "코미디. 나 공포 진짜 싫어, 죽을 만큼 무서워.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Comédia. Odeio filmes de terror, morro de medo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não gosto nada",
+      "morte"
+     ],
+     "out": [
+      "morro",
+      "odiar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Comédia. Não suporto terror, fico com um medo terrível.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não gosto nada",
+      "morte"
+     ],
+     "out": [
+      "suportar",
+      "terrível"
+     ]
+    }
+   ],
+   "tl": "Comédia. Não gosto nada de terror, tenho um medo de morte.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Medricas!",
+   "ko": "겁쟁이!",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "És um{a} medricas!",
+     "st": "drop",
+     "why": "자리 표시가 다름",
+     "lost": [],
+     "out": [
+      "medrico"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que medricas!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "medrico"
+     ]
+    }
+   ],
+   "tl": "Que medricas!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não sou medricas. Só não durmo depois.",
+   "ko": "겁쟁이 아니야. 그냥 보고 나면 잠을 못 자.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não sou medricas. É que depois não consigo dormir.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não sou medricas. Só fico sem dormir depois.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não sou medricas. É que depois não consigo dormir.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Isso é ser medricas. Mas tudo bem, não te quero ver sofrer.",
+   "ko": "그게 겁쟁이인 거야. 근데 알았어, 너 고생하는 건 보기 싫어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Isso é mesmo ser medricas. Mas pronto, não quero que sofras.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "sofrer"
+     ],
+     "out": [
+      "sofras"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Isso é ser medricas. Mas não faz mal, não te quero ver a sofrer.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Isso é ser medricas. Mas não faz mal, não te quero ver a sofrer.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Espera… a sessão da comédia já esgotou.",
+   "ko": "잠깐… 코미디는 벌써 매진이야.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera aí… os bilhetes para a comédia já acabaram.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "bilhete"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Espera… a sessão da comédia já está esgotada.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "esgotado"
+     ]
+    }
+   ],
+   "tl": "Espera… a sessão da comédia já esgotou.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Que pena. Então só sobra o terror: zombies e mortos.",
+   "ko": "아쉽다. 그럼 공포만 남았네. 좀비랑 시체.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que chatice. Então agora só resta o terror: zombies e mortos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que pena."
+     ],
+     "out": [
+      "chatice",
+      "restar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que azar. Agora só sobrou o terror: zombies e mortos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que pena."
+     ],
+     "out": [
+      "azar"
+     ]
+    }
+   ],
+   "tl": "Que pena. Então só sobrou o terror: zombies e mortos.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Tu és um diabo. Planeaste isto, não foi?",
+   "ko": "너 악마야. 이거 계획했지, 그치?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "És um diabo. Planeaste isto tudo, não foi?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tu és mau. Isto foi planeado, não foi?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "diabo"
+     ],
+     "out": [
+      "planear"
+     ]
+    }
+   ],
+   "tl": "És um diabo. Planeaste isto tudo, não foi?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Talvez. Mas há uma vantagem.",
+   "ko": "어쩌면. 근데 좋은 점도 있어.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Se calhar. Mas há aqui uma vantagem.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "talvez"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Talvez. Mas olha que há uma vantagem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Talvez. Mas olha que há uma vantagem.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Qual?",
+   "ko": "뭔데?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que vantagem?",
+     "st": "drop",
+     "why": "길이 2.6배",
+     "lost": [],
+     "out": [
+      "vantagem"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Qual é?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Qual é?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Se tens medo, a minha mão está aqui.",
+   "ko": "무서우면, 내 손 여기 있어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Se tiveres medo, podes dar-me a mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Se tiveres medo, eu empresto-te a mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "emprestar"
+     ]
+    }
+   ],
+   "tl": "Se tiveres medo, podes dar-me a mão.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "Está bem, convenceste-me. Dois bilhetes.",
+   "ko": "좋아, 넘어갔어. 표 두 장.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, convenceste-me. Dois bilhetes, por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Está bem, convenceste-me."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok, convenceste-me. Quero dois bilhetes.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Está bem, convenceste-me."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Está bem, convenceste-me. Dois bilhetes, por favor.",
+   "src": "gemma_edit",
+   "base": 0
+  }
+ ]
+}

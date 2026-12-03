@@ -1,0 +1,32 @@
+{
+ "4": {
+  "text": "O metro parou por falta de luz. Não foi culpa minha.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Outra vez? O metro deve amar-te.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Vá, fica calma. Eu pago as pipocas.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Hum… mas são pipocas grandes?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Fechado. Já estou na rua do cinema.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Estás a gozar comigo?",
+  "from": "draft",
+  "base": null
+ }
+}

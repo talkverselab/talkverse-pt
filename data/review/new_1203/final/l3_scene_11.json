@@ -1,0 +1,502 @@
+{
+ "id": "l3_scene_11",
+ "level": "L3",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Bom dia. Quanto custa esta máquina fotográfica antiga?",
+   "ko": "안녕하세요. 이 옛날 카메라 얼마예요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bom dia. Qual é o preço desta máquina fotográfica antiga?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "preço"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Bom dia. A quanto é que vende esta máquina fotográfica antiga?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Bom dia. A quanto é que vende esta máquina fotográfica antiga?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Essa? Cinquenta euros. Era do meu avô.",
+   "ko": "그거요? 50유로요. 우리 할아버지 거였어요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Essa? São cinquenta euros. Era do meu avô.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Essa? Fica em cinquenta euros. Pertenceu ao meu avô.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Essa? São cinquenta euros. Era do meu avô.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Cinquenta? É muito caro. Dou-lhe vinte.",
+   "ko": "50유로요? 너무 비싸요. 20유로 드릴게요.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Cinquenta? É caro demais. Dou-lhe vinte euros.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É muito caro."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Cinquenta? Acho isso caro. Ofereço-lhe vinte.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É muito caro."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Cinquenta? É muito caro. Ofereço-lhe vinte.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Vinte? Está a brincar comigo! Ainda funciona.",
+   "ko": "20유로요? 농담하시는 거죠! 아직 작동도 되는데.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vinte? Está a gozar comigo! Ainda está a funcionar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Está a brincar comigo!"
+     ],
+     "out": [
+      "gozar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Vinte? Não está a falar a sério! Ainda funciona.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Está a brincar comigo!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Vinte? Está a brincar comigo! Ainda está a funcionar.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Funciona mesmo? Posso experimentar?",
+   "ko": "진짜 돼요? 해 봐도 돼요?",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Funciona mesmo? Posso dar-lhe um toque?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "toque"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está mesmo a funcionar? Posso testá-la?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "testar"
+     ]
+    }
+   ],
+   "tl": "Funciona mesmo? Posso experimentar?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Pode. Olhe, carregue aqui.",
+   "ko": "그럼요. 보세요, 여기 누르세요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Claro. Veja, é só carregar aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pode. Olhe, prima aqui.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "prima"
+     ]
+    }
+   ],
+   "tl": "Claro. Veja, é só carregar aqui.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Funciona! Está bem, vinte e cinco.",
+   "ko": "되네요! 좋아요, 25유로.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Funciona mesmo! Pronto, vinte e cinco.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está a funcionar! Ok, faço vinte e cinco.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Funciona mesmo! Pronto, vinte e cinco.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Quarenta. É uma peça com história. O meu avô ia ficar triste.",
+   "ko": "40유로요. 사연 있는 물건이에요. 우리 할아버지가 슬퍼하실 거예요.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Quarenta. Tem muita história. O meu avô ficava triste.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "peça"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Quarenta. É um objeto com história. O meu avô ia ficar triste.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "peça"
+     ],
+     "out": [
+      "objeto"
+     ]
+    }
+   ],
+   "tl": "Quarenta. É uma peça com muita história. O meu avô ficava triste.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Trinta, e não se fala mais nisso.",
+   "ko": "30유로, 더는 말 안 하기로 해요.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Trinta, e não digam mais nada.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "não se fala mais nisso."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Trinta, e é a minha última oferta.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "não se fala mais nisso."
+     ],
+     "out": [
+      "oferta"
+     ]
+    }
+   ],
+   "tl": "Trinta, e não se fala mais nisso.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Trinta e cinco, e ofereço a capa.",
+   "ko": "35유로, 케이스는 덤으로 드릴게요.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Trinta e cinco, e dou-lhe a capa de oferta.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "oferta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Trinta e cinco, e incluo a capa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "incluo"
+     ]
+    }
+   ],
+   "tl": "Trinta e cinco, e ofereço a capa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Combinado! Negócio fechado.",
+   "ko": "좋아요! 거래 성사!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Feito! Ficamos assim.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Negócio fechado.",
+      "negócio"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está combinado! Negócio feito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Negócio fechado."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Está combinado! Negócio fechado.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Obrigado. Fez uma boa compra. Isto é uma obra de arte.",
+   "ko": "고맙습니다. 잘 사셨어요. 이건 예술 작품이에요.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}. Fez um ótimo negócio. Isto é quase uma obra de arte.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}. Comprou bem. Isto é uma verdadeira obra de arte.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "comprou"
+     ]
+    }
+   ],
+   "tl": "Obrigad{o|a}. Fez um ótimo negócio. Isto é quase uma obra de arte.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "draft": "Espere… o senhor tem outra igual ali na caixa?",
+   "ko": "잠깐만요… 저 상자에 똑같은 거 또 있네요?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espere aí… o senhor tem outra igual naquela caixa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "ali"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aguarde… tem outra igual ali na caixa?",
+     "st": "hold",
+     "why": "말투 바뀜?",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Espere aí… o senhor tem outra igual ali na caixa?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "draft": "Ah, essa… também era do meu avô.",
+   "ko": "아, 그건… 그것도 우리 할아버지 거였어요.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, aquela… também pertencia ao meu avô.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, essa aí… também era do meu avô.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah, aquela… também pertencia ao meu avô.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "draft": "O seu avô tinha muitas máquinas… ou o senhor está a mentir-me?",
+   "ko": "할아버지가 카메라가 많으셨나 봐요… 아니면 저한테 거짓말하시는 거예요?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O seu avô tinha máquinas que eram! Ou está a mentir-me?",
+     "st": "hold",
+     "why": "말투 바뀜?",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tinha muitas máquinas o seu avô… ou está a tentar enganar-me?",
+     "st": "hold",
+     "why": "말투 바뀜?",
+     "lost": [
+      "mentir"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Tinha muitas máquinas o seu avô… ou o senhor está a mentir-me?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "draft": "Tinha dez. Era um homem com muitos interesses!",
+   "ko": "열 대 있었죠. 관심사가 많은 분이셨어요!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tinha dez. Era alguém com muitos interesses!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "homem"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tinha dez. Era um homem de muitos gostos!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tinha dez. Era um homem de muitos gostos!",
+   "src": "gemma",
+   "base": 1
+  }
+ ]
+}

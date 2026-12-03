@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """「포르투갈어 절벽구간과 진행률」 페이지(베트남어 페이지와 같은 구획·표·그래프 — 사용자 2026-12-02).
   ~/.venvs/pt_nlp/bin/python tools/progress_pt.py [모집단=2500] → data/review/cliff_progress_pt.html (아티팩트로 올린다)
-구간은 **사용자 확정 전** — 임시 안(위 POP 개를 모집단으로, 12-02 vi 방식)으로 ①②를 채우고 ③에 「고를 안」 표를 둔다.
+구간은 사용자 확정(12-03): 위 2,500개 모집단 · vi 방식 · L0 하나.
 차례: ① 레벨의 뜻과 회화 목표 ② 레벨별 낱말 목표 ③ 구간 표·끊는 법·구간별 특징·고를 안 ④ 그래프 3개 ⑤ 낱말 목록."""
 import csv, datetime, html, json, re, sys
 from collections import Counter
@@ -112,8 +112,7 @@ r3 = ''
 for t in T:
     kn = sum(r <= t['to'] for _, r in alltok) / len(alltok) * 100
     r3 += f'<tr><th>{dot(t["level"])}{t["level"]}</th><td>{fmt(t["from"])}~{fmt(t["to"])}위</td><td>{fmt(t["words"])}</td><td>{t["share"]:.1f}%p</td><td>{t["cum"]:.1f}%</td><td>{t["per100"]:.1f}</td><td class="grp">{kn:.1f}%</td></tr>'
-FEAT = {'L0A': ('말의 뼈대', '관사·전치사·대명사와 ser·estar·ter·ir 같은 기본 동사, 부정·대답.'),
-        'L0B': ('뼈대 마무리', '여기·저기, 전부·아무것도, 주다·오다·말하다. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.'),
+FEAT = {'L0': ('말의 뼈대', '관사·전치사·대명사와 ser·estar·ter·ir 같은 기본 동사, 부정·대답. 「자주 쓰는 문장」으로 배우는 범위입니다.'),
         'L1': ('기본 동사·형용사', '날마다 쓰는 동작, 가족·시간·사람을 가리키는 말, 기분을 말하는 낱말.'),
         'L2': ('생활 낱말', '집·일·몸·감정을 말하는 낱말과 자주 쓰는 부사.'),
         'L3': ('장면 낱말', '직업·장소·사건처럼 장면이 정해져야 나오는 낱말. 한 편에 한두 번만 나옵니다.'),
@@ -187,8 +186,20 @@ out_n = len(FULL) - END
 lists += f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{fmt(END + 1)}위~ · {fmt(out_n)}개 · 지우지 않고 둠(앞 400개만 보임)</span></summary><ul class="tiles">' + ''.join(f'<li class="x"><span class="rk">{i + 1}</span><span class="vi" lang="pt">{e(words[i])}</span></li>' for i in range(END, min(END + 400, len(FULL)))) + '</ul></details>'
 
 rv_rows = f'<tr><th>{dot("L0")}L0</th><td>문장 {len(l0s)}개</td><td>— (리뷰 없이 게시)</td><td>문장 {len(l0s)}개</td><td class="tx">없음 — 리뷰 없이 게시</td></tr>'
-for l in ('L1', 'L2', 'L3'):
-    rv_rows += f'<tr><th>{dot(l)}{l}</th><td>0 / {GOAL[l][2]}</td><td>0</td><td>0</td><td class="tx">리뷰 페이지 없음 — 초안 0편</td></tr>'
+import glob as _g
+_N = ROOT / 'data/review/new_1203'
+for l, pre in (('L1', 'l1_'), ('L2', 'l2_'), ('L3', 'l3_')):
+    n_src = len(_g.glob(f'{_N}/src/{pre}*.txt')); n_fin = len(_g.glob(f'{_N}/final/{pre}*.json'))
+    rv_rows += f'<tr><th>{dot(l)}{l}</th><td>{n_src} / {GOAL[l][2]}</td><td>0</td><td>0</td><td class="tx">밑글 {n_src}편 · 젬마 바꿔 말하기로 본문 확정 {n_fin}편 — 리뷰 페이지 준비 중</td></tr>'
+# 새 회화 구간별 커버률(tools/new_cover_pt.py → cover_src.json · cover_final.json)
+_cv = {m: json.load(open(_N / f'cover_{m}.json', encoding='utf-8')) for m in ('src', 'final') if (_N / f'cover_{m}.json').exists()}
+cov_rows = ''
+for l in ('L0', 'L1', 'L2', 'L3', 'L4'):
+    c = [_cv[m]['bands'][l] for m in ('src', 'final') if m in _cv]
+    if not c: continue
+    a, b = c[0]['range'] if isinstance(c[0]['range'], (list, tuple)) else (None, None)
+    cov_rows += f'<tr><th>{dot(l)}{l}</th><td>{c[0]["range"] if a is None else f"{a}~{fmt(b)}"}</td><td>{fmt(c[0]["words"])}</td>' + ''.join(f'<td>{fmt(x["seen"])} · <b>{x["pct"]:.1f}%</b></td>' for x in c) + '</tr>'
+_srcfin = {m: (_g.glob(f'{_N}/final/*.json') if m == 'final' else _g.glob(f'{_N}/src/*.txt')) for m in ('src', 'final')}
 now = datetime.datetime.now()
 CSS = '''<style>
 /* 배치: 위에 레벨의 뜻·낱말 목표, 그 아래 「낱말 수 대 덮는 몫」 두 줄 막대와 구간 표, 그래프 세 장, 구간별 낱말 타일(베트남어 페이지와 같은 틀) */
@@ -236,7 +247,7 @@ page = f'''<!DOCTYPE html>
 {CSS}</head><body><main>
 <header><h1>포르투갈어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 절벽구간 다섯 단계(L0 1~{fmt(ENDS[1])}위 · {E4}위, 기본형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 유럽 포르투갈어 {len(eps)}편입니다.</p>
-<p class="note" style="margin-top:10px"><b>구간은 아직 확정 전입니다.</b> 이 페이지는 임시로 「위 {fmt(POP)}개를 모집단으로 · 12-02 방식」으로 채웠습니다. 아래 「고를 안」 표에서 모집단과 끊는 법을 고르면 그 값으로 다시 만듭니다.</p></header>
+<p class="note" style="margin-top:10px"><b>구간 확정(사용자 12-03)</b>: 위 {fmt(POP)}개를 모집단으로 · 베트남어 방식, L0 는 하나로 합침.</p></header>
 <section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>{r1}</tbody></table></div>
 <p class="mut" style="margin-top:10px">옛 회화 {len(eps)}편은 문법 단계를 먼저 정하고 쓴 것이라, 쓸 만한 편만 L1~L3에 남기고 나머지는 L4에 두었습니다. 남긴 기준은 베트남어와 같습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 새 회화는 아직 쓰지 않았습니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 앱에서는 아직 옛 단계 이름(입문 · L1~L5)으로 보입니다.</p></section>
@@ -245,17 +256,19 @@ page = f'''<!DOCTYPE html>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화에든 나오는 낱말 수입니다. 뜻풀이가 아직 없는 학습 낱말이 {fmt(nomean)}개 있습니다.</p></section>
 <section><h2>새 회화 리뷰 진행</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th>쓴 편 / 목표</th><th>사용자 리뷰 마친 편</th><th>앱에 넣은 편</th><th style="text-align:left">리뷰 페이지</th></tr></thead><tbody>{rv_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">새 회화는 아직 쓰지 않았습니다(언어 세션의 Grok 은 사용자가 풀 때까지 정지). 리뷰 페이지가 생기면 편마다 판정·메모 칸을 두고 이 표에 링크를 겁니다. L0 문장은 사용자 지시(12-02)로 리뷰 없이 바로 앱에 넣었습니다.</p></section>
+<p class="mut" style="margin-top:10px">새 회화는 Claude 가 밑글 100편(L1 {len(_srcfin['src']) and len(_g.glob(f'{_N}/src/l1_*.txt'))} · L2 {len(_g.glob(f'{_N}/src/l2_*.txt'))} · L3 {len(_g.glob(f'{_N}/src/l3_*.txt'))})을 쓰고, 젬마가 줄마다 바꿔 말한 문장에서 본문을 골랐습니다. 줄마다 「젬마 그대로 · 젬마를 Claude 가 고침 · 밑글」 셋 중 하나로 표시합니다(핵심 표현이나 구간 낱말을 잃었거나 레벨 밖 낱말이 생긴 변형은 Claude 가 고쳐 살림). 젬마 답을 아직 못 받은 편은 밑글로 셉니다. 앱·음성에는 아직 넣지 않았습니다. L0 문장은 사용자 지시(12-02)로 리뷰 없이 바로 앱에 넣었습니다.</p>
+<h2 style="margin-top:22px">구간별 커버률 — L0 문장 + 남긴 옛 회화 + 새 회화</h2>
+<div class="tw"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>학습 낱말</th><th>밑글로 만난 낱말</th><th>확정 본문으로 만난 낱말</th></tr></thead><tbody>{cov_rows}</tbody></table></div>
+<p class="mut" style="margin-top:10px">목표는 L1~L3 각 95%입니다. L3는 새 회화 37편만으로는 모자라 보충 편이 필요합니다(사용자 결정 대기). L4는 주제별 회화로 채웁니다.</p></section>
 <h1 style="margin-top:14px">절벽구간</h1>
 <section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>
 <div class="bars" style="margin-top:6px"><span class="lab">낱말 수</span><div class="bar">{bars_n}</div><span class="lab">덮는 몫</span><div class="bar">{bars_s}</div></div>
 <div class="tw" style="margin-top:14px"><table><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당 %p</th><th class="grp">지금 회화 {len(eps)}편에서 아는 낱말(누적)</th></tr></thead><tbody>{r3}</tbody></table></div>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{rf}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{fmt(END)}위이고, 그 뒤는 학습범위 밖입니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개. 「전체」는 빈도순 위 {fmt(POP)}개 낱말의 등장 횟수 합입니다.</p>
-<h2 style="margin-top:22px">고를 안 — 모집단과 끊는 법</h2><div class="tw"><table><thead><tr><th>모집단</th><th style="text-align:left">끊는 법</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th><th>표 전체에서 덮는 몫</th></tr></thead><tbody>{opts}</tbody></table></div>
+<p class="mut" style="margin-top:10px">학습 범위는 1~{fmt(END)}위이고, 그 뒤는 학습범위 밖입니다.</p>
+<p class="mut" style="margin-top:6px">끊는 법: L0는 1~{ENDS[1]}위로 전체의 {s01:.0f}%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개. 「전체」는 빈도순 위 {fmt(POP)}개 낱말의 등장 횟수 합입니다.</p>
 <p class="mut" style="margin-top:10px">12-01 방식은 L2 · L3 · L4를 나머지의 60 · 70 · 80%에서 끊습니다. 견줄 값: 베트남어 93 · 120 · 525 · 879 · 1,688 · 2,888(12-02 방식), 이탈리아어 38 · 51 · 259 · 847 · 1,075 · 1,389(위 2,500개, 12-01 방식). 빈도표는 포르투갈 제작 작품 176편의 대사 약 155만 낱말을 기본형으로 센 것이고, 5회 이상 나온 기본형이 {fmt(len(FULL))}개입니다.</p></section>
-<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{g1}{leg([('c0', 'L0A'), ('c1', 'L0B'), ('c4', '그 뒤')])}</div>
+<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2><div class="fig">{g1}{leg([('c0', 'L0'), ('c4', '그 뒤')])}</div>
 <p class="mut" style="margin-top:8px">세로는 전체 대사에서 차지하는 누적 몫입니다. 낱말 {ENDS[1]}개가 {s01:.0f}%를 덮습니다.</p></section>
 <section><h2>그래프 2 — L0 제외, {ENDS[1] + 1}위부터 남은 낱말로</h2><div class="fig">{g2}{leg([('c2', 'L1'), ('c4', '그 뒤')])}</div>
 <p class="mut" style="margin-top:8px">L0가 덮는 {s01:.0f}%를 빼고 남은 {100 - s01:.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {ENDS[2]}위가 L1의 끝입니다.</p></section>

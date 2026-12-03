@@ -1,0 +1,37 @@
+{
+ "1": {
+  "text": "Com licença! Pode trazer a conta, por favor?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Vinte e dois? Estava à espera de dezoito. Pode explicar-me?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "São mais quatro euros do pão, das azeitonas e do queijo.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Sim, em Portugal o sistema é simples: se comer, tem de pagar.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "10": {
+  "text": "Não paga. Mas, de facto, comeu o queijo todo.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "É verdade, não tenho desculpa. Estava ótimo.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "12": {
+  "text": "Agora fica a saber para a próxima.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

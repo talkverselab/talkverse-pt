@@ -1,0 +1,389 @@
+{
+ "id": "l2_love_22",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Bruno, estás a ouvir?",
+   "ko": "브루누, 듣고 있어?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bruno, estás atento?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "atento"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Bruno, estás a prestar atenção?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "atenção",
+      "prestar"
+     ]
+    }
+   ],
+   "tl": "Bruno, estás a ouvir?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Sim, sim. Sou todo ouvidos.",
+   "ko": "응, 응. 다 듣고 있어.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sim, sim. Estou a ouvir.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sou todo ouvidos."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, sim. Estou atento.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sou todo ouvidos."
+     ],
+     "out": [
+      "atento"
+     ]
+    }
+   ],
+   "tl": "Sim, sim. Sou todo ouvidos.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "O que é que eu acabei de dizer?",
+   "ko": "내가 방금 뭐라고 했는데?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "O que é que eu disse agora?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "O que é que eu acabei de falar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "O que é que eu disse agora?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Hum… que o jantar estava bom?",
+   "ko": "음… 저녁 맛있었다고?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum... que a comida estava boa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "comida"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hum... que o jantar estava ótimo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum... que o jantar estava ótimo?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Disse que já chega de telemóvel à mesa.",
+   "ko": "밥 먹을 때 폰은 이제 그만하라고 했어.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Disse que já basta de telemóvel à mesa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "já chega de"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Disse que larga já esse telemóvel.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "já chega de"
+     ],
+     "out": [
+      "larga"
+     ]
+    }
+   ],
+   "tl": "Disse que já chega de telemóvel à mesa.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Tens razão. Desculpa, era um caso do trabalho.",
+   "ko": "네 말이 맞아. 미안, 일 문제였어.",
+   "emo": "sad",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tens razão. Desculpa, era uma coisa do trabalho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "caso"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade. Desculpa, era um assunto do trabalho.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "caso"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "É verdade. Desculpa, era um caso do trabalho.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Às dez da noite? Que raio de trabalho é esse?",
+   "ko": "밤 열 시에? 무슨 놈의 일이 그래?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Às dez da noite? Que raio de emprego é esse?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "emprego"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Às dez da noite? Que cena de trabalho é essa?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "raio"
+     ],
+     "out": [
+      "cena"
+     ]
+    }
+   ],
+   "tl": "Às dez da noite? Que raio de trabalho é esse?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Pronto, não era. Estava a ver uma coisa para ti.",
+   "ko": "알았어, 아니었어. 너 줄 거 보고 있었어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pronto, não era. Estava a procurar uma coisa para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto, mentira. Estava a ver aqui uma coisa para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "mentira"
+     ]
+    }
+   ],
+   "tl": "Pronto, não era. Estava a procurar uma coisa para ti.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "draft": "Para mim? Não acredito.",
+   "ko": "나 줄 거? 못 믿겠는데.",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para mim? Não acredito mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Para mim? Estás a brincar.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não acredito."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Para mim? Não acredito mesmo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "draft": "Olha. Bilhetes para o concerto que tu querias.",
+   "ko": "봐. 너 가고 싶어 했던 콘서트 표.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vê lá. Bilhetes para aquele concerto que querias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olha aqui. Bilhetes para o concerto que tu querias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vê lá. Bilhetes para aquele concerto que querias.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "draft": "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala.",
+   "ko": "아, 너무 다정해! 그래도 폰은 가방에 넣어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ai, que fofo! Mas mesmo assim, guarda o telemóvel na mala.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "que querido",
+      "meter"
+     ],
+     "out": [
+      "fofo",
+      "guardar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ai, és um querido! Mas agora guarda o telemóvel na mala.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "que querido",
+      "meter"
+     ],
+     "out": [
+      "guardar"
+     ]
+    }
+   ],
+   "tl": "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "draft": "Já está. Sou todo teu.",
+   "ko": "넣었어. 이제 온전히 네 거야.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já está. Agora sou todo teu.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pronto. Agora estou todo para ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Sou todo teu."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Já está. Agora sou todo teu.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

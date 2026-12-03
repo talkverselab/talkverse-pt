@@ -1,0 +1,32 @@
+{
+ "3": {
+  "text": "Hum. Podias ter dito.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Tens razão. Não volta a acontecer.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Pronto. Desculpa também, fiquei a pensar coisas.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "Que já estavas fart{o|a} de mim.",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Que disparate! Comprei uma coisa para ti hoje.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Não vou dizer. Mas é azul, como tu gostas.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

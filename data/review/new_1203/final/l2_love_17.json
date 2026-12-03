@@ -1,0 +1,382 @@
+{
+ "id": "l2_love_17",
+ "level": "L2",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Então, sabes que dia é hoje?",
+   "ko": "그래서, 오늘 무슨 날인지 알아?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então, sabes que dia é hoje, não sabes?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olha, sabes que dia é hoje?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então, sabes que dia é hoje, não sabes?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Hoje? Hum… quinta-feira?",
+   "ko": "오늘? 음… 목요일?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hoje? Hum... é quinta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "quinta"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Hoje? Deixa-me ver... quinta-feira?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hoje? Deixa-me ver... quinta-feira?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Estás a brincar comigo.",
+   "ko": "장난하는 거지.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás a gozar comigo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar comigo."
+     ],
+     "out": [
+      "gozar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estás a brincar, não estás?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás a brincar comigo."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Estás a brincar comigo.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Espera! Já sei! Faz um ano que nos conhecemos!",
+   "ko": "잠깐! 알았다! 우리 만난 지 1년 됐어!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera! Lembrei-me! Faz um ano que nos conhecemos!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Já sei!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Aguenta! Já sei! Faz um ano que nos conhecemos!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aguentar"
+     ]
+    }
+   ],
+   "tl": "Espera! Já sei! Faz um ano que nos conhecemos!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Hum, e o que é que me compraste?",
+   "ko": "흠, 그래서 나한테 뭐 사 줬어?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum, e o que é que me trouxeste?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum, e o que é que compraste para mim?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum, e o que é que me trouxeste?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "É surpresa. Logo vês.",
+   "ko": "서프라이즈야. 이따 봐.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É surpresa. Já vais ver.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vês"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É segredo. Logo vais saber.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vês"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "É surpresa. Logo vês.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Já descobri: não compraste nada.",
+   "ko": "다 알아냈어. 아무것도 안 샀지.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já percebi: não compraste nada.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "descobrir"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Já sei: não compraste nada nenhum.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "descobrir"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Já descobri: não compraste nada.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Dá-me só uma hora. Por favor.",
+   "ko": "딱 한 시간만 줘. 제발.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Dá-me só uma horinha. Por favor.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Dá-me só uma hora."
+     ],
+     "out": [
+      "horinha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Dá-me só uma hora, sff.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sff"
+     ]
+    }
+   ],
+   "tl": "Dá-me só uma hora, por favor.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "draft": "Calma. Faz um ano amanhã, não hoje.",
+   "ko": "진정해. 1년은 내일이야, 오늘 아니고.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Calma. O aniversário é amanhã, não hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "aniversário"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Relaxa. Faz um ano amanhã, não é hoje.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "relaxa"
+     ]
+    }
+   ],
+   "tl": "Calma. Faz um ano amanhã, não é hoje.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "draft": "Que susto! Quase me mataste do coração!",
+   "ko": "깜짝이야! 심장 멎는 줄 알았잖아!",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que susto! Quase me dás um enfarte!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "enfarte"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Que susto! Quase me matou o coração!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Que susto! Quase me matou o coração!",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "draft": "Para ver a tua cara. Agora tens um dia inteiro.",
+   "ko": "네 반응 보려고. 이제 하루 통째로 있네.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Foi para ver a tua cara. Agora tens o dia todo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "inteiro"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Só para ver a tua cara. Agora tens um dia inteiro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Só para ver a tua cara. Agora tens um dia inteiro.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "draft": "És mesmo terrível. Mas gosto de ti.",
+   "ko": "너 진짜 못됐다. 근데 좋아해.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "És mesmo mau. Mas gosto de ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És mesmo terrível.",
+      "terrível"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "És terrível, a sério. Mas gosto de ti.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "És mesmo terrível."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "És mesmo terrível. Mas gosto de ti.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

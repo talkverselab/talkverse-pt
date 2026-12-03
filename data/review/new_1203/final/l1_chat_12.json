@@ -1,0 +1,270 @@
+{
+ "id": "l1_chat_12",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Logo à noite, filme cá em casa?",
+   "ko": "이따 밤에 우리 집에서 영화 볼래?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Alinhas num filme cá em casa logo à noite?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "alinhas"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Bora ver um filme cá em casa logo?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Logo à noite"
+     ],
+     "out": [
+      "bora"
+     ]
+    }
+   ],
+   "tl": "Vamos ver um filme cá em casa logo à noite?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Boa ideia! Que filme?",
+   "ko": "좋은 생각! 무슨 영화?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Bora! Qual é o filme?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Boa ideia!"
+     ],
+     "out": [
+      "bora"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Top! Que filme é que vemos?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Boa ideia!"
+     ],
+     "out": [
+      "top"
+     ]
+    }
+   ],
+   "tl": "Boa ideia! Qual é o filme?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Um de terror. Dizem que é bué assustador.",
+   "ko": "공포 영화. 엄청 무섭대.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um de terror. Dizem que dá imenso medo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Um de terror. Dizem que é super assustador.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "super"
+     ]
+    }
+   ],
+   "tl": "Um de terror. Dizem que dá muito medo.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Terror? Hum… não sou grande fã.",
+   "ko": "공포? 음… 별로 안 좋아하는데.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Terror? Hum... não curto muito.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "não sou grande fã"
+     ],
+     "out": [
+      "curto"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Terror? Epá... não é bem a minha cena.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "não sou grande fã"
+     ],
+     "out": [
+      "cena",
+      "epá"
+     ]
+    }
+   ],
+   "tl": "Terror? Hum… não sou grande fã.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Tens medo, {name}?",
+   "ko": "무서워, {name}?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estás com medo, {name}?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tens medo"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tens medo, é? {name}.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tens medo, {name}?",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Eu? Nada! Só prefiro comédias.",
+   "ko": "내가? 전혀! 그냥 코미디가 더 좋을 뿐이야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu? De maneira nenhuma! Só gosto mais de comédias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "maneira"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Eu? Nada disso! É que prefiro comédias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu? Nada disso! É que prefiro comédias.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Está bem. Eu seguro a tua mão.",
+   "ko": "알았어. 내가 손 잡아 줄게.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. Eu seguro-te a mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ok. Eu dou-te a mão.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "seguro"
+     ],
+     "out": [
+      "ok"
+     ]
+    }
+   ],
+   "tl": "Tudo bem. Eu seguro-te a mão.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então… pode ser terror.",
+   "ko": "그럼… 공포도 괜찮아.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então... pronto, pode ser terror.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então... bora lá ver terror.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "pode ser"
+     ],
+     "out": [
+      "bora"
+     ]
+    }
+   ],
+   "tl": "Então... pronto, pode ser terror.",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

@@ -25,8 +25,8 @@
   {
    "n": 4,
    "speaker": "A",
-   "tl": "Às nove da noite? Levo uma garrafa de vinho.",
-   "ko": "밤 아홉 시? 와인 한 병 가져갈게.",
+   "tl": "Às nove da noite? Levo uma sobremesa.",
+   "ko": "밤 아홉 시? 디저트 가져갈게.",
    "emo": "cheerful"
   },
   {
@@ -60,8 +60,8 @@
   {
    "n": 9,
    "speaker": "B",
-   "tl": "É uma festa com caixas! No fim há pizza e cerveja.",
-   "ko": "상자 있는 파티야! 끝나면 피자랑 맥주도 있어.",
+   "tl": "É uma festa com caixas! No fim há pizza e sumos.",
+   "ko": "상자 있는 파티야! 끝나면 피자랑 주스도 있어.",
    "emo": "cheerful"
   },
   {

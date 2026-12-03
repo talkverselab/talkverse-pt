@@ -1,0 +1,47 @@
+{
+ "1": {
+  "text": "Desculpa, este elétrico vai para Belém?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Vai, sim. Eu também vou para lá. Segue-me.",
+  "from": "draft",
+  "base": null
+ },
+ "4": {
+  "text": "Não és de Lisboa? Julgava que sim.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+  "from": "draft",
+  "base": null
+ },
+ "7": {
+  "text": "A sério? Era ótimo!",
+  "from": "draft",
+  "base": null
+ },
+ "8": {
+  "text": "Então saímos na mesma paragem.",
+  "from": "draft",
+  "base": null
+ },
+ "10": {
+  "text": "Boa desculpa.",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Não é desculpa nenhuma. É estratégia.",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Pronto, gosto da estratégia. Dá cá o telemóvel.",
+  "from": "draft",
+  "base": null
+ }
+}

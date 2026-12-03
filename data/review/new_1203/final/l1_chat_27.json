@@ -1,0 +1,250 @@
+{
+ "id": "l1_chat_27",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Olá, vizinho! É meia-noite. Ainda estás a tocar?",
+   "ko": "안녕, 이웃! 자정이야. 아직도 연주해?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá, vizinho! Já é meia-noite. Ainda estás a tocar?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ei, vizinho! Já são doze. Ainda estás a tocar guitarra?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "doze",
+      "guitarra"
+     ]
+    }
+   ],
+   "tl": "Olá, vizinho! Já é meia-noite. Ainda estás a tocar?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Desculpa! Ouve-se muito?",
+   "ko": "미안! 많이 들려?",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa! Está a ouvir-se muito?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Ouve-se muito?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ups, desculpa! Ouve-se muito aí?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ups"
+     ]
+    }
+   ],
+   "tl": "Desculpa! Ouve-se muito aí?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "Um bocadinho. Amanhã tenho aula às oito.",
+   "ko": "좀. 내일 여덟 시에 수업 있어.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um pouco. Tenho aula amanhã às oito.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Sim, ouve-se. É que amanhã tenho aula às oito.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Um pouco. Tenho aula amanhã às oito.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Tens razão. Paro já.",
+   "ko": "맞아. 지금 바로 그만할게.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tens razão. Vou parar agora mesmo.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Paro já."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "É verdade. Paro já.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade. Paro já.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Obrigad{o|a}. A música era bonita, na verdade.",
+   "ko": "고마워. 사실 음악은 좋았어.",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Obrigad{o|a}. Mas a música era gira, na verdade.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "giro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Obrigad{o|a}. Na verdade, a música era bem bonita.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Obrigad{o|a}. Na verdade, a música era bem bonita.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "A sério? Era uma canção nova minha.",
+   "ko": "진짜? 내가 새로 만든 노래였어.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? É que era uma música nova minha.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "canção"
+     ],
+     "out": [
+      "música"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Mesmo? Era uma composição nova minha.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "canção"
+     ],
+     "out": [
+      "composição"
+     ]
+    }
+   ],
+   "tl": "A sério? É que era uma canção nova minha.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Então toca outra vez amanhã. Mas mais cedo!",
+   "ko": "그럼 내일 또 쳐 줘. 대신 좀 일찍!",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então toca amanhã outra vez. Mas mais cedo!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Então amanhã toca outra vez, mas mais cedo!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então toca amanhã outra vez. Mas mais cedo!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Combinado. Às sete, na varanda?",
+   "ko": "좋아. 일곱 시, 베란다에서?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Combinado. Às sete, na varanda então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Está combinado. Às sete, na varanda?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Combinado. Às sete, na varanda então?",
+   "src": "gemma",
+   "base": 0
+  }
+ ]
+}

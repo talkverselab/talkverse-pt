@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Ontem foi bué fixe. Passou tão depressa.",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Também achei. Já tenho saudades.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Sábado. Mas desta vez escolho eu.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Quase isso. Vamos andar de bicicleta junto ao rio.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "11": {
+  "text": "Não há problema. Vou ao teu lado o tempo todo.",
+  "from": "draft",
+  "base": null
+ }
+}

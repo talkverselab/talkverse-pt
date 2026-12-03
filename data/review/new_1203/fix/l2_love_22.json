@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Bruno, estás a ouvir?",
+  "from": "draft",
+  "base": null
+ },
+ "2": {
+  "text": "Sim, sim. Sou todo ouvidos.",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Disse que já chega de telemóvel à mesa.",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "É verdade. Desculpa, era um caso do trabalho.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Às dez da noite? Que raio de trabalho é esse?",
+  "from": "draft",
+  "base": null
+ },
+ "11": {
+  "text": "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala.",
+  "from": "draft",
+  "base": null
+ }
+}

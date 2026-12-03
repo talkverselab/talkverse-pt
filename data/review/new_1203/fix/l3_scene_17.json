@@ -1,0 +1,47 @@
+{
+ "1": {
+  "text": "Rui, há um bolo na cozinha do escritório. Importas-te que eu coma uma fatia?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "3": {
+  "text": "Esse. Aliás, já comi. Estava muito bom.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Estás a brincar! É para os anos da chefe!",
+  "from": "draft",
+  "base": null
+ },
+ "5": {
+  "text": "Para os anos da chefe? Não me disse ninguém! Que cena!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Era surpresa. A festa começa daqui a dez minutos, no final da reunião.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "Calma. Viramos o bolo para o outro lado.",
+  "from": "draft",
+  "base": null
+ },
+ "12": {
+  "text": "Mas cortas tu o bolo. Assim ninguém vê o buraco.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "13": {
+  "text": "Está combinado. E dou-te a fatia maior.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "14": {
+  "text": "Fazes bem. O meu silêncio tem um preço!",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

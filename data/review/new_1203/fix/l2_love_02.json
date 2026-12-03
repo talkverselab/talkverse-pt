@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Olá outra vez! O costume? Queres o galão?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Às seis, quando o patrão regressar. Porquê?",
+  "from": "draft",
+  "base": null
+ },
+ "6": {
+  "text": "Queria perguntar se queres ir beber qualquer coisa. Sem pressão, ok?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Estás a brincar? Há duas semanas que quero perguntar o mesmo.",
+  "from": "draft",
+  "base": null
+ },
+ "9": {
+  "text": "Tive vergonha. E tu pedes e vais embora tão depressa!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "11": {
+  "text": "Fica combinado. E o galão hoje é por minha conta.",
+  "from": "draft",
+  "base": null
+ }
+}
