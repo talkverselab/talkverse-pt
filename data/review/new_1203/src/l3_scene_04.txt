@@ -1,0 +1,22 @@
+=== l3_scene_04 | L3 | 약국에서 햇볕 화상 크림을 사는데 선크림은 얼굴에만 바름
+cast: A={name} · B=Teresa, 여, 동네 약국 약사, 40대
+scene: 약국 카운터 — 손님과 약사 사이(존댓말)
+1 | B | Boa tarde. **Em que posso ajudar?** | 안녕하세요. 뭘 도와드릴까요? | polite
+2 | A | Boa tarde. Tem alguma coisa para a pele queimada do sol? | 안녕하세요. 햇볕에 탄 피부에 바르는 거 있어요? | polite
+3 | B | Tenho, sim. Deixe-me ver… Ai, está mesmo vermelh{o|a}! | 있어요. 어디 봐요… 아이고, 정말 빨갛네요! | surprised
+4 | A | Pois. Ontem adormeci na praia. | 네. 어제 해변에서 잠들어 버렸어요. | flustered
+5 | B | Quanto tempo esteve ao sol? | 햇볕에 얼마나 계셨어요? | worried
+6 | A | Três horas, mais ou menos. **Foi sem querer.** | 세 시간쯤이요. 일부러 그런 건 아니에요. | flustered
+7 | B | Três horas! E pôs protetor? | 세 시간이요! 선크림은 바르셨어요? | surprised
+8 | A | Pus… mas só na cara. | 발랐죠… 근데 얼굴에만요. | shy
+9 | B | Então a cara está ótima e o resto não. | 그럼 얼굴은 멀쩡하고 나머지가 문제네요. | amused
+10 | A | Exatamente. As costas doem muito. | 바로 그거예요. 등이 엄청 아파요. | sad
+11 | B | Ponha este creme três vezes por dia e beba muita água. | 이 크림을 하루 세 번 바르시고 물 많이 드세요. | gentle
+12 | A | E posso ir à praia amanhã? | 내일 해변 가도 돼요? | polite
+13 | B | **Nem pensar!** Pelo menos dois dias à sombra. | 절대 안 돼요! 적어도 이틀은 그늘에 계세요. | annoyed
+14 | A | Está bem, senhora doutora. **Fica prometido.** | 알겠어요, 약사님. 약속할게요. | shy
+expr: Em que posso ajudar? | Pergunta educada de quem atende o cliente. | 뭘 도와드릴까요?
+expr: Foi sem querer. | Não foi de propósito. | 일부러 그런 건 아니에요.
+expr: Nem pensar! | Não, de maneira nenhuma. | 절대 안 돼요!
+expr: Fica prometido. | Prometo que vou fazer isso. | 약속할게요.
+dict: 6,11

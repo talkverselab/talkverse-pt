@@ -1,0 +1,17 @@
+=== l1_chat_07 | L1 | 시험이 모레라는 친구, 알고 보니 잘못 본 것
+cast: A={name} · B=Pedro, 남, 같은 수업 듣는 덜렁이 친구
+scene: 메신저 — 시험 날짜를 두고 둘이 한바탕 놀람
+1 | B | Estás a estudar para o exame de sexta? | 금요일 시험 공부하고 있어? | neutral
+2 | A | Sexta? **Não é para a semana?** | 금요일? 다음 주 아니야? | surprised
+3 | B | Não, é esta sexta. Daqui a dois dias. | 아니, 이번 금요일. 이틀 뒤야. | worried
+4 | A | **Estou tramad{o|a}.** Não estudei nada! | 나 망했다. 하나도 공부 안 했어! | worried
+5 | B | Calma, calma. Deixa-me ver outra vez. | 진정, 진정. 다시 한번 볼게. | flustered
+6 | A | Diz-me que te enganaste, **vá lá**! | 네가 잘못 본 거라고 해 줘, 제발! | worried
+7 | B | **Enganei-me.** É sexta da próxima semana. | 내가 잘못 봤어. 다음 주 금요일이야. | flustered
+8 | A | Pedro! **Quase morri de susto.** | 페드루! 놀라서 죽는 줄 알았잖아. | annoyed
+expr: Não é para a semana? | Não é na próxima semana? | 다음 주 아니야?
+expr: Estou tramad{o|a}. | Estou com um problema sério. | 나 망했다.
+expr: vá lá | Por favor, anda; usa-se para pedir com força. | 제발, 좀
+expr: Enganei-me. | Fiz um erro. | 내가 잘못 알았어.
+expr: Quase morri de susto. | Fiquei com muito medo de repente. | 놀라서 죽는 줄 알았어.
+dict: 3,7

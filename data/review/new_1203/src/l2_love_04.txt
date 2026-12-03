@@ -1,0 +1,21 @@
+=== l2_love_04 | L2 | 저녁 메뉴 못 정하는 커플 — 알고 보니 테스트였음
+cast: A={name} · B=João, 남, 사귄 지 반년 된 애인
+scene: 퇴근 후 길거리 — 어디서 저녁 먹을지 정하는 중
+1 | B | Então, onde é que vamos jantar? | 그래서, 저녁 어디서 먹을까? | neutral
+2 | A | **Tanto faz.** Escolhe tu. | 아무 데나. 네가 골라. | neutral
+3 | B | Pizza? | 피자? | cheerful
+4 | A | Hum… comi pizza ontem. | 음… 어제 피자 먹었어. | neutral
+5 | B | Sushi, então? | 그럼 스시? | neutral
+6 | A | Está muito frio para sushi, não achas? | 스시 먹기엔 너무 춥지 않아? | worried
+7 | B | Disseste "tanto faz"! **Decide-te lá!** | "아무 데나"라며! 좀 정해! | annoyed
+8 | A | Pronto, pronto. Aquela tasca ao pé da tua casa? | 알았어, 알았어. 너희 집 근처 그 작은 식당? | flustered
+9 | B | **Era mesmo o que eu queria dizer.** | 딱 내가 말하려던 거야. | amused
+10 | A | Então porque é que perguntaste? | 그럼 왜 물어봤어? | surprised
+11 | B | Para ver se me conheces bem. **Passaste no teste.** | 네가 날 잘 아는지 보려고. 테스트 통과야. | teasing
+12 | A | **Que malandro!** Vá, tenho fome. | 이 능구렁이! 가자, 배고파. | amused
+expr: Tanto faz. | Quer dizer que as duas coisas são iguais para mim. | 아무거나 상관없어.
+expr: Decide-te lá! | Pedimos à pessoa para escolher de uma vez. | 좀 정해!
+expr: Era mesmo o que eu queria dizer. | Quer dizer que pensei a mesma coisa. | 딱 내가 하려던 말이야.
+expr: Passaste no teste. | Fizeste bem o que eu queria ver. | 테스트 통과야.
+expr: Que malandro! | Diz-se a brincar a alguém que fez uma partida. | 이 능구렁이!
+dict: 6,11

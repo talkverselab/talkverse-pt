@@ -1,0 +1,21 @@
+=== l2_love_27 | L2 | 새벽 한 시 "안 자?" — 계단에서 잡은 손 이야기
+cast: A={name} · B=Hugo, 남, 오늘 박물관에 같이 간 썸 상대
+scene: 새벽 채팅 — 첫 데이트 끝나고 둘 다 잠 못 듦
+1 | B | Estás acordad{o|a}? | 안 자? | shy
+2 | A | Estou. **Não consigo dormir.** E tu? | 응. 잠이 안 와. 너는? | neutral
+3 | B | Também não. Estava a pensar em hoje. | 나도. 오늘 생각하고 있었어. | shy
+4 | A | No museu? **Foi giro**, não foi? | 박물관? 재밌었지, 그치? | cheerful
+5 | B | Foi. Mas não estava a pensar no museu. | 응. 근데 박물관 생각한 건 아니야. | shy
+6 | A | Então em quê? | 그럼 뭐? | surprised
+7 | B | Em quando me deste a mão nas escadas. | 계단에서 네가 내 손 잡았을 때. | shy
+8 | A | Ah, isso foi para não caíres! | 아, 그건 너 안 넘어지게 하려고! | flustered
+9 | B | Hum, **tu é que sabes**. Mas depois não a largaste. | 흠, 네가 그렇다면야. 근데 그 뒤로 안 놓더라. | teasing
+10 | A | …Pois não. **Não me apeteceu largar.** | …안 놨지. 놓기 싫었어. | shy
+11 | B | Ainda bem. Amanhã há mais escadas? | 다행이다. 내일도 계단 있어? | teasing
+12 | A | Arranjo umas. **Boa noite**, Hugo. | 찾아볼게. 잘 자, 우구. | gentle
+expr: Não consigo dormir. | Quer dizer que o sono não vem. | 잠이 안 와.
+expr: Foi giro | Quer dizer que foi divertido. | 재밌었어
+expr: tu é que sabes | Quer dizer "se tu dizes, está bem", com dúvida. | 네가 그렇다면야
+expr: Não me apeteceu largar. | Quer dizer que eu não queria soltar. | 놓기 싫었어.
+expr: Boa noite | Diz-se antes de dormir. | 잘 자
+dict: 3,7

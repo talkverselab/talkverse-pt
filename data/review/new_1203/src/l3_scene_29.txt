@@ -1,0 +1,23 @@
+=== l3_scene_29 | L3 | 자전거로 성까지 간다고 했다가 「일곱 언덕」 얘기를 들음
+cast: A={name} · B=Filipe, 남, 자전거 대여점 직원, 20대
+scene: 강변 자전거 대여점 — 손님과 직원(존댓말)
+1 | A | Bom dia. Queria alugar uma bicicleta elétrica para o dia todo. | 안녕하세요. 전기 자전거를 하루 종일 빌리고 싶어요. | polite
+2 | B | Bom dia. **Lamento**, as elétricas já acabaram. Só temos normais. | 안녕하세요. 죄송하지만 전기 자전거는 다 나갔어요. 일반 자전거만 있어요. | polite
+3 | A | Não faz mal. Quero ir até ao castelo e depois a Alfama. | 괜찮아요. 성까지 갔다가 알파마로 가고 싶어요. | cheerful
+4 | B | De bicicleta normal? Ao castelo? | 일반 자전거로요? 성까지요? | surprised
+5 | A | Sim. **Estou em forma.** Vou ao ginásio. | 네. 체력 좋아요. 헬스 다니거든요. | cheerful
+6 | B | Lisboa é a cidade das sete colinas. **Boa sorte com isso.** | 리스본은 일곱 언덕의 도시예요. 행운을 빌게요. | teasing
+7 | A | Sete? Pensava que eram só uma ou duas. | 일곱 개요? 한두 개인 줄 알았어요. | surprised
+8 | B | Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano. | 하나 제안해도 될까요? 강변 따라 벨렝까지 가세요. 다 평지예요. | gentle
+9 | A | E é bonito? | 예뻐요? | polite
+10 | B | Muito. Rio, sol, e pastéis de nata no fim. | 아주요. 강, 햇살, 그리고 끝엔 에그타르트까지. | cheerful
+11 | A | **Assim já me convence.** Quanto custa? | 그렇게 말씀하시니 끌리네요. 얼마예요? | amused
+12 | B | Quinze euros por dia, com capacete e cadeado. | 하루 15유로예요, 헬멧이랑 자물쇠 포함이요. | neutral
+13 | A | Perfeito. E o castelo fica para amanhã… de elétrico. | 완벽해요. 성은 내일로… 트램 타고요. | amused
+14 | B | **Essa é a melhor ideia do dia!** | 오늘 들은 것 중 최고의 생각이네요! | cheerful
+expr: Lamento | Tenho pena, peço desculpa. | 죄송하지만
+expr: Estou em forma. | Tenho boa condição física. | 체력 좋아요.
+expr: Boa sorte com isso. | Dito com ironia: vai ser muito difícil. | 행운을 빌게요.
+expr: Assim já me convence. | Com essa razão, eu aceito. | 그렇게 말씀하시니 끌리네요.
+expr: Essa é a melhor ideia do dia! | Elogio a uma decisão muito boa. | 오늘 최고의 생각이네요!
+dict: 8,12

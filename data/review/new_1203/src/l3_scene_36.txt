@@ -1,0 +1,24 @@
+=== l3_scene_36 | L3 | 젤라토 가게에서 「레몬」이 「멜론」으로 들림
+cast: A={name} · B=Beatriz, 여, 젤라토 가게 직원, 20대
+scene: 더운 오후의 젤라토 가게 — 손님과 직원(존댓말)
+1 | B | Olá, boa tarde! **Já escolheu?** | 안녕하세요! 고르셨어요? | cheerful
+2 | A | Já. Um cone com duas bolas: chocolate e limão. | 네. 콘에 두 스쿱이요. 초콜릿이랑 레몬. | cheerful
+3 | B | Chocolate e melão. **É para já!** | 초콜릿이랑 멜론이요. 바로 드릴게요! | cheerful
+4 | A | Obrigad{o|a}. Hum… isto é limão? | 고맙습니다. 음… 이거 레몬 맞아요? | surprised
+5 | B | Não, é melão. Pediu melão, não pediu? | 아니요, 멜론이에요. 멜론 시키셨잖아요? | neutral
+6 | A | Não, eu disse limão. Li-mão. | 아니요, 레몬이라고 했어요. 리-망. | annoyed
+7 | B | **Ai, que confusão!** Melão, limão… parecem iguais. | 아, 헷갈렸네요! 멜랑, 리망… 똑같이 들려요. | flustered
+8 | A | Pois parecem. Mas… o melão até é bom. | 그러네요. 근데… 멜론도 은근 맛있네요. | amused
+9 | B | Quer trocar? É num instante. | 바꿔 드릴까요? 금방이에요. | polite
+10 | A | Não, fico com este. **Foi um bom engano.** | 아니요, 이걸로 할게요. 잘된 실수네요. | cheerful
+11 | B | Então ofereço-lhe uma bola de limão também. É por conta da casa. | 그럼 레몬도 한 스쿱 드릴게요. 서비스예요. | gentle
+12 | A | Três bolas? **Que maravilha!** | 세 스쿱이요? 최고예요! | excited
+13 | B | Mas coma depressa. Está muito calor hoje. | 근데 빨리 드세요. 오늘 엄청 더워요. | teasing
+14 | A | Não se preocupe. **Isso eu sei fazer!** | 걱정 마세요. 그건 자신 있어요! | amused
+expr: Já escolheu? | Pergunta para saber se o cliente já decidiu. | 고르셨어요?
+expr: É para já! | Vou fazer imediatamente. | 바로 드릴게요!
+expr: Ai, que confusão! | Diz-se quando percebemos que houve um erro. | 아, 헷갈렸네요!
+expr: Foi um bom engano. | O erro acabou por ser bom. | 잘된 실수네요.
+expr: Que maravilha! | Que coisa ótima! | 최고예요!
+expr: Isso eu sei fazer! | Essa tarefa é fácil para mim. | 그건 자신 있어요!
+dict: 5,13

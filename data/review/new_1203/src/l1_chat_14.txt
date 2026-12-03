@@ -1,0 +1,16 @@
+=== l1_chat_14 | L1 | 아침 일곱 시 달리기, 아침밥에 넘어감
+cast: A={name} · B=Ana, 여, 아침 운동을 좋아하는 부지런한 친구
+scene: 메신저 — 토요일 밤, 친구가 일요일 아침 달리기를 제안함
+1 | B | Amanhã vamos correr às sete? | 내일 일곱 시에 달리기할래? | cheerful
+2 | A | Às sete da manhã? **Nem pensar!** | 아침 일곱 시? 절대 안 돼! | surprised
+3 | B | Vá, **é bom para a saúde**! | 에이, 건강에 좋잖아! | cheerful
+4 | A | Ao domingo eu durmo até ao meio-dia. | 일요일엔 나 열두 시까지 자. | annoyed
+5 | B | Depois da corrida há pequeno-almoço. **Eu pago.** | 다 뛰고 아침 먹자. 내가 살게. | teasing
+6 | A | Com torradas e galão? | 토스트랑 갈랑도? | cheerful
+7 | B | Torradas, galão, pastéis de nata. Tudo. | 토스트, 갈랑, 에그타르트. 전부 다. | teasing
+8 | A | Pronto, **convenceste-me**. Mas só corro dez minutos. | 알았어, 넘어갔다. 근데 십 분만 뛸 거야. | amused
+expr: Nem pensar! | Não, de maneira nenhuma! | 절대 안 돼!
+expr: é bom para a saúde | Faz bem ao corpo. | 건강에 좋아
+expr: Eu pago. | A conta é minha. | 내가 살게.
+expr: convenceste-me | Fizeste-me mudar de ideia. | 넘어갔다, 설득당했어
+dict: 4,5

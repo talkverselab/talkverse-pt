@@ -1,0 +1,23 @@
+=== l3_scene_07 | L3 | 식당에서 「폴부」를 닭고기인 줄 알고 주문함
+cast: A={name} · B=Diogo, 남, 동네 식당 웨이터, 30대
+scene: 저녁 시간 작은 포르투갈 식당 — 손님과 웨이터(존댓말)
+1 | B | Boa noite. Já escolheu? | 안녕하세요. 고르셨어요? | polite
+2 | A | Boa noite. Acho que sim. Queria o polvo à lagareiro. | 안녕하세요. 네. '폴부 아 라가레이루' 주세요. | polite
+3 | B | **Excelente escolha.** É o prato da casa. | 탁월한 선택이세요. 저희 대표 요리예요. | cheerful
+4 | A | Ótimo. Adoro frango. | 좋네요. 저 닭고기 엄청 좋아해요. | cheerful
+5 | B | Frango? Desculpe, mas polvo não é frango. | 닭고기요? 죄송한데, 폴부는 닭이 아니에요. | surprised
+6 | A | Não? Então o que é? | 아니에요? 그럼 뭔데요? | surprised
+7 | B | É um animal do mar com oito braços. | 다리 여덟 개 달린 바다 동물이에요. | amused
+8 | A | Ah, **já percebi!** Confundi as palavras. | 아, 이제 알겠어요! 단어를 헷갈렸네요. | flustered
+9 | B | Acontece muito. Quer mudar para frango grelhado? | 자주 그래요. 닭구이로 바꾸시겠어요? | gentle
+10 | A | Não, vou experimentar o polvo. **Quem não arrisca não petisca.** | 아니요, 문어 먹어 볼래요. 모험을 해야 맛있는 것도 먹죠. | cheerful
+11 | B | Boa! E para beber? | 좋아요! 음료는요? | cheerful
+12 | A | Um copo de vinho branco e uma garrafa de água, por favor. | 화이트 와인 한 잔이랑 물 한 병 주세요. | polite
+13 | B | Com gás ou sem gás? | 탄산수로 드릴까요, 일반 물로 드릴까요? | neutral
+14 | A | Sem gás. E se não gostar do polvo, **a culpa é sua!** | 일반 물이요. 그리고 문어가 맛없으면 웨이터님 책임이에요! | teasing
+15 | B | Combinado. Mas vai gostar, garanto. | 좋아요. 근데 맛있으실 거예요, 장담해요. | amused
+expr: Excelente escolha. | Elogio a quem escolheu bem. | 탁월한 선택이세요.
+expr: já percebi! | Agora entendo. | 이제 알겠어요!
+expr: Quem não arrisca não petisca. | Quem não experimenta coisas novas não ganha nada. | 모험을 해야 얻는 게 있다.
+expr: a culpa é sua! | O responsável é você. | 당신 책임이에요!
+dict: 9,12

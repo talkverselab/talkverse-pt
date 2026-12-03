@@ -1,0 +1,21 @@
+=== l2_love_18 | L2 | 트램에서 길 묻던 사람이 번호를 달라고 — "핑계 아니야, 전략이야"
+cast: A={name} · B=Teresa, 여, 포르투에서 일주일 놀러 온 20대
+scene: 리스본 노란 트램 안 — 처음 보는 또래가 길을 물음
+1 | B | Desculpa, este elétrico vai para Belém? | 저기, 미안한데 이 트램 벨렝 가? | polite
+2 | A | Vai, sim. Eu também vou para lá. | 응, 가. 나도 거기 가. | polite
+3 | B | Ainda bem! **Estou um bocado perdida.** | 다행이다! 나 좀 길을 잃었거든. | cheerful
+4 | A | Não és de Lisboa? | 리스본 사람 아니야? | neutral
+5 | B | Sou do Porto. Vim cá por uma semana. | 포르투 사람이야. 일주일 놀러 왔어. | cheerful
+6 | A | Posso mostrar-te a melhor pastelaria de lá. | 거기서 제일 맛있는 빵집 알려 줄 수 있어. | shy
+7 | B | A sério? **Era ótimo!** | 진짜? 그럼 너무 좋지! | excited
+8 | A | Então saímos na mesma paragem. | 그럼 같은 정거장에서 내리자. | cheerful
+9 | B | Espera, tens o meu número? Para não me perder outra vez. | 잠깐, 내 번호 있어? 또 길 안 잃게. | teasing
+10 | A | **Boa desculpa.** | 좋은 핑계네. | amused
+11 | B | **Não é desculpa nenhuma.** É estratégia. | 핑계 아니야. 전략이야. | teasing
+12 | A | Pronto, gosto da estratégia. **Dá cá** o telemóvel. | 좋아, 그 전략 마음에 들어. 폰 줘 봐. | shy
+expr: Estou um bocado perdida. | Quer dizer que não sei bem onde estou (uma mulher fala). | 나 좀 길을 잃었어.
+expr: Era ótimo! | Resposta feliz a uma boa ideia. | 그럼 너무 좋지!
+expr: Boa desculpa. | Diz-se a brincar quando a razão parece inventada. | 좋은 핑계네.
+expr: Não é desculpa nenhuma. | Quer dizer que a razão é verdadeira. | 핑계 아니야.
+expr: Dá cá | Pedimos para a pessoa nos dar uma coisa. | 이리 줘
+dict: 5,8

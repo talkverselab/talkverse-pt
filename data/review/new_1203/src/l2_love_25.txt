@@ -1,0 +1,21 @@
+=== l2_love_25 | L2 | 온라인인데 답장 안 한 나 — 서운한 애인에게 파란 선물 예고
+cast: A={name} · B=Ricardo, 남, 사귄 지 넉 달 된 애인
+scene: 저녁 채팅 — 한 시간 동안 답이 없던 A 에게 히까르두가 서운해함
+1 | B | Estavas online há uma hora e não respondeste. | 한 시간 전에 접속해 있었는데 답 안 했네. | annoyed
+2 | A | Desculpa! Estava nas compras com a minha irmã. | 미안! 여동생이랑 쇼핑하고 있었어. | flustered
+3 | B | Hum. **Podias ter dito.** | 흠. 말이라도 해 주지. | annoyed
+4 | A | Tens razão. **Não volta a acontecer.** | 네 말 맞아. 다신 안 그럴게. | gentle
+5 | B | Pronto. Desculpa também, **fiquei a pensar** coisas. | 알았어. 나도 미안, 괜한 생각 했어. | sad
+6 | A | Que coisas? | 무슨 생각? | surprised
+7 | B | Que já estavas fart{o|a} de mim. | 네가 나한테 질렸나 하고. | sad
+8 | A | **Que disparate!** Comprei uma coisa para ti hoje. | 말도 안 돼! 오늘 너 줄 거 샀어. | gentle
+9 | B | A sério? O quê? | 진짜? 뭔데? | surprised
+10 | A | Não digo. Mas é azul, como tu gostas. | 말 안 할래. 근데 파란색이야, 너 좋아하는. | teasing
+11 | B | Agora vou ficar a noite toda a pensar nisso! | 이제 밤새 그 생각만 하겠다! | excited
+12 | A | **Bem feito.** Assim pensas em mim. | 쌤통이다. 그러면 내 생각 하잖아. | teasing
+expr: Podias ter dito. | Quer dizer que a pessoa devia ter avisado. | 말이라도 해 주지.
+expr: Não volta a acontecer. | Prometo que não faço isto outra vez. | 다신 안 그럴게.
+expr: fiquei a pensar | Quer dizer que a ideia não me saiu da cabeça. | 계속 생각했어
+expr: Que disparate! | Quer dizer que a ideia não faz sentido nenhum. | 말도 안 돼!
+expr: Bem feito. | Diz-se a brincar quando a pessoa merece. | 쌤통이다.
+dict: 4,10

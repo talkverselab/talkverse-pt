@@ -1,0 +1,21 @@
+=== l2_love_11 | L2 | 실수로 보낸 음성 메시지 — 고백이 다 들려 버림
+cast: A={name} · B=Joana, 여, 같은 수업 듣는 친구(썸 타는 중)
+scene: 밤 채팅 — 조아나가 언니에게 보내려던 음성 메시지를 A 에게 잘못 보냄
+1 | B | Ai, não! Mandei-te um áudio sem querer. | 아, 안 돼! 실수로 음성 메시지 보냈어. | flustered
+2 | A | Já ouvi. **Tarde demais.** | 벌써 들었어. 너무 늦었어. | teasing
+3 | B | Não! Ouviste tudo? | 안 돼! 다 들었어? | flustered
+4 | A | Tudo. Estavas a falar com a tua irmã sobre alguém… | 다. 언니한테 누구 얘기하고 있더라… | teasing
+5 | B | **Não faço ideia** do que estás a falar. | 무슨 말인지 하나도 모르겠는데. | flustered
+6 | A | "Tem uns olhos lindos e ri-se bué." Quem é? | "눈이 예쁘고 엄청 잘 웃어." 누구야? | amused
+7 | B | Um colega. **Não tem nada a ver contigo.** | 그냥 동기야. 너랑은 아무 상관 없어. | flustered
+8 | A | Pena. Eu também me rio bué. | 아쉽다. 나도 엄청 잘 웃는데. | teasing
+9 | B | …Está bem, eras tu. **Pronto, já disse.** | …그래, 너였어. 됐지, 말했어. | shy
+10 | A | Eu sei. Ouvi o meu nome no fim. | 알아. 마지막에 내 이름 들었거든. | gentle
+11 | B | **Que vergonha!** Vou esconder-me para sempre. | 창피해! 평생 숨어 있을래. | flustered
+12 | A | Não vale. Amanhã quero ouvir isso ao vivo. | 그건 반칙이야. 내일 직접 듣고 싶어. | gentle
+expr: Tarde demais. | Quer dizer que já não dá para mudar. | 너무 늦었어.
+expr: Não faço ideia | Quer dizer que não sei nada sobre isso. | 전혀 모르겠어
+expr: Não tem nada a ver contigo. | Quer dizer que o assunto não é sobre ti. | 너랑은 아무 상관 없어.
+expr: Pronto, já disse. | Diz-se depois de contar algo difícil. | 됐지, 말했어.
+expr: Que vergonha! | Diz-se quando ficamos com a cara vermelha. | 창피해!
+dict: 4,10

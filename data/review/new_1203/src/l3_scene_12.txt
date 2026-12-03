@@ -1,0 +1,24 @@
+=== l3_scene_12 | L3 | 미용실에서 원하는 머리 사진 대신 고양이 사진을 보여 줌
+cast: A={name} · B=Patrícia, 여, 동네 미용사, 40대
+scene: 동네 미용실 의자 — 손님과 미용사(존댓말)
+1 | B | Olá! Sente-se aqui. **O que vamos fazer hoje?** | 안녕하세요! 여기 앉으세요. 오늘 어떻게 해 드릴까요? | cheerful
+2 | A | Quero cortar só as pontas. Não muito. | 끝만 조금 다듬고 싶어요. 많이는 말고요. | polite
+3 | B | Só as pontas. E tem alguma ideia de estilo? | 끝만요. 생각해 두신 스타일 있으세요? | neutral
+4 | A | Tenho uma fotografia. Espere… aqui está. | 사진이 있어요. 잠깐만요… 여기요. | cheerful
+5 | B | Hum… isto é um gato. | 음… 이건 고양이인데요. | amused
+6 | A | O quê? Ai, **enganei-me na fotografia!** É o meu gato. | 네? 아, 사진 잘못 보여 드렸네요! 우리 고양이예요. | flustered
+7 | B | É muito giro. Mas o corte dele é um bocado difícil. | 엄청 귀엽네요. 근데 이 친구 스타일은 좀 어려워요. | teasing
+8 | A | Pois, ele tem pelo por todo o lado. Pronto, esta é a certa. | 그렇죠, 털이 사방에 있으니까. 자, 이게 맞는 사진이에요. | amused
+9 | B | Ah, isto sim. Mais curto à frente e comprido atrás? | 아, 이거네요. 앞은 짧게, 뒤는 길게요? | neutral
+10 | A | Isso. **Confio em si.** | 네. 믿고 맡길게요. | gentle
+11 | B | Vamos lavar primeiro. A água está boa? | 먼저 감을게요. 물 온도 괜찮으세요? | polite
+12 | A | Está ótima. **Que bom!** Estou quase a adormecer. | 딱 좋아요. 아, 좋다! 거의 잠들 것 같아요. | cheerful
+13 | B | Pode dormir à vontade. Eu acordo-{o|a} quando acabar. | 편하게 주무세요. 끝나면 깨워 드릴게요. | gentle
+14 | A | Só não me corte como o gato, por favor! | 고양이처럼만 자르지 말아 주세요! | teasing
+15 | B | **Não se preocupe.** Bigodes não estão incluídos. | 걱정 마세요. 수염은 포함 안 돼 있어요. | teasing
+expr: O que vamos fazer hoje? | Pergunta do cabeleireiro ao cliente. | 오늘 어떻게 해 드릴까요?
+expr: enganei-me na fotografia! | Mostrei a fotografia errada. | 사진 잘못 보여 드렸네요!
+expr: Confio em si. | Acredito que vai fazer bem. | 믿고 맡길게요.
+expr: Que bom! | Diz-se quando algo é agradável. | 아, 좋다!
+expr: Não se preocupe. | Fique tranquilo, está tudo bem. | 걱정 마세요.
+dict: 2,9

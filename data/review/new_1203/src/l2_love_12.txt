@@ -1,0 +1,20 @@
+=== l2_love_12 | L2 | 공포 영화 싫다는데 코미디는 매진 — 계획된 것 같은 데이트
+cast: A={name} · B=Rui, 남, 썸 타는 회사 동료
+scene: 영화관 매표소 앞 — 무슨 영화 볼지 고르는 중
+1 | B | Comédia ou terror? Tu escolhes. | 코미디 아니면 공포? 네가 골라. | cheerful
+2 | A | Comédia. **Não gosto nada** de terror. | 코미디. 나 공포 진짜 싫어. | worried
+3 | B | **Medricas!** | 겁쟁이! | teasing
+4 | A | Não sou medricas. Só não durmo depois. | 겁쟁이 아니야. 그냥 보고 나면 잠을 못 자. | annoyed
+5 | B | Isso é ser medricas. Mas tudo bem, comédia. | 그게 겁쟁이인 거야. 근데 알았어, 코미디. | amused
+6 | A | Espera… a sessão da comédia já esgotou. | 잠깐… 코미디는 벌써 매진이야. | surprised
+7 | B | **Que pena.** Então só sobra o terror. | 아쉽다. 그럼 공포만 남았네. | teasing
+8 | A | Planeaste isto, não foi? | 너 이거 계획했지, 그치? | annoyed
+9 | B | Talvez. Mas há uma vantagem. | 어쩌면. 근데 좋은 점도 있어. | teasing
+10 | A | Qual? | 뭔데? | neutral
+11 | B | Se tens medo, a minha mão está aqui. | 무서우면, 내 손 여기 있어. | gentle
+12 | A | **Está bem, convenceste-me.** Dois bilhetes. | 좋아, 넘어갔어. 표 두 장. | shy
+expr: Não gosto nada | Quer dizer que não gosto mesmo. | 진짜 싫어
+expr: Medricas! | Chama-se assim, a brincar, a quem tem medo de tudo. | 겁쟁이!
+expr: Que pena. | Diz-se quando algo não acontece como queríamos. | 아쉽다.
+expr: Está bem, convenceste-me. | Aceito depois de ouvir a outra pessoa. | 좋아, 넘어갔어.
+dict: 4,11

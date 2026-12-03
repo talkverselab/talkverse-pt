@@ -1,0 +1,24 @@
+=== l3_scene_18 | L3 | 집들이 초대인 줄 알았는데 이삿짐 나르기
+cast: A={name} · B=Inês, 여, 친한 친구, 20대
+scene: 동네 카페 앞에서 우연히 만난 친구 사이(반말)
+1 | B | {name}, no sábado faço uma festa lá em casa. **Estás livre?** | {name}, 토요일에 우리 집에서 파티해. 시간 돼? | cheerful
+2 | A | Estou! É a festa da casa nova? | 돼! 집들이야? | excited
+3 | B | É. Vem às nove. | 응. 아홉 시에 와. | cheerful
+4 | A | Às nove da noite? Levo uma garrafa de vinho. | 밤 아홉 시? 와인 한 병 가져갈게. | cheerful
+5 | B | Não, às nove da manhã. E traz roupa velha. | 아니, 아침 아홉 시. 그리고 헌 옷 입고 와. | teasing
+6 | A | Roupa velha? Que tipo de festa é essa? | 헌 옷? 무슨 파티가 그래? | surprised
+7 | B | Bem… ainda tenho trinta caixas para levar para o terceiro andar. | 그게… 아직 상자 서른 개를 3층까지 옮겨야 하거든. | shy
+8 | A | **Já estou a perceber.** Não é uma festa, é uma mudança! | 이제 알겠다. 파티가 아니라 이사구나! | annoyed
+9 | B | É uma festa com caixas! No fim há pizza e cerveja. | 상자 있는 파티야! 끝나면 피자랑 맥주도 있어. | cheerful
+10 | A | E o prédio tem elevador? | 건물에 엘리베이터는 있어? | worried
+11 | B | Tem… mas está avariado desde março. | 있는데… 3월부터 고장이야. | flustered
+12 | A | **Que sorte a minha!** | 운도 좋지, 나! | amused
+13 | B | **Por favor, por favor!** És {o meu melhor amigo|a minha melhor amiga}! | 제발, 제발! 넌 내 베프잖아! | shy
+14 | A | Está bem, eu vou. Mas quero duas fatias de pizza. | 알았어, 갈게. 근데 피자 두 조각은 먹을 거야. | amused
+15 | B | Três! **Prometido.** | 세 조각! 약속해. | excited
+expr: Estás livre? | Pergunta para saber se a pessoa tem tempo. | 시간 돼?
+expr: Já estou a perceber. | Agora entendo o que se passa. | 이제 알겠다.
+expr: Que sorte a minha! | Dito com ironia quando algo corre mal. | 운도 좋지, 나!
+expr: Por favor, por favor! | Pedido insistente, quase a implorar. | 제발, 제발!
+expr: Prometido. | Fica prometido, vou cumprir. | 약속해.
+dict: 5,11

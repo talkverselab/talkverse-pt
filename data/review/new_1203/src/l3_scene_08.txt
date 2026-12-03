@@ -1,0 +1,24 @@
+=== l3_scene_08 | L3 | 식당 계산서에 안 시킨 빵·치즈 값이 붙어 있음
+cast: A={name} · B=Sofia, 여, 식당 홀 직원, 20대
+scene: 식사를 마친 식당 테이블 — 계산하는 손님과 직원(존댓말)
+1 | A | Desculpe! **Pode trazer a conta, por favor?** | 저기요! 계산서 좀 갖다주실래요? | polite
+2 | B | Com certeza. Gostou da comida? | 네. 음식은 괜찮으셨어요? | polite
+3 | A | Gostei muito. O bacalhau estava ótimo. | 아주 좋았어요. 바칼라우가 정말 맛있었어요. | cheerful
+4 | B | Fico contente. Aqui tem: vinte e dois euros. | 다행이네요. 여기 있습니다, 22유로예요. | cheerful
+5 | A | Vinte e dois? Pensava que eram dezoito. | 22유로요? 18유로인 줄 알았는데요. | surprised
+6 | B | São mais quatro euros do pão, das azeitonas e do queijo. | 빵이랑 올리브, 치즈 값 4유로가 더해졌어요. | neutral
+7 | A | Mas eu não pedi isso. Estava na mesa quando cheguei. | 근데 저 그거 안 시켰어요. 왔을 때 테이블에 있었는데요. | annoyed
+8 | B | Pois, em Portugal é assim. Se comer, paga. | 네, 포르투갈에선 그래요. 드시면 내시는 거예요. | gentle
+9 | A | E se não comer? | 안 먹으면요? | surprised
+10 | B | Não paga. Mas comeu o queijo todo. | 안 내시죠. 근데 치즈를 다 드셨네요. | amused
+11 | A | **É verdade, não tenho desculpa.** Estava delicioso. | 맞아요, 할 말 없네요. 너무 맛있었어요. | amused
+12 | B | Agora **fica a saber** para a próxima vez. | 이제 다음번엔 아시겠죠. | teasing
+13 | A | Fiquei. Posso pagar com cartão? | 알았어요. 카드로 돼요? | amused
+14 | B | Pode, claro. Quer contribuinte na fatura? | 물론이죠. 영수증에 납세자 번호 넣으세요? | neutral
+15 | A | Não é preciso, obrigad{o|a}. **Fique com o troco**… ah, é cartão. | 괜찮아요, 고맙습니다. 잔돈은 넣어 두… 아, 카드구나. | flustered
+16 | B | Não faz mal! Gorjetas também aceitamos em dinheiro. | 괜찮아요! 팁은 현금으로도 받아요. | teasing
+expr: Pode trazer a conta, por favor? | Pedido para pagar no restaurante. | 계산서 좀 갖다주실래요?
+expr: É verdade, não tenho desculpa. | Aceito que a culpa é minha. | 맞아요, 할 말 없네요.
+expr: fica a saber | Agora já sabe isso. | 이제 알게 됐네요
+expr: Fique com o troco | Pode guardar o dinheiro que sobra. | 잔돈은 넣어 두세요
+dict: 6,10

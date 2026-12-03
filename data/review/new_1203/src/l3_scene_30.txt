@@ -1,0 +1,22 @@
+=== l3_scene_30 | L3 | 빨래방에서 흰 셔츠가 빨간 양말 때문에 분홍색이 됨
+cast: A={name} · B=Matilde, 여, 빨래방 단골 손님, 70대
+scene: 동네 셀프 빨래방 — 처음 보는 할머니와(존댓말)
+1 | A | Desculpe, a senhora sabe como funciona esta máquina? | 실례합니다, 이 기계 어떻게 쓰는지 아세요? | polite
+2 | B | Sei, sim. Põe as moedas aqui e escolhe o programa. | 알죠. 여기 동전 넣고 코스를 고르면 돼요. | gentle
+3 | A | Obrigad{o|a}. Já lavei uma vez, mas olhe o resultado. | 고맙습니다. 한 번 빨았는데, 결과 좀 보세요. | sad
+4 | B | Ai! As camisas brancas ficaram cor-de-rosa! | 어머! 흰 셔츠가 분홍색이 됐네요! | surprised
+5 | A | Pois ficaram. Não sei porquê. | 그러니까요. 왜 그런지 모르겠어요. | sad
+6 | B | Deixe-me ver… **está aqui o culpado!** Uma meia vermelha. | 어디 봐요… 범인이 여기 있네요! 빨간 양말 하나. | amused
+7 | A | A minha meia da sorte! **Traiu-me.** | 제 행운의 양말이! 저를 배신했네요. | annoyed
+8 | B | **Acontece a toda a gente**, até a mim. | 누구나 그래요, 나도 그랬어요. | gentle
+9 | A | E agora? As camisas estão perdidas? | 이제 어떡해요? 셔츠 다 버린 거예요? | worried
+10 | B | Não. Lave outra vez com água quente e um pouco de lixívia. | 아니요. 뜨거운 물에 표백제 조금 넣고 다시 빠세요. | gentle
+11 | A | Lixívia? Não tenho. | 표백제요? 없어요. | worried
+12 | B | Eu tenho aqui. **Fique com ela.** | 나한테 있어요. 가져가요. | gentle
+13 | A | A senhora é muito querida. Obrigad{o|a}! | 정말 다정하시네요. 고맙습니다! | cheerful
+14 | B | De nada. E a meia vermelha… lave-a sozinha! | 천만에요. 그리고 빨간 양말은… 따로 빠세요! | teasing
+expr: está aqui o culpado! | Encontrei a causa do problema. | 범인이 여기 있네요!
+expr: Traiu-me. | Fez-me uma coisa má quando eu confiava. | 저를 배신했네요.
+expr: Acontece a toda a gente | Todos já passaram por isso. | 누구나 그래요
+expr: Fique com ela. | Pode levar, é para si. | 가져가요.
+dict: 2,10

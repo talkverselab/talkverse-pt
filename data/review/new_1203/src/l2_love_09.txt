@@ -1,0 +1,20 @@
+=== l2_love_09 | L2 | 내 친구들 만나기 전날 떠는 애인 — 탄 케이크의 비밀
+cast: A={name} · B=Duarte, 남, 사귄 지 석 달 된 애인
+scene: 밤 문자 — 내일 A 의 친구들과 처음 저녁 먹는 두아르뜨가 걱정함
+1 | B | Amanhã é o jantar com os teus amigos, certo? | 내일 네 친구들이랑 저녁이지, 맞지? | worried
+2 | A | Sim, às oito. **Estás nervoso?** | 응, 여덟 시. 긴장돼? | teasing
+3 | B | Um bocadinho. Acho que não vão gostar de mim. | 좀. 걔네가 나 안 좋아할 것 같아. | worried
+4 | A | **Não te preocupes.** Eles são bué simpáticos. | 걱정 마. 애들 엄청 착해. | gentle
+5 | B | O que é que levo? Vinho? Sobremesa? | 뭐 가져가? 와인? 디저트? | worried
+6 | A | Leva só **boa disposição**. | 기분 좋은 얼굴만 가져와. | cheerful
+7 | B | Isso não se compra na loja. | 그건 가게에서 안 팔잖아. | amused
+8 | A | **Tens razão.** Então leva aquele bolo de chocolate que fazes. | 맞네. 그럼 너 만드는 그 초코 케이크 가져와. | cheerful
+9 | B | O bolo? Ficou queimado da última vez! | 케이크? 지난번에 탔잖아! | flustered
+10 | A | Pois, e eu comi tudo. **Foi aí que me apaixonei.** | 응, 그리고 내가 다 먹었지. 그때 반했어. | shy
+11 | B | …Pronto, faço outro hoje à noite. | …알았어, 오늘 밤에 하나 더 구울게. | shy
+expr: Estás nervoso? | Pergunta se a pessoa está com medo ou ansiosa. | 긴장돼?
+expr: Não te preocupes. | Quer dizer que está tudo bem. | 걱정 마.
+expr: boa disposição | Quer dizer bom humor, alegria. | 좋은 기분
+expr: Tens razão. | Digo que a outra pessoa está certa. | 네 말이 맞아.
+expr: Foi aí que me apaixonei. | Conto o momento em que comecei a gostar. | 그때 반했어.
+dict: 3,7

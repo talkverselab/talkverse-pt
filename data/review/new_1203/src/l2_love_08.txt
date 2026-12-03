@@ -1,0 +1,21 @@
+=== l2_love_08 | L2 | 싸운 다음 날, 에그타르트 하나로 화해
+cast: A={name} · B=Catarina, 여, 사귄 지 8개월 된 애인
+scene: 어제 다툰 뒤 공원 벤치 — A 가 먼저 만나자고 함
+1 | A | Olá. Obrigad{o|a} por teres vindo. | 안녕. 와 줘서 고마워. | shy
+2 | B | Hum. Tenho dez minutos. | 흠. 10분 있어. | annoyed
+3 | A | Ontem **passei das marcas**. Desculpa. | 어제 내가 선 넘었어. 미안해. | sad
+4 | B | Disseste que eu nunca te ouço. Isso doeu. | 내가 네 말 절대 안 듣는다고 했잖아. 그거 아팠어. | sad
+5 | A | Eu sei. Estava cansad{o|a} e **descarreguei em ti**. | 알아. 피곤해서 너한테 화풀이했어. | sad
+6 | B | Pois foi. E agora? | 그래, 그랬지. 그래서 이제? | neutral
+7 | A | Agora trouxe-te uma coisa. **Não é grande coisa**, mas… | 너 주려고 뭐 가져왔어. 별건 아닌데… | shy
+8 | B | Um pastel de nata? Ainda quente? | 에그타르트? 아직 따뜻해? | surprised
+9 | A | Fui à pastelaria às oito só por isso. | 이거 하나 사려고 여덟 시에 빵집 갔어. | gentle
+10 | B | **Tu sabes mesmo** como me ganhar. | 넌 진짜 날 어떻게 풀어 주는지 안다니까. | amused
+11 | A | Então… ainda tens só dez minutos? | 그럼… 아직도 10분밖에 없어? | teasing
+12 | B | **Se calhar** tenho a tarde toda. | 어쩌면 오후 내내 있을지도. | gentle
+expr: passei das marcas | Quer dizer que fui longe demais. | 선을 넘었어
+expr: descarreguei em ti | Fiquei zangado e a culpa caiu em ti. | 너한테 화풀이했어
+expr: Não é grande coisa | Quer dizer que é uma coisa pequena. | 별거 아니야
+expr: Tu sabes mesmo | Diz-se quando alguém conhece bem o nosso ponto fraco. | 넌 진짜 안다니까
+expr: Se calhar | Quer dizer "talvez". | 어쩌면
+dict: 4,9

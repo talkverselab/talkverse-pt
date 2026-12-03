@@ -1,0 +1,16 @@
+=== l1_chat_04 | L1 | 비 온다는데 바다 가자는 친구
+cast: A={name} · B=Duarte, 남, 무슨 날씨든 밖에 나가고 싶어 하는 친구
+scene: 메신저 — 내일 바다 가기로 한 약속, 일기예보는 비
+1 | B | Então, praia amanhã às dez? | 그럼 내일 열 시에 바다? | cheerful
+2 | A | Já viste o tempo? Vai chover bué. | 날씨 봤어? 비 엄청 온대. | worried
+3 | B | **Tanto faz.** Levo o guarda-chuva. | 상관없어. 우산 챙길게. | cheerful
+4 | A | Guarda-chuva na praia? **Estás maluco?** | 바닷가에서 우산? 너 미쳤어? | surprised
+5 | B | Um bocadinho. Mas a praia vazia é fixe. | 조금. 근데 텅 빈 바다 멋있잖아. | amused
+6 | A | E o frio? Tu odeias o frio. | 추운 건? 너 추운 거 싫어하잖아. | worried
+7 | B | Pois… **tens razão.** Café em casa, então? | 하긴… 네 말이 맞다. 그럼 집에서 커피? | gentle
+8 | A | **Combinado!** Eu levo os bolos. | 좋아! 빵은 내가 가져갈게. | cheerful
+expr: Tanto faz. | Não importa; para mim é igual. | 상관없어.
+expr: Estás maluco? | Estás doido? Isso não faz sentido! | 너 미쳤어?
+expr: tens razão | O que dizes está certo. | 네 말이 맞아
+expr: Combinado! | Está decidido; aceito o plano. | 좋아, 그렇게 하자!
+dict: 2,7

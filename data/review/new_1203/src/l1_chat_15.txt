@@ -1,0 +1,16 @@
+=== l1_chat_15 | L1 | 버스를 놓쳤는데 친구가 바로 옆에 있었다
+cast: A={name} · B=Diogo, 남, 차를 막 사서 운전하고 다니는 친구
+scene: 문자 — 아침에 버스를 놓치고 친구에게 하소연함
+1 | A | Diogo, **perdi o autocarro**! | 디오구, 나 버스 놓쳤어! | worried
+2 | B | Outra vez? O próximo é daqui a meia hora. | 또? 다음 버스 삼십 분 뒤야. | annoyed
+3 | A | Eu sei. **Que azar.** Vou chegar tarde. | 알아. 운도 없지. 늦겠다. | sad
+4 | B | Espera… onde estás agora? | 잠깐… 지금 어디야? | neutral
+5 | A | Na paragem perto da escola. | 학교 근처 정류장. | neutral
+6 | B | Estou de carro aqui ao lado. **Vou buscar-te.** | 나 차 타고 바로 옆에 있어. 데리러 갈게. | gentle
+7 | A | A sério? **Salvaste-me o dia!** | 진짜? 네가 오늘 날 살렸다! | excited
+8 | B | Mas tu pagas o café, tá? | 대신 커피는 네가 사는 거다? | teasing
+expr: perdi o autocarro | O autocarro partiu sem mim. | 버스 놓쳤어
+expr: Que azar. | Que pouca sorte. | 운도 없지.
+expr: Vou buscar-te. | Vou aí para te levar. | 데리러 갈게.
+expr: Salvaste-me o dia! | Ajudaste-me muito hoje. | 네가 날 살렸다!
+dict: 2,6

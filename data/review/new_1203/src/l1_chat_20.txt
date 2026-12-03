@@ -1,0 +1,16 @@
+=== l1_chat_20 | L1 | 머리 자른 걸 못 알아챘다
+cast: A={name} · B=Catarina, 여, 프로필 사진을 자주 바꾸는 친구
+scene: 메신저 — 친구가 새 사진을 보내고 뭔가 달라진 걸 맞혀 보라고 함
+1 | B | Então? **Não reparaste em nada?** | 어때? 뭐 달라진 거 못 느꼈어? | teasing
+2 | A | Hum… mudaste de telemóvel? | 음… 핸드폰 바꿨어? | flustered
+3 | B | Não! Olha bem para a foto. | 아니! 사진 잘 봐. | annoyed
+4 | A | **Já sei!** Cortaste o cabelo! | 알았다! 머리 잘랐구나! | excited
+5 | B | Finalmente! Cortei quinze centímetros. | 드디어! 십오 센티나 잘랐어. | cheerful
+6 | A | **Fica-te muito bem.** A sério. | 너한테 진짜 잘 어울려. 진심으로. | gentle
+7 | B | Hum… dizes isso **só para me agradar**? | 흠… 나 기분 좋으라고 하는 말이지? | teasing
+8 | A | Não! Agora estás ainda mais gira. | 아니야! 지금 더 예뻐졌어. | shy
+expr: Não reparaste em nada? | Não viste que algo mudou? | 뭐 달라진 거 못 느꼈어?
+expr: Já sei! | Agora percebi! | 알았다!
+expr: Fica-te muito bem. | Combina muito contigo. | 너한테 진짜 잘 어울려.
+expr: só para me agradar | Só para eu ficar contente. | 나 기분 좋으라고
+dict: 4,6

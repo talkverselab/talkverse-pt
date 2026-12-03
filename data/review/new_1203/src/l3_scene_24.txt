@@ -1,0 +1,26 @@
+=== l3_scene_24 | L3 | 버스 기사가 공짜로 태워 주는 대신 길 안내를 부탁함
+cast: A={name} · B=Vasco, 남, 시내버스 기사, 50대
+scene: 시내버스 앞문 — 승객과 기사(존댓말)
+1 | A | Boa tarde. Um bilhete, por favor. **Tem troco para cinquenta?** | 안녕하세요. 표 한 장이요. 50유로 거스름돈 있으세요? | polite
+2 | B | Cinquenta euros? Não tenho, não. **Não há hipótese.** | 50유로요? 없어요. 그건 안 돼요. | annoyed
+3 | A | Não tenho mais nada. Saio, então? | 다른 건 없는데요. 그럼 내릴까요? | sad
+4 | B | Espere. Para onde vai? | 잠깐만요. 어디 가세요? | neutral
+5 | A | Para a Graça. É a quarta paragem, acho. | 그라사요. 네 번째 정류장인 것 같아요. | polite
+6 | B | Pronto, sente-se. Paga da próxima vez. | 됐어요, 앉으세요. 다음에 내세요. | gentle
+7 | A | A sério? **É muito amável.** | 정말요? 정말 친절하시네요. | surprised
+8 | B | Mas faça-me um favor: diga-me qual é a paragem da Graça. | 근데 부탁 하나만요. 그라사 정류장이 어딘지 알려 주세요. | polite
+9 | A | Eu? Mas o senhor é o motorista! | 제가요? 기사님이시잖아요! | surprised
+10 | B | Pois sou. Mas é o meu primeiro dia nesta linha. | 그렇죠. 근데 이 노선은 오늘이 처음이에요. | flustered
+11 | A | **Estamos bem arranjados!** | 우리 큰일 났네요! | amused
+12 | B | Tenho o mapa aqui, mas não consigo ler e conduzir ao mesmo tempo. | 지도는 있는데, 읽으면서 운전은 못 하겠어요. | amused
+13 | A | Está bem. Hoje sou o seu mapa. | 알겠어요. 오늘은 제가 기사님 지도예요. | cheerful
+14 | B | Combinado. Se nos perdemos, a culpa é dos dois. | 좋아요. 길 잃으면 둘 다 책임이에요. | teasing
+15 | A | Olhe, a próxima é a Graça! **Pode parar, se faz favor.** | 저기요, 다음이 그라사예요! 세워 주세요. | excited
+16 | B | **Missão cumprida!** E amanhã traga moedas. | 임무 완수! 내일은 동전 가져오세요. | cheerful
+expr: Tem troco para cinquenta? | Pergunta se há dinheiro miúdo para uma nota de cinquenta. | 50유로 거스름돈 있으세요?
+expr: Não há hipótese. | Não é possível de maneira nenhuma. | 그건 안 돼요.
+expr: É muito amável. | Agradecimento a alguém muito simpático. | 정말 친절하시네요.
+expr: Estamos bem arranjados! | Dito com ironia: estamos com um problema. | 우리 큰일 났네요!
+expr: Pode parar, se faz favor. | Pedido para o autocarro ou carro parar. | 세워 주세요.
+expr: Missão cumprida! | Conseguimos fazer o que era preciso. | 임무 완수!
+dict: 5,10

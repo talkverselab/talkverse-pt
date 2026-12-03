@@ -1,0 +1,17 @@
+=== l1_chat_30 | L1 | 약속 장소를 말하려는 순간 배터리가 꺼짐
+cast: A={name} · B=Clara, 여, 핸드폰 충전을 자주 까먹는 친구
+scene: 메신저 — 저녁 약속 장소를 정하는 중
+1 | B | Encontramo-nos às oito na praça? | 여덟 시에 광장에서 만날까? | cheerful
+2 | A | Sim! Qual praça? Há muitas. | 응! 어느 광장? 많잖아. | neutral
+3 | B | A do… **tenho pouca bateria**! | 그… 나 배터리 얼마 없어! | worried
+4 | A | **Depressa!** Diz só o nome! | 빨리! 이름만 말해! | worried
+5 | B | Praça do Com… | 코메… 광장… | flustered
+6 | A | Clara? Clara! **Estás aí?** | 클라라? 클라라! 거기 있어? | worried
+7 | B | Voltei! **Estou a carregar** o telemóvel. Praça do Comércio! | 돌아왔어! 핸드폰 충전 중이야. 코메르시우 광장! | cheerful
+8 | A | **Ufa!** Até às oito, então. | 휴! 그럼 여덟 시에 봐. | amused
+expr: tenho pouca bateria | O meu telemóvel está quase a desligar. | 배터리 얼마 없어
+expr: Depressa! | Rápido! | 빨리!
+expr: Estás aí? | Ainda estás a ouvir ou a ler? | 거기 있어?
+expr: Estou a carregar | Estou a pôr bateria no telemóvel. | 충전 중이야
+expr: Ufa! | Diz-se quando o perigo passa. | 휴!
+dict: 2,7

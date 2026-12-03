@@ -1,0 +1,16 @@
+=== l1_chat_11 | L1 | 포르투갈어 잘한다는 칭찬에 털어놓은 비밀
+cast: A={name} · B=Miguel, 남, 언어교류 앱에서 만난 리스본 대학생
+scene: 언어교류 앱 — 메시지 몇 번 주고받은 뒤 상대가 칭찬함
+1 | B | O teu português está ótimo! | 너 포르투갈어 진짜 잘한다! | surprised
+2 | A | A sério? Obrigad{o|a}, estou a aprender. | 진짜? 고마워, 배우는 중이야. | shy
+3 | B | Usas muitas palavras difíceis. **Estou impressionado.** | 어려운 단어 많이 쓰네. 감탄했어. | excited
+4 | A | Pois… **tenho de te dizer uma coisa**. | 음… 너한테 할 말이 있어. | flustered
+5 | B | **Diz lá**, o que foi? | 말해 봐, 뭔데? | neutral
+6 | A | Às vezes uso o tradutor. | 가끔 번역기 써. | shy
+7 | B | Ah! Então falo com o tradutor? | 아! 그럼 나 번역기랑 얘기한 거야? | teasing
+8 | A | Não! Esta escrevi eu sozinh{o|a}. **Juro!** | 아니! 이건 나 혼자 썼어. 맹세해! | flustered
+expr: Estou impressionado. | Acho isto muito bom e fiquei surpreendido. | 감탄했어.
+expr: tenho de te dizer uma coisa | Quero contar-te algo importante. | 너한테 할 말이 있어
+expr: Diz lá | Fala, estou a ouvir. | 말해 봐
+expr: Juro! | Prometo que é verdade. | 맹세해!
+dict: 4,6

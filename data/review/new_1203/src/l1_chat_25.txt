@@ -1,0 +1,16 @@
+=== l1_chat_25 | L1 | 친구의 취업 소식, 여자친구는 덤?
+cast: A={name} · B=André, 남, 호텔 일자리 면접을 본 친구
+scene: 메신저 — 친구가 들뜬 목소리로 소식이 있다고 연락함
+1 | B | {name}, tenho uma notícia! **Adivinha!** | {name}, 나 소식 있어! 맞혀 봐! | excited
+2 | A | Hum… arranjaste namorada? | 음… 여자친구 생겼어? | teasing
+3 | B | Não! Consegui o trabalho no hotel! | 아니! 호텔에 붙었어! | excited
+4 | A | Parabéns! Sabia que **ias conseguir**! | 축하해! 될 줄 알았어! | excited
+5 | B | Começo na segunda. **Estou nervoso.** | 월요일부터 출근이야. 떨려. | worried
+6 | A | **Vai correr bem**, vais ver. | 잘될 거야, 두고 봐. | gentle
+7 | B | E a namorada… se calhar arranjo lá também. | 그리고 여자친구도… 거기서 생길지도. | teasing
+8 | A | Primeiro o trabalho, André! | 일이 먼저야, 안드레! | amused
+expr: Adivinha! | Tenta descobrir! | 맞혀 봐!
+expr: ias conseguir | Sabia que no fim era possível para ti. | 해낼 줄 (알았어)
+expr: Estou nervoso. | Estou um pouco preocupado e agitado. | 떨려.
+expr: Vai correr bem | Tudo vai acabar bem. | 잘될 거야
+dict: 3,6

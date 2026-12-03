@@ -1,0 +1,17 @@
+=== l1_chat_02 | L1 | 엄마한테 보낼 문자를 잘못 받았는데, 상대가 이름을 물어봄
+cast: A={name} · B=Tiago, 남, 번호를 잘못 눌러 문자를 보낸 20대 대학생
+scene: 모르는 번호에서 온 문자 — 엄마한테 보낼 걸 잘못 보낸 사람과 이야기가 이어짐
+1 | B | Mãe, chego a casa às nove. Beijinhos! | 엄마, 아홉 시에 집에 가. 뽀뽀! | cheerful
+2 | A | Olá! Acho que **te enganaste no número**. | 안녕! 번호 잘못 보낸 것 같아. | polite
+3 | B | Oh, não! **Que vergonha.** Desculpa! | 아, 안 돼! 창피해라. 미안! | flustered
+4 | A | **Não faz mal.** **Acontece a toda a gente.** | 괜찮아. 누구나 그럴 수 있지. | gentle
+5 | B | **Já agora**… qual é o teu nome? | 근데 말이야… 너 이름이 뭐야? | shy
+6 | A | Primeiro manda a mensagem à tua mãe! | 먼저 엄마한테 문자부터 보내! | teasing
+7 | B | Já mandei. Ela disse olá para ti. | 벌써 보냈어. 엄마가 너한테 안녕이래. | amused
+8 | A | És mesmo rápido! Sou {o|a} {name}. | 진짜 빠르다! 난 {name}. | amused
+expr: te enganaste no número | Mandaste a mensagem para a pessoa errada. | 번호 잘못 보냈어
+expr: Que vergonha. | Diz-se quando ficamos com a cara vermelha. | 창피해라.
+expr: Não faz mal. | Não há problema, está tudo bem. | 괜찮아.
+expr: Acontece a toda a gente. | Todos fazem isto às vezes. | 누구나 그럴 수 있어.
+expr: Já agora | Usa-se para mudar de assunto ou perguntar mais uma coisa. | 근데 말이야, 그건 그렇고
+dict: 2,4

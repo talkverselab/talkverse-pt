@@ -1,0 +1,24 @@
+=== l3_scene_27 | L3 | 도서관에 연체된 책을 반납했는데 안에 못 보낸 편지가
+cast: A={name} · B=Raquel, 여, 동네 도서관 사서, 40대
+scene: 동네 도서관 반납 데스크 — 이용자와 사서(존댓말)
+1 | A | Boa tarde. Venho devolver este livro. | 안녕하세요. 이 책 반납하러 왔어요. | polite
+2 | B | Boa tarde. Deixe-me ver… **está com dez dias de atraso.** | 안녕하세요. 어디 보자… 열흘 연체네요. | neutral
+3 | A | Dez dias? **Ai, desculpe!** Pensei que era só uma semana. | 열흘이요? 아, 죄송해요! 일주일인 줄 알았어요. | flustered
+4 | B | São cinquenta cêntimos por dia. Cinco euros. | 하루 50센트씩이에요. 5유로요. | neutral
+5 | A | Está bem, é justo. Aqui tem. | 네, 그럴 만하죠. 여기요. | polite
+6 | B | Ah, e estava este papel dentro do livro. É seu? | 아, 그리고 책 안에 이 종이가 있었어요. 손님 거예요? | neutral
+7 | A | Que papel? Deixe ver… | 무슨 종이요? 좀 볼게요… | surprised
+8 | B | Começa assim: "Querida Rita, há meses que…" | 이렇게 시작하네요. "히타에게, 몇 달 전부터…" | teasing
+9 | A | Ai, não leia! **Isso é privado!** | 아, 읽지 마세요! 그건 개인적인 거예요! | flustered
+10 | B | Desculpe, só li a primeira linha. Juro. | 죄송해요, 첫 줄만 읽었어요. 맹세해요. | amused
+11 | A | Ainda bem. É uma carta que nunca enviei. | 다행이네요. 한 번도 안 보낸 편지예요. | shy
+12 | B | Pois… e **se calhar** devia enviar. | 그러게요… 어쩌면 보내셔야 할지도 몰라요. | gentle
+13 | A | Acha que sim? | 그렇게 생각하세요? | shy
+14 | B | Acho. Quem escreve uma carta assim **merece uma resposta.** | 네. 이런 편지를 쓰는 사람은 답장 받을 자격이 있죠. | gentle
+15 | A | Então vou pensar nisso… e pagar os cinco euros. | 그럼 생각해 볼게요… 그리고 5유로 낼게요. | cheerful
+expr: está com dez dias de atraso. | Devia ter sido devolvido há dez dias. | 열흘 연체네요.
+expr: Ai, desculpe! | Pedido de perdão rápido e espontâneo. | 아, 죄송해요!
+expr: Isso é privado! | Isso é só meu, não é para os outros verem. | 그건 개인적인 거예요!
+expr: se calhar | Talvez, é possível que. | 어쩌면
+expr: merece uma resposta. | Tem direito a receber uma resposta. | 답장 받을 자격이 있죠.
+dict: 4,11

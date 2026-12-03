@@ -1,0 +1,17 @@
+=== l1_chat_33 | L1 | 최애 음식이 같아서 생긴 토요일 약속
+cast: A={name} · B=Martim, 남, 언어교류 앱에서 막 매칭된 리스본 사람
+scene: 언어교류 앱 — 첫인사 뒤 좋아하는 음식 얘기를 하다가 만나기로 함
+1 | B | Olá! Qual é a tua comida preferida em Lisboa? | 안녕! 리스본에서 제일 좋아하는 음식 뭐야? | cheerful
+2 | A | Pastel de nata, **sem dúvida**! | 에그타르트, 두말할 것도 없지! | excited
+3 | B | **Eu também!** Conheço a melhor padaria da cidade. | 나도! 이 도시 최고의 빵집 알아. | excited
+4 | A | A melhor? **Isso é o que todos dizem.** | 최고? 다들 그렇게 말하던데. | teasing
+5 | B | Então prova e diz-me depois. | 그럼 먹어 보고 나중에 말해 줘. | teasing
+6 | A | Estás a convidar-me? | 지금 나 초대하는 거야? | shy
+7 | B | **Talvez.** Sábado de manhã? | 어쩌면. 토요일 아침 어때? | shy
+8 | A | **Está combinado!** Mas pagas tu os pastéis. | 좋아, 그러자! 근데 에그타르트는 네가 사. | cheerful
+expr: sem dúvida | Com toda a certeza. | 두말할 것도 없이
+expr: Eu também! | Comigo é igual. | 나도!
+expr: Isso é o que todos dizem. | Toda a gente diz a mesma coisa. | 다들 그렇게 말해.
+expr: Talvez. | Pode ser; não digo que sim nem que não. | 어쩌면.
+expr: Está combinado! | Está decidido, aceito o plano. | 그러자, 약속한 거다!
+dict: 3,5

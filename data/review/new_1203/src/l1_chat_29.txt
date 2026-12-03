@@ -1,0 +1,16 @@
+=== l1_chat_29 | L1 | 채식하는 걸 깜빡한 요리 초대
+cast: A={name} · B=Hugo, 남, 요리를 막 배우기 시작한 친구
+scene: 메신저 — 친구가 오늘 저녁을 해 주겠다고 초대함
+1 | B | Jantar cá em casa hoje? Eu cozinho! | 오늘 우리 집에서 저녁 어때? 내가 요리할게! | excited
+2 | A | **Que bom!** O que vais fazer? | 좋다! 뭐 만들 건데? | cheerful
+3 | B | É surpresa. **Confia em mim.** | 비밀이야. 날 믿어. | teasing
+4 | A | Lembras-te que não como carne, certo? | 나 고기 안 먹는 거 기억하지? | worried
+5 | B | Claro que… **espera um segundo**. | 당연히… 잠깐만 있어 봐. | flustered
+6 | A | Hugo… o que é que está no forno? | 우구… 오븐에 뭐 들어 있어? | worried
+7 | B | Era frango. Agora é… salada de batata. | 닭이었어. 이제는… 감자 샐러드야. | flustered
+8 | A | **Não há problema.** O frango é todo teu! | 괜찮아. 닭은 전부 네 거야! | amused
+expr: Que bom! | Isso é uma boa notícia. | 좋다!
+expr: Confia em mim. | Acredita em mim. | 날 믿어.
+expr: espera um segundo | Espera um momento muito curto. | 잠깐만
+expr: Não há problema. | Está tudo bem. | 괜찮아, 문제없어.
+dict: 4,6

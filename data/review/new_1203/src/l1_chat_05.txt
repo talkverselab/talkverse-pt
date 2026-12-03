@@ -1,0 +1,17 @@
+=== l1_chat_05 | L1 | 열쇠를 잃어버렸는데 친구 집 소파에 있었다
+cast: A={name} · B=Marta, 여, 물건 잘 잃어버리는 친구를 늘 챙겨 주는 친구
+scene: 메신저 — 저녁에 집 앞에서 열쇠가 없다는 걸 알게 됨
+1 | A | Marta, **estou feit{o|a}**. Perdi as chaves! | 마르타, 나 큰일 났어. 열쇠 잃어버렸어! | worried
+2 | B | **Outra vez?** Onde é que estiveste hoje? | 또? 오늘 어디어디 갔었는데? | annoyed
+3 | A | No café, no autocarro e na tua casa. | 카페, 버스, 그리고 너희 집. | worried
+4 | B | **Espera aí.** Vou ver uma coisa. | 잠깐만. 뭐 좀 볼게. | neutral
+5 | A | Diz-me que estão aí, por favor! | 거기 있다고 말해 줘, 제발! | worried
+6 | B | Estão no meu sofá. Com o teu gorro. | 내 소파에 있네. 네 털모자랑 같이. | amused
+7 | A | **Que alívio!** Vou já buscá-las. | 아 다행이다! 지금 바로 가지러 갈게. | excited
+8 | B | Traz pão para o jantar. **É o preço.** | 저녁에 먹을 빵 사 와. 그게 값이야. | teasing
+expr: estou feit{o|a} | Estou com um grande problema. | 나 큰일 났어
+expr: Outra vez? | De novo? Já aconteceu antes. | 또?
+expr: Espera aí. | Espera um momento. | 잠깐만.
+expr: Que alívio! | Diz-se quando um problema acaba bem. | 아 다행이다!
+expr: É o preço. | É o que tens de pagar por isso. | 그게 값이야.
+dict: 3,6

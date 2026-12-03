@@ -1,0 +1,20 @@
+=== l2_love_20 | L2 | 같이 요리하다 밥을 태움 — 냄비 대신 나만 보고 있었던 애인
+cast: A={name} · B=Afonso, 남, 사귄 지 반년 된 애인
+scene: 아폰수의 작은 부엌 — 처음으로 같이 저녁 요리
+1 | B | Tu cortas a cebola, eu faço o arroz. | 넌 양파 썰어, 난 밥 할게. | cheerful
+2 | A | **Combinado.** Mas a cebola faz-me chorar. | 좋아. 근데 양파 썰면 눈물 나. | neutral
+3 | B | Chorar? Por mim, espero. | 울어? 나 때문이면 좋겠는데. | teasing
+4 | A | **Não te armes em engraçado.** | 웃긴 척하지 마. | amused
+5 | B | Desculpa, **não resisti**. | 미안, 참을 수가 없었어. | amused
+6 | A | Afonso… que cheiro é este? | 아폰수… 이거 무슨 냄새야? | worried
+7 | B | O arroz! **Esqueci-me completamente!** | 밥! 완전 잊어버렸어! | flustered
+8 | A | Estavas a olhar para mim em vez de olhar para o tacho. | 냄비 대신 나만 보고 있었잖아. | teasing
+9 | B | A culpa é tua. És demasiado bonit{o|a}. | 네 잘못이야. 네가 너무 멋져서 그래. | shy
+10 | A | Pronto, então hoje jantamos pizza. | 그래, 그럼 오늘 저녁은 피자다. | amused
+11 | B | Eu pago. **É o mínimo.** | 내가 낼게. 그 정도는 해야지. | gentle
+expr: Combinado. | Diz-se quando aceitamos um plano. | 좋아, 그렇게 하자.
+expr: Não te armes em engraçado. | Pedimos à pessoa para não fazer piadas agora. | 웃긴 척하지 마.
+expr: não resisti | Quer dizer que não consegui parar. | 참을 수가 없었어
+expr: Esqueci-me completamente! | Quer dizer que não me lembrei nada. | 완전 잊어버렸어!
+expr: É o mínimo. | Quer dizer que é o pouco que posso fazer. | 그 정도는 해야지.
+dict: 1,8

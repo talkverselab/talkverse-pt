@@ -1,0 +1,21 @@
+=== l2_love_17 | L2 | "오늘 무슨 날인지 알아?" — 기념일 잊은 줄 알고 식은땀
+cast: A={name} · B=Gonçalo, 남, 사귄 지 거의 1년 된 애인
+scene: 점심시간 채팅 — 곤살루의 갑작스러운 질문
+1 | B | Então, sabes que dia é hoje? | 그래서, 오늘 무슨 날인지 알아? | teasing
+2 | A | Hoje? Hum… quinta-feira? | 오늘? 음… 목요일? | flustered
+3 | B | **Estás a brincar comigo.** | 장난하는 거지. | annoyed
+4 | A | Espera! **Já sei!** Faz um ano que nos conhecemos! | 잠깐! 알았다! 우리 만난 지 1년 됐어! | flustered
+5 | B | Hum, e o que é que me compraste? | 흠, 그래서 나한테 뭐 사 줬어? | teasing
+6 | A | É surpresa. Logo vês. | 서프라이즈야. 이따 봐. | flustered
+7 | B | Ou seja, não compraste nada. | 그러니까 아무것도 안 샀다는 거네. | annoyed
+8 | A | **Dá-me só uma hora.** Por favor. | 딱 한 시간만 줘. 제발. | worried
+9 | B | Calma. Faz um ano amanhã, não hoje. | 진정해. 1년은 내일이야, 오늘 아니고. | amused
+10 | A | **Que susto!** Porque é que me fizeste isto? | 깜짝이야! 나한테 왜 그랬어? | annoyed
+11 | B | Para ver a tua cara. Agora tens um dia inteiro. | 네 반응 보려고. 이제 하루 통째로 있네. | teasing
+12 | A | **És mesmo terrível.** Mas gosto de ti. | 너 진짜 못됐다. 근데 좋아해. | gentle
+expr: Estás a brincar comigo. | Quer dizer que não acredito no que ouço. | 장난하는 거지.
+expr: Já sei! | Diz-se quando de repente temos a resposta. | 알았다!
+expr: Dá-me só uma hora. | Peço um pouco de tempo. | 딱 한 시간만 줘.
+expr: Que susto! | Diz-se depois de ficar com muito medo. | 깜짝이야!
+expr: És mesmo terrível. | Diz-se a brincar a quem faz partidas. | 너 진짜 못됐다.
+dict: 4,9

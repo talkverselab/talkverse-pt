@@ -1,0 +1,16 @@
+=== l1_chat_06 | L1 | 고양이가 대신 보낸 하트
+cast: A={name} · B=Sofia, 여, 고양이를 키우는 언어교류 앱 친구
+scene: 언어교류 앱 — 아까 온 알 수 없는 글자와 하트 메시지에 대해 사과함
+1 | B | Desculpa a mensagem estranha **de há bocado**! | 아까 이상한 메시지 미안! | flustered
+2 | A | Qual? Só vi letras sem sentido. | 뭐? 말 안 되는 글자만 보이던데. | amused
+3 | B | Foi o meu gato. Sentou-se no computador. | 우리 고양이야. 컴퓨터 위에 앉았어. | flustered
+4 | A | **Não acredito!** O gato escreve bem? | 말도 안 돼! 고양이가 글 잘 써? | amused
+5 | B | **Melhor do que eu.** Mandou-te um coração. | 나보다 낫다니까. 너한테 하트도 보냈어. | amused
+6 | A | Ah, então o coração foi dele? | 아, 그럼 그 하트는 고양이가 보낸 거야? | teasing
+7 | B | Pois… **mais ou menos.** | 음… 반쯤은. | shy
+8 | A | Então diz ao gato que gostei muito. | 그럼 고양이한테 엄청 좋았다고 전해 줘. | shy
+expr: de há bocado | De há pouco tempo, de antes. | 아까
+expr: Não acredito! | Diz-se quando algo é difícil de acreditar. | 말도 안 돼!
+expr: Melhor do que eu. | Faz isso melhor do que eu. | 나보다 낫다.
+expr: mais ou menos | Não totalmente; uma parte sim, outra não. | 그럭저럭, 반쯤은
+dict: 3,8

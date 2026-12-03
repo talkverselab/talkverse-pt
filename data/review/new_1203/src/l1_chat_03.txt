@@ -1,0 +1,17 @@
+=== l1_chat_03 | L1 | 친구가 자랑한 케이크 사진이 새까맣다
+cast: A={name} · B=Inês, 여, 요즘 베이킹에 빠진 친구
+scene: 메신저 — 친구가 처음 구운 초콜릿 케이크 사진을 보냄
+1 | B | Olha a foto! Fiz um bolo. | 사진 봐! 케이크 만들었어. | excited
+2 | A | **Que giro!** Mas… porque é que está preto? | 귀엽다! 근데… 왜 까매? | surprised
+3 | B | É de chocolate, claro! | 초콜릿 케이크니까 그렇지! | annoyed
+4 | A | Ah, pois. **Parece ótimo.** | 아, 그렇구나. 맛있어 보인다. | polite
+5 | B | Queres provar? Guardei uma fatia para ti. | 먹어 볼래? 너 주려고 한 조각 남겨 놨어. | cheerful
+6 | A | Hum… **se calhar** amanhã. Hoje estou chei{o|a}. | 음… 아마 내일? 오늘은 배불러. | flustered
+7 | B | **Confessa lá.** Queimei o bolo, não foi? | 솔직히 말해 봐. 나 케이크 태웠지, 그치? | teasing
+8 | A | **Só um bocadinho!** | 아주 쪼금! | amused
+expr: Que giro! | Diz-se quando uma coisa é bonita ou engraçada. | 귀엽다!, 예쁘다!
+expr: Parece ótimo. | Pelo que vejo, é muito bom. | 좋아 보인다.
+expr: se calhar | Talvez; não tenho a certeza. | 아마, 어쩌면
+expr: Confessa lá. | Diz a verdade, vá. | 솔직히 말해 봐.
+expr: Só um bocadinho! | Muito pouco, quase nada. | 아주 조금!
+dict: 5,7

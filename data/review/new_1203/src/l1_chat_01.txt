@@ -1,0 +1,16 @@
+=== l1_chat_01 | L1 | 언어교류 앱에서 처음 말 건 사람이 알고 보니 같은 동네 빵집 직원
+cast: A={name} · B=Rita, 여, 리스본 동네 빵집에서 일하는 20대
+scene: 언어교류 앱 첫 채팅 — 서로 어디 사는지 묻다가 같은 동네인 걸 알게 됨
+1 | B | Olá! Vi o teu perfil. **Tudo bem?** | 안녕! 네 프로필 봤어. 잘 지내? | cheerful
+2 | A | Olá, Rita! Tudo bem, e tu? | 안녕, 히타! 잘 지내, 너는? | cheerful
+3 | B | **Tudo ótimo.** Onde é que moras? | 완전 좋아. 너 어디 살아? | neutral
+4 | A | Moro em Campo de Ourique, perto do mercado. | 캄푸 드 오리크 살아, 시장 근처. | neutral
+5 | B | **A sério?** Eu trabalho na padaria ao lado! | 진짜? 나 바로 옆 빵집에서 일해! | surprised
+6 | A | Espera… a padaria do pão quente às sete? | 잠깐… 일곱 시에 따끈한 빵 나오는 그 빵집? | surprised
+7 | B | Essa mesmo! És {o|a} que pede sempre dois croissants? | 바로 거기! 너 맨날 크루아상 두 개 시키는 사람이지? | teasing
+8 | A | **Fui apanhad{o|a}!** Até amanhã, então. | 딱 걸렸네! 그럼 내일 봐. | flustered
+expr: Tudo bem? | Pergunta para saber se a pessoa está bem. | 잘 지내?
+expr: Tudo ótimo. | Resposta: estou muito bem. | 완전 좋아.
+expr: A sério? | Usa-se quando algo nos surpreende. | 진짜?
+expr: Fui apanhado! | Diz-se quando descobrem o nosso segredo. | 딱 걸렸네!
+dict: 3,5

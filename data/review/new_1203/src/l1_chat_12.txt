@@ -1,0 +1,17 @@
+=== l1_chat_12 | L1 | 공포 영화는 싫지만 손을 잡아 준다면
+cast: A={name} · B=Carolina, 여, 공포 영화 마니아 친구
+scene: 메신저 — 오늘 밤 영화 보자는 약속을 잡는 중
+1 | B | **Logo à noite**, filme cá em casa? | 이따 밤에 우리 집에서 영화 볼래? | cheerful
+2 | A | **Boa ideia!** Que filme? | 좋은 생각! 무슨 영화? | cheerful
+3 | B | Um de terror. Dizem que é bué assustador. | 공포 영화. 엄청 무섭대. | excited
+4 | A | Terror? Hum… **não sou grande fã**. | 공포? 음… 별로 안 좋아하는데. | worried
+5 | B | **Tens medo**, {name}? | 무서워, {name}? | teasing
+6 | A | Eu? Nada! Só prefiro comédias. | 내가? 전혀! 그냥 코미디가 더 좋을 뿐이야. | flustered
+7 | B | Está bem. Eu seguro a tua mão. | 알았어. 내가 손 잡아 줄게. | gentle
+8 | A | Então… **pode ser** terror. | 그럼… 공포도 괜찮아. | shy
+expr: Logo à noite | Hoje, mais tarde, à noite. | 이따 밤에
+expr: Boa ideia! | Gosto desse plano. | 좋은 생각!
+expr: não sou grande fã | Não gosto muito disso. | 별로 안 좋아해
+expr: Tens medo | Estás assustad{o|a}? | 무서워?
+expr: pode ser | Está bem, aceito. | 그래도 돼, 괜찮아
+dict: 3,7

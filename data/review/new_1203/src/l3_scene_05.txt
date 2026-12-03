@@ -1,0 +1,22 @@
+=== l3_scene_05 | L3 | 트램을 반대 방향으로 탔는데 할아버지가 그냥 가라고 함
+cast: A={name} · B=Fernando, 남, 트램 단골 승객, 70대
+scene: 언덕을 오르는 리스본 트램 안 — 처음 보는 할아버지와(존댓말)
+1 | A | Desculpe, este elétrico vai para a Baixa? | 실례합니다, 이 트램 바이샤로 가나요? | polite
+2 | B | Para a Baixa? Não, este vai para o castelo. | 바이샤요? 아니요, 이건 성으로 가요. | surprised
+3 | A | A sério? **Apanhei o elétrico errado!** | 정말요? 트램을 잘못 탔네요! | flustered
+4 | B | Acontece a toda a gente. Tem pressa? | 누구나 그래요. 급하세요? | gentle
+5 | A | Um bocadinho. Tenho um jantar às oito. | 조금요. 여덟 시에 저녁 약속이 있어요. | worried
+6 | B | Ainda são seis e meia. **Tem tempo de sobra.** | 아직 여섯 시 반이에요. 시간 넉넉해요. | gentle
+7 | A | Então o que faço? Saio na próxima paragem? | 그럼 어떻게 해요? 다음 정류장에서 내려요? | worried
+8 | B | Eu ficava. O pôr do sol lá em cima é lindo. | 나라면 그냥 타고 가요. 위에서 보는 노을이 예뻐요. | cheerful
+9 | A | E depois desço a pé? | 그리고 나서 걸어 내려가요? | polite
+10 | B | São quinze minutos sempre a descer. **Não custa nada.** | 쭉 내리막으로 15분이에요. 하나도 안 힘들어요. | cheerful
+11 | A | O senhor conhece bem a zona. | 이 동네 잘 아시네요. | polite
+12 | B | Moro aqui há cinquenta anos. Apanho este elétrico todos os dias. | 여기 50년 살았어요. 매일 이 트램 타요. | amused
+13 | A | Então vou confiar em si. **Vamos a isso!** | 그럼 믿고 갈게요. 가 보죠! | cheerful
+14 | B | Boa! E ao jantar diga que se atrasou por causa da vista. | 좋아요! 저녁 자리에선 경치 때문에 늦었다고 하세요. | teasing
+expr: Apanhei o elétrico errado! | Entrei no elétrico que vai para outro sítio. | 트램을 잘못 탔네요!
+expr: Tem tempo de sobra. | Tem mais tempo do que precisa. | 시간 넉넉해요.
+expr: Não custa nada. | É muito fácil, não dá trabalho. | 하나도 안 힘들어요.
+expr: Vamos a isso! | Vamos começar, vamos fazer. | 가 보죠!
+dict: 7,12

@@ -1,0 +1,17 @@
+=== l1_chat_09 | L1 | 거의 다 왔다더니 음성 메시지에 샤워 소리
+cast: A={name} · B=Rui, 남, 늘 늦는 친구
+scene: 약속 장소에서 기다리며 주고받는 문자와 음성 메시지
+1 | A | Rui, onde estás? **Estou à tua espera.** | 후이, 어디야? 나 너 기다리고 있어. | annoyed
+2 | B | **Estou a chegar!** Cinco minutos. | 거의 다 왔어! 오 분. | cheerful
+3 | A | No teu áudio ouço um chuveiro. | 네 음성 메시지에 샤워 소리가 들리는데. | surprised
+4 | B | Chuveiro? Não, é… a chuva. | 샤워? 아니, 그건… 비 소리야. | flustered
+5 | A | Aqui está sol, Rui. | 여기 해 쨍쨍한데, 후이. | teasing
+6 | B | Pronto, **fui apanhado**. Acordei agora. | 그래, 걸렸다. 방금 일어났어. | flustered
+7 | A | **És impossível.** Tens vinte minutos. | 너 진짜 못 말린다. 이십 분 준다. | annoyed
+8 | B | Quinze! E **pago eu** o almoço. | 십오 분! 그리고 점심은 내가 살게. | cheerful
+expr: Estou à tua espera. | Estou aqui a esperar por ti. | 너 기다리고 있어.
+expr: Estou a chegar! | Já estou quase aí. | 거의 다 왔어!
+expr: fui apanhado | Descobriram o que eu fiz. | 걸렸다
+expr: És impossível. | Não há nada a fazer contigo! | 너 못 말린다.
+expr: pago eu | Eu é que pago a conta. | 내가 낼게
+dict: 1,6

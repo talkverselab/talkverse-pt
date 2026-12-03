@@ -1,0 +1,24 @@
+=== l3_scene_21 | L3 | 분실물 센터에서 잃어버린 우산을 직원이 쓰고 있었음
+cast: A={name} · B=André, 남, 지하철역 분실물 센터 직원, 40대
+scene: 지하철역 분실물 센터 창구 — 손님과 직원(존댓말)
+1 | A | Bom dia. Perdi um guarda-chuva ontem no metro. | 안녕하세요. 어제 지하철에서 우산을 잃어버렸어요. | polite
+2 | B | Um guarda-chuva? **Boa sorte.** Temos mais de cem. | 우산이요? 행운을 빌어요. 백 개도 넘게 있거든요. | amused
+3 | A | Cem? O meu é azul, com bolinhas brancas. | 백 개요? 제 건 파란색에 하얀 물방울무늬예요. | worried
+4 | B | Azul com bolinhas… deixe-me ver nesta caixa. | 파란색에 물방울무늬라… 이 상자 좀 볼게요. | neutral
+5 | A | E tem um nome escrito por dentro: {name}. | 그리고 안쪽에 이름이 쓰여 있어요. {name}. | polite
+6 | B | Não… aqui não está. **Lamento imenso.** | 아니요… 여기엔 없네요. 정말 유감이에요. | sad
+7 | A | Que pena. Era um presente da minha mãe. | 아쉽다. 엄마가 준 선물이었는데. | sad
+8 | B | Espere… azul com bolinhas brancas, disse? | 잠깐만요… 파란색에 하얀 물방울무늬라고 하셨죠? | surprised
+9 | A | Sim. Porquê? | 네. 왜요? | surprised
+10 | B | Esta manhã choveu e eu… usei um da caixa para vir trabalhar. | 오늘 아침에 비가 와서 제가… 출근하려고 상자에서 하나 썼거든요. | flustered
+11 | A | **Não me diga!** E onde está? | 설마요! 그럼 어디 있어요? | surprised
+12 | B | Está aqui, atrás da minha cadeira. Tem o seu nome, olhe. | 여기요, 제 의자 뒤에요. 이름 있네요, 보세요. | flustered
+13 | A | É mesmo o meu! **Que alívio!** | 진짜 제 거예요! 휴, 다행이다! | excited
+14 | B | Peço desculpa. E hoje à tarde vai chover outra vez, sabe? | 죄송해요. 그런데 오늘 오후에 또 비 온대요, 아세요? | teasing
+15 | A | Então hoje fica com ele. Amanhã venho buscá-lo. | 그럼 오늘은 쓰세요. 내일 가지러 올게요. | amused
+16 | B | A sério? É muito simpátic{o|a}. Obrigado! | 정말요? 정말 친절하시네요. 고마워요! | cheerful
+expr: Boa sorte. | Desejo que tudo corra bem, mas vai ser difícil. | 행운을 빌어요.
+expr: Lamento imenso. | Tenho muita pena. | 정말 유감이에요.
+expr: Não me diga! | Diz-se quando ficamos muito surpreendidos. | 설마요!
+expr: Que alívio! | Diz-se quando um problema acaba bem. | 휴, 다행이다!
+dict: 3,10

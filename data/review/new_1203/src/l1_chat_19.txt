@@ -1,0 +1,16 @@
+=== l1_chat_19 | L1 | 이사 도와 달라는 부탁, 피자에 넘어감
+cast: A={name} · B=Bruno, 남, 내일 이사하는 친구
+scene: 메신저 — 친구가 갑자기 이사를 도와 달라고 함
+1 | B | Amanhã mudo de casa. **Dás-me uma mão?** | 나 내일 이사해. 좀 도와줄래? | cheerful
+2 | A | Amanhã? Hum… **tenho muito que fazer.** | 내일? 음… 할 일이 많은데. | flustered
+3 | B | É só um sofá. E umas caixas. | 소파 하나야. 상자 몇 개랑. | cheerful
+4 | A | O sofá grande? **Estás a gozar?** | 그 큰 소파? 장난해? | annoyed
+5 | B | No fim, há pizza e gelado para todos. | 끝나면 다 같이 피자랑 아이스크림 먹어. | teasing
+6 | A | Pizza? A que horas começamos? | 피자? 몇 시에 시작해? | excited
+7 | B | Às oito. **Já sabia** que vinhas. | 여덟 시. 올 줄 알았지. | amused
+8 | A | Eu só vou pela pizza, atenção! | 난 피자 때문에 가는 거다, 알았지! | teasing
+expr: Dás-me uma mão? | Podes ajudar-me? | 좀 도와줄래?
+expr: tenho muito que fazer | Estou muito ocupad{o|a}. | 할 일이 많아
+expr: Estás a gozar? | Estás a brincar comigo? | 장난해?
+expr: Já sabia | Eu sabia antes. | 이미 알았지, 그럴 줄 알았어
+dict: 1,5

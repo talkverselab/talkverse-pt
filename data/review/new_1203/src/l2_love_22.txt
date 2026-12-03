@@ -1,0 +1,21 @@
+=== l2_love_22 | L2 | 저녁 내내 폰만 보는 애인 — 알고 보니 내가 가고 싶던 콘서트 표
+cast: A={name} · B=Bruno, 남, 사귄 지 1년 반 된 애인
+scene: 동네 식당 저녁 — 브루누가 계속 휴대폰만 봄
+1 | A | Bruno, estás a ouvir? | 브루누, 듣고 있어? | annoyed
+2 | B | Sim, sim. **Sou todo ouvidos.** | 응, 응. 다 듣고 있어. | neutral
+3 | A | O que é que eu acabei de dizer? | 내가 방금 뭐라고 했는데? | annoyed
+4 | B | Hum… que o jantar estava bom? | 음… 저녁 맛있었다고? | flustered
+5 | A | Disse que **já chega de** telemóvel à mesa. | 밥 먹을 때 폰은 이제 그만하라고 했어. | annoyed
+6 | B | Tens razão. Desculpa, era trabalho. | 네 말이 맞아. 미안, 일 때문이었어. | sad
+7 | A | Às dez da noite? | 밤 열 시에? | annoyed
+8 | B | Pronto, não era. Estava a ver uma coisa para ti. | 알았어, 아니었어. 너 줄 거 보고 있었어. | flustered
+9 | A | Para mim? **Não acredito.** | 나 줄 거? 못 믿겠는데. | surprised
+10 | B | Olha. Bilhetes para o concerto que tu querias. | 봐. 너 가고 싶어 했던 콘서트 표. | gentle
+11 | A | Ai, **que querido**! Mas mesmo assim, telemóvel na mala. | 아, 너무 다정해! 그래도 폰은 가방에 넣어. | amused
+12 | B | Já está. **Sou todo teu.** | 넣었어. 이제 온전히 네 거야. | gentle
+expr: Sou todo ouvidos. | Quer dizer que estou a ouvir com atenção (um homem fala). | 다 듣고 있어.
+expr: já chega de | Quer dizer que é demais e tem de parar. | ~은 이제 그만
+expr: Não acredito. | Diz-se quando algo parece impossível. | 못 믿겠어.
+expr: que querido | Diz-se a um homem que foi muito simpático connosco. | 너무 다정해
+expr: Sou todo teu. | Quer dizer que agora a minha atenção é só tua (um homem fala). | 온전히 네 거야.
+dict: 3,10

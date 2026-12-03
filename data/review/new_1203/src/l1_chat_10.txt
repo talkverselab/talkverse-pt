@@ -1,0 +1,17 @@
+=== l1_chat_10 | L1 | 친구 생일을 깜빡했다
+cast: A={name} · B=Joana, 여, 장난기 많은 오랜 친구
+scene: 메신저 — 아침에 친구가 뭔가 잊은 거 없냐고 물어봄
+1 | B | Então? **Não te esqueceste de nada?** | 저기요? 뭐 잊은 거 없어? | annoyed
+2 | A | Hum… de quê? Dos livros? | 음… 뭘? 책? | flustered
+3 | B | Hoje é dia vinte. **Pensa bem.** | 오늘 이십 일이야. 잘 생각해 봐. | annoyed
+4 | A | Ai, o teu aniversário! **Desculpa mesmo!** | 아, 네 생일! 진짜 미안해! | flustered
+5 | B | Estou muito triste. Não falo contigo. | 나 엄청 서운해. 너랑 말 안 해. | sad
+6 | A | Hoje pago eu o jantar. Por favor! | 오늘 저녁은 내가 살게. 제발! | worried
+7 | B | Jantar e bolo? Então **estás perdoad{o|a}**. | 저녁이랑 케이크? 그럼 용서해 줄게. | teasing
+8 | A | Parabéns, Joana! **Muitos anos de vida!** | 생일 축하해, 조아나! 오래오래 행복해! | cheerful
+expr: Não te esqueceste de nada? | Não há uma coisa que não lembraste? | 뭐 잊은 거 없어?
+expr: Pensa bem. | Pensa com cuidado. | 잘 생각해 봐.
+expr: Desculpa mesmo! | Peço muita desculpa. | 진짜 미안해!
+expr: estás perdoad{o|a} | Já não estou zangada contigo. | 용서해 줄게
+expr: Muitos anos de vida! | Diz-se no dia de anos de alguém. | 오래오래 행복해! (생일 인사)
+dict: 3,4

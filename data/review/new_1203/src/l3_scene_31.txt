@@ -1,0 +1,23 @@
+=== l3_scene_31 | L3 | 꽃집에서 생일 선물로 국화를 고름
+cast: A={name} · B=Leonor, 여, 동네 꽃집 주인, 40대
+scene: 동네 꽃집 — 친구 생일 꽃다발을 사는 손님과 주인(존댓말)
+1 | B | Bom dia! **Está à procura de alguma coisa especial?** | 안녕하세요! 특별히 찾으시는 거 있으세요? | cheerful
+2 | A | Estou. A minha amiga faz anos hoje. Queria um ramo. | 네. 친구가 오늘 생일이라서요. 꽃다발 하나 사고 싶어요. | cheerful
+3 | B | Que bom! Já tem alguma ideia? | 좋네요! 생각해 두신 거 있어요? | cheerful
+4 | A | Tenho. Estes crisântemos brancos são lindos. | 네. 이 흰 국화가 예쁘네요. | cheerful
+5 | B | Crisântemos? Para os anos? Hum… **não é boa ideia.** | 국화요? 생일에요? 음… 좋은 생각은 아니에요. | worried
+6 | A | Porquê? São tão bonitos. | 왜요? 이렇게 예쁜데. | surprised
+7 | B | Aqui em Portugal são as flores do cemitério. | 여기 포르투갈에선 묘지에 가져가는 꽃이에요. | gentle
+8 | A | Do cemitério? **Ainda bem que me disse!** | 묘지요? 말씀해 주셔서 다행이에요! | surprised
+9 | B | A sua amiga ia ficar assustada. | 친구분이 깜짝 놀랐을 거예요. | amused
+10 | A | Ou zangada! Então o que me aconselha? | 아니면 화가 났겠죠! 그럼 뭘 추천하세요? | amused
+11 | B | Girassóis. São alegres e duram muito. | 해바라기요. 밝고 오래가요. | cheerful
+12 | A | Perfeito. Ela adora amarelo. Quanto custa um ramo? | 완벽해요. 친구가 노란색을 엄청 좋아해요. 한 다발에 얼마예요? | excited
+13 | B | Doze euros. E ponho um laço sem pagar mais. | 12유로예요. 리본은 무료로 달아 드릴게요. | gentle
+14 | A | Obrigad{o|a}! **A senhora salvou a festa.** | 고맙습니다! 파티를 살려 주셨어요. | cheerful
+15 | B | E salvei a vossa amizade também! | 두 분 우정도 지켜 드렸죠! | teasing
+expr: Está à procura de alguma coisa especial? | Pergunta do vendedor para ajudar o cliente. | 특별히 찾으시는 거 있으세요?
+expr: não é boa ideia. | Não é bom fazer isso. | 좋은 생각은 아니에요.
+expr: Ainda bem que me disse! | Foi bom saber isso a tempo. | 말씀해 주셔서 다행이에요!
+expr: A senhora salvou a festa. | Graças a si, a festa vai correr bem. | 파티를 살려 주셨어요.
+dict: 7,11

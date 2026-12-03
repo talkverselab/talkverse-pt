@@ -1,0 +1,21 @@
+=== l2_love_30 | L2 | 애인이 내민 집 열쇠 — 그런데 룸메이트가 좋아한 이유
+cast: A={name} · B=Henrique, 남, 사귄 지 1년 반 된 애인, 친구 제와 같이 삶
+scene: 엔히크의 집 거실 — 엔히크가 작은 상자를 꺼냄
+1 | B | Tenho uma coisa para ti. **Fecha os olhos.** | 너 줄 거 있어. 눈 감아. | shy
+2 | A | Outra surpresa? Ainda não é o meu aniversário. | 또 서프라이즈? 아직 내 생일 아닌데. | amused
+3 | B | **Faz o que te digo.** Pronto, abre. | 하라는 대로 해. 됐어, 떠. | teasing
+4 | A | Uma chave? De quê? | 열쇠? 무슨 열쇠야? | surprised
+5 | B | Da minha casa. Assim já não esperas à porta. | 우리 집 열쇠. 이제 문 앞에서 안 기다려도 돼. | gentle
+6 | A | Henrique… isto é sério. | 엔히크… 이거 진지한 거잖아. | surprised
+7 | B | Eu sei. Estás sempre cá em casa, **de qualquer maneira**. | 알아. 어차피 너 맨날 우리 집에 있잖아. | amused
+8 | A | **Isso é verdade.** Mas e o Zé? | 그건 맞아. 근데 제는? | worried
+9 | B | O Zé já sabe. Até ficou contente. | 제는 벌써 알아. 오히려 좋아하더라. | cheerful
+10 | A | Contente porquê? | 왜 좋아해? | surprised
+11 | B | Diz que assim és tu a lavar a loiça. | 그럼 설거지는 네가 할 거래. | teasing
+12 | A | **Já calculava!** Havia uma armadilha. | 그럴 줄 알았어! 함정이 있었네. | amused
+expr: Fecha os olhos. | Pedimos para a pessoa não ver nada. | 눈 감아.
+expr: Faz o que te digo. | Pedimos para a pessoa obedecer, a brincar. | 하라는 대로 해.
+expr: de qualquer maneira | Quer dizer "seja como for". | 어차피
+expr: Isso é verdade. | Quer dizer que concordo. | 그건 맞아.
+expr: Já calculava! | Quer dizer que eu já esperava isso. | 그럴 줄 알았어!
+dict: 4,9

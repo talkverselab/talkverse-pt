@@ -1,0 +1,17 @@
+=== l1_chat_28 | L1 | 도망간 강아지가 우리 집 문 앞에
+cast: A={name} · B=Laura, 여, 작은 강아지 볼리냐스를 키우는 친구
+scene: 메신저 — 산책하다 강아지를 놓친 친구가 다급하게 연락함
+1 | B | **Socorro!** O meu cão fugiu! | 도와줘! 우리 강아지가 도망갔어! | worried
+2 | A | O Bolinhas? Desde quando? | 볼리냐스가? 언제부터? | worried
+3 | B | Há uma hora. **Já procurei por todo o lado.** | 한 시간 전에. 벌써 안 찾아본 데가 없어. | sad
+4 | A | **Calma.** Eu ajudo-te a procurar. | 진정해. 내가 같이 찾아 줄게. | gentle
+5 | B | Obrigada, **és um anjo**. | 고마워, 너 천사야. | sad
+6 | A | Espera… está um cão à minha porta. | 잠깐… 우리 집 문 앞에 강아지가 있어. | surprised
+7 | B | Pequeno, branco, com uma orelha preta? | 작고, 하얗고, 한쪽 귀가 까매? | excited
+8 | A | **Esse mesmo.** Está a comer o meu pequeno-almoço! | 바로 걔야. 내 아침밥 먹고 있어! | amused
+expr: Socorro! | Grito para pedir ajuda. | 도와줘!, 살려줘!
+expr: Já procurei por todo o lado. | Procurei em todos os sítios. | 벌써 안 찾아본 데가 없어.
+expr: Calma. | Fica tranquil{o|a}. | 진정해.
+expr: és um anjo | És muito boa pessoa. | 너 천사야
+expr: Esse mesmo. | É exatamente esse. | 바로 그거야.
+dict: 3,6

@@ -1,0 +1,16 @@
+=== l1_chat_31 | L1 | 동네 축제에서 춤을 가르쳐 주겠다는 친구, 어제 배웠다고
+cast: A={name} · B=Daniel, 남, 알파마 근처에 사는 친구
+scene: 메신저 — 6월 산투 안토니우 축제 날 저녁
+1 | B | Vens ao arraial hoje à noite? | 오늘 밤 동네 축제 올래? | cheerful
+2 | A | O de Alfama? **Claro que sim!** | 알파마 거? 당연하지! | excited
+3 | B | Vai haver sardinhas e música até tarde. | 정어리 구이랑 음악이 늦게까지 있대. | excited
+4 | A | Adoro sardinhas! Mas não sei dançar. | 정어리 완전 좋아! 근데 나 춤 못 춰. | cheerful
+5 | B | **Não há crise.** Eu ensino-te. | 걱정 마. 내가 가르쳐 줄게. | gentle
+6 | A | Tu sabes dançar? **Desde quando?** | 너 춤출 줄 알아? 언제부터? | surprised
+7 | B | Desde ontem. Vi uns vídeos. | 어제부터. 영상 몇 개 봤어. | amused
+8 | A | Então vamos os dois **fazer figuras tristes**! | 그럼 둘이 같이 망신당하자! | amused
+expr: Claro que sim! | Sim, sem dúvida! | 당연하지!
+expr: Não há crise. | Não há problema, fica tranquilo. | 걱정 마, 괜찮아.
+expr: Desde quando? | A partir de que dia ou hora? | 언제부터?
+expr: fazer figuras tristes | Fazer uma coisa ridícula à frente dos outros. | 망신당하다
+dict: 3,5

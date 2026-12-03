@@ -1,0 +1,17 @@
+=== l1_chat_27 | L1 | 한밤중 기타 소리, 알고 보니 이웃이 만든 노래
+cast: A={name} · B=Vasco, 남, 옆집에 사는 기타 치는 이웃(동네 단톡에서 알게 된 또래)
+scene: 문자 — 자정에 옆집에서 기타 소리가 계속 들림
+1 | A | Olá, vizinho! É meia-noite. **Ainda estás a tocar?** | 안녕, 이웃! 자정이야. 아직도 연주해? | annoyed
+2 | B | Desculpa! **Ouve-se muito?** | 미안! 많이 들려? | flustered
+3 | A | Um bocadinho. Amanhã tenho aula às oito. | 좀. 내일 여덟 시에 수업 있어. | annoyed
+4 | B | Tens razão. **Paro já.** | 맞아. 지금 바로 그만할게. | polite
+5 | A | Obrigad{o|a}. A música era bonita, **na verdade**. | 고마워. 사실 음악은 좋았어. | gentle
+6 | B | A sério? Era uma canção nova minha. | 진짜? 내가 새로 만든 노래였어. | shy
+7 | A | Então toca outra vez amanhã. Mas **mais cedo**! | 그럼 내일 또 쳐 줘. 대신 좀 일찍! | cheerful
+8 | B | Combinado. Às sete, na varanda? | 좋아. 일곱 시, 베란다에서? | shy
+expr: Ainda estás a tocar? | Continuas a tocar música? | 아직도 연주해?
+expr: Ouve-se muito? | O som chega muito à tua casa? | 많이 들려?
+expr: Paro já. | Vou parar agora mesmo. | 지금 바로 그만할게.
+expr: na verdade | Para dizer a verdade. | 사실은
+expr: mais cedo | Antes da hora de hoje. | 더 일찍
+dict: 3,7

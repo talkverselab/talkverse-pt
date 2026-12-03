@@ -1,0 +1,16 @@
+=== l1_chat_23 | L1 | 둘 중 뭐 입을까 물었는데 둘 다 별로
+cast: A={name} · B=Ricardo, 남, 옷 고르는 데 늘 친구 의견을 묻는 친구
+scene: 메신저 — 저녁 모임에 뭘 입을지 셔츠 사진 두 장을 보냄
+1 | B | Qual levo hoje? A camisa amarela ou a laranja? | 오늘 뭐 입을까? 노란 셔츠, 아니면 주황? | neutral
+2 | A | Hum… **posso ser sincer{o|a}?** | 음… 솔직하게 말해도 돼? | flustered
+3 | B | Claro. **Para isso é que servem os amigos.** | 당연하지. 친구 좋다는 게 뭐야. | cheerful
+4 | A | As duas são horríveis. | 둘 다 별로야. | amused
+5 | B | O quê? Comprei as duas ontem! | 뭐? 어제 둘 다 샀는데! | surprised
+6 | A | Ainda podes trocar, não podes? | 아직 바꿀 수 있잖아, 그치? | gentle
+7 | B | Não posso. **Estavam em promoção.** | 안 돼. 세일 상품이었어. | sad
+8 | A | Então leva a amarela. **Pelo menos** é alegre. | 그럼 노란 거 입어. 적어도 밝잖아. | amused
+expr: posso ser sincer{o|a}? | Posso dizer a verdade? | 솔직하게 말해도 돼?
+expr: Para isso é que servem os amigos. | Os amigos estão aqui para isso. | 친구 좋다는 게 뭐야.
+expr: Estavam em promoção. | Estavam mais baratas. | 세일 중이었어.
+expr: Pelo menos | Ao menos; é a parte boa. | 적어도
+dict: 3,6

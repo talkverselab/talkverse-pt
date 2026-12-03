@@ -1,0 +1,16 @@
+=== l1_chat_17 | L1 | 수줍은 커피 초대
+cast: A={name} · B=Francisco, 남, 언어교류 앱에서 몇 주째 대화하는 수줍은 친구
+scene: 언어교류 앱 — 늘 공부 얘기만 하던 상대가 처음으로 다른 질문을 함
+1 | B | Olá, {name}. **Posso perguntar uma coisa?** | 안녕, {name}. 하나 물어봐도 돼? | shy
+2 | A | Claro, **à vontade**. | 당연하지, 편하게 물어봐. | cheerful
+3 | B | Tu gostas de café? | 너 커피 좋아해? | shy
+4 | A | Gosto muito. Porquê? | 엄청 좋아해. 왜? | neutral
+5 | B | Conheço um café giro perto do rio. | 강 근처에 예쁜 카페 하나 알아. | shy
+6 | A | Hum… isso é um convite? | 음… 그거 데이트 신청이야? | teasing
+7 | B | Se calhar é. **O que achas?** | 그럴지도. 어때? | shy
+8 | A | **Acho que sim.** Amanhã às cinco? | 좋은 것 같아. 내일 다섯 시? | shy
+expr: Posso perguntar uma coisa? | Posso fazer-te uma pergunta? | 하나 물어봐도 돼?
+expr: à vontade | Sem problema, fica tranquilo. | 편하게, 얼마든지
+expr: O que achas? | Qual é a tua opinião? | 어때?, 네 생각은?
+expr: Acho que sim. | Penso que sim. | 그런 것 같아, 좋아.
+dict: 5,7

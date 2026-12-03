@@ -1,0 +1,23 @@
+=== l3_scene_16 | L3 | 아랫집 할아버지가 소음 항의하러 왔는데 옆집 일이었음
+cast: A={name} · B=Duarte, 남, 아랫집 이웃, 70대
+scene: 아파트 현관문 앞 — 처음 인사하는 이웃 사이(존댓말)
+1 | B | Boa tarde. Desculpe incomodar. Sou o vizinho de baixo, o Duarte. | 안녕하세요. 방해해서 죄송해요. 아랫집 사는 두아르트예요. | polite
+2 | A | Boa tarde! **Muito prazer.** Precisa de alguma coisa? | 안녕하세요! 반갑습니다. 필요한 거 있으세요? | polite
+3 | B | Bem… todas as noites, às duas da manhã, há barulho no seu apartamento. | 그게… 매일 밤 새벽 두 시에 댁에서 소리가 나서요. | worried
+4 | A | Às duas? Mas eu trabalho de noite. Nunca estou em casa a essa hora. | 두 시요? 근데 저 야간 근무해요. 그 시간엔 집에 없어요. | surprised
+5 | B | Então quem é que anda aí a cantar? | 그럼 누가 거기서 노래를 부르는 거예요? | surprised
+6 | A | A cantar? **Não faço ideia.** Eu vivo sozinh{o|a}. | 노래요? 전혀 모르겠어요. 저 혼자 살아요. | worried
+7 | B | Ai, agora fiquei com medo. | 아이고, 이제 무섭네요. | worried
+8 | A | Espere… o senhor ouve isso pelo teto ou pela parede? | 잠깐만요… 천장에서 들려요, 벽에서 들려요? | neutral
+9 | B | Pela parede, do lado da escada. | 벽에서요, 계단 쪽이요. | neutral
+10 | A | Então **já sei o que é.** É o apartamento ao lado, o do estudante. | 그럼 뭔지 알겠어요. 옆집이에요, 대학생 사는 집. | cheerful
+11 | B | Ah, **peço imensa desculpa!** Bati à porta errada. | 아, 정말 죄송해요! 문을 잘못 두드렸네요. | flustered
+12 | A | Não faz mal. Pelo menos ficámos a conhecer-nos. | 괜찮아요. 덕분에 서로 알게 됐잖아요. | gentle
+13 | B | Isso é verdade. Venha tomar um café lá a casa **um dia destes**. | 그건 그래요. 조만간 우리 집에 커피 마시러 오세요. | cheerful
+14 | A | Com todo o gosto. Mas não às duas da manhã! | 기꺼이요. 근데 새벽 두 시는 말고요! | teasing
+expr: Muito prazer. | Diz-se quando conhecemos alguém. | 반갑습니다.
+expr: Não faço ideia. | Não sei nada sobre isso. | 전혀 모르겠어요.
+expr: já sei o que é. | Agora percebi a razão. | 뭔지 알겠어요.
+expr: peço imensa desculpa! | Forma forte e educada de pedir perdão. | 정말 죄송해요!
+expr: um dia destes | Num dia qualquer, em breve. | 조만간
+dict: 4,12

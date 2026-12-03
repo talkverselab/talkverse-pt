@@ -1,0 +1,24 @@
+=== l3_scene_25 | L3 | 마트 계산대에서 바나나 무게를 안 달아 옴
+cast: A={name} · B=Sónia, 여, 동네 마트 계산원, 30대
+scene: 저녁 시간 동네 마트 계산대 — 손님과 계산원(존댓말)
+1 | B | Boa tarde. **Tem cartão de cliente?** | 안녕하세요. 회원 카드 있으세요? | polite
+2 | A | Não tenho. Só isto, por favor. | 없어요. 이것만 계산해 주세요. | polite
+3 | B | As bananas… não estão pesadas. | 바나나가… 무게를 안 다셨네요. | neutral
+4 | A | Pesadas? **Não percebi.** | 무게요? 무슨 말인지 모르겠어요. | flustered
+5 | B | Aqui a fruta pesa-se antes, na balança ao pé da fruta. | 여기선 과일을 미리 달아요, 과일 옆 저울에서요. | gentle
+6 | A | Ah, não sabia! No meu bairro é na caixa. | 아, 몰랐어요! 우리 동네 마트에선 계산대에서 하거든요. | surprised
+7 | B | Cada loja tem as suas regras. **Não faz mal.** | 가게마다 규칙이 달라요. 괜찮아요. | gentle
+8 | A | Vou lá agora. Peço desculpa às pessoas da fila. | 지금 가서 할게요. 줄 선 분들께 죄송하네요. | flustered
+9 | B | Não é preciso, eu vou. **Num instante** estou de volta. | 안 가셔도 돼요, 제가 갈게요. 금방 올게요. | cheerful
+10 | A | Que simpática! Obrigad{o|a}. | 친절하시네요! 고맙습니다. | cheerful
+11 | B | Pronto. Um euro e dez de bananas. Mais alguma coisa? | 됐어요. 바나나 1유로 10센트예요. 더 필요한 거 있으세요? | neutral
+12 | A | Só um saco, por favor. | 봉투 하나만 주세요. | polite
+13 | B | São dez cêntimos. No total, quatro euros e trinta. | 10센트예요. 합계 4유로 30센트예요. | neutral
+14 | A | Aqui tem. E para a próxima **já sei como é.** | 여기요. 다음번엔 어떻게 하는지 알겠어요. | cheerful
+15 | B | Não se esqueça: primeiro a balança, depois a caixa! | 잊지 마세요. 먼저 저울, 그다음 계산대! | teasing
+expr: Tem cartão de cliente? | Pergunta da caixa sobre o cartão da loja. | 회원 카드 있으세요?
+expr: Não percebi. | Não entendi o que disse. | 무슨 말인지 모르겠어요.
+expr: Não faz mal. | Não tem importância. | 괜찮아요.
+expr: Num instante | Muito depressa, em pouco tempo. | 금방
+expr: já sei como é. | Agora conheço a regra. | 어떻게 하는지 알겠어요.
+dict: 5,13

@@ -1,0 +1,25 @@
+=== l3_scene_33 | L3 | 온수가 안 나와 배관공을 불렀는데 가스통이 비어 있었음
+cast: A={name} · B=Miguel, 남, 동네 배관공, 50대
+scene: 집 부엌 — 출장 온 배관공과 세입자(존댓말)
+1 | B | Bom dia. Sou o canalizador. **O que é que se passa?** | 안녕하세요. 배관공이에요. 무슨 일이에요? | polite
+2 | A | Bom dia, entre. Não tenho água quente desde ontem. | 안녕하세요, 들어오세요. 어제부터 온수가 안 나와요. | worried
+3 | B | Desde ontem? E água fria há? | 어제부터요? 찬물은 나와요? | neutral
+4 | A | Fria há. Tomei banho frio hoje de manhã. **Foi horrível.** | 찬물은 나와요. 오늘 아침에 찬물로 샤워했어요. 끔찍했어요. | sad
+5 | B | Imagino. Onde está o esquentador? | 그랬겠네요. 온수기가 어디 있어요? | gentle
+6 | A | Está na cozinha, ao lado do frigorífico. | 부엌에요, 냉장고 옆에요. | polite
+7 | B | Hum… e a garrafa de gás? | 음… 가스통은요? | neutral
+8 | A | Que garrafa? | 무슨 통이요? | surprised
+9 | B | Esta, aqui em baixo. Está vazia. **Não tem nem uma gota.** | 이거요, 여기 아래. 비었어요. 한 방울도 없네요. | amused
+10 | A | Vazia? Então o problema era só esse? | 비었다고요? 그럼 문제가 그게 다였어요? | flustered
+11 | B | Era. Compra-se uma nova na loja da esquina. | 네. 모퉁이 가게에서 새 걸로 사면 돼요. | amused
+12 | A | **Desculpe o incómodo.** O senhor veio cá por nada. | 번거롭게 해서 죄송해요. 괜히 오시게 했네요. | flustered
+13 | B | Não faz mal. Mas a visita custa vinte euros. | 괜찮아요. 근데 출장비가 20유로예요. | neutral
+14 | A | Vinte euros… **pronto, aprendi a lição.** | 20유로라… 그래요, 교훈 얻었네요. | sad
+15 | B | Faço-lhe um desconto: dez euros e um café. | 할인해 드릴게요. 10유로에 커피 한 잔이요. | gentle
+16 | A | Combinado! Mas o café vai ter de esperar pelo gás novo. | 좋아요! 근데 커피는 새 가스통 올 때까지 기다리셔야 해요. | amused
+expr: O que é que se passa? | Pergunta para saber qual é o problema. | 무슨 일이에요?
+expr: Foi horrível. | Foi muito mau. | 끔찍했어요.
+expr: Não tem nem uma gota. | Está completamente vazio. | 한 방울도 없네요.
+expr: Desculpe o incómodo. | Peço perdão por dar trabalho. | 번거롭게 해서 죄송해요.
+expr: pronto, aprendi a lição. | Está bem, não vou fazer o mesmo erro. | 그래요, 교훈 얻었네요.
+dict: 5,11

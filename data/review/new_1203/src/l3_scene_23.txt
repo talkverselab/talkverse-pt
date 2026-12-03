@@ -1,0 +1,24 @@
+=== l3_scene_23 | L3 | 전망대 가는 길을 물었는데 바로 등 뒤가 전망대
+cast: A={name} · B=Francisco, 남, 동네 주민, 60대
+scene: 알파마 골목 — 길을 묻는 여행자와 처음 보는 동네 어른(존댓말)
+1 | A | Desculpe, **pode ajudar-me?** Estou à procura do miradouro. | 실례합니다, 좀 도와주시겠어요? 전망대를 찾고 있어요. | polite
+2 | B | O miradouro? É fácil. Sobe esta rua até ao fim. | 전망대요? 쉬워요. 이 길을 끝까지 올라가세요. | gentle
+3 | A | Até ao fim. E depois? | 끝까지요. 그다음엔요? | polite
+4 | B | Depois vira à direita, passa a igreja e desce umas escadas. | 그다음 오른쪽으로 돌아서 성당 지나서 계단을 내려가세요. | neutral
+5 | A | Subo, viro, passo a igreja, desço… E fica longe? | 올라가서, 돌고, 성당 지나서, 내려가고… 멀어요? | worried
+6 | B | Uns vinte minutos. Mas espere… deixe-me ver o seu mapa. | 한 20분이요. 근데 잠깐만요… 지도 좀 볼게요. | neutral
+7 | A | Aqui está. Quero ir a este ponto azul. | 여기요. 이 파란 점으로 가고 싶어요. | polite
+8 | B | Este ponto? Mas… vire-se para trás. | 이 점이요? 근데… 뒤를 돌아보세요. | amused
+9 | A | Para trás? Ah! | 뒤요? 아! | surprised
+10 | B | É aqui mesmo. Está mesmo à sua frente agora. | 바로 여기예요. 지금 바로 앞에 있잖아요. | amused
+11 | A | **Que figura!** Estava de costas para a vista! | 이런 망신이! 전망을 등지고 서 있었네요! | flustered
+12 | B | Acontece. As pessoas olham para o telemóvel e esquecem-se de olhar para cima. | 그럴 수 있어요. 다들 휴대폰 보느라 고개를 안 들어요. | gentle
+13 | A | E as instruções de há bocado? Subir, virar, a igreja… | 그럼 아까 그 길 안내는요? 올라가고, 돌고, 성당… | teasing
+14 | B | Era o caminho mais bonito… para chegar ao mesmo sítio. | 그건 제일 예쁜 길이었죠… 같은 곳으로 오는. | teasing
+15 | A | Então amanhã faço esse caminho. Obrigad{o|a}, **foi uma grande ajuda!** | 그럼 내일 그 길로 와 볼게요. 고맙습니다, 큰 도움이 됐어요! | cheerful
+16 | B | **Não tem de quê.** E aproveite a vista! | 천만에요. 경치 즐기세요! | cheerful
+expr: pode ajudar-me? | Pedido educado de ajuda a um desconhecido. | 좀 도와주시겠어요?
+expr: Que figura! | Diz-se quando fazemos uma coisa ridícula à frente dos outros. | 이런 망신이!
+expr: foi uma grande ajuda! | Agradecimento a quem ajudou muito. | 큰 도움이 됐어요!
+expr: Não tem de quê. | Resposta a um obrigado. | 천만에요.
+dict: 4,12

@@ -1,0 +1,23 @@
+=== l3_scene_26 | L3 | 은행 계좌 개설에 주소 증명으로 현관문 사진을 냄
+cast: A={name} · B=Luís, 남, 은행 창구 직원, 40대
+scene: 동네 은행 상담 창구 — 계좌를 여는 손님과 직원(존댓말)
+1 | B | Bom dia. **Faça favor de se sentar.** | 안녕하세요. 앉으세요. | polite
+2 | A | Bom dia. Queria abrir uma conta. | 안녕하세요. 계좌를 열고 싶어요. | polite
+3 | B | Com certeza. Trouxe o passaporte e o número de contribuinte? | 네. 여권이랑 납세자 번호 가져오셨어요? | neutral
+4 | A | Trouxe. Estão aqui os dois. | 네. 여기 둘 다 있어요. | polite
+5 | B | Ótimo. Agora preciso de um comprovativo de morada. | 좋아요. 이제 주소 증명 서류가 필요해요. | neutral
+6 | A | Trouxe isto: uma fotografia da porta da minha casa. | 이거 가져왔어요. 우리 집 현관문 사진이요. | cheerful
+7 | B | Uma fotografia da porta? | 현관문 사진이요? | surprised
+8 | A | Sim! Olhe, até se vê o número. | 네! 보세요, 번지수도 보여요. | cheerful
+9 | B | É uma porta muito bonita, mas **não serve.** | 아주 예쁜 문이긴 한데, 이건 안 돼요. | amused
+10 | A | Não serve? Então o que é preciso? | 안 돼요? 그럼 뭐가 필요해요? | flustered
+11 | B | Uma conta da luz ou da água, ou o contrato da casa. | 전기나 수도 요금 고지서, 아니면 집 계약서요. | neutral
+12 | A | Ah, tenho o contrato no e-mail! **Pode ser?** | 아, 계약서 메일에 있어요! 그걸로 될까요? | excited
+13 | B | Pode. Mande para este endereço e eu imprimo. | 돼요. 이 주소로 보내 주시면 제가 출력할게요. | gentle
+14 | A | Já está! E desculpe a fotografia… | 보냈어요! 그리고 사진은 죄송해요… | shy
+15 | B | Não faz mal. **Foi a melhor coisa do meu dia.** | 괜찮아요. 오늘 제일 재밌는 일이었어요. | amused
+expr: Faça favor de se sentar. | Forma educada de convidar alguém a sentar-se. | 앉으세요.
+expr: não serve. | Não pode ser usado para isto. | 이건 안 돼요.
+expr: Pode ser? | Pergunta se uma coisa é aceite. | 그걸로 될까요?
+expr: Foi a melhor coisa do meu dia. | Isso deixou-me muito bem-disposto hoje. | 오늘 제일 재밌는 일이었어요.
+dict: 3,11

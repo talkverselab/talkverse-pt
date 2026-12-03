@@ -1,0 +1,17 @@
+=== l1_chat_08 | L1 | 콘서트 표가 두 장 있다는 친구의 설레는 초대
+cast: A={name} · B=Beatriz, 여, 노래를 좋아하는 언어교류 앱 친구
+scene: 메신저 — 토요일 콘서트 표 이야기를 하다가 같이 가게 됨
+1 | B | Tenho dois bilhetes para o concerto de sábado. | 토요일 콘서트 표 두 장 있어. | excited
+2 | A | **Que sorte!** Vais com quem? | 운 좋다! 누구랑 가? | cheerful
+3 | B | Ainda não sei. **Estás livre?** | 아직 몰라. 너 그날 시간 돼? | shy
+4 | A | Eu? A sério? **Claro que** estou! | 나? 진짜? 당연히 되지! | excited
+5 | B | Fixe! Mas atenção, eu canto bué alto. | 좋아! 근데 조심해, 나 노래 엄청 크게 불러. | teasing
+6 | A | Não faz mal. Eu danço muito mal. | 괜찮아. 난 춤 엄청 못 춰. | amused
+7 | B | **Somos a dupla perfeita**, então. | 그럼 우리 완벽한 짝이네. | shy
+8 | A | **Mal posso esperar** por sábado. | 토요일이 너무 기다려진다. | shy
+expr: Que sorte! | Diz-se quando acontece uma coisa boa a alguém. | 운 좋다!
+expr: Estás livre? | Tens tempo, não tens planos? | 시간 돼?
+expr: Claro que | Sem dúvida, é óbvio que. | 당연히
+expr: Somos a dupla perfeita | Nós os dois combinamos muito bem. | 우리 완벽한 짝이야
+expr: Mal posso esperar | Quero muito que chegue esse momento. | 너무 기다려진다
+dict: 1,3

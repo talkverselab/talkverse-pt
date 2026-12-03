@@ -1,0 +1,16 @@
+=== l1_chat_13 | L1 | 할머니 레시피를 알려 달랬더니
+cast: A={name} · B=Gonçalo, 남, 요리 잘하는 할머니를 둔 친구
+scene: 메신저 — 포르투갈 요리를 배워 보고 싶어서 친구에게 물어봄
+1 | A | Gonçalo, sabes fazer bacalhau com natas? | 곤살루, 바칼랴우 크림 요리 만들 줄 알아? | neutral
+2 | B | Claro! **É fácil**, é a receita da minha avó. | 당연하지! 쉬워, 우리 할머니 레시피야. | cheerful
+3 | A | Dás-me a receita? **Por favorzinho!** | 레시피 알려 줄래? 제발~! | cheerful
+4 | B | Hum… a receita é segredo de família. | 음… 그 레시피는 집안 비밀이야. | teasing
+5 | A | **Vá lá!** Eu não digo a ninguém. | 에이, 좀! 아무한테도 말 안 할게. | cheerful
+6 | B | Pronto. Primeiro, ligas à minha avó. | 알았어. 먼저 우리 할머니한테 전화해. | amused
+7 | A | À tua avó? E depois? | 너희 할머니한테? 그다음엔? | surprised
+8 | B | Ela convida-te para jantar. **É sempre assim.** | 할머니가 저녁 먹으러 오라고 하셔. 항상 그래. | amused
+expr: É fácil | Não é difícil. | 쉬워
+expr: Por favorzinho! | Por favor, dito de forma doce. | 제발~!
+expr: Vá lá! | Anda, aceita! | 에이, 좀!
+expr: É sempre assim. | Acontece sempre da mesma forma. | 항상 그래.
+dict: 4,6

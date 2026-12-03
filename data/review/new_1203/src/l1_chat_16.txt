@@ -1,0 +1,16 @@
+=== l1_chat_16 | L1 | 친구가 내 우산을 들고 가 버렸다
+cast: A={name} · B=Leonor, 여, 같은 수업을 듣는 좀 덜렁대는 친구
+scene: 문자 — 수업 끝나고 나왔더니 비가 오는데 우산이 없음
+1 | A | Leonor, levaste o meu guarda-chuva? | 레오노르, 너 내 우산 가져갔어? | neutral
+2 | B | O azul? **Pensei que era o meu!** | 파란 거? 내 건 줄 알았어! | surprised
+3 | A | O teu é verde, Leonor. | 네 건 초록색이잖아, 레오노르. | teasing
+4 | B | Ai, que vergonha! Estás a apanhar chuva? | 아, 창피해! 너 비 맞고 있어? | flustered
+5 | A | **Estou mesmo encharcad{o|a}!** | 나 완전 홀딱 젖었어! | sad
+6 | B | Desculpa! **Vou já ter contigo.** | 미안! 지금 바로 너한테 갈게. | worried
+7 | A | Traz também um café quente, por favor. | 따뜻한 커피도 가져와 줘. | teasing
+8 | B | Café e guarda-chuva. **Fica por minha conta!** | 커피랑 우산. 내가 쏜다! | cheerful
+expr: Pensei que era o meu! | Achei que esta coisa era minha. | 내 건 줄 알았어!
+expr: Estou mesmo encharcad{o|a}! | Estou muito molhad{o|a}. | 완전 홀딱 젖었어!
+expr: Vou já ter contigo. | Vou agora ao sítio onde estás. | 지금 바로 너한테 갈게.
+expr: Fica por minha conta! | Eu pago. | 내가 쏠게!
+dict: 2,6

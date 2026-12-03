@@ -1,0 +1,25 @@
+=== l3_scene_19 | L3 | 카페 구인 공고를 보고 물어봤더니 면접이 바로 실전
+cast: A={name} · B=Ricardo, 남, 카페 사장, 50대
+scene: 테라스가 있는 동네 카페 — 일자리를 묻는 사람과 사장(존댓말)
+1 | A | Boa tarde. Vi o anúncio na montra. **Ainda precisam de alguém?** | 안녕하세요. 쇼윈도에 붙은 구인 공고 봤어요. 아직 사람 구하세요? | polite
+2 | B | Precisamos, sim. Já trabalhou em cafés ou restaurantes? | 네, 구해요. 카페나 식당에서 일해 보셨어요? | neutral
+3 | A | Trabalhei dois anos num café. Sei tirar cafés e servir às mesas. | 카페에서 2년 일했어요. 커피 내리는 거랑 서빙할 줄 알아요. | polite
+4 | B | Muito bem. E línguas? Fala inglês? | 좋아요. 외국어는요? 영어 하세요? | neutral
+5 | A | Falo inglês, um pouco de espanhol, e estou a aprender português. | 영어 하고요, 스페인어 조금, 포르투갈어는 배우고 있어요. | polite
+6 | B | O seu português já está muito bom. | 포르투갈어 벌써 아주 잘하시는데요. | gentle
+7 | A | **É muita simpatia sua.** Ainda faço muitos erros. | 좋게 봐 주셔서 감사해요. 아직 실수 많이 해요. | shy
+8 | B | E pode começar quando? | 언제부터 일할 수 있어요? | neutral
+9 | A | Na próxima semana, se der jeito. | 다음 주부터요, 괜찮으시다면요. | polite
+10 | B | E agora? Hoje? | 지금은요? 오늘? | neutral
+11 | A | Agora? **Como assim?** | 지금이요? 무슨 말씀이세요? | surprised
+12 | B | Olhe para a esplanada. Está cheia, e o meu empregado faltou. | 테라스 좀 보세요. 꽉 찼는데 직원이 안 나왔어요. | worried
+13 | A | Mas eu nem tenho avental! | 근데 저 앞치마도 없는데요! | flustered
+14 | B | Tome, aqui tem um. A mesa cinco quer dois cafés. | 자, 여기 하나 있어요. 5번 테이블에 커피 두 잔이요. | cheerful
+15 | A | **Está bem, vamos lá!** Que entrevista tão rápida! | 알겠어요, 해 보죠! 무슨 면접이 이렇게 빨라요! | excited
+16 | B | É a melhor entrevista que há: **mãos à obra!** | 이게 최고의 면접이에요. 자, 일 시작! | cheerful
+expr: Ainda precisam de alguém? | Pergunta para saber se ainda há trabalho. | 아직 사람 구하세요?
+expr: É muita simpatia sua. | Resposta educada a um elogio. | 좋게 봐 주셔서 감사해요.
+expr: Como assim? | Não percebi, pode explicar? | 무슨 말씀이세요?
+expr: Está bem, vamos lá! | Aceito e começo já. | 알겠어요, 해 보죠!
+expr: mãos à obra! | Vamos começar a trabalhar. | 자, 일 시작!
+dict: 3,12

@@ -1,0 +1,23 @@
+=== l3_scene_09 | L3 | 옷 가게에 재킷을 바꾸러 갔다가 설득당해서 그냥 나옴
+cast: A={name} · B=Mariana, 여, 옷 가게 직원, 20대
+scene: 시내 옷 가게 계산대 — 교환하러 온 손님과 직원(존댓말)
+1 | A | Bom dia. Queria trocar este casaco, se for possível. | 안녕하세요. 이 재킷 교환하고 싶은데, 가능할까요? | polite
+2 | B | Bom dia. Claro. **Qual é o problema?** | 안녕하세요. 그럼요. 무슨 문제가 있으세요? | polite
+3 | A | Foi um presente, mas é grande demais para mim. | 선물 받은 건데, 저한테 너무 커요. | neutral
+4 | B | Tem o talão? | 영수증 있으세요? | neutral
+5 | A | Tenho, está aqui. Há um tamanho mais pequeno? | 네, 여기요. 한 치수 작은 거 있어요? | polite
+6 | B | Há. Mas posso dizer uma coisa? Este modelo é para usar largo. | 있어요. 근데 한 가지 말씀드려도 될까요? 이건 원래 넉넉하게 입는 거예요. | gentle
+7 | A | Largo? Mas as mangas chegam-me aos dedos! | 넉넉하게요? 근데 소매가 손가락까지 오는데요! | surprised
+8 | B | Vista um bocadinho. Dobre as mangas assim. | 잠깐 입어 보세요. 소매를 이렇게 접으시고요. | gentle
+9 | A | Hum… **até fica bem.** | 음… 은근 괜찮네요. | surprised
+10 | B | Fica muito bem. Está na moda este ano. | 아주 잘 어울려요. 올해 유행이에요. | cheerful
+11 | A | Então, afinal, não troco? | 그럼, 결국 교환 안 하는 거예요? | amused
+12 | B | **A decisão é sua.** Mas se trocar, eu fico triste. | 결정은 손님 몫이에요. 근데 바꾸시면 저 서운할 거예요. | teasing
+13 | A | Vim para trocar e… **pronto, convenceu-me.** | 바꾸러 왔는데… 알겠어요, 설득당했어요. | amused
+14 | B | Ótimo! E diga a quem deu o presente que **tem bom gosto.** | 좋아요! 선물 주신 분한테 안목이 좋다고 전해 주세요. | cheerful
+expr: Qual é o problema? | Pergunta para saber o que está mal. | 무슨 문제가 있으세요?
+expr: até fica bem. | Fica melhor do que eu pensava. | 은근 괜찮네요.
+expr: A decisão é sua. | É você quem escolhe. | 결정은 손님 몫이에요.
+expr: pronto, convenceu-me. | Está bem, mudei de ideia por sua causa. | 알겠어요, 설득당했어요.
+expr: tem bom gosto. | Sabe escolher coisas bonitas. | 안목이 좋아요.
+dict: 5,10

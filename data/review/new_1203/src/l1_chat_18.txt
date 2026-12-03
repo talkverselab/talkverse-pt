@@ -1,0 +1,16 @@
+=== l1_chat_18 | L1 | 사진 속 옆 사람이 궁금했던 진짜 이유
+cast: A={name} · B=Mariana, 여, SNS에서 자주 댓글 주고받는 친구
+scene: SNS 메시지 — 주말에 올린 바닷가 사진을 보고 친구가 연락함
+1 | B | Vi a tua foto na praia. **Que bonita!** | 바닷가 사진 봤어. 예쁘다! | cheerful
+2 | A | Obrigad{o|a}! Foi no fim de semana. | 고마워! 주말에 찍었어. | cheerful
+3 | B | E quem é o rapaz ao teu lado? | 근데 네 옆에 남자 누구야? | teasing
+4 | A | Ah, esse? **Porque queres saber?** | 아, 그 사람? 왜 알고 싶은데? | teasing
+5 | B | **Por nada.** Só curiosidade. | 그냥. 궁금해서. | flustered
+6 | A | É o meu irmão, Mariana. | 내 동생이야, 마리아나. | amused
+7 | B | O teu irmão? **Ainda bem!** Ele é solteiro? | 동생? 다행이다! 걔 싱글이야? | excited
+8 | A | Ah, então a curiosidade era por ele! | 아, 그러니까 궁금했던 게 걔였구나! | amused
+expr: Que bonita! | Diz-se de uma coisa muito bonita. | 예쁘다!
+expr: Porque queres saber? | Qual é a razão da pergunta? | 왜 알고 싶은데?
+expr: Por nada. | Sem razão especial. | 그냥.
+expr: Ainda bem! | Que bom, isso é uma boa notícia. | 다행이다!
+dict: 3,7

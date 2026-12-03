@@ -1,0 +1,20 @@
+=== l2_love_10 | L2 | 첫 데이트 전망대 — 상대가 먼저 "더 가까이 와도 돼"
+cast: A={name} · B=Leonor, 여, 친구 소개로 만난 사진 찍는 대학원생
+scene: 밤 전망대(미라도루) — 첫 데이트, 리스본 야경 앞
+1 | B | **Que vista!** Nunca tinha vindo aqui à noite. | 경치 봐! 밤에 여기 온 건 처음이야. | excited
+2 | A | É o meu sítio preferido em Lisboa. | 리스본에서 내가 제일 좋아하는 곳이야. | gentle
+3 | B | Trazes cá todas as pessoas com quem sais? | 데이트하는 사람마다 여기 데려와? | teasing
+4 | A | Não! És a primeira. **Juro por tudo.** | 아니! 네가 처음이야. 진짜 맹세해. | flustered
+5 | B | Hum, **vou fingir que acredito**. | 흠, 믿는 척해 줄게. | teasing
+6 | A | Está um bocado frio. Queres o meu casaco? | 좀 춥다. 내 재킷 입을래? | gentle
+7 | B | Não, obrigada. Mas podes ficar mais perto. | 아니, 괜찮아. 근데 좀 더 가까이 와도 돼. | shy
+8 | A | Assim? | 이렇게? | shy
+9 | B | Assim está bem. **Estava a ver que não.** | 이 정도면 됐어. 안 오는 줄 알았네. | amused
+10 | A | Estiveste à espera disto a noite toda? | 밤새 이거 기다렸어? | surprised
+11 | B | Desde o primeiro café. **Demoraste bué.** | 첫 커피 때부터. 너 엄청 오래 걸렸어. | teasing
+expr: Que vista! | Diz-se quando a paisagem é muito bonita. | 경치 좋다!
+expr: Juro por tudo. | Quer dizer que é mesmo verdade. | 진짜 맹세해.
+expr: vou fingir que acredito | Diz-se a brincar quando não acreditamos muito. | 믿는 척해 줄게
+expr: Estava a ver que não. | Quer dizer que já pensava que não ia acontecer. | 안 하는 줄 알았네.
+expr: Demoraste bué. | Quer dizer que a pessoa levou muito tempo. | 너 엄청 오래 걸렸어.
+dict: 2,7

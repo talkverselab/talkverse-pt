@@ -1,0 +1,20 @@
+=== l2_love_02 | L2 | 단골 카페 바리스타에게 데이트 신청했더니 상대도 2주째 망설이던 중
+cast: A={name} · B=Tiago, 남, 동네 카페 바리스타
+scene: 단골 카페 계산대 앞 — A 가 용기 내어 데이트 신청
+1 | B | Olá outra vez! **O costume?** Um galão? | 또 왔네! 늘 먹던 걸로? 갈랑? | cheerful
+2 | A | Sim, o costume. E… posso fazer uma pergunta? | 응, 늘 먹던 걸로. 그리고… 하나 물어봐도 돼? | shy
+3 | B | Claro. Diz lá. | 그럼. 말해 봐. | neutral
+4 | A | A que horas é que sais hoje? | 오늘 몇 시에 끝나? | shy
+5 | B | Às seis. Porquê? | 여섯 시. 왜? | surprised
+6 | A | Queria convidar-te para beber qualquer coisa. **Sem pressão**, tá? | 뭐 한잔하자고 하고 싶어서. 부담 갖지 말고, 알았지? | flustered
+7 | B | **Estás a brincar?** Há duas semanas que quero perguntar o mesmo. | 장난해? 나 2주째 똑같은 거 물어보고 싶었는데. | surprised
+8 | A | A sério? Então porque é que não perguntaste? | 진짜? 그럼 왜 안 물어봤어? | amused
+9 | B | Fiquei com vergonha. Tu pedes sempre tão depressa! | 부끄러웠지. 넌 맨날 너무 빨리 주문하잖아! | shy
+10 | A | Pronto, às seis aqui à porta. | 알았어, 여섯 시에 여기 문 앞에서. | cheerful
+11 | B | **Fica combinado.** E o galão hoje é **por minha conta**. | 그렇게 하자. 그리고 오늘 갈랑은 내가 쏠게. | gentle
+expr: O costume? | Pergunta se a pessoa quer o mesmo de sempre. | 늘 먹던 걸로?
+expr: Sem pressão | Quer dizer que a outra pessoa pode dizer que não. | 부담 갖지 마
+expr: Estás a brincar? | Diz-se quando algo parece incrível demais. | 장난해?
+expr: Fica combinado. | Aceitamos o plano e está decidido. | 그렇게 하자.
+expr: por minha conta | Quer dizer que sou eu que pago. | 내가 낼게
+dict: 4,9

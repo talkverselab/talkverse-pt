@@ -1,0 +1,16 @@
+=== l1_chat_26 | L1 | 포르투 여행, 기차는 새벽 여섯 시
+cast: A={name} · B=Filipa, 여, 여행 계획 짜는 걸 좋아하는 친구
+scene: 메신저 — 주말 포르투 여행 계획을 친구가 다 짰다고 연락함
+1 | B | O plano para o Porto está feito! | 포르투 여행 계획 다 짰어! | excited
+2 | A | **Que fixe!** A que horas é o comboio? | 좋다! 기차 몇 시야? | cheerful
+3 | B | Às seis da manhã. | 아침 여섯 시. | neutral
+4 | A | Às seis? **Estás a brincar comigo!** | 여섯 시? 장난하지 마! | surprised
+5 | B | O bilhete era muito mais barato. | 표가 훨씬 쌌단 말이야. | neutral
+6 | A | Pronto. Mas eu durmo no comboio todo. | 알았어. 근데 나 기차에서 내내 잘 거야. | annoyed
+7 | B | **Sem problema.** Eu tiro fotos tuas a dormir. | 문제없어. 너 자는 사진 찍어 줄게. | teasing
+8 | A | **Nem te atrevas!** | 그러기만 해 봐! | amused
+expr: Que fixe! | Que bom, que giro! | 좋다!, 멋지다!
+expr: Estás a brincar comigo! | Não acredito, isso não pode ser verdade! | 장난하지 마!
+expr: Sem problema. | Está tudo bem, não há problema. | 문제없어.
+expr: Nem te atrevas! | Não faças isso! | 그러기만 해 봐!
+dict: 2,5

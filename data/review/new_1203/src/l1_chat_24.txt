@@ -1,0 +1,16 @@
+=== l1_chat_24 | L1 | 맡아 준 화분이 죽었다 — 물을 너무 줘서
+cast: A={name} · B=Helena, 여, 여행 가면서 화분을 맡긴 친구
+scene: 메신저 — 여행에서 돌아온 친구가 화분 안부를 물음
+1 | B | Então, a minha planta está bem? | 그래서, 내 화분 잘 있어? | cheerful
+2 | A | Está… **como é que hei de dizer?** | 그게… 뭐라고 해야 하나? | flustered
+3 | B | {name}! **Não me digas** que morreu! | {name}! 설마 죽었다는 건 아니지! | worried
+4 | A | Dei água todos os dias. Juro! | 매일 물 줬어. 진짜야! | worried
+5 | B | Todos os dias? Era um cato! | 매일? 그거 선인장이었어! | annoyed
+6 | A | Ups. Eu não sabia. | 앗. 몰랐어. | flustered
+7 | B | **Deixa estar.** Compro outro no sábado. | 됐어. 토요일에 새로 살게. | gentle
+8 | A | **Eu ofereço.** Mas tu é que tratas dele! | 내가 사 줄게. 근데 돌보는 건 너야! | amused
+expr: como é que hei de dizer? | Não sei bem como explicar. | 뭐라고 해야 하나?
+expr: Não me digas | Diz-se quando temos medo de uma má notícia. | 설마
+expr: Deixa estar. | Não faz mal, esquece. | 됐어, 신경 쓰지 마.
+expr: Eu ofereço. | Eu pago e dou-te isso. | 내가 사 줄게.
+dict: 4,7

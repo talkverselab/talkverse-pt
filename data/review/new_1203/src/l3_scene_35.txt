@@ -1,0 +1,23 @@
+=== l3_scene_35 | L3 | 정육점에서 닭을 사다가 친구 둘이 채식주의자인 게 생각남
+cast: A={name} · B=Joaquim, 남, 동네 정육점 주인, 60대
+scene: 동네 정육점 — 저녁 장을 보는 손님과 주인(존댓말)
+1 | B | Bom dia! **Diga lá**, o que vai querer? | 안녕하세요! 말씀하세요, 뭐 드릴까요? | cheerful
+2 | A | Bom dia. Vou fazer um jantar para quatro amigos. | 안녕하세요. 친구 네 명 저녁을 차리려고요. | cheerful
+3 | B | Que bom! Frango, porco, vaca? | 좋네요! 닭, 돼지, 소? | cheerful
+4 | A | Pensei em frango assado. Um frango grande chega? | 통닭구이 생각했어요. 큰 닭 한 마리면 충분할까요? | polite
+5 | B | Para quatro? Leve dois. Os portugueses comem bem! | 네 명이요? 두 마리 가져가세요. 포르투갈 사람들 잘 먹어요! | amused
+6 | A | Dois, então. E… espere um momento. | 그럼 두 마리요. 그리고… 잠깐만요. | neutral
+7 | B | Esqueceu-se de alguma coisa? | 뭐 잊으셨어요? | neutral
+8 | A | Acabei de me lembrar: dois dos meus amigos são vegetarianos! | 방금 생각났어요. 친구 둘이 채식주의자예요! | flustered
+9 | B | Vegetarianos? **Então estamos mal!** | 채식주의자요? 그럼 곤란한데요! | amused
+10 | A | **Pois é.** Então só um frango, para os outros dois. | 그러게요. 그럼 닭은 한 마리만요, 나머지 두 명 거. | flustered
+11 | B | E para os vegetarianos? Aqui só tenho carne, como vê. | 채식하시는 분들은요? 보시다시피 여긴 고기밖에 없어요. | teasing
+12 | A | Pois… onde é que compro bons legumes? | 그렇죠… 채소는 어디서 좋은 걸 사요? | worried
+13 | B | Na loja ao lado. A dona é a minha mulher. **Diga que vem da minha parte.** | 바로 옆 가게요. 주인이 제 아내예요. 저 통해서 왔다고 하세요. | cheerful
+14 | A | Assim fica tudo em família! | 그러면 다 한 가족 안에서 해결되네요! | amused
+15 | B | Pois fica. E ela faz desconto aos meus clientes. | 그렇죠. 그리고 제 손님들한텐 할인도 해 줘요. | cheerful
+expr: Diga lá | Pode falar, diga o que quer. | 말씀하세요
+expr: Então estamos mal! | Isso é um problema. | 그럼 곤란한데요!
+expr: Pois é. | Pois, tem razão. | 그러게요.
+expr: Diga que vem da minha parte. | Diga que fui eu que o mandei. | 저 통해서 왔다고 하세요.
+dict: 4,11

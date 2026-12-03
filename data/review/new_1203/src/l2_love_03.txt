@@ -1,0 +1,20 @@
+=== l2_love_03 | L2 | 맨날 늦는 나, 오늘도 늦었는데 알고 보니 애인은 아직 집
+cast: A={name} · B=Mariana, 여, 사귄 지 석 달 된 애인
+scene: 영화 시작 10분 전 문자 — 늘 늦는 A 와 기다리는(?) 마리아나
+1 | B | Onde é que estás? O filme começa daqui a dez minutos. | 어디야? 영화 10분 뒤에 시작해. | annoyed
+2 | A | **Estou quase a chegar!** Juro. | 거의 다 왔어! 진짜야. | flustered
+3 | B | Disseste o mesmo há vinte minutos. | 20분 전에도 똑같이 말했잖아. | annoyed
+4 | A | O metro parou. **Não foi culpa minha.** | 지하철이 멈췄어. 내 잘못 아니야. | worried
+5 | B | **Outra vez?** O metro gosta muito de ti. | 또? 지하철이 너 엄청 좋아하나 보다. | teasing
+6 | A | Vá lá, não fiques chateada. Compro as pipocas. | 에이, 화내지 마. 팝콘 내가 살게. | gentle
+7 | B | Hum… pipocas grandes? | 흠… 큰 걸로? | amused
+8 | A | **Fechado.** Já estou na rua do cinema. | 콜. 벌써 극장 앞 길이야. | cheerful
+9 | B | Espera. Que rua? Eu ainda estou em casa. | 잠깐. 무슨 길? 나 아직 집인데. | flustered
+10 | A | **Estás a gozar comigo?** | 지금 나 놀리는 거야? | surprised
+11 | B | Desculpa! Saio já. As pipocas pago eu. | 미안! 바로 나갈게. 팝콘은 내가 낼게. | flustered
+expr: Estou quase a chegar! | Quer dizer que chego daqui a pouco. | 거의 다 왔어!
+expr: Não foi culpa minha. | Digo que eu não fiz nada de mal. | 내 잘못 아니야.
+expr: Outra vez? | Pergunta quando a mesma coisa volta a acontecer. | 또?
+expr: Fechado. | Quer dizer "está combinado", aceito o negócio. | 콜, 됐어.
+expr: Estás a gozar comigo? | Pergunta se a pessoa está a brincar connosco. | 지금 나 놀려?
+dict: 3,9

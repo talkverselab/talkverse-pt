@@ -1,0 +1,23 @@
+=== l3_scene_32 | L3 | 포르투갈어 더빙 영화를 보려다 어린이 애니메이션 표를 삼
+cast: A={name} · B=Pedro, 남, 영화관 매표소 직원, 20대
+scene: 동네 영화관 매표소 — 손님과 직원(존댓말)
+1 | B | Boa tarde. **Qual é o filme?** | 안녕하세요. 어떤 영화 보세요? | polite
+2 | A | Boa tarde. Queria ver um filme em português. Há algum? | 안녕하세요. 포르투갈어로 된 영화 보고 싶어요. 있어요? | polite
+3 | B | Os filmes estrangeiros aqui têm legendas. Ouve-se a língua original. | 여기 외국 영화는 자막이 나와요. 소리는 원래 언어 그대로고요. | neutral
+4 | A | Ah. E não há nenhum dobrado em português? | 아. 포르투갈어로 더빙된 건 없어요? | sad
+5 | B | Há um. Mas é um filme de animação… para crianças. | 하나 있어요. 근데 애니메이션이에요… 어린이용. | amused
+6 | A | Para crianças? **Tanto faz.** Quero treinar o ouvido. | 어린이용이요? 상관없어요. 듣기 연습하고 싶어요. | cheerful
+7 | B | É a sessão das quatro. A sala vai estar cheia de miúdos. | 네 시 상영이에요. 상영관에 애들이 가득할 거예요. | teasing
+8 | A | Melhor ainda. Os miúdos falam devagar. | 더 좋네요. 애들은 천천히 말하잖아요. | amused
+9 | B | Estes não. Gritam o filme todo! | 이 애들은 아니에요. 영화 내내 소리 질러요! | amused
+10 | A | **Faz parte.** Um bilhete, por favor. | 그것도 경험이죠. 한 장 주세요. | cheerful
+11 | B | Com pipocas? Na sessão das crianças vêm com um brinquedo. | 팝콘도요? 어린이 상영 땐 장난감도 같이 나와요. | teasing
+12 | A | Um brinquedo? Então **quero, claro!** | 장난감이요? 그럼 당연히 주세요! | excited
+13 | B | São nove euros com tudo. Sala três, fila cinco. | 다 해서 9유로예요. 3관, 다섯째 줄이요. | neutral
+14 | A | Obrigad{o|a}. Amanhã volto e conto-lhe o fim. | 고맙습니다. 내일 와서 결말 말씀드릴게요. | cheerful
+15 | B | Não é preciso. Já o vi sete vezes, com os meus sobrinhos! | 안 그러셔도 돼요. 조카들이랑 일곱 번 봤어요! | amused
+expr: Qual é o filme? | Pergunta da bilheteira sobre o filme que quer ver. | 어떤 영화 보세요?
+expr: Tanto faz. | Não tem importância, para mim é igual. | 상관없어요.
+expr: Faz parte. | É normal, vem com a experiência. | 그것도 경험이죠.
+expr: quero, claro! | Sim, sem dúvida que quero. | 당연히 주세요!
+dict: 3,13
