@@ -5,16 +5,19 @@
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; D = ROOT / 'data/i18n'
-ORDER = ['sentences', 'grammar', 'alphabet', 'episode_intro', 'cliff', 'wordsets', 'curriculum_pt', 'dialogues']
-items, seen = [], set()
-for a in ORDER:
-    for x in json.loads((D / f'content_src/{a}.json').read_text(encoding='utf-8')):
-        x = x if isinstance(x, dict) else {'ko': x}
-        if x['ko'] in seen: continue
-        seen.add(x['ko']); items.append({k: v for k, v in x.items() if k in ('ko', 'pt') and v})
+# c = 회화·낱말 뜻풀이(NOTICES 12-04 ② 범위, 먼저) · g = 문법·글자와 발음·과정 이름(다음 차례)
+GROUPS = [('c', ['sentences', 'episode_intro', 'cliff', 'wordsets', 'dialogues']), ('g', ['grammar', 'alphabet', 'curriculum_pt'])]
 out = D / 'content_chunks'; out.mkdir(exist_ok=True)
-for f in out.glob('c*.json'): f.unlink()
-N = 600; n = 0
-for i in range(0, len(items), N):
-    n += 1; (out / f'c{n}.json').write_text(json.dumps(items[i:i + N], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-print(f'{len(items)}줄 → {n}묶음')
+for f in out.glob('*.json'): f.unlink()
+N, seen, total = 600, set(), []
+for pre, order in GROUPS:
+    items = []
+    for a in order:
+        for x in json.loads((D / f'content_src/{a}.json').read_text(encoding='utf-8')):
+            x = x if isinstance(x, dict) else {'ko': x}
+            if x['ko'] in seen: continue
+            seen.add(x['ko']); items.append({k: v for k, v in x.items() if k in ('ko', 'pt') and v})
+    for n, i in enumerate(range(0, len(items), N), 1):
+        (out / f'{pre}{n}.json').write_text(json.dumps(items[i:i + N], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    total.append(f'{pre} {len(items)}줄 → {(len(items) + N - 1) // N}묶음')
+print(' · '.join(total))

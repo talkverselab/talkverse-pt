@@ -107,6 +107,14 @@
 "pt": "abrir"
 },
 {
+"ko": "우연",
+"pt": "acaso"
+},
+{
+"ko": "받아들이다",
+"pt": "aceitar"
+},
+{
 "ko": "(너) 생각한다 · achar",
 "pt": "achas"
 },
@@ -123,6 +131,10 @@
 "pt": "acreditar"
 },
 {
+"ko": "안녕, 작별",
+"pt": "adeus"
+},
+{
 "ko": "인정하다",
 "pt": "admitir"
 },
@@ -131,8 +143,24 @@
 "pt": "adorar"
 },
 {
+"ko": "잠들다",
+"pt": "adormecer"
+},
+{
+"ko": "어른",
+"pt": "adulto"
+},
+{
+"ko": "공항",
+"pt": "aeroporto"
+},
+{
 "ko": "결국",
 "pt": "afinal"
+},
+{
+"ko": "마음에 들다",
+"pt": "agradar"
 },
 {
 "ko": "감사하다",
@@ -147,6 +175,18 @@
 "pt": "ajuda"
 },
 {
+"ko": "마을",
+"pt": "aldeia"
+},
+{
+"ko": "즐거운",
+"pt": "alegre"
+},
+{
+"ko": "기쁨",
+"pt": "alegria"
+},
+{
 "ko": "무언가",
 "pt": "algo"
 },
@@ -155,12 +195,32 @@
 "pt": "aliás"
 },
 {
+"ko": "영혼",
+"pt": "alma"
+},
+{
 "ko": "점심",
 "pt": "almoço"
 },
 {
+"ko": "높은",
+"pt": "alto"
+},
+{
+"ko": "높이",
+"pt": "altura"
+},
+{
 "ko": "빌리다",
 "pt": "alugar"
+},
+{
+"ko": "~너머",
+"pt": "além"
+},
+{
+"ko": "사랑하다",
+"pt": "amar"
 },
 {
 "ko": "노란색",
@@ -171,6 +231,22 @@
 "pt": "amiga"
 },
 {
+"ko": "우정",
+"pt": "amizade"
+},
+{
+"ko": "친절한",
+"pt": "amável"
+},
+{
+"ko": "(너) 다닌다 · andar",
+"pt": "andas"
+},
+{
+"ko": "동물",
+"pt": "animal"
+},
+{
 "ko": "격려하다",
 "pt": "animar"
 },
@@ -179,16 +255,44 @@
 "pt": "aniversário"
 },
 {
+"ko": "천사",
+"pt": "anjo"
+},
+{
 "ko": "해",
 "pt": "ano"
+},
+{
+"ko": "오래된",
+"pt": "antigo"
+},
+{
+"ko": "광고",
+"pt": "anúncio"
 },
 {
 "ko": "끄다",
 "pt": "apagar"
 },
 {
+"ko": "사랑에 빠지게 하다",
+"pt": "apaixonar"
+},
+{
 "ko": "나타나다",
 "pt": "aparecer"
+},
+{
+"ko": "아파트",
+"pt": "apartamento"
+},
+{
+"ko": "단지",
+"pt": "apenas"
+},
+{
+"ko": "당기다, 하고 싶다",
+"pt": "apetecer"
 },
 {
 "ko": "배우다",
@@ -199,8 +303,36 @@
 "pt": "apresentar"
 },
 {
+"ko": "즐기다",
+"pt": "aproveitar"
+},
+{
+"ko": "저것",
+"pt": "aquilo"
+},
+{
+"ko": "공기",
+"pt": "ar"
+},
+{
 "ko": "타다",
 "pt": "arder"
+},
+{
+"ko": "모래",
+"pt": "areia"
+},
+{
+"ko": "무기",
+"pt": "arma"
+},
+{
+"ko": "배열/수리",
+"pt": "arranjo"
+},
+{
+"ko": "위험을 무릅쓰다",
+"pt": "arriscar"
 },
 {
 "ko": "쌀/밥",
@@ -209,6 +341,30 @@
 {
 "ko": "예술",
 "pt": "arte"
+},
+{
+"ko": "서명하다",
+"pt": "assinar"
+},
+{
+"ko": "놀라게 하다",
+"pt": "assustar"
+},
+{
+"ko": "늦은",
+"pt": "atrasado"
+},
+{
+"ko": "늦추다",
+"pt": "atrasar"
+},
+{
+"ko": "건너다",
+"pt": "atravessar"
+},
+{
+"ko": "감히 ~하다",
+"pt": "atrever"
 },
 {
 "ko": "수업",
@@ -223,12 +379,40 @@
 "pt": "avisar"
 },
 {
+"ko": "비행기",
+"pt": "avião"
+},
+{
+"ko": "불운",
+"pt": "azar"
+},
+{
+"ko": "파란색",
+"pt": "azul"
+},
+{
 "ko": "대구",
 "pt": "bacalhau"
 },
 {
 "ko": "동네",
 "pt": "bairro"
+},
+{
+"ko": "낮은 · 시내 중심가",
+"pt": "baixa"
+},
+{
+"ko": "낮추다 · 내리다",
+"pt": "baixar"
+},
+{
+"ko": "바나나",
+"pt": "banana"
+},
+{
+"ko": "은행",
+"pt": "banco"
 },
 {
 "ko": "목욕",
@@ -244,7 +428,7 @@
 },
 {
 "ko": "배",
-"pt": "barriga"
+"pt": "barco"
 },
 {
 "ko": "소음",
@@ -253,6 +437,14 @@
 {
 "ko": "꽤",
 "pt": "bastante"
+},
+{
+"ko": "충분하다",
+"pt": "bastar"
+},
+{
+"ko": "감자",
+"pt": "batata"
 },
 {
 "ko": "치다",
@@ -267,16 +459,40 @@
 "pt": "beijinho"
 },
 {
+"ko": "아름다움",
+"pt": "beleza"
+},
+{
+"ko": "아름다운",
+"pt": "belo"
+},
+{
 "ko": "환영받는",
 "pt": "bem-vindo"
+},
+{
+"ko": "자전거",
+"pt": "bicicleta"
+},
+{
+"ko": "콧수염",
+"pt": "bigode"
 },
 {
 "ko": "표, 티켓",
 "pt": "bilhete"
 },
 {
+"ko": "입",
+"pt": "boca"
+},
+{
 "ko": "조각, 약간",
 "pt": "bocado"
+},
+{
+"ko": "공",
+"pt": "bola"
 },
 {
 "ko": "케이크",
@@ -291,8 +507,20 @@
 "pt": "bonito"
 },
 {
+"ko": "흰색",
+"pt": "branco"
+},
+{
 "ko": "짧은",
 "pt": "breve"
+},
+{
+"ko": "장난감",
+"pt": "brinquedo"
+},
+{
+"ko": "구멍",
+"pt": "buraco"
 },
 {
 "ko": "머리카락",
@@ -307,6 +535,10 @@
 "pt": "cadeira"
 },
 {
+"ko": "떨어지다",
+"pt": "cair"
+},
+{
 "ko": "입 다물다",
 "pt": "calar"
 },
@@ -319,28 +551,132 @@
 "pt": "calmo"
 },
 {
+"ko": "더위",
+"pt": "calor"
+},
+{
+"ko": "바지",
+"pt": "calça"
+},
+{
+"ko": "침대",
+"pt": "cama"
+},
+{
+"ko": "셔츠",
+"pt": "camisa"
+},
+{
+"ko": "들판",
+"pt": "campo"
+},
+{
 "ko": "피곤한",
 "pt": "cansado"
+},
+{
+"ko": "구석",
+"pt": "canto"
+},
+{
+"ko": "노래",
+"pt": "canção"
+},
+{
+"ko": "표지",
+"pt": "capa"
+},
+{
+"ko": "유능한",
+"pt": "capaz"
+},
+{
+"ko": "얼굴",
+"pt": "cara"
+},
+{
+"ko": "고기",
+"pt": "carne"
+},
+{
+"ko": "비싼",
+"pt": "caro"
+},
+{
+"ko": "싣다",
+"pt": "carregar"
+},
+{
+"ko": "편지",
+"pt": "carta"
+},
+{
+"ko": "지갑",
+"pt": "carteira"
 },
 {
 "ko": "카드",
 "pt": "cartão"
 },
 {
+"ko": "외투, 재킷",
+"pt": "casaco"
+},
+{
+"ko": "결혼하다",
+"pt": "casar"
+},
+{
 "ko": "성",
 "pt": "castelo"
+},
+{
+"ko": "원인",
+"pt": "causa"
 },
 {
 "ko": "일찍",
 "pt": "cedo"
 },
 {
+"ko": "백 · 100",
+"pt": "cem"
+},
+{
+"ko": "묘지",
+"pt": "cemitério"
+},
+{
+"ko": "장면",
+"pt": "cena"
+},
+{
+"ko": "중심",
+"pt": "centro"
+},
+{
 "ko": "체리",
 "pt": "cereja"
 },
 {
+"ko": "냄새 맡다",
+"pt": "cheirar"
+},
+{
+"ko": "초콜릿",
+"pt": "chocolate"
+},
+{
 "ko": "비 오다",
 "pt": "chover"
+},
+{
+"ko": "비",
+"pt": "chuva"
+},
+{
+"ko": "담배",
+"pt": "cigarro"
 },
 {
 "ko": "다섯 · 5",
@@ -351,8 +687,20 @@
 "pt": "cinema"
 },
 {
+"ko": "질투",
+"pt": "ciúme"
+},
+{
+"ko": "고객",
+"pt": "cliente"
+},
+{
 "ko": "클럽",
 "pt": "clube"
+},
+{
+"ko": "금고",
+"pt": "cofre"
 },
 {
 "ko": "불쌍한",
@@ -367,6 +715,10 @@
 "pt": "colher"
 },
 {
+"ko": "합의된 세트",
+"pt": "combinado"
+},
+{
 "ko": "기차",
 "pt": "comboio"
 },
@@ -379,28 +731,104 @@
 "pt": "comida"
 },
 {
+"ko": "회사",
+"pt": "companhia"
+},
+{
+"ko": "완전히",
+"pt": "completamente"
+},
+{
 "ko": "복잡한",
 "pt": "complicado"
+},
+{
+"ko": "구매",
+"pt": "compra"
 },
 {
 "ko": "사다",
 "pt": "comprar"
 },
 {
+"ko": "이해하다",
+"pt": "compreender"
+},
+{
+"ko": "컴퓨터",
+"pt": "computador"
+},
+{
+"ko": "흔한",
+"pt": "comum"
+},
+{
 "ko": "콘서트",
 "pt": "concerto"
+},
+{
+"ko": "조건",
+"pt": "condição"
+},
+{
+"ko": "운전하다",
+"pt": "conduzir"
+},
+{
+"ko": "고백하다",
+"pt": "confessar"
+},
+{
+"ko": "믿다, 신뢰하다",
+"pt": "confiar"
+},
+{
+"ko": "헷갈리게 하다",
+"pt": "confundir"
+},
+{
+"ko": "혼란",
+"pt": "confusão"
 },
 {
 "ko": "계산서",
 "pt": "conta"
 },
 {
+"ko": "연락",
+"pt": "contacto"
+},
+{
+"ko": "기쁜",
+"pt": "contente"
+},
+{
+"ko": "~에 반대하여",
+"pt": "contra"
+},
+{
+"ko": "계약",
+"pt": "contrato"
+},
+{
 "ko": "반대",
 "pt": "contrário"
 },
 {
+"ko": "설득하다",
+"pt": "convencer"
+},
+{
 "ko": "대화",
 "pt": "conversa"
+},
+{
+"ko": "대화하다",
+"pt": "conversar"
+},
+{
+"ko": "초대하다",
+"pt": "convidar"
 },
 {
 "ko": "초대",
@@ -415,8 +843,16 @@
 "pt": "coragem"
 },
 {
+"ko": "몸",
+"pt": "corpo"
+},
+{
 "ko": "복도 주자",
 "pt": "corredor"
+},
+{
+"ko": "달리기",
+"pt": "corrida"
 },
 {
 "ko": "자르다",
@@ -427,12 +863,76 @@
 "pt": "corte"
 },
 {
+"ko": "해안",
+"pt": "costa"
+},
+{
+"ko": "~하곤 하다",
+"pt": "costumar"
+},
+{
+"ko": "습관",
+"pt": "costume"
+},
+{
 "ko": "부엌",
 "pt": "cozinha"
 },
 {
+"ko": "자라다",
+"pt": "crescer"
+},
+{
+"ko": "만들다",
+"pt": "criar"
+},
+{
+"ko": "범죄",
+"pt": "crime"
+},
+{
+"ko": "위기",
+"pt": "crise"
+},
+{
+"ko": "조심",
+"pt": "cuidado"
+},
+{
+"ko": "돌보다",
+"pt": "cuidar"
+},
+{
+"ko": "잘못",
+"pt": "culpa"
+},
+{
+"ko": "이행하다",
+"pt": "cumprir"
+},
+{
+"ko": "치료",
+"pt": "cura"
+},
+{
 "ko": "호기심",
 "pt": "curiosidade"
+},
+{
+"ko": "호기심 많은",
+"pt": "curioso"
+},
+{
+"ko": "과정",
+"pt": "curso"
+},
+{
+"ko": "비용이 들다",
+"pt": "custar"
+},
+{
+"ko": "춤",
+"pt": "dança"
 },
 {
 "ko": "춤추다",
@@ -447,12 +947,32 @@
 "pt": "decidir"
 },
 {
+"ko": "결정",
+"pt": "decisão"
+},
+{
 "ko": "손가락",
 "pt": "dedo"
 },
 {
+"ko": "눕다, 눕히다",
+"pt": "deitar"
+},
+{
 "ko": "맛있는",
 "pt": "delicioso"
+},
+{
+"ko": "너무",
+"pt": "demais"
+},
+{
+"ko": "너무, 지나치게",
+"pt": "demasiado"
+},
+{
+"ko": "오래 걸리다",
+"pt": "demorar"
 },
 {
 "ko": "빨리",
@@ -471,6 +991,18 @@
 "pt": "desastre"
 },
 {
+"ko": "쉬다",
+"pt": "descansar"
+},
+{
+"ko": "내려가다",
+"pt": "descer"
+},
+{
+"ko": "발견하다",
+"pt": "descobrir"
+},
+{
 "ko": "용서하다 · 미안해하다",
 "pt": "desculpar"
 },
@@ -479,24 +1011,60 @@
 "pt": "desde"
 },
 {
+"ko": "원하다, 바라다",
+"pt": "desejar"
+},
+{
 "ko": "포기하다",
 "pt": "desistir"
+},
+{
+"ko": "서둘러 · despachar",
+"pt": "despacha"
 },
 {
 "ko": "처리하다 발송하다",
 "pt": "despachar"
 },
 {
+"ko": "목적지",
+"pt": "destino"
+},
+{
+"ko": "신",
+"pt": "deus"
+},
+{
 "ko": "천천히",
 "pt": "devagar"
+},
+{
+"ko": "돌려주다",
+"pt": "devolver"
 },
 {
 "ko": "열 · 10",
 "pt": "dez"
 },
 {
+"ko": "악마",
+"pt": "diabo"
+},
+{
+"ko": "앞에",
+"pt": "diante"
+},
+{
+"ko": "권리",
+"pt": "direito"
+},
+{
 "ko": "토론하다",
 "pt": "discutir"
+},
+{
+"ko": "터무니없는 말",
+"pt": "disparate"
 },
 {
 "ko": "즐겁게 하다",
@@ -511,6 +1079,18 @@
 "pt": "doce"
 },
 {
+"ko": "아픈",
+"pt": "doente"
+},
+{
+"ko": "병",
+"pt": "doença"
+},
+{
+"ko": "아프다",
+"pt": "doer"
+},
+{
 "ko": "미친",
 "pt": "doido"
 },
@@ -523,6 +1103,22 @@
 "pt": "domingo"
 },
 {
+"ko": "(여성 존칭) 도나",
+"pt": "dona"
+},
+{
+"ko": "통증",
+"pt": "dor"
+},
+{
+"ko": "자다",
+"pt": "dormir"
+},
+{
+"ko": "박사님(여) · 의사 선생님",
+"pt": "doutora"
+},
+{
 "ko": "열둘 · 12",
 "pt": "doze"
 },
@@ -531,8 +1127,24 @@
 "pt": "durante"
 },
 {
+"ko": "지속되다",
+"pt": "durar"
+},
+{
 "ko": "아프다 · doer",
 "pt": "dói"
+},
+{
+"ko": "의심",
+"pt": "dúvida"
+},
+{
+"ko": "엘리베이터",
+"pt": "elevador"
+},
+{
+"ko": "종업원 · 직원",
+"pt": "empregado"
 },
 {
 "ko": "일자리",
@@ -543,12 +1155,44 @@
 "pt": "encontro"
 },
 {
+"ko": "주소",
+"pt": "endereço"
+},
+{
+"ko": "속이다",
+"pt": "enganar"
+},
+{
+"ko": "착각",
+"pt": "engano"
+},
+{
+"ko": "웃긴",
+"pt": "engraçado"
+},
+{
 "ko": "거대한",
 "pt": "enorme"
 },
 {
+"ko": "~하는 동안",
+"pt": "enquanto"
+},
+{
+"ko": "가르치다",
+"pt": "ensinar"
+},
+{
 "ko": "입구",
 "pt": "entrada"
+},
+{
+"ko": "전달하다",
+"pt": "entregar"
+},
+{
+"ko": "인터뷰",
+"pt": "entrevista"
 },
 {
 "ko": "팀",
@@ -559,6 +1203,18 @@
 "pt": "errar"
 },
 {
+"ko": "실수",
+"pt": "erro"
+},
+{
+"ko": "계단",
+"pt": "escada"
+},
+{
+"ko": "선택",
+"pt": "escolha"
+},
+{
 "ko": "숨기다",
 "pt": "esconder"
 },
@@ -567,16 +1223,88 @@
 "pt": "escritório"
 },
 {
+"ko": "귀 기울이다",
+"pt": "escutar"
+},
+{
+"ko": "스페인어",
+"pt": "espanhol"
+},
+{
+"ko": "공간",
+"pt": "espaço"
+},
+{
+"ko": "특별한",
+"pt": "especial"
+},
+{
+"ko": "거울",
+"pt": "espelho"
+},
+{
+"ko": "희망",
+"pt": "esperança"
+},
+{
 "ko": "왼쪽",
 "pt": "esquerda"
+},
+{
+"ko": "스타일",
+"pt": "estilo"
+},
+{
+"ko": "도로",
+"pt": "estrada"
+},
+{
+"ko": "외국인, 외국의",
+"pt": "estrangeiro"
+},
+{
+"ko": "학생",
+"pt": "estudante"
 },
 {
 "ko": "공부하다",
 "pt": "estudar"
 },
 {
+"ko": "멍청한",
+"pt": "estúpido"
+},
+{
+"ko": "유로",
+"pt": "euro"
+},
+{
 "ko": "시험",
 "pt": "exame"
+},
+{
+"ko": "정확히",
+"pt": "exatamente"
+},
+{
+"ko": "훌륭한",
+"pt": "excelente"
+},
+{
+"ko": "존재하다",
+"pt": "existir"
+},
+{
+"ko": "시도해 보다",
+"pt": "experimentar"
+},
+{
+"ko": "사실",
+"pt": "facto"
+},
+{
+"ko": "대학",
+"pt": "faculdade"
 },
 {
 "ko": "파두(음악), 운명",
@@ -607,20 +1335,56 @@
 "pt": "farmácia"
 },
 {
+"ko": "질린, 배부른",
+"pt": "farto"
+},
+{
+"ko": "열",
+"pt": "febre"
+},
+{
 "ko": "된",
 "pt": "feito"
+},
+{
+"ko": "행복한",
+"pt": "feliz"
 },
 {
 "ko": "파티",
 "pt": "festa"
 },
 {
+"ko": "인물",
+"pt": "figura"
+},
+{
+"ko": "줄, 대열",
+"pt": "fila"
+},
+{
 "ko": "영화",
 "pt": "filme"
 },
 {
+"ko": "마침내",
+"pt": "finalmente"
+},
+{
+"ko": "~인 척하다",
+"pt": "fingir"
+},
+{
+"ko": "머물러라",
+"pt": "fique"
+},
+{
 "ko": "멋진",
 "pt": "fixe"
+},
+{
+"ko": "꽃",
+"pt": "flor"
 },
 {
 "ko": "배고픔",
@@ -635,6 +1399,14 @@
 "pt": "fora"
 },
 {
+"ko": "형태",
+"pt": "forma"
+},
+{
+"ko": "강한",
+"pt": "forte"
+},
+{
 "ko": "사진",
 "pt": "foto"
 },
@@ -647,12 +1419,32 @@
 "pt": "fresco"
 },
 {
+"ko": "추운",
+"pt": "frio"
+},
+{
+"ko": "과일",
+"pt": "fruta"
+},
+{
+"ko": "담배 피우다",
+"pt": "fumar"
+},
+{
 "ko": "연기",
 "pt": "fumo"
 },
 {
 "ko": "축구",
 "pt": "futebol"
+},
+{
+"ko": "미래",
+"pt": "futuro"
+},
+{
+"ko": "팬",
+"pt": "fã"
 },
 {
 "ko": "녀석, 놈",
@@ -663,12 +1455,16 @@
 "pt": "garantir"
 },
 {
-"ko": "병",
-"pt": "garrafa"
-},
-{
 "ko": "고양이",
 "pt": "gato"
+},
+{
+"ko": "아이스크림",
+"pt": "gelado"
+},
+{
+"ko": "관대한",
+"pt": "generoso"
 },
 {
 "ko": "골",
@@ -679,12 +1475,20 @@
 "pt": "gosto"
 },
 {
+"ko": "방울",
+"pt": "gota"
+},
+{
 "ko": "즐기다, 놀리다",
 "pt": "gozar"
 },
 {
 "ko": "녹음하다",
 "pt": "gravar"
+},
+{
+"ko": "심각한",
+"pt": "grave"
 },
 {
 "ko": "소리치다",
@@ -699,6 +1503,10 @@
 "pt": "grupo"
 },
 {
+"ko": "경비원",
+"pt": "guarda"
+},
+{
 "ko": "보관하다",
 "pt": "guardar"
 },
@@ -707,16 +1515,52 @@
 "pt": "gás"
 },
 {
+"ko": "천재",
+"pt": "génio"
+},
+{
+"ko": "나이",
+"pt": "idade"
+},
+{
 "ko": "생각",
 "pt": "ideia"
+},
+{
+"ko": "교회",
+"pt": "igreja"
+},
+{
+"ko": "이미지",
+"pt": "imagem"
 },
 {
 "ko": "상상하다",
 "pt": "imaginar"
 },
 {
+"ko": "엄청난",
+"pt": "imenso"
+},
+{
+"ko": "넣다 · 포함하다",
+"pt": "incluir"
+},
+{
+"ko": "불편하게 하다",
+"pt": "incomodar"
+},
+{
 "ko": "믿을 수 없는",
 "pt": "incrível"
+},
+{
+"ko": "안타깝게도",
+"pt": "infelizmente"
+},
+{
+"ko": "정보",
+"pt": "informação"
 },
 {
 "ko": "결백한",
@@ -725,6 +1569,10 @@
 {
 "ko": "전체의",
 "pt": "inteiro"
+},
+{
+"ko": "똑똑한",
+"pt": "inteligente"
 },
 {
 "ko": "흥미로운",
@@ -739,16 +1587,48 @@
 "pt": "janela"
 },
 {
+"ko": "정원",
+"pt": "jardim"
+},
+{
+"ko": "신문",
+"pt": "jornal"
+},
+{
 "ko": "젊은이",
 "pt": "jovem"
+},
+{
+"ko": "판단하다",
+"pt": "julgar"
 },
 {
 "ko": "이자",
 "pt": "juro"
 },
 {
+"ko": "공정한",
+"pt": "justo"
+},
+{
 "ko": "옆",
 "pt": "lado"
+},
+{
+"ko": "유감이다 · lamentar",
+"pt": "lamento"
+},
+{
+"ko": "오렌지",
+"pt": "laranja"
+},
+{
+"ko": "놓다, 떠나다",
+"pt": "largar"
+},
+{
+"ko": "넓은",
+"pt": "largo"
 },
 {
 "ko": "씻다",
@@ -767,8 +1647,20 @@
 "pt": "lembras"
 },
 {
+"ko": "읽다",
+"pt": "ler"
+},
+{
 "ko": "동쪽",
 "pt": "leste"
+},
+{
+"ko": "글자",
+"pt": "letra"
+},
+{
+"ko": "가벼운",
+"pt": "leve"
 },
 {
 "ko": "전화하다",
@@ -781,10 +1673,6 @@
 {
 "ko": "깨끗한",
 "pt": "limpo"
-},
-{
-"ko": "아름다운",
-"pt": "lindo"
 },
 {
 "ko": "선",
@@ -803,8 +1691,20 @@
 "pt": "livro"
 },
 {
+"ko": "수업 교훈",
+"pt": "lição"
+},
+{
+"ko": "긴",
+"pt": "longo"
+},
+{
 "ko": "빛",
 "pt": "luz"
+},
+{
+"ko": "언어",
+"pt": "língua"
 },
 {
 "ko": "새벽",
@@ -823,24 +1723,72 @@
 "pt": "maluco"
 },
 {
+"ko": "방식",
+"pt": "maneira"
+},
+{
+"ko": "망고/소매",
+"pt": "manga"
+},
+{
+"ko": "유지하다",
+"pt": "manter"
+},
+{
+"ko": "지도",
+"pt": "mapa"
+},
+{
 "ko": "바다",
 "pt": "mar"
+},
+{
+"ko": "경이",
+"pt": "maravilha"
+},
+{
+"ko": "브랜드",
+"pt": "marca"
+},
+{
+"ko": "남편",
+"pt": "marido"
 },
 {
 "ko": "3월",
 "pt": "março"
 },
 {
+"ko": "죽이다",
+"pt": "matar"
+},
+{
 "ko": "나쁜",
 "pt": "mau"
+},
+{
+"ko": "두려움",
+"pt": "medo"
+},
+{
+"ko": "자정",
+"pt": "meia-noite"
 },
 {
 "ko": "가운데",
 "pt": "meio"
 },
 {
+"ko": "정오",
+"pt": "meio-dia"
+},
+{
 "ko": "더 좋은",
 "pt": "melhor"
+},
+{
+"ko": "소녀",
+"pt": "menina"
 },
 {
 "ko": "덜",
@@ -851,8 +1799,20 @@
 "pt": "mensagem"
 },
 {
+"ko": "거짓말하다",
+"pt": "mentir"
+},
+{
 "ko": "거짓말",
 "pt": "mentira"
+},
+{
+"ko": "시장",
+"pt": "mercado"
+},
+{
+"ko": "~할 만하다",
+"pt": "merecer"
 },
 {
 "ko": "탁자",
@@ -867,20 +1827,56 @@
 "pt": "meter"
 },
 {
+"ko": "지하철, 미터",
+"pt": "metro"
+},
+{
 "ko": "나의",
 "pt": "meu"
+},
+{
+"ko": "천 · 1",
+"pt": "mil"
 },
 {
 "ko": "분",
 "pt": "minuto"
 },
 {
+"ko": "임무",
+"pt": "missão"
+},
+{
+"ko": "아이, 꼬마",
+"pt": "miúdo"
+},
+{
+"ko": "모델",
+"pt": "modelo"
+},
+{
+"ko": "동전",
+"pt": "moeda"
+},
+{
 "ko": "거주지 주소",
 "pt": "morada"
 },
 {
+"ko": "살다, 거주하다",
+"pt": "morar"
+},
+{
 "ko": "죽다",
 "pt": "morrer"
+},
+{
+"ko": "죽음",
+"pt": "morte"
+},
+{
+"ko": "죽은",
+"pt": "morto"
 },
 {
 "ko": "보여준다",
@@ -889,6 +1885,14 @@
 {
 "ko": "보여주다",
 "pt": "mostrar"
+},
+{
+"ko": "운전사",
+"pt": "motorista"
+},
+{
+"ko": "변화",
+"pt": "mudança"
 },
 {
 "ko": "바꾸다",
@@ -907,16 +1911,44 @@
 "pt": "namorado"
 },
 {
+"ko": "태어나다",
+"pt": "nascer"
+},
+{
 "ko": "크림",
 "pt": "nata"
+},
+{
+"ko": "자연스러운",
+"pt": "natural"
+},
+{
+"ko": "필요한",
+"pt": "necessário"
+},
+{
+"ko": "신경",
+"pt": "nervo"
+},
+{
+"ko": "긴장한",
+"pt": "nervoso"
 },
 {
 "ko": "이름",
 "pt": "nome"
 },
 {
+"ko": "보통의",
+"pt": "normal"
+},
+{
 "ko": "보통",
 "pt": "normalmente"
+},
+{
+"ko": "메모",
+"pt": "nota"
 },
 {
 "ko": "아홉 · 9",
@@ -927,8 +1959,28 @@
 "pt": "novo"
 },
 {
+"ko": "수준",
+"pt": "nível"
+},
+{
+"ko": "작품",
+"pt": "obra"
+},
+{
 "ko": "바쁜",
 "pt": "ocupado"
+},
+{
+"ko": "미워하다",
+"pt": "odiar"
+},
+{
+"ko": "제공하다",
+"pt": "oferecer"
+},
+{
+"ko": "제안",
+"pt": "oferta"
 },
 {
 "ko": "여덟 · 8",
@@ -947,6 +1999,22 @@
 "pt": "opinião"
 },
 {
+"ko": "자",
+"pt": "ora"
+},
+{
+"ko": "질서",
+"pt": "ordem"
+},
+{
+"ko": "귀",
+"pt": "orelha"
+},
+{
+"ko": "원본의",
+"pt": "original"
+},
+{
 "ko": "또는",
 "pt": "ou"
 },
@@ -955,20 +2023,40 @@
 "pt": "ouvir"
 },
 {
+"ko": "신부",
+"pt": "padre"
+},
+{
 "ko": "지불하다",
-"pt": "pagar"
+"pt": "paga"
 },
 {
 "ko": "단어",
 "pt": "palavra"
 },
 {
+"ko": "궁전",
+"pt": "palácio"
+},
+{
 "ko": "종이",
 "pt": "papel"
 },
 {
+"ko": "축하해요",
+"pt": "parabéns"
+},
+{
+"ko": "멈춘 · 가만히 있는",
+"pt": "parado"
+},
+{
 "ko": "정류장",
 "pt": "paragem"
+},
+{
+"ko": "멈추다",
+"pt": "parar"
 },
 {
 "ko": "벽",
@@ -983,6 +2071,10 @@
 "pt": "partilhar"
 },
 {
+"ko": "떠나다",
+"pt": "partir"
+},
+{
 "ko": "과거",
 "pt": "passado"
 },
@@ -991,12 +2083,24 @@
 "pt": "passaporte"
 },
 {
+"ko": "걸음",
+"pt": "passo"
+},
+{
 "ko": "지나갔다",
 "pt": "passou"
 },
 {
 "ko": "파스텔 (페이스트리)",
 "pt": "pastel"
+},
+{
+"ko": "오리",
+"pt": "pato"
+},
+{
+"ko": "사장",
+"pt": "patrão"
 },
 {
 "ko": "쉼 · 잠깐 멈춤",
@@ -1011,8 +2115,24 @@
 "pt": "pedaço"
 },
 {
+"ko": "돌",
+"pt": "pedra"
+},
+{
+"ko": "잡다",
+"pt": "pegar"
+},
+{
+"ko": "피부",
+"pt": "pele"
+},
+{
 "ko": "안타까움",
 "pt": "pena"
+},
+{
+"ko": "아침 식사",
+"pt": "pequeno-almoço"
 },
 {
 "ko": "(너) 알아들어? · perceber",
@@ -1027,6 +2147,10 @@
 "pt": "perdido"
 },
 {
+"ko": "용서하다",
+"pt": "perdoar"
+},
+{
 "ko": "완벽하게",
 "pt": "perfeitamente"
 },
@@ -1035,20 +2159,56 @@
 "pt": "perfeito"
 },
 {
+"ko": "위험한",
+"pt": "perigoso"
+},
+{
+"ko": "다리",
+"pt": "perna"
+},
+{
+"ko": "속하다",
+"pt": "pertencer"
+},
+{
 "ko": "가까이",
 "pt": "perto"
+},
+{
+"ko": "무게를 재다",
+"pt": "pesar"
+},
+{
+"ko": "농담",
+"pt": "piada"
+},
+{
+"ko": "밟다",
+"pt": "pisar"
 },
 {
 "ko": "계획",
 "pt": "plano"
 },
 {
-"ko": "다리",
-"pt": "ponte"
+"ko": "식물",
+"pt": "planta"
+},
+{
+"ko": "가난한",
+"pt": "pobre"
+},
+{
+"ko": "놓다(입말) · pôr",
+"pt": "ponhar"
 },
 {
 "ko": "점",
 "pt": "ponto"
+},
+{
+"ko": "돼지",
+"pt": "porco"
 },
 {
 "ko": "세부사항",
@@ -1063,12 +2223,12 @@
 "pt": "praia"
 },
 {
-"ko": "접시",
-"pt": "prato"
+"ko": "연습하다",
+"pt": "praticar"
 },
 {
-"ko": "기쁨",
-"pt": "prazer"
+"ko": "접시",
+"pt": "prato"
 },
 {
 "ko": "기한",
@@ -1079,12 +2239,48 @@
 "pt": "preferido"
 },
 {
+"ko": "선호하다",
+"pt": "preferir"
+},
+{
+"ko": "(나) 더 좋아한다 · preferir",
+"pt": "prefiro"
+},
+{
+"ko": "걱정하는",
+"pt": "preocupado"
+},
+{
+"ko": "걱정시키다",
+"pt": "preocupar"
+},
+{
+"ko": "걱정하다 · não te preocupes = 걱정 마",
+"pt": "preocupes"
+},
+{
+"ko": "준비하다",
+"pt": "preparar"
+},
+{
 "ko": "선물",
 "pt": "presente"
 },
 {
 "ko": "서두름",
 "pt": "pressa"
+},
+{
+"ko": "압력",
+"pt": "pressão"
+},
+{
+"ko": "검은색",
+"pt": "preto"
+},
+{
+"ko": "가격",
+"pt": "preço"
 },
 {
 "ko": "사촌 (여)",
@@ -1099,16 +2295,36 @@
 "pt": "primo"
 },
 {
+"ko": "사적인",
+"pt": "privado"
+},
+{
 "ko": "문제",
 "pt": "problema"
+},
+{
+"ko": "선생님",
+"pt": "professor"
+},
+{
+"ko": "프로그램",
+"pt": "programa"
 },
 {
 "ko": "약속하다",
 "pt": "prometer"
 },
 {
-"ko": "제안",
-"pt": "proposta"
+"ko": "할인",
+"pt": "promoção"
+},
+{
+"ko": "보호하다",
+"pt": "proteger"
+},
+{
+"ko": "맛보다, 입어보다",
+"pt": "provar"
 },
 {
 "ko": "건물",
@@ -1119,8 +2335,20 @@
 "pt": "prémio"
 },
 {
+"ko": "고름",
+"pt": "pus"
+},
+{
+"ko": "당기다",
+"pt": "puxar"
+},
+{
 "ko": "이봐, 야",
 "pt": "pá"
+},
+{
+"ko": "쪽",
+"pt": "página"
 },
 {
 "ko": "새",
@@ -1131,12 +2359,32 @@
 "pt": "pão"
 },
 {
+"ko": "대중",
+"pt": "público"
+},
+{
 "ko": "그림",
 "pt": "quadro"
 },
 {
 "ko": "방",
 "pt": "quarto"
+},
+{
+"ko": "넷 · 4",
+"pt": "quatro"
+},
+{
+"ko": "치즈",
+"pt": "queijo"
+},
+{
+"ko": "태우다",
+"pt": "queimar"
+},
+{
+"ko": "뜨거운",
+"pt": "quente"
 },
 {
 "ko": "사랑하는",
@@ -1147,8 +2395,56 @@
 "pt": "quieto"
 },
 {
+"ko": "킬로그램",
+"pt": "quilo"
+},
+{
+"ko": "킬로미터",
+"pt": "quilómetro"
+},
+{
+"ko": "열다섯 · 15",
+"pt": "quinze"
+},
+{
 "ko": "원한다면",
 "pt": "quiser"
+},
+{
+"ko": "번개",
+"pt": "raio"
+},
+{
+"ko": "흔적",
+"pt": "rasto"
+},
+{
+"ko": "정말",
+"pt": "realmente"
+},
+{
+"ko": "요리법 · 처방전",
+"pt": "receita"
+},
+{
+"ko": "규칙",
+"pt": "regra"
+},
+{
+"ko": "돌아오다",
+"pt": "regressar"
+},
+{
+"ko": "알아차리다",
+"pt": "reparar"
+},
+{
+"ko": "반복하다",
+"pt": "repetir"
+},
+{
+"ko": "저항하다",
+"pt": "resistir"
 },
 {
 "ko": "해결하다",
@@ -1159,8 +2455,28 @@
 "pt": "respeito"
 },
 {
+"ko": "숨 쉬다",
+"pt": "respirar"
+},
+{
 "ko": "대답하다",
 "pt": "responder"
+},
+{
+"ko": "대답",
+"pt": "resposta"
+},
+{
+"ko": "식당",
+"pt": "restaurante"
+},
+{
+"ko": "나머지",
+"pt": "resto"
+},
+{
+"ko": "결과",
+"pt": "resultado"
 },
 {
 "ko": "초상화",
@@ -1171,12 +2487,28 @@
 "pt": "reunião"
 },
 {
+"ko": "부유한",
+"pt": "rico"
+},
+{
 "ko": "강",
 "pt": "rio"
 },
 {
 "ko": "웃다",
 "pt": "rir"
+},
+{
+"ko": "위험",
+"pt": "risco"
+},
+{
+"ko": "로마의",
+"pt": "romano"
+},
+{
+"ko": "훔치다",
+"pt": "roubar"
 },
 {
 "ko": "옷",
@@ -1187,20 +2519,80 @@
 "pt": "rápido"
 },
 {
+"ko": "맛",
+"pt": "sabor"
+},
+{
+"ko": "자루",
+"pt": "saco"
+},
+{
+"ko": "치마",
+"pt": "saia"
+},
+{
 "ko": "나가다",
 "pt": "sair"
+},
+{
+"ko": "소금",
+"pt": "sal"
+},
+{
+"ko": "뛰다",
+"pt": "saltar"
+},
+{
+"ko": "구하다",
+"pt": "salvar"
+},
+{
+"ko": "성스러운 · 성인",
+"pt": "santo"
+},
+{
+"ko": "구두",
+"pt": "sapato"
+},
+{
+"ko": "정어리",
+"pt": "sardinha"
+},
+{
+"ko": "그리움",
+"pt": "saudade"
 },
 {
 "ko": "출구",
 "pt": "saída"
 },
 {
+"ko": "건강",
+"pt": "saúde"
+},
+{
+"ko": "마른",
+"pt": "seco"
+},
+{
 "ko": "비밀",
 "pt": "segredo"
 },
 {
+"ko": "따르다",
+"pt": "seguir"
+},
+{
+"ko": "월요일",
+"pt": "segunda-feira"
+},
+{
 "ko": "안전",
 "pt": "segurança"
+},
+{
+"ko": "안전한",
+"pt": "seguro"
 },
 {
 "ko": "여섯 · 6",
@@ -1215,20 +2607,36 @@
 "pt": "sentar"
 },
 {
+"ko": "의미",
+"pt": "sentido"
+},
+{
+"ko": "감정",
+"pt": "sentimento"
+},
+{
 "ko": "~조차",
 "pt": "sequer"
 },
 {
-"ko": "제공하다",
-"pt": "servir"
+"ko": "회기",
+"pt": "sessão"
 },
 {
 "ko": "일곱 · 7",
 "pt": "sete"
 },
 {
+"ko": "자기 자신",
+"pt": "si"
+},
+{
 "ko": "침묵",
 "pt": "silêncio"
+},
+{
+"ko": "간단한",
+"pt": "simples"
 },
 {
 "ko": "상냥한",
@@ -1239,16 +2647,44 @@
 "pt": "sincero"
 },
 {
+"ko": "체계",
+"pt": "sistema"
+},
+{
+"ko": "상황",
+"pt": "situação"
+},
+{
+"ko": "남다",
+"pt": "sobrar"
+},
+{
 "ko": "~에 관해",
 "pt": "sobre"
+},
+{
+"ko": "특히",
+"pt": "sobretudo"
 },
 {
 "ko": "조카",
 "pt": "sobrinho"
 },
 {
+"ko": "괴로워하다",
+"pt": "sofrer"
+},
+{
 "ko": "소파",
 "pt": "sofá"
+},
+{
+"ko": "태양",
+"pt": "sol"
+},
+{
+"ko": "그림자",
+"pt": "sombra"
 },
 {
 "ko": "수프",
@@ -1259,8 +2695,24 @@
 "pt": "sorriso"
 },
 {
+"ko": "행운",
+"pt": "sorte"
+},
+{
 "ko": "혼자",
 "pt": "sozinha"
+},
+{
+"ko": "올라가다",
+"pt": "subir"
+},
+{
+"ko": "충분한",
+"pt": "suficiente"
+},
+{
+"ko": "주스",
+"pt": "sumo"
 },
 {
 "ko": "놀람",
@@ -1271,12 +2723,44 @@
 "pt": "sábado"
 },
 {
+"ko": "크기",
+"pt": "tamanho"
+},
+{
+"ko": "전화",
+"pt": "telefone"
+},
+{
+"ko": "텔레비전",
+"pt": "televisão"
+},
+{
+"ko": "시도하다",
+"pt": "tentar"
+},
+{
+"ko": "세 번째",
+"pt": "terceiro"
+},
+{
+"ko": "용어",
+"pt": "termo"
+},
+{
 "ko": "너의",
 "pt": "teu"
 },
 {
+"ko": "이모",
+"pt": "tia"
+},
+{
 "ko": "(너) 가지고 있었다 · ter",
 "pt": "tinhas"
+},
+{
+"ko": "삼촌",
+"pt": "tio"
 },
 {
 "ko": "빼 · 찍어 · tirar",
@@ -1287,8 +2771,16 @@
 "pt": "tirar"
 },
 {
+"ko": "연주하다",
+"pt": "tocar"
+},
+{
 "ko": "꼭대기",
 "pt": "topo"
+},
+{
+"ko": "되다",
+"pt": "tornar"
 },
 {
 "ko": "가져오세요 · trazer",
@@ -1303,16 +2795,68 @@
 "pt": "tratar"
 },
 {
+"ko": "훈련하다",
+"pt": "treinar"
+},
+{
+"ko": "훈련",
+"pt": "treino"
+},
+{
+"ko": "떨다",
+"pt": "tremer"
+},
+{
+"ko": "서른",
+"pt": "trinta"
+},
+{
 "ko": "슬픈",
 "pt": "triste"
+},
+{
+"ko": "거스름돈",
+"pt": "troco"
+},
+{
+"ko": "뒤",
+"pt": "trás"
 },
 {
 "ko": "셋 · 3",
 "pt": "três"
 },
 {
+"ko": "택시",
+"pt": "táxi"
+},
+{
+"ko": "사용하다",
+"pt": "usar"
+},
+{
+"ko": "사용",
+"pt": "uso"
+},
+{
+"ko": "소, 암소",
+"pt": "vaca"
+},
+{
+"ko": "가치가 있다",
+"pt": "valer"
+},
+{
+"ko": "베란다",
+"pt": "varanda"
+},
+{
 "ko": "빈, 공허",
 "pt": "vazio"
+},
+{
+"ko": "초 돛",
+"pt": "vela"
 },
 {
 "ko": "팔다",
@@ -1327,6 +2871,10 @@
 "pt": "verde"
 },
 {
+"ko": "부끄러움",
+"pt": "vergonha"
+},
+{
 "ko": "빨간색",
 "pt": "vermelho"
 },
@@ -1335,8 +2883,24 @@
 "pt": "viajar"
 },
 {
+"ko": "포도밭",
+"pt": "vinha"
+},
+{
 "ko": "와인",
 "pt": "vinho"
+},
+{
+"ko": "스물 · 20",
+"pt": "vinte"
+},
+{
+"ko": "돌리다",
+"pt": "virar"
+},
+{
+"ko": "방문",
+"pt": "visita"
 },
 {
 "ko": "전망",
@@ -1359,11 +2923,31 @@
 "pt": "vontade"
 },
 {
+"ko": "너희의",
+"pt": "vosso"
+},
+{
 "ko": "목소리",
 "pt": "voz"
 },
 {
+"ko": "여러",
+"pt": "várias"
+},
+{
 "ko": "영상",
 "pt": "vídeo"
+},
+{
+"ko": "화내다",
+"pt": "zangar"
+},
+{
+"ko": "지역",
+"pt": "zona"
+},
+{
+"ko": "나무",
+"pt": "árvore"
 }
 ]

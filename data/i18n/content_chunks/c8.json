@@ -1,755 +1,2336 @@
 [
  {
-  "ko": "luzes = 불빛, rio = 강",
-  "pt": "Pelas luzes no rio e pelas ruas vazias."
+  "ko": "없어요. 호텔 방 금고에 두고 왔어요!",
+  "pt": "Não está. Ficou no cofre do quarto do hotel!"
  },
  {
-  "ko": "멀리서 전차 소리가 들려.",
-  "pt": "Ouço o elétrico ao longe."
+  "ko": "문제없어요. 호텔로 돌아가요, 10분이면 돼요.",
+  "pt": "Não há problema. Voltamos ao hotel, são dez minutos."
  },
  {
-  "ko": "ouço = 들려",
-  "pt": "Ouço o elétrico ao longe."
+  "ko": "제시간에 도착할까요? 보안 검색도 받아야 하는데요.",
+  "pt": "E vamos chegar a tempo? Ainda tenho de passar pela segurança."
  },
  {
-  "ko": "처음 만난 날 나한테 길을 물었던 거 기억해?",
-  "pt": "Lembras-te do dia em que me perguntaste o caminho?"
+  "ko": "그럼요. 지름길은 제가 다 알아요.",
+  "pt": "Vamos. Conheço os atalhos todos."
  },
  {
-  "ko": "lembras-te = 기억해",
-  "pt": "Lembras-te do dia em que me perguntaste o caminho?"
+  "ko": "기사님은 천사세요.",
+  "pt": "O senhor é um anjo."
  },
  {
-  "ko": "응, 반대 방향을 알려줬잖아.",
-  "pt": "Sim, indicaste-me ao contrário."
+  "ko": "천사는 아니고, 이 택시 30년 몰았어요. 이런 거 천 번은 봤죠!",
+  "pt": "Não sou anjo, conduzo este táxi há trinta anos. Já vi isto mil vezes!"
  },
  {
-  "ko": "일부러 그랬어. 한 번 더 보고 싶어서인지도.",
-  "pt": "Foi de propósito. Se calhar queria ver-te outra vez."
+  "ko": "천 번이요? 그럼 저만 그런 게 아니네요!",
+  "pt": "Mil vezes? Então não sou o único!"
  },
  {
-  "ko": "de propósito = 일부러",
-  "pt": "Foi de propósito. Se calhar queria ver-te outra vez."
+  "ko": "자전거로 성까지 간다고 했다가 「일곱 언덕」 얘기를 들음"
  },
  {
-  "ko": "전차가 도착했어. 문이 열려.",
-  "pt": "O elétrico chegou. A porta abre."
+  "ko": "강변 자전거 대여점 — 손님과 직원(존댓말)"
  },
  {
-  "ko": "abre = 열리다",
-  "pt": "O elétrico chegou. A porta abre."
+  "ko": "안녕하세요. 전기 자전거를 하루 종일 빌리고 싶어요.",
+  "pt": "Bom dia. Queria alugar uma bicicleta elétrica para o dia todo."
  },
  {
-  "ko": "오늘은 걸어서 가지 않을래?",
-  "pt": "Queres ir a pé hoje?"
+  "ko": "안녕하세요. 죄송하지만 전기 자전거는 다 나갔어요. 일반 자전거만 있어요.",
+  "pt": "Bom dia. Lamento, as elétricas já acabaram. Só temos normais."
  },
  {
-  "ko": "a pé = 걸어서",
-  "pt": "Queres ir a pé hoje?"
+  "ko": "괜찮아요. 성까지 갔다가 알파마로 가고 싶어요.",
+  "pt": "Não faz mal. Quero ir até ao castelo e depois a Alfama."
  },
  {
-  "ko": "그냥 보내자. 같이 걷자.",
-  "pt": "Deixa-o. Vamos a pé."
+  "ko": "일반 자전거로요? 성까지요?",
+  "pt": "De bicicleta normal? Ao castelo?"
  },
  {
-  "ko": "말하기 시험"
+  "ko": "네. 저 몸 좋아요. 뭐든 할 수 있어요!",
+  "pt": "Sim. Estou em forma. Sou capaz de tudo!"
  },
  {
-  "ko": "포르투갈어 말하기 시험장. 시험관 Marta 앞에 앉은 학습자 — 손이 떨린다."
+  "ko": "리스본은 일곱 언덕의 도시예요. 행운을 빌게요.",
+  "pt": "Lisboa é a cidade das sete colinas. Boa sorte com isso."
  },
  {
-  "ko": "넓은 어휘, 새 문법 없음 — 넓은 어휘로 자기소개·계획 말하기"
+  "ko": "일곱 개요? 한두 개인 줄 알았어요.",
+  "pt": "Sete? Pensava que eram só uma ou duas."
  },
  {
-  "ko": "앉으세요. 자기소개 해 보세요.",
-  "pt": "Sente-se, por favor. Apresente-se."
+  "ko": "하나 제안해도 될까요? 강변 따라 벨렝까지 가세요. 다 평지예요.",
+  "pt": "Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano."
  },
  {
-  "ko": "apresente-se = 자기소개하세요",
-  "pt": "Sente-se, por favor. Apresente-se."
+  "ko": "예뻐요? 바람이 많이 불지는 않아요?",
+  "pt": "E é bonito? Não há muito vento?"
  },
  {
-  "ko": "제 이름은 {name}이고 알파마에 살아요.",
-  "pt": "Chamo-me {name} e vivo em Alfama."
+  "ko": "아주요. 강, 햇살, 배, 그리고 마지막엔 에그타르트.",
+  "pt": "Muito. Rio, sol, barcos, e pastéis de nata no fim."
  },
  {
-  "ko": "chamo-me = 제 이름은",
-  "pt": "Chamo-me {name} e vivo em Alfama."
+  "ko": "그렇게 말씀하시니 끌리네요. 얼마예요?",
+  "pt": "Assim já me convence. Quanto custa?"
  },
  {
-  "ko": "왜 포르투갈어를 배우세요?",
-  "pt": "Porque está a aprender português?"
+  "ko": "하루 15유로예요, 헬멧이랑 자물쇠 포함이요.",
+  "pt": "Quinze euros por dia, com capacete e cadeado."
  },
  {
-  "ko": "porque = 왜",
-  "pt": "Porque está a aprender português?"
+  "ko": "완벽해요. 성은 내일로… 트램 타고요.",
+  "pt": "Perfeito. E o castelo fica para amanhã… de elétrico."
  },
  {
-  "ko": "여기 친구들과 이야기하고 싶어서요.",
-  "pt": "Porque quero falar com os meus amigos daqui."
+  "ko": "오늘 들은 것 중 최고의 생각이네요!",
+  "pt": "Essa é a melhor ideia do dia!"
  },
  {
-  "ko": "amigos = 친구들",
-  "pt": "Porque quero falar com os meus amigos daqui."
+  "ko": "빨래방에서 흰 셔츠가 빨간 양말 때문에 분홍색이 됨"
  },
  {
-  "ko": "어떤 친구들요?",
-  "pt": "Que amigos?"
+  "ko": "동네 셀프 빨래방 — 처음 보는 할머니와(존댓말)"
  },
  {
-  "ko": "que = 어떤",
-  "pt": "Que amigos?"
+  "ko": "실례합니다, 이 기계 어떻게 쓰는지 아세요?",
+  "pt": "Desculpe, a senhora sabe como funciona esta máquina?"
  },
  {
-  "ko": "빵집에서 만난 이웃 Inês예요.",
-  "pt": "A vizinha Inês, que conheci na padaria."
+  "ko": "알죠. 여기 동전 넣고 코스를 고르면 돼요.",
+  "pt": "Sei, sim. Põe as moedas aqui e escolhe o programa."
  },
  {
-  "ko": "vizinha = 이웃",
-  "pt": "A vizinha Inês, que conheci na padaria."
+  "ko": "고맙습니다. 한 번 빨았는데, 결과 좀 보세요.",
+  "pt": "Obrigado. Já lavei uma vez, mas olhe o resultado."
  },
  {
-  "ko": "그 사람은 어떤 사람이에요?",
-  "pt": "Como é ela?"
+  "ko": "어머! 흰 셔츠가 분홍색이 됐네요!",
+  "pt": "Ai! As camisas brancas ficaram cor-de-rosa!"
  },
  {
-  "ko": "como é = 어떤 사람",
-  "pt": "Como é ela?"
+  "ko": "그러니까요. 왜 그런지 모르겠어요.",
+  "pt": "Pois ficaram. Não sei porquê."
  },
  {
-  "ko": "다정하지만 사람 놀리는 걸 좋아해요.",
-  "pt": "É simpática, mas gosta de gozar com as pessoas."
+  "ko": "어디 봐요… 범인이 여기 있네요! 빨간 양말 하나.",
+  "pt": "Deixe-me ver… está aqui o culpado! Uma meia vermelha."
  },
  {
-  "ko": "goza = 놀리다",
-  "pt": "É simpática, mas gosta de gozar com as pessoas."
+  "ko": "내 행운의 양말이! 날 배신했어요. 절대 용서 못 해.",
+  "pt": "A minha meia da sorte! Traiu-me. Nunca lhe vou perdoar."
  },
  {
-  "ko": "좀 더 천천히 말해 주세요.",
-  "pt": "Fale mais devagar, por favor."
+  "ko": "누구나 그래요, 나도 그랬어요.",
+  "pt": "Acontece a toda a gente, até a mim."
  },
  {
-  "ko": "mais devagar = 더 천천히",
-  "pt": "Fale mais devagar, por favor."
+  "ko": "이제 어떡해요? 셔츠 다 버린 거예요?",
+  "pt": "E agora? As camisas estão perdidas?"
  },
  {
-  "ko": "실례합니다, 못 알아들었어요. 다시 물어봐도 될까요?",
-  "pt": "Com licença, não percebi. Posso perguntar outra vez?"
+  "ko": "아니요. 뜨거운 물에 표백제 조금 넣고 다시 빠세요.",
+  "pt": "Não. Lave outra vez com água quente e um pouco de lixívia."
  },
  {
-  "ko": "não percebi = 못 알아들었어요",
-  "pt": "Com licença, não percebi. Posso perguntar outra vez?"
+  "ko": "표백제요? 없어요.",
+  "pt": "Lixívia? Não tenho."
  },
  {
-  "ko": "그렇군요. 그 친구에게 오늘 시험 이야기를 했나요?",
-  "pt": "Pois. Contou-lhe à sua amiga sobre o exame?"
+  "ko": "나한테 있어요. 가져가요.",
+  "pt": "Eu tenho aqui. Fique com ela."
  },
  {
-  "ko": "contou = 말했나요",
-  "pt": "Pois. Contou-lhe à sua amiga sobre o exame?"
+  "ko": "정말 다정하시네요. 고맙습니다!",
+  "pt": "A senhora é muito querida. Obrigado!"
  },
  {
-  "ko": "엄마! 끝났어?",
-  "pt": "Mãe! Já acabou?"
+  "ko": "천만에요. 그리고 빨간 양말은… 따로 빠세요!",
+  "pt": "De nada. E a meia vermelha… lave-a sozinha!"
  },
  {
-  "ko": "mãe = 엄마",
-  "pt": "Mãe! Já acabou?"
+  "ko": "꽃집에서 생일 선물로 국화를 고름"
  },
  {
-  "ko": "그 자리에서 얼어붙어요.",
-  "pt": "Fico congelado."
+  "ko": "동네 꽃집 — 친구 생일 꽃다발을 사는 손님과 주인(존댓말)"
  },
  {
-  "ko": "congelado = 얼어붙은",
-  "pt": "Fico congelado."
+  "ko": "안녕하세요! 특별히 찾으시는 거 있으세요?",
+  "pt": "Bom dia! Está à procura de alguma coisa especial?"
  },
  {
-  "ko": "합격이에요. 제 딸이 놀리기 좋아하는 건 사실이에요.",
-  "pt": "Passou. É verdade que a minha filha gosta de gozar."
+  "ko": "네. 친구가 오늘 생일이라서요. 꽃다발 하나 사고 싶어요.",
+  "pt": "Estou. A minha amiga faz anos hoje. Queria um ramo."
  },
  {
-  "ko": "passou = 합격했어요",
-  "pt": "Passou. É verdade que a minha filha gosta de gozar."
+  "ko": "좋네요! 생각해 두신 거 있어요?",
+  "pt": "Que bom! Já tem alguma ideia?"
  },
  {
-  "ko": "네 번째 계획"
+  "ko": "네. 이 흰 국화가 예쁘네요.",
+  "pt": "Tenho. Estes crisântemos brancos são lindos."
  },
  {
-  "ko": "기차역. 계획을 수시로 바꾸는 Beatriz 와 포르투행 기차를 타러 뛰어왔다."
+  "ko": "국화요? 생일에요? 음… 좋은 생각은 아니에요.",
+  "pt": "Crisântemos? Para os anos? Hum… não é boa ideia."
  },
  {
-  "ko": "새 문법 없이 657~2,000위 어휘(despachar·mala·passaporte·garrafa·bilhete·hotel·ponte·plano·prometer·entrada·máquina·data·autocarro·maluco)를 여행 대화에서 쓰기"
+  "ko": "왜요? 이렇게 예쁜데요. 너무 아름다워요!",
+  "pt": "Porquê? São tão bonitos. Que beleza!"
  },
  {
-  "ko": "서두르자! 기차 곧 출발해.",
-  "pt": "Vamos despachar! O comboio parte já."
+  "ko": "여기 포르투갈에선 묘지 꽃이에요, 돌아가신 분들께 드리는.",
+  "pt": "Aqui em Portugal são as flores do cemitério, para os mortos."
  },
  {
-  "ko": "despachar = 서두르다",
-  "pt": "Vamos despachar! O comboio parte já."
+  "ko": "묘지요? 말씀해 주셔서 다행이에요!",
+  "pt": "Do cemitério? Ainda bem que me disse!"
  },
  {
-  "ko": "야, 가방, 여권, 물병... 다 있어.",
-  "pt": "Pá, a mala, o passaporte e a garrafa... tenho tudo."
+  "ko": "친구분이 깜짝 놀랐을 거예요.",
+  "pt": "A sua amiga ia ficar assustada."
  },
  {
-  "ko": "mala = 가방",
-  "pt": "Pá, a mala, o passaporte e a garrafa... tenho tudo."
+  "ko": "아니면 화가 났겠죠! 그럼 뭘 추천하세요?",
+  "pt": "Ou zangada! Então o que me aconselha?"
  },
  {
-  "ko": "표는 휴대폰에 있어. 확실해.",
-  "pt": "O bilhete está no telemóvel. Tenho a certeza."
+  "ko": "해바라기요. 기분이 밝아지고 오래가요.",
+  "pt": "Girassóis. Trazem alegria e duram muito."
  },
  {
-  "ko": "좋아, 호텔이 다리 근처에 있어.",
-  "pt": "Fixe, o hotel fica perto da ponte."
+  "ko": "완벽해요. 친구가 노란색을 엄청 좋아해요. 한 다발에 얼마예요?",
+  "pt": "Perfeito. Ela adora amarelo. Quanto custa um ramo?"
  },
  {
-  "ko": "hotel = 호텔",
-  "pt": "Fixe, o hotel fica perto da ponte."
+  "ko": "12유로예요. 리본은 무료로 달아 드릴게요.",
+  "pt": "Doze euros. E ponho um laço sem pagar mais."
  },
  {
-  "ko": "에파, 그리고 바다가 엄청 커! 가자.",
-  "pt": "Epá, e a praia é enorme! Vamos lá."
+  "ko": "고맙습니다! 파티를 살려 주셨어요.",
+  "pt": "Obrigado! A senhora salvou a festa."
  },
  {
-  "ko": "praia = 바다",
-  "pt": "Epá, e a praia é enorme! Vamos lá."
+  "ko": "두 분 우정도 지켜 드렸죠!",
+  "pt": "E salvei a vossa amizade também!"
  },
  {
-  "ko": "오늘 네가 말한 네 번째 계획이야.",
-  "pt": "Este é o quarto plano que dizes hoje."
+  "ko": "포르투갈어 더빙 영화를 보려다 어린이 애니메이션 표를 삼"
  },
  {
-  "ko": "plano = 계획",
-  "pt": "Este é o quarto plano que dizes hoje."
+  "ko": "동네 영화관 매표소 — 손님과 직원(존댓말)"
  },
  {
-  "ko": "진짜? 마지막이라고 약속했잖아.",
-  "pt": "A sério? Eu prometi que era o último."
+  "ko": "안녕하세요. 어떤 영화 보세요?",
+  "pt": "Boa tarde. Qual é o filme?"
  },
  {
-  "ko": "알겠어, 근데 기차 입구 닫혀.",
-  "pt": "Está bem, mas a entrada do comboio fecha."
+  "ko": "안녕하세요. 포르투갈어로 된 영화 보고 싶어요. 있어요?",
+  "pt": "Boa tarde. Queria ver um filme em português. Há algum?"
  },
  {
-  "ko": "entrada = 입구",
-  "pt": "Está bem, mas a entrada do comboio fecha."
+  "ko": "여기 외국 영화는 자막이 나와요. 소리는 원래 언어 그대로고요.",
+  "pt": "Os filmes estrangeiros aqui têm legendas. Ouve-se a língua original."
  },
  {
-  "ko": "발권기가 저기 있어. 빨리!",
-  "pt": "A máquina de bilhetes está ali. Rápido!"
+  "ko": "아. 텔레비전처럼 포르투갈어 더빙된 건 하나도 없어요?",
+  "pt": "Ah. E não há nenhum dobrado em português, como na televisão?"
  },
  {
-  "ko": "잠깐, 표에 날짜 확인할게.",
-  "pt": "Espera, vou ver a data no bilhete."
+  "ko": "하나 있어요. 근데 애니메이션이에요… 어린이용.",
+  "pt": "Há um. Mas é um filme de animação… para crianças."
  },
  {
-  "ko": "아 안 돼... 기차가 내일이야!",
-  "pt": "Oh não... o comboio é amanhã!"
+  "ko": "어린이용이요? 상관없어요. 듣기 연습하고 싶어요.",
+  "pt": "Para crianças? Tanto faz. Quero treinar o ouvido."
  },
  {
-  "ko": "그럼 놓친 거야? 짜증 나.",
-  "pt": "Então perdemos? Que chatice."
+  "ko": "네 시 상영이에요. 관객이 전부 꼬마들이에요.",
+  "pt": "É a sessão das quatro. O público é todo de miúdos."
  },
  {
-  "ko": "에이, 곧 버스 있어.",
-  "pt": "Vá lá, há um autocarro daqui a pouco."
+  "ko": "더 좋네요. 애들은 천천히 말하잖아요.",
+  "pt": "Melhor ainda. Os miúdos falam devagar."
  },
  {
-  "ko": "autocarro = 버스",
-  "pt": "Vá lá, há um autocarro daqui a pouco."
+  "ko": "이 애들은 아니에요. 영화 내내 소리 질러요!",
+  "pt": "Estes não. Gritam o filme todo!"
  },
  {
-  "ko": "진짜 미친 거야, 이 계획도.",
-  "pt": "Mesmo maluco, este plano também."
+  "ko": "그것도 경험이죠. 한 장 주세요.",
+  "pt": "Faz parte. Um bilhete, por favor."
  },
  {
-  "ko": "maluco = 미친",
-  "pt": "Mesmo maluco, este plano também."
+  "ko": "팝콘도요? 어린이 상영 땐 장난감도 같이 나와요.",
+  "pt": "Com pipocas? Na sessão das crianças vêm com um brinquedo."
  },
  {
-  "ko": "케이크 도둑을 찾아라"
+  "ko": "장난감이요? 그럼 당연히 주세요!",
+  "pt": "Um brinquedo? Então quero, claro!"
  },
  {
-  "ko": "사무실. 상사 Marta 가 조카 생일 케이크가 사라졌다며 학습자의 의자 위 부스러기를 노려본다."
+  "ko": "다 해서 9유로예요. 3관, 다섯째 줄이요.",
+  "pt": "São nove euros com tudo. Sala três, fila cinco."
  },
  {
-  "ko": "새 문법 없이 657~2,000위 어휘(escritório·sobrinho·prova·inocente·câmara·segurança·gravar·ladrão·guardar) 를 직장 대화에서 쓰기"
+  "ko": "고맙습니다. 내일 와서 결말 말씀드릴게요.",
+  "pt": "Obrigado. Amanhã volto e conto-lhe o fim."
  },
  {
-  "ko": "누가 사무실에 케이크를 보관했어요? 사라졌어요.",
-  "pt": "Alguém guardou o bolo no escritório? Desapareceu."
+  "ko": "안 그러셔도 돼요. 조카들이랑 일곱 번 봤어요!",
+  "pt": "Não é preciso. Já o vi sete vezes, com os meus sobrinhos!"
  },
  {
-  "ko": "guardar = 보관하다",
-  "pt": "Alguém guardou o bolo no escritório? Desapareceu."
+  "ko": "온수가 안 나와 배관공을 불렀는데 가스통이 비어 있었음"
  },
  {
-  "ko": "짜증 나네요. 저는 아무것도 못 봤어요.",
-  "pt": "Que chatice. Eu não vi nada."
+  "ko": "집 부엌 — 출장 온 배관공과 세입자(존댓말)"
  },
  {
-  "ko": "조카 생일 점심용이었어요.",
-  "pt": "Era para o aniversário do meu sobrinho, ao almoço."
+  "ko": "안녕하세요. 배관공이에요. 무슨 일이에요?",
+  "pt": "Bom dia. Sou o canalizador. O que é que se passa?"
  },
  {
-  "ko": "sobrinho = 조카",
-  "pt": "Era para o aniversário do meu sobrinho, ao almoço."
+  "ko": "안녕하세요, 들어오세요. 어제부터 온수가 안 나와요.",
+  "pt": "Bom dia, entre. Não tenho água quente desde ontem."
  },
  {
-  "ko": "불쌍한 아이. 제가 한 거 아니에요, 맹세해요.",
-  "pt": "Coitado do menino. Eu juro que não fui."
+  "ko": "어제부터요? 찬물은 나와요?",
+  "pt": "Desde ontem? E água fria há?"
  },
  {
-  "ko": "당신 의자에 부스러기가 있어요.",
-  "pt": "Há migalhas na sua cadeira."
+  "ko": "찬물은 나와요. 오늘 아침에 찬물로 샤워했어요. 끔찍했어요.",
+  "pt": "Fria há. Tomei banho frio hoje de manhã. Foi horrível."
  },
  {
-  "ko": "cadeira = 의자",
-  "pt": "Há migalhas na sua cadeira."
+  "ko": "그랬겠네요. 온수기가 어디 있어요?",
+  "pt": "Imagino. Onde está o esquentador?"
  },
  {
-  "ko": "그건 증거가 아니에요! 저는 무죄예요!",
-  "pt": "Isso não é prova! Sou inocente!"
+  "ko": "부엌에요, 냉장고 옆에요.",
+  "pt": "Está na cozinha, ao lado do frigorífico."
  },
  {
-  "ko": "prova = 증거",
-  "pt": "Isso não é prova! Sou inocente!"
+  "ko": "음… 가스통은요?",
+  "pt": "Hum… e a garrafa de gás?"
  },
  {
-  "ko": "진짜요? 우리 모두 팀 회의에 있었어요.",
-  "pt": "A sério? Estávamos todos na reunião da equipa."
+  "ko": "무슨 통이요?",
+  "pt": "Que garrafa?"
  },
  {
-  "ko": "그러니까, 보안 카메라가 녹화할 수 있어요.",
-  "pt": "Quer dizer, a câmara de segurança pode gravar."
+  "ko": "이거요, 여기 아래. 비었어요. 한 방울도 없네요.",
+  "pt": "Esta, aqui em baixo. Está vazia. Não tem nem uma gota."
  },
  {
-  "ko": "câmara = 카메라",
-  "pt": "Quer dizer, a câmara de segurança pode gravar."
+  "ko": "비었다고요? 그럼 1분 만에 문제를 찾아내신 거예요?",
+  "pt": "Vazia? Então descobriu o problema num minuto?"
  },
  {
-  "ko": "거짓말하지 마세요. 영상이 다 보여요.",
-  "pt": "Não me venha com mentiras. O vídeo mostra tudo."
+  "ko": "네. 모퉁이 가게에서 새 걸 사면 해결돼요.",
+  "pt": "Pois. Compra-se uma nova na loja da esquina e fica resolvido."
  },
  {
-  "ko": "다른 사람일지도 몰라요.",
-  "pt": "Se calhar foi outra pessoa."
+  "ko": "번거롭게 해서 죄송해요. 괜히 오시게 했네요.",
+  "pt": "Desculpe o incómodo. O senhor veio cá por nada."
  },
  {
-  "ko": "잠깐... 제가 어제 케이크를 집에 가져갔어요!",
-  "pt": "Espera... eu levei o bolo para casa ontem!"
+  "ko": "괜찮아요. 근데 출장비가 20유로예요.",
+  "pt": "Não faz mal. Mas a visita custa vinte euros."
  },
  {
-  "ko": "결국 부인이 도둑이시네요.",
-  "pt": "Afinal a senhora é a ladra."
+  "ko": "20유로라… 그래요, 교훈 얻었네요.",
+  "pt": "Vinte euros… pronto, aprendi a lição."
  },
  {
-  "ko": "ladrão = 도둑",
-  "pt": "Afinal a senhora é a ladra."
+  "ko": "할인해 드릴게요. 10유로에 커피 한 잔이요.",
+  "pt": "Faço-lhe um desconto: dez euros e um café."
  },
  {
-  "ko": "됐어요, 미안해요. 아직 집에 신선해요.",
-  "pt": "Pronto, desculpe. Ainda está fresco em casa."
+  "ko": "좋아요! 근데 커피는 새 가스통 올 때까지 기다리셔야 해요.",
+  "pt": "Combinado! Mas o café vai ter de esperar pelo gás novo."
  },
  {
-  "ko": "fresco = 신선한",
-  "pt": "Pronto, desculpe. Ainda está fresco em casa."
+  "ko": "서점 직원이 추천한 어린이 책의 작가가 바로 그 직원"
  },
  {
-  "ko": "이미 안 드신 거 확실해요?",
-  "pt": "De certeza que não comeu já?"
+  "ko": "작은 동네 서점 — 책을 고르는 손님과 직원(존댓말)"
  },
  {
-  "ko": "acordada = 깨어 있는 · vens = (너) 오다 · praia = 해변",
-  "pt": "Bom dia! Estás acordada? Vens hoje à praia?"
+  "ko": "안녕하세요. 포르투갈어 선생님이 책을 읽으래요. 책 한 권 추천해 주실래요?",
+  "pt": "Boa tarde. O meu professor de português mandou-me ler. Pode recomendar-me um livro?"
  },
  {
-  "ko": "pá = 야 · cansada = 피곤한",
-  "pt": "Com ninguém, pá! Estás cansada, vai."
+  "ko": "그럼요. 어느 정도 하세요?",
+  "pt": "Claro. Que nível tem?"
  },
  {
-  "ko": "animada = 신난, do = de+o 축약",
-  "pt": "Obrigada... Espera. Estás animada? Tu és do outro clube!"
+  "ko": "중간 정도요. 꽤 알아듣는데, 읽기는 아직 어려워요.",
+  "pt": "Médio, acho. Percebo bastante, mas ler ainda é difícil."
  },
  {
-  "ko": "pesada = 무거운",
-  "pt": "Isto está pesada."
+  "ko": "그럼 이거 읽어 보세요. 길지 않고 그림도 있어요.",
+  "pt": "Então experimente este. Não é longo e tem desenhos."
  },
  {
-  "ko": "sozinha = 혼자",
-  "pt": "Olá! Estás sozinha aí?"
+  "ko": "그림이요? 근데 이건 어린이 책이잖아요!",
+  "pt": "Desenhos? Mas isto é um livro para crianças!"
  },
  {
-  "ko": "afinal = 알고 보니, atrevida = 대담한",
-  "pt": "Ah! Afinal falas! Que atrevida!"
+  "ko": "어린이 책이죠… 그리고 똑똑한 어른 책이기도 하고요.",
+  "pt": "É para crianças… e para adultos inteligentes."
  },
  {
-  "ko": "응, 근데 엄마는 내가 여친 있는 줄 알아.",
-  "pt": "Pois, mas ela acha que tenho namorada."
+  "ko": "음. 재미있어요?",
+  "pt": "Hum. E é interessante?"
  },
  {
-  "ko": "acha que = 그녀는 ~라고 생각한다, namorada = 연인 (성별)",
-  "pt": "Pois, mas ela acha que tenho namorada."
+  "ko": "제 생각엔 아주 좋아요. 소리 내서 읽어 보세요, 그게 최고의 연습이에요.",
+  "pt": "Na minha opinião, é ótimo. Leia em voz alta, é o melhor treino."
  },
  {
-  "ko": "tens = 너는 가지고 있다 (tenho ↔ tens), coitada = 불쌍한 (상대 성별)",
-  "pt": "Tens mesmo? Coitada! Quem é?"
+  "ko": "아주 확신하시네요. 읽어 보셨어요?",
+  "pt": "A senhora fala com muita certeza. Já leu?"
  },
  {
-  "ko": "olha = 있잖아, ocupada = 바쁜, posso = 나는 ~할 수 있다",
-  "pt": "Sou! Olha, estás ocupada? Posso pedir uma coisa?"
+  "ko": "읽었죠… 그리고 썼어요.",
+  "pt": "Li… e escrevi."
  },
  {
-  "ko": "não ligues = 신경 쓰지 마, cansada = 피곤한",
-  "pt": "Beatriz, não ligues. A {name} está cansada."
+  "ko": "쓰셨다고요? 작가시라는 말씀이세요?",
+  "pt": "Escreveu? Está a dizer que é a autora?"
  },
  {
-  "ko": "primo = 사촌",
-  "pt": "Era a minha primo."
+  "ko": "네. 뒤에 사진 보세요.",
+  "pt": "Sou. Olhe a fotografia atrás."
  },
  {
-  "ko": "obrigada = 감사합니다",
-  "pt": "Obrigada pelo convite, senhora Fernanda."
+  "ko": "진짜 맞네요! 그럼 살게요, 근데 조건이 하나 있어요.",
+  "pt": "É mesmo a senhora! Então compro, mas com uma condição."
  },
  {
-  "ko": "bem-vinda = 환영합니다",
-  "pt": "Bem-vinda. Eu sou a Marta."
+  "ko": "뭔데요?",
+  "pt": "Qual?"
  },
  {
-  "ko": "coitada = 불쌍한",
-  "pt": "Coitada, que encontre depressa."
+  "ko": "사인해 주실래요?",
+  "pt": "Assina-me o livro?"
  },
  {
-  "ko": "congelada = 얼어붙은",
-  "pt": "Fico congelada."
+  "ko": "기꺼이요. 이름을 어떻게 써요?",
+  "pt": "Com todo o gosto. Como se escreve o seu nome?"
  },
  {
-  "ko": "L1 — 포르투갈어 첫 만남 (초안)"
+  "ko": "정육점에서 닭을 사다가 친구 둘이 채식주의자인 게 생각남"
  },
  {
-  "ko": "포르투갈어 회화 초안 — 5편 × 8턴. 한글 독음 포함."
+  "ko": "동네 정육점 — 저녁 장을 보는 손님과 주인(존댓말)"
  },
  {
-  "ko": "언어교환 앱에서 처음 말을 건다"
+  "ko": "안녕하세요! 말씀하세요, 뭐 드릴까요?",
+  "pt": "Bom dia! Diga lá, o que vai querer?"
  },
  {
-  "ko": "안녕! 나는 민준이야. 너는?",
-  "pt": "Olá! Sou o Minjun. E tu?"
+  "ko": "안녕하세요. 친구 네 명 저녁을 차리려고요.",
+  "pt": "Bom dia. Vou fazer um jantar para quatro amigos."
  },
  {
-  "ko": "sou = 나는 ~이다",
-  "pt": "Olá! Sou o Minjun. E tu?"
+  "ko": "좋네요! 닭, 돼지, 소?",
+  "pt": "Que bom! Frango, porco, vaca?"
  },
  {
-  "ko": "안녕, 나는 이네스야. 어디에서 왔어?",
-  "pt": "Olá, chamo-me Inês. De onde és?"
+  "ko": "통닭구이 생각했어요. 큰 닭 한 마리면 충분할까요?",
+  "pt": "Pensei em frango assado. Um frango grande chega?"
  },
  {
-  "ko": "de onde = 어디에서",
-  "pt": "Olá, chamo-me Inês. De onde és?"
+  "ko": "네 명이요? 두 마리 가져가세요. 포르투갈 사람들 잘 먹어요!",
+  "pt": "Para quatro? Leve dois. Os portugueses comem bem!"
  },
  {
-  "ko": "한국에서 왔어. 포르투갈어 배우고 있어.",
-  "pt": "Venho da Coreia. Estou a aprender português."
+  "ko": "그럼 두 마리요. 그리고… 잠깐만요.",
+  "pt": "Dois, então. E… espere um momento."
  },
  {
-  "ko": "estar a + 동사 = ~하는 중",
-  "pt": "Venho da Coreia. Estou a aprender português."
+  "ko": "뭐 잊으셨어요?",
+  "pt": "Esqueceu-se de alguma coisa?"
  },
  {
-  "ko": "좋다! 네 포르투갈어 벌써 좋은데.",
-  "pt": "Boa! O teu português já é bom."
+  "ko": "방금 생각났어요. 친구 둘이 채식주의자예요!",
+  "pt": "Acabei de me lembrar: dois dos meus amigos são vegetarianos!"
  },
  {
-  "ko": "고마워! 매일 연습해.",
-  "pt": "Obrigado! Pratico todos os dias."
+  "ko": "채식주의자요? 그럼 곤란한데요!",
+  "pt": "Vegetarianos? Então estamos mal!"
  },
  {
-  "ko": "todos os dias = 매일",
-  "pt": "Obrigado! Pratico todos os dias."
+  "ko": "그러게요. 그럼 닭은 한 마리만요, 나머지 두 명 거.",
+  "pt": "Pois é. Então só um frango, para os outros dois."
  },
  {
-  "ko": "리스본에 살아?",
-  "pt": "Moras em Lisboa?"
+  "ko": "채식하시는 분들은요? 보시다시피 여긴 고기밖에 없어요.",
+  "pt": "E para os vegetarianos? Aqui só tenho carne, como vê."
  },
  {
-  "ko": "morar = 살다",
-  "pt": "Moras em Lisboa?"
+  "ko": "그렇죠… 채소는 어디서 좋은 걸 사요?",
+  "pt": "Pois… onde é que compro bons legumes?"
  },
  {
-  "ko": "응, 두 달 됐어.",
-  "pt": "Sim, há dois meses."
+  "ko": "바로 옆 가게요. 주인이 제 아내예요. 저 통해서 왔다고 하세요.",
+  "pt": "Na loja ao lado. A dona é a minha mulher. Diga que vem da minha parte."
  },
  {
-  "ko": "há = ~전부터",
-  "pt": "Sim, há dois meses."
+  "ko": "그러면 다 한 가족 안에서 해결되네요!",
+  "pt": "Assim fica tudo em família!"
  },
  {
-  "ko": "그럼 내가 도시를 보여 줄게!",
-  "pt": "Então mostro-te a cidade!"
+  "ko": "그렇죠. 결혼한 지 20년인데, 제 손님들은 할인해 줘요.",
+  "pt": "Pois fica. Casámos há vinte anos e ela faz desconto aos meus clientes."
  },
  {
-  "ko": "-te = 너에게",
-  "pt": "Então mostro-te a cidade!"
+  "ko": "젤라토 가게에서 「레몬」이 「멜론」으로 들림"
  },
  {
-  "ko": "카페에서"
+  "ko": "더운 오후의 젤라토 가게 — 손님과 직원(존댓말)"
  },
  {
-  "ko": "처음 만나 카페에서 주문한다"
+  "ko": "안녕하세요! 고르셨어요?",
+  "pt": "Olá, boa tarde! Já escolheu?"
  },
  {
-  "ko": "뭐 마실래?",
-  "pt": "O que queres beber?"
+  "ko": "네. 콘에 두 스쿱이요. 초콜릿이랑 레몬.",
+  "pt": "Já. Um cone com duas bolas: chocolate e limão."
  },
  {
-  "ko": "o que = 무엇",
-  "pt": "O que queres beber?"
+  "ko": "초콜릿이랑 멜론이요. 바로 드릴게요!",
+  "pt": "Chocolate e melão. É para já!"
  },
  {
-  "ko": "커피 하나, 부탁해. 너는?",
-  "pt": "Um café, por favor. E tu?"
+  "ko": "고맙습니다. 음… 이거 레몬 맞아요?",
+  "pt": "Obrigado. Hum… isto é limão?"
  },
  {
-  "ko": "por favor = 부탁해",
-  "pt": "Um café, por favor. E tu?"
+  "ko": "아니요, 멜론이에요. 멜론 시키셨잖아요?",
+  "pt": "Não, é melão. Pediu melão, não pediu?"
  },
  {
-  "ko": "나는 밀크티로 할게.",
-  "pt": "Eu levo um chá com leite."
+  "ko": "아니요, 레몬이라고 했어요. 리-망.",
+  "pt": "Não, eu disse limão. Li-mão."
  },
  {
-  "ko": "levar = 가져가다·고르다",
-  "pt": "Eu levo um chá com leite."
+  "ko": "아, 헷갈렸네요! 멜랑, 리망… 똑같이 들려요.",
+  "pt": "Ai, que confusão! Melão, limão… parecem iguais."
  },
  {
-  "ko": "여기 케이크 맛있어?",
-  "pt": "O bolo aqui é bom?"
+  "ko": "그러네요. 근데… 멜론도 은근 맛있네요.",
+  "pt": "Pois parecem. Mas… o melão até é bom."
  },
  {
-  "ko": "엄청! 에그타르트가 내 최애야.",
-  "pt": "Muito bom! O pastel de nata é o meu preferido."
+  "ko": "바꿔 드릴까요? 금방이에요.",
+  "pt": "Quer trocar? É num instante."
  },
  {
-  "ko": "preferido = 좋아하는",
-  "pt": "Muito bom! O pastel de nata é o meu preferido."
+  "ko": "아니요, 이걸로 할게요. 잘된 실수네요.",
+  "pt": "Não, fico com este. Foi um bom engano."
  },
  {
-  "ko": "그럼 두 개 시키자.",
-  "pt": "Então levamos dois."
+  "ko": "그럼 레몬도 한 스쿱 드릴게요. 서비스예요.",
+  "pt": "Então ofereço-lhe uma bola de limão também. É por conta da casa."
  },
  {
-  "ko": "nós 형 -amos",
-  "pt": "Então levamos dois."
+  "ko": "세 스쿱이요? 최고예요!",
+  "pt": "Três bolas? Que maravilha!"
  },
  {
-  "ko": "완벽해. 내가 살게.",
-  "pt": "Perfeito. Eu pago."
+  "ko": "근데 빨리 드세요. 오늘 엄청 더워요.",
+  "pt": "Mas coma depressa. Está muito calor hoje."
  },
  {
-  "ko": "pagar = 지불하다",
-  "pt": "Perfeito. Eu pago."
+  "ko": "걱정 마세요. 그건 자신 있어요!",
+  "pt": "Não se preocupe. Isso eu sei fazer!"
  },
  {
-  "ko": "아니 아니, 오늘은 내가 낼게!",
-  "pt": "Não, não, hoje pago eu!"
+  "ko": "어학원 초급반 등록하러 갔는데 수다가 레벨 테스트였음"
  },
  {
-  "ko": "길 묻기"
+  "ko": "포르투갈어 어학원 접수처 — 등록하러 온 사람과 직원(존댓말)"
  },
  {
-  "ko": "박물관 가는 길을 묻는다"
+  "ko": "안녕하세요. 포르투갈어 초급반에 등록하고 싶어요.",
+  "pt": "Bom dia. Queria inscrever-me no curso de português para principiantes."
  },
  {
-  "ko": "실례합니다, 박물관이 어디예요?",
-  "pt": "Desculpe, onde fica o museu?"
+  "ko": "안녕하세요. 좋아요. 리스본에 오신 지 얼마나 됐어요?",
+  "pt": "Bom dia. Muito bem. Há quanto tempo está em Lisboa?"
  },
  {
-  "ko": "ficar = 위치하다",
-  "pt": "Desculpe, onde fica o museu?"
+  "ko": "6개월이요. 여기 회사에 일하러 왔어요.",
+  "pt": "Há seis meses. Vim trabalhar para uma empresa daqui."
  },
  {
-  "ko": "직진하다가 왼쪽으로 가.",
-  "pt": "Vai sempre em frente e depois à esquerda."
+  "ko": "쉴 때는 뭐 하세요?",
+  "pt": "E o que faz nos tempos livres?"
  },
  {
-  "ko": "em frente = 직진",
-  "pt": "Vai sempre em frente e depois à esquerda."
+  "ko": "자전거 타고, 시장 가고, 가끔 카페에서 축구 경기 봐요.",
+  "pt": "Ando de bicicleta, vou ao mercado e às vezes vejo os jogos de futebol no café."
  },
  {
-  "ko": "멀어?",
-  "pt": "É longe?"
+  "ko": "카페에서 축구라! 좋은 학교죠.",
+  "pt": "Futebol no café! É uma boa escola."
  },
  {
-  "ko": "longe = 먼",
-  "pt": "É longe?"
+  "ko": "맞아요. 단어 많이 배웠어요… 몇 개는 여기서 말 못 하지만요.",
+  "pt": "É verdade. Aprendi muitas palavras… algumas não posso repetir aqui."
  },
  {
-  "ko": "아니, 걸어서 5분이야.",
-  "pt": "Não, cinco minutos a pé."
+  "ko": "짐작이 가네요. 그럼 제일 좋아하는 포르투갈 음식은요?",
+  "pt": "Imagino bem. E qual é o seu prato português preferido?"
  },
  {
-  "ko": "좋다. 오늘 열었어?",
-  "pt": "Ótimo. Está aberto hoje?"
+  "ko": "바칼라우 콩 나타스요. 근데 오리고기 밥도 정말 맛있어요.",
+  "pt": "Bacalhau com natas. Mas o arroz de pato também é muito bom."
  },
  {
-  "ko": "aberto = 열린",
-  "pt": "Ótimo. Está aberto hoje?"
+  "ko": "됐어요. 이제 답이 나왔네요.",
+  "pt": "Pronto. Já tenho a minha resposta."
  },
  {
-  "ko": "응, 6시까지.",
-  "pt": "Sim, até às seis."
+  "ko": "답이요? 아직 등록도 안 했는데요.",
+  "pt": "Resposta? Mas ainda não me inscrevi."
  },
  {
-  "ko": "até = ~까지",
-  "pt": "Sim, até às seis."
+  "ko": "방금 나눈 대화가 레벨 테스트였어요.",
+  "pt": "Estivemos a conversar: era o teste de nível."
  },
  {
-  "ko": "comigo = 나와 함께",
-  "pt": "Vens comigo?"
+  "ko": "테스트요? 아무도 말 안 해 줬는데요!",
+  "pt": "O teste? Ninguém me avisou!"
  },
  {
-  "ko": "좋아! 나 예술 진짜 좋아해.",
-  "pt": "Com todo o gosto! Adoro arte."
+  "ko": "이게 나아요, 긴장 안 하니까. 그리고 초급반은 안 맞으세요.",
+  "pt": "É melhor assim, sem nervos. E o curso de principiantes não é para si."
  },
  {
-  "ko": "adorar = 아주 좋아하다",
-  "pt": "Com todo o gosto! Adoro arte."
+  "ko": "아니에요? 그럼 어디요?",
+  "pt": "Não? Então qual é?"
  },
  {
-  "ko": "주말에 만날 약속을 잡는다"
+  "ko": "중급반이요. 축하해요! 수업은 월요일에 시작해요.",
+  "pt": "O intermédio. Parabéns! As aulas começam segunda-feira."
  },
  {
-  "ko": "토요일에 시간 있어?",
-  "pt": "Estás livre no sábado?"
+  "ko": "일요일 점심"
  },
  {
-  "ko": "livre = 한가한",
-  "pt": "Estás livre no sábado?"
+  "ko": "일요일 1시, Duarte 의 엄마 Fernanda 의 집. 식탁에 음식이 끝없이 나온다."
  },
  {
-  "ko": "응, 한가해. 뭐 할까?",
-  "pt": "Sim, estou livre. O que fazemos?"
+  "ko": "복수(nós·vocês·eles)와 존칭(o senhor/a senhora) — 존칭(a senhora cozinha)과 복수(nós comemos·vocês querem)"
  },
  {
-  "ko": "fazemos = (우리) 하다",
-  "pt": "Sim, estou livre. O que fazemos?"
+  "ko": "앉으세요. 편하게 계세요.",
+  "pt": "Sente-se, por favor. Está em casa."
  },
  {
-  "ko": "영화관에 갈 수도 있지.",
-  "pt": "Podíamos ir ao cinema."
+  "ko": "sente-se = 앉으세요",
+  "pt": "Sente-se, por favor. Está em casa."
  },
  {
-  "ko": "podíamos = ~할 수 있을 텐데",
-  "pt": "Podíamos ir ao cinema."
+  "ko": "초대해 주셔서 감사합니다, Fernanda 여사님.",
+  "pt": "Obrigado pelo convite, senhora Fernanda."
  },
  {
-  "ko": "좋은 생각! 몇 시에?",
-  "pt": "Boa ideia! A que horas?"
+  "ko": "obrigado = 감사합니다",
+  "pt": "Obrigado pelo convite, senhora Fernanda."
  },
  {
-  "ko": "a que horas = 몇 시에",
-  "pt": "Boa ideia! A que horas?"
+  "ko": "우리 엄마 요리가 최고야.",
+  "pt": "A minha mãe cozinha melhor que ninguém."
  },
  {
-  "ko": "7시? 그 다음에 뭐 좀 먹자.",
-  "pt": "Às sete? Depois comemos qualquer coisa."
+  "ko": "cozinha = 요리하다",
+  "pt": "A minha mãe cozinha melhor que ninguém."
  },
  {
-  "ko": "depois = 그 후에",
-  "pt": "Às sete? Depois comemos qualquer coisa."
+  "ko": "먼저 수프예요. 야채 수프예요.",
+  "pt": "Primeiro a sopa. É de legumes."
  },
  {
-  "ko": "좋아. 어디서 만나?",
-  "pt": "Combinado. Onde nos encontramos?"
+  "ko": "sopa = 수프",
+  "pt": "Primeiro a sopa. É de legumes."
  },
  {
-  "ko": "encontrar-se = 만나다",
-  "pt": "Combinado. Onde nos encontramos?"
+  "ko": "정말 맛있어요! 훌륭해요.",
+  "pt": "Que bom! Está deliciosa."
  },
  {
-  "ko": "호시우 역 앞에서.",
-  "pt": "À frente da estação do Rossio."
+  "ko": "que bom = 정말 좋다",
+  "pt": "Que bom! Está deliciosa."
  },
  {
-  "ko": "à frente de = ~앞에",
-  "pt": "À frente da estação do Rossio."
+  "ko": "대구 요리도 있어요. 마음껏 드세요.",
+  "pt": "Também há bacalhau. Comam à vontade."
  },
  {
-  "ko": "알았어, 토요일에 봐!",
-  "pt": "Está bem, até sábado!"
+  "ko": "bacalhau = 대구",
+  "pt": "Também há bacalhau. Comam à vontade."
  },
  {
-  "ko": "até + 시간 = ~에 보자",
-  "pt": "Está bem, até sábado!"
+  "ko": "이 집은 일요일 점심을 세 시간 동안 먹어.",
+  "pt": "Nesta casa nós comemos o almoço de domingo três horas."
  },
  {
-  "ko": "감정 말하기"
+  "ko": "comemos = 우리가 먹는다",
+  "pt": "Nesta casa nós comemos o almoço de domingo três horas."
  },
  {
-  "ko": "영화를 보고 나서 마음을 전한다"
+  "ko": "세 시간이나요? 진짜요?",
+  "pt": "Três horas? A sério?"
  },
  {
-  "ko": "영화 정말 좋았어.",
-  "pt": "O filme foi mesmo bonito."
+  "ko": "três horas = 세 시간",
+  "pt": "Três horas? A sério?"
  },
  {
-  "ko": "응, 근데 결말이 슬펐어.",
-  "pt": "Sim, mas o fim foi triste."
+  "ko": "네, 편하게 드세요. 서두르지 마세요.",
+  "pt": "Sim, comam à vontade. Não tenham pressa."
  },
  {
-  "ko": "mas = 하지만",
-  "pt": "Sim, mas o fim foi triste."
+  "ko": "à vontade = 편하게",
+  "pt": "Sim, comam à vontade. Não tenham pressa."
  },
  {
-  "ko": "너랑 영화 보는 게 좋아.",
-  "pt": "Gosto de ver filmes contigo."
+  "ko": "이제 정말 충분해요. 배가 불러요.",
+  "pt": "Já chega, a sério. Estou cheio."
  },
  {
-  "ko": "contigo = 너와",
-  "pt": "Gosto de ver filmes contigo."
+  "ko": "já chega = 이제 충분하다",
+  "pt": "Já chega, a sério. Estou cheio."
  },
  {
-  "ko": "나도. 너 참 다정해.",
-  "pt": "Eu também. És muito querido."
+  "ko": "그럼 쌀 푸딩이에요. 최고예요.",
+  "pt": "Então o arroz doce. É o melhor."
  },
  {
-  "ko": "também = ~도",
-  "pt": "Eu também. És muito querido."
+  "ko": "arroz doce = 쌀 푸딩",
+  "pt": "Então o arroz doce. É o melhor."
  },
  {
-  "ko": "다음 주에 또 볼까?",
-  "pt": "Vemo-nos para a semana?"
+  "ko": "안 먹으면 엄마가 서운해해.",
+  "pt": "Se não comeres ela fica triste."
  },
  {
-  "ko": "para a semana = 다음 주에",
-  "pt": "Vemo-nos para a semana?"
+  "ko": "fica triste = 서운해하다",
+  "pt": "Se não comeres ela fica triste."
  },
  {
-  "ko": "당연하지. 문자해!",
-  "pt": "Claro. Escreve-me!"
+  "ko": "그럼 조금만. 한 숟갈만요.",
+  "pt": "Só um pouco, então. Uma colher."
  },
  {
-  "ko": "escreve = 써(명령)",
-  "pt": "Claro. Escreve-me!"
+  "ko": "só um = 하나만",
+  "pt": "Só um pouco, então. Uma colher."
  },
  {
-  "ko": "그럴게. 잘 자, 이네스.",
-  "pt": "Escrevo. Boa noite, Inês."
+  "ko": "저녁도 먹고 가세요.",
+  "pt": "Depois ficam para o jantar também."
  },
  {
-  "ko": "boa noite = 잘 자",
-  "pt": "Escrevo. Boa noite, Inês."
+  "ko": "jantar = 저녁",
+  "pt": "Depois ficam para o jantar também."
  },
  {
-  "ko": "잘 자, 민준. 곧 봐!",
-  "pt": "Boa noite, Minjun. Até breve!"
+  "ko": "봐, 벌써 6시야.",
+  "pt": "Olha, já são seis horas."
  },
  {
-  "ko": "até breve = 곧 보자",
-  "pt": "Boa noite, Minjun. Até breve!"
+  "ko": "seis = 여섯",
+  "pt": "Olha, já são seis horas."
+ },
+ {
+  "ko": "깜짝 파티 주인공이 먼저 등장"
+ },
+ {
+  "ko": "셰어하우스 주방. Duarte·Inês와 Beatriz 깜짝 생일 파티 준비 중인데 먹을 게 없다."
+ },
+ {
+  "ko": "복수 vocês·nós 어미(trataram·escondemos·somos), 「pronto」「não faz mal」「pois é」「quer dizer」"
+ },
+ {
+  "ko": "자, 너희 음식은 처리했어?",
+  "pt": "Então, vocês trataram da comida?"
+ },
+ {
+  "ko": "então = 자",
+  "pt": "Então, vocês trataram da comida?"
+ },
+ {
+  "ko": "아무도 안 했어.",
+  "pt": "Ninguém tratou de nada."
+ },
+ {
+  "ko": "tratar de = 처리하다",
+  "pt": "Ninguém tratou de nada."
+ },
+ {
+  "ko": "나 과자 좀 가져왔어.",
+  "pt": "Eu trouxe uns snacks."
+ },
+ {
+  "ko": "trazer = 가져오다",
+  "pt": "Eu trouxe uns snacks."
+ },
+ {
+  "ko": "너희 더 안 가져왔어?",
+  "pt": "Vocês não trouxeram mais?"
+ },
+ {
+  "ko": "우리 케이크 숨겼어.",
+  "pt": "Nós escondemos o bolo."
+ },
+ {
+  "ko": "esconder = 숨기다",
+  "pt": "Nós escondemos o bolo."
+ },
+ {
+  "ko": "됐어, 괜찮아.",
+  "pt": "Pronto, não faz mal."
+ },
+ {
+  "ko": "pronto = 됐어",
+  "pt": "Pronto, não faz mal."
+ },
+ {
+  "ko": "너희 멋져, 야!",
+  "pt": "Vocês são fixe, pá!"
+ },
+ {
+  "ko": "우리 완전 쓸모없어.",
+  "pt": "Nós somos uns inúteis."
+ },
+ {
+  "ko": "지금 즉흥으로 하고 있어.",
+  "pt": "Estamos a improvisar."
+ },
+ {
+  "ko": "estar a = ~하고 있다",
+  "pt": "Estamos a improvisar."
+ },
+ {
+  "ko": "안녕, 얘들아!",
+  "pt": "Olá, malta!"
+ },
+ {
+  "ko": "베아트리스?!",
+  "pt": "Beatriz?!"
+ },
+ {
+  "ko": "그렇지, 우리 다 모였네! 깜짝!",
+  "pt": "Pois é, nós estamos todos! Surpresa!"
+ },
+ {
+  "ko": "pois é = 그렇지",
+  "pt": "Pois é, nós estamos todos! Surpresa!"
+ },
+ {
+  "ko": "그러니까... 너를 위한 거야.",
+  "pt": "Quer dizer... É para ti."
+ },
+ {
+  "ko": "됐어, 해냈어! 자.",
+  "pt": "Pronto, conseguimos! Vá lá."
+ },
+ {
+  "ko": "conseguir = 해내다",
+  "pt": "Pronto, conseguimos! Vá lá."
+ },
+ {
+  "ko": "다 「네」라고 했을 뿐인데"
+ },
+ {
+  "ko": "처음 들어간 동네 카페. 바리스타 Tiago가 존칭으로 이것저것 권하는데, 말이 빨라 무조건 「네」만 한다."
+ },
+ {
+  "ko": "카페 주문 존칭(o senhor/a senhora + 3인칭 단수), 복수 nós·eles 어미, 「se faz favor」「pode ser」「quanto é que eu pago?」"
+ },
+ {
+  "ko": "손님 커피 드릴까요?",
+  "pt": "O senhor quer um café?"
+ },
+ {
+  "ko": "o senhor = 손님(남)",
+  "pt": "O senhor quer um café?"
+ },
+ {
+  "ko": "네, 부탁드려요.",
+  "pt": "Sim, se faz favor."
+ },
+ {
+  "ko": "se faz favor = 부탁드려요",
+  "pt": "Sim, se faz favor."
+ },
+ {
+  "ko": "물론이죠, 우유 넣을까요?",
+  "pt": "Claro, com leite?"
+ },
+ {
+  "ko": "claro = 물론이죠",
+  "pt": "Claro, com leite?"
+ },
+ {
+  "ko": "그래도 돼요.",
+  "pt": "Pode ser."
+ },
+ {
+  "ko": "pode ser = 그래도 돼요",
+  "pt": "Pode ser."
+ },
+ {
+  "ko": "오늘 케이크 있어요.",
+  "pt": "Nós temos bolo hoje."
+ },
+ {
+  "ko": "nós = 우리",
+  "pt": "Nós temos bolo hoje."
+ },
+ {
+  "ko": "네, 그래도 돼요.",
+  "pt": "Pode ser, sim."
+ },
+ {
+  "ko": "다들 아주 좋아해요.",
+  "pt": "Eles gostam muito."
+ },
+ {
+  "ko": "eles = 그들",
+  "pt": "Eles gostam muito."
+ },
+ {
+  "ko": "네, 먹을게요.",
+  "pt": "Claro, eu como."
+ },
+ {
+  "ko": "comer = 먹다",
+  "pt": "Claro, eu como."
+ },
+ {
+  "ko": "우리가 추천해요, 다들 항상 주문해요.",
+  "pt": "Nós recomendamos, eles pedem sempre."
+ },
+ {
+  "ko": "그러니까... 다요?",
+  "pt": "Quer dizer... tudo?"
+ },
+ {
+  "ko": "됐어요, 손님 둘 다 가져가세요.",
+  "pt": "Pronto, o senhor leva os dois."
+ },
+ {
+  "ko": "pronto = 됐어요",
+  "pt": "Pronto, o senhor leva os dois."
+ },
+ {
+  "ko": "얼마예요, 부탁드려요?",
+  "pt": "Quanto é que eu pago, se faz favor?"
+ },
+ {
+  "ko": "quanto é que eu pago = 얼마예요",
+  "pt": "Quanto é que eu pago, se faz favor?"
+ },
+ {
+  "ko": "다들 나중에 내요. 손님도요.",
+  "pt": "Eles pagam no fim. O senhor também."
+ },
+ {
+  "ko": "그렇군요...",
+  "pt": "Pois..."
+ },
+ {
+  "ko": "pois = 그렇군요",
+  "pt": "Pois..."
+ },
+ {
+  "ko": "계산은 누가"
+ },
+ {
+  "ko": "저녁, 바이샤의 작은 식당. 식사를 마친 셋이 계산서를 두고 머리를 맞댄다."
+ },
+ {
+  "ko": "복수(nós·vocês·eles)와 존칭(o senhor/a senhora) — 복수(vocês·nós pagamos)와 존칭(a senhora traz)"
+ },
+ {
+  "ko": "디저트 드시겠어요?",
+  "pt": "Querem sobremesa?"
+ },
+ {
+  "ko": "querem = 원하세요",
+  "pt": "Querem sobremesa?"
+ },
+ {
+  "ko": "아니요, 감사합니다. 계산서 부탁해요.",
+  "pt": "Não, obrigado. A conta, por favor."
+ },
+ {
+  "ko": "a conta, por favor = 계산서 주세요",
+  "pt": "Não, obrigado. A conta, por favor."
+ },
+ {
+  "ko": "반반 낼까?",
+  "pt": "Pagamos a meias?"
+ },
+ {
+  "ko": "a meias = 반반",
+  "pt": "Pagamos a meias?"
+ },
+ {
+  "ko": "세 명이야. 셋으로 나누자.",
+  "pt": "Somos três. Dividimos por três."
+ },
+ {
+  "ko": "내가 와인을 더 마셨어. 괜찮아.",
+  "pt": "Eu bebi mais vinho. Não faz mal."
+ },
+ {
+  "ko": "bebi = 마셨어; não faz mal = 괜찮아",
+  "pt": "Eu bebi mais vinho. Não faz mal."
+ },
+ {
+  "ko": "나는 샐러드만 먹었어.",
+  "pt": "Eu só comi salada."
+ },
+ {
+  "ko": "só = 만",
+  "pt": "Eu só comi salada."
+ },
+ {
+  "ko": "계산기 열게.",
+  "pt": "Vou abrir a calculadora."
+ },
+ {
+  "ko": "calculadora = 계산기",
+  "pt": "Vou abrir a calculadora."
+ },
+ {
+  "ko": "복잡해. 너희가 정해.",
+  "pt": "É complicado. Vocês decidem."
+ },
+ {
+  "ko": "vocês = 너희",
+  "pt": "É complicado. Vocês decidem."
+ },
+ {
+  "ko": "계산서 여기 있어요.",
+  "pt": "Aqui está a conta."
+ },
+ {
+  "ko": "aqui está = 여기 있다",
+  "pt": "Aqui está a conta."
+ },
+ {
+  "ko": "얼마예요?",
+  "pt": "Quanto é?"
+ },
+ {
+  "ko": "quanto é = 얼마야",
+  "pt": "Quanto é?"
+ },
+ {
+  "ko": "이미 계산됐어요. 저쪽 테이블 남자분이 내셨어요.",
+  "pt": "Já está pago. O senhor daquela mesa pagou."
+ },
+ {
+  "ko": "já está pago = 이미 지불됨",
+  "pt": "Já está pago. O senhor daquela mesa pagou."
+ },
+ {
+  "ko": "우리 아버지야.",
+  "pt": "É o meu pai."
+ },
+ {
+  "ko": "o meu pai = 우리 아버지",
+  "pt": "É o meu pai."
+ },
+ {
+  "ko": "감사 인사하러 갈게. 감사합니다.",
+  "pt": "Vou agradecer. Obrigado."
+ },
+ {
+  "ko": "오늘 설거지는 내가 해야 한대.",
+  "pt": "Ele diz que eu tenho de lavar a loiça hoje."
+ },
+ {
+  "ko": "lavar = 씻다",
+  "pt": "Ele diz que eu tenho de lavar a loiça hoje."
+ },
+ {
+  "ko": "그럼 우리가 도와줄게.",
+  "pt": "Então nós ajudamos."
+ },
+ {
+  "ko": "ajudamos = 돕는다",
+  "pt": "Então nós ajudamos."
+ },
+ {
+  "ko": "누가 먼저 만났나"
+ },
+ {
+  "ko": "토요일, Tiago 카페 테라스. Inês 와 Beatriz 가 서로 「내가 {name} 을 먼저 만났다」며 다툰다."
+ },
+ {
+  "ko": "복수(nós·vocês·eles)와 존칭(o senhor/a senhora) — 복수 동사(nós conhecemos·vocês conhecem·elas)"
+ },
+ {
+  "ko": "내가 빵집에서 {name} 을 먼저 만났어.",
+  "pt": "Eu conheci o {name} primeiro, na padaria."
+ },
+ {
+  "ko": "conheci primeiro = 먼저 만났어",
+  "pt": "Eu conheci o {name} primeiro, na padaria."
+ },
+ {
+  "ko": "나야! 해변에서. 내가 더 먼저였어.",
+  "pt": "Eu! Na praia. Eu cheguei antes."
+ },
+ {
+  "ko": "너희 서로 아는 사이야? 진짜?",
+  "pt": "Vocês conhecem-se? A sério?"
+ },
+ {
+  "ko": "conhecem-se = 서로 알다",
+  "pt": "Vocês conhecem-se? A sério?"
+ },
+ {
+  "ko": "그렇지. 우린 어릴 때부터 친구야.",
+  "pt": "Pois. Nós somos amigas desde pequenas."
+ },
+ {
+  "ko": "somos = 우리는 ~이다",
+  "pt": "Pois. Nós somos amigas desde pequenas."
+ },
+ {
+  "ko": "그래서 우리는 늘 같은 걸 좋아해.",
+  "pt": "Por isso nós gostamos das mesmas coisas."
+ },
+ {
+  "ko": "gostamos = 우리가 좋아한다",
+  "pt": "Por isso nós gostamos das mesmas coisas."
+ },
+ {
+  "ko": "그럼 날짜를 비교해 보자.",
+  "pt": "Então vamos comparar a data."
+ },
+ {
+  "ko": "data = 날짜",
+  "pt": "Então vamos comparar a data."
+ },
+ {
+  "ko": "3월 2일이야.",
+  "pt": "Dois de março."
+ },
+ {
+  "ko": "dois de março = 3월 2일",
+  "pt": "Dois de março."
+ },
+ {
+  "ko": "3월 1일이야. 내가 이겼어!",
+  "pt": "Um de março. Eu ganhei!"
+ },
+ {
+  "ko": "um = 하나",
+  "pt": "Um de março. Eu ganhei!"
+ },
+ {
+  "ko": "봐, 내가 먼저 그녀에게 말했어. 그래서 그녀가 해변에 간 거야.",
+  "pt": "Olha, eu contei-lhe primeiro. Por isso ela foi à praia."
+ },
+ {
+  "ko": "contei-lhe = 그녀에게 말했다",
+  "pt": "Olha, eu contei-lhe primeiro. Por isso ela foi à praia."
+ },
+ {
+  "ko": "됐다... 들켰어.",
+  "pt": "Pronto... apanhada."
+ },
+ {
+  "ko": "그럼 둘 다 나를 보러 온 거야?",
+  "pt": "Então as duas vieram ver-me?"
+ },
+ {
+  "ko": "as duas = 둘 다",
+  "pt": "Então as duas vieram ver-me?"
+ },
+ {
+  "ko": "이제 네가 고를 차례야.",
+  "pt": "Agora tu escolhes."
+ },
+ {
+  "ko": "escolhe = 골라",
+  "pt": "Agora tu escolhes."
+ },
+ {
+  "ko": "Tiago, 커피 세 잔 부탁해.",
+  "pt": "Tiago, três cafés, por favor."
+ },
+ {
+  "ko": "três cafés = 커피 세 잔",
+  "pt": "Tiago, três cafés, por favor."
+ },
+ {
+  "ko": "절대 안 돼. 도망가지 마.",
+  "pt": "Nem pensar. Não fujas."
+ },
+ {
+  "ko": "não fujas = 도망가지 마",
+  "pt": "Nem pensar. Não fujas."
+ },
+ {
+  "ko": "우리 둘 다 같은 증상"
+ },
+ {
+  "ko": "아침, 동네 약국. 약사 Fernanda 에게 손짓 발짓으로 증상을 설명하는 중 Duarte 가 들어온다."
+ },
+ {
+  "ko": "복수(nós·vocês·eles)와 존칭(o senhor/a senhora) — 존칭 질문(a senhora tem…?)과 복수(nós·estamos)"
+ },
+ {
+  "ko": "실례합니다, 배탈 약 있으신가요?",
+  "pt": "Desculpe, a senhora tem algo para a barriga?"
+ },
+ {
+  "ko": "desculpe = 실례합니다; tem = 가지다",
+  "pt": "Desculpe, a senhora tem algo para a barriga?"
+ },
+ {
+  "ko": "어떻게 아프신가요?",
+  "pt": "Como é que lhe dói?"
+ },
+ {
+  "ko": "como = 어떻게",
+  "pt": "Como é que lhe dói?"
+ },
+ {
+  "ko": "어제부터 배가 아파요.",
+  "pt": "Dói-me a barriga desde ontem."
+ },
+ {
+  "ko": "desde ontem = 어제부터",
+  "pt": "Dói-me a barriga desde ontem."
+ },
+ {
+  "ko": "무엇을 드셨나요?",
+  "pt": "O que é que comeu?"
+ },
+ {
+  "ko": "o que comeu = 무엇을 먹었나",
+  "pt": "O que é que comeu?"
+ },
+ {
+  "ko": "해산물 밥이요.",
+  "pt": "Arroz de marisco."
+ },
+ {
+  "ko": "arroz de marisco = 해산물 밥",
+  "pt": "Arroz de marisco."
+ },
+ {
+  "ko": "혼자 드셨나요?",
+  "pt": "Comeu sozinho?"
+ },
+ {
+  "ko": "아니요, 룸메이트랑 같이 먹었어요.",
+  "pt": "Não, com o meu colega de casa."
+ },
+ {
+  "ko": "com = ~와 같이",
+  "pt": "Não, com o meu colega de casa."
+ },
+ {
+  "ko": "실례합니다, 저도 배가 아파요.",
+  "pt": "Desculpe, dói-me a barriga também."
+ },
+ {
+  "ko": "dói-me = 나에게 아프다",
+  "pt": "Desculpe, dói-me a barriga também."
+ },
+ {
+  "ko": "두 분이 같은 곳에서 드셨나요?",
+  "pt": "Vocês os dois comeram no mesmo sítio?"
+ },
+ {
+  "ko": "os dois = 둘 다",
+  "pt": "Vocês os dois comeram no mesmo sítio?"
+ },
+ {
+  "ko": "네, 우리가 각자 두 그릇씩 먹었어요.",
+  "pt": "Sim, nós comemos dois pratos cada um."
+ },
+ {
+  "ko": "comemos = 우리가 먹었다",
+  "pt": "Sim, nós comemos dois pratos cada um."
+ },
+ {
+  "ko": "그럼 같은 약 두 개예요.",
+  "pt": "Então são dois da mesma coisa."
+ },
+ {
+  "ko": "quanto = 얼마",
+  "pt": "Quanto é?"
+ },
+ {
+  "ko": "오늘은 해산물을 절대 드시지 마세요.",
+  "pt": "Hoje não comam marisco."
+ },
+ {
+  "ko": "hoje não = 오늘은 안",
+  "pt": "Hoje não comam marisco."
+ },
+ {
+  "ko": "그런데 오늘 저녁 메뉴가 해산물이에요.",
+  "pt": "Mas o jantar de hoje é marisco."
+ },
+ {
+  "ko": "빨리 나으세요.",
+  "pt": "As melhoras."
+ },
+ {
+  "ko": "as melhoras = 쾌유를 빌어요",
+  "pt": "As melhoras."
+ },
+ {
+  "ko": "32번 창가 자리"
+ },
+ {
+  "ko": "리스본발 기차. 창가 32번 자리에 앉아 있는데, 같은 표를 든 Inês가 다가온다."
+ },
+ {
+  "ko": "낯선 사이 존칭 → 반말 전환(pode tratar-me por tu), 복수 os senhores·vamos·eles, 「a sério?」「fixe」「pronto」「afinal」"
+ },
+ {
+  "ko": "죄송해요, 손님 32번 자리세요?",
+  "pt": "Desculpe, o senhor tem o lugar 32?"
+ },
+ {
+  "ko": "o senhor = 손님",
+  "pt": "Desculpe, o senhor tem o lugar 32?"
+ },
+ {
+  "ko": "진짜요?",
+  "pt": "A sério?"
+ },
+ {
+  "ko": "a sério? = 진짜요?",
+  "pt": "A sério?"
+ },
+ {
+  "ko": "네, 기차가 꽉 찼어요.",
+  "pt": "Sim, o comboio está cheio."
+ },
+ {
+  "ko": "comboio = 기차",
+  "pt": "Sim, o comboio está cheio."
+ },
+ {
+  "ko": "죄송해요, 손님 앉으실래요?",
+  "pt": "Desculpe, o senhor quer sentar?"
+ },
+ {
+  "ko": "반말해도 돼요. 괜찮아요.",
+  "pt": "Pode tratar-me por tu. Não faz mal."
+ },
+ {
+  "ko": "tratar por tu = 반말하다",
+  "pt": "Pode tratar-me por tu. Não faz mal."
+ },
+ {
+  "ko": "너도 표 있어?",
+  "pt": "Tu também tens o bilhete?"
+ },
+ {
+  "ko": "tu = 너",
+  "pt": "Tu também tens o bilhete?"
+ },
+ {
+  "ko": "그들이 항상 더 팔아.",
+  "pt": "Eles vendem sempre a mais."
+ },
+ {
+  "ko": "너 나랑 같이 있어?",
+  "pt": "Tu ficas comigo?"
+ },
+ {
+  "ko": "원한다면...",
+  "pt": "Se quiseres..."
+ },
+ {
+  "ko": "좋아, 우리 나눠 앉아.",
+  "pt": "Fixe, nós partilhamos."
+ },
+ {
+  "ko": "손님들 자리 잘못 앉으셨어요.",
+  "pt": "Os senhores estão no lugar errado."
+ },
+ {
+  "ko": "os senhores = 손님들",
+  "pt": "Os senhores estão no lugar errado."
+ },
+ {
+  "ko": "우리 바꿀게요.",
+  "pt": "Nós vamos trocar."
+ },
+ {
+  "ko": "손님들 번호가 같아요.",
+  "pt": "Os senhores têm o mesmo número."
+ },
+ {
+  "ko": "됐어, 결국 같은 거야.",
+  "pt": "Pronto, afinal é o mesmo."
+ },
+ {
+  "ko": "첫 출근, 이름 셋"
+ },
+ {
+  "ko": "첫 출근 아침, 사무실. 상사 Marta 가 팀원들을 소개한다. 학습자는 이름을 외우느라 필사적이다."
+ },
+ {
+  "ko": "복수(nós·vocês·eles)와 존칭(o senhor/a senhora) — 존칭 소개(a senhora é·o senhor trabalha)와 복수(eles são)"
+ },
+ {
+  "ko": "환영합니다. 저는 Marta예요.",
+  "pt": "Bem-vindo. Eu sou a Marta."
+ },
+ {
+  "ko": "bem-vindo = 환영합니다",
+  "pt": "Bem-vindo. Eu sou a Marta."
+ },
+ {
+  "ko": "만나서 반갑습니다, Marta 여사님.",
+  "pt": "Muito prazer, senhora Marta."
+ },
+ {
+  "ko": "muito prazer = 만나서 반갑습니다",
+  "pt": "Muito prazer, senhora Marta."
+ },
+ {
+  "ko": "저분들이 디자인 팀이에요.",
+  "pt": "Eles são a equipa de design."
+ },
+ {
+  "ko": "eles são = 그들은 ~이다",
+  "pt": "Eles são a equipa de design."
+ },
+ {
+  "ko": "이름이 어떻게 되시나요?",
+  "pt": "Como se chamam?"
+ },
+ {
+  "ko": "como se chamam = 이름이 뭐예요",
+  "pt": "Como se chamam?"
+ },
+ {
+  "ko": "전부 이름이 João예요.",
+  "pt": "Todos se chamam João."
+ },
+ {
+  "ko": "João = 주앙",
+  "pt": "Todos se chamam João."
+ },
+ {
+  "ko": "세 분 다 João세요?",
+  "pt": "Os três são João?"
+ },
+ {
+  "ko": "os três = 세 명",
+  "pt": "Os três são João?"
+ },
+ {
+  "ko": "네, 그래서 성으로 불러요.",
+  "pt": "Sim, por isso chamamos pelo apelido."
+ },
+ {
+  "ko": "chamamos = 우리가 부르다",
+  "pt": "Sim, por isso chamamos pelo apelido."
+ },
+ {
+  "ko": "안녕하세요, 저도 커피를 맡고 있어요.",
+  "pt": "Olá, eu trabalho também no café."
+ },
+ {
+  "ko": "trabalho = 일하다",
+  "pt": "Olá, eu trabalho também no café."
+ },
+ {
+  "ko": "선생님은 동네 카페에서 일하지 않으세요?",
+  "pt": "O senhor não trabalha no café do bairro?"
+ },
+ {
+  "ko": "o senhor = 선생님",
+  "pt": "O senhor não trabalha no café do bairro?"
+ },
+ {
+  "ko": "아침엔 여기, 밤엔 카페예요.",
+  "pt": "De manhã aqui, à noite no café."
+ },
+ {
+  "ko": "de manhã = 아침에",
+  "pt": "De manhã aqui, à noite no café."
+ },
+ {
+  "ko": "오늘 회의는 열 시예요.",
+  "pt": "A reunião de hoje é às dez."
+ },
+ {
+  "ko": "às dez = 10시에",
+  "pt": "A reunião de hoje é às dez."
+ },
+ {
+  "ko": "어느 João와 하는 건가요?",
+  "pt": "Com qual João?"
+ },
+ {
+  "ko": "qual = 어느",
+  "pt": "Com qual João?"
+ },
+ {
+  "ko": "세 명 다요.",
+  "pt": "Com todos."
+ },
+ {
+  "ko": "todos = 모두",
+  "pt": "Com todos."
+ },
+ {
+  "ko": "됐어요. João 1, 2, 3.",
+  "pt": "Pronto. João 1, 2 e 3."
+ },
+ {
+  "ko": "사라진 두아르트, 아주머니와 춤을"
+ },
+ {
+  "ko": "6월 성 안토니오 축제의 밤, 골목은 사람으로 꽉 찼다. Beatriz는 계획을 또 바꾸고, Duarte는 연락이 끊겼다."
+ },
+ {
+  "ko": "antes que·quero que + 접속법, 추측의 미래(estará·terá ido), 3인칭 접속법 명령(ele que se desenrasque), 미래 접속법(se aparecer)"
+ },
+ {
+  "ko": "여기 있어, 헤매기 전에.",
+  "pt": "Quero que fiques aqui antes que se perca."
+ },
+ {
+  "ko": "quero que + 접속법",
+  "pt": "Quero que fiques aqui antes que se perca."
+ },
+ {
+  "ko": "두아르트가 답을 안 해.",
+  "pt": "Duarte não responde."
+ },
+ {
+  "ko": "전혀 모르겠어, 헤매고 있을 거야.",
+  "pt": "Não faço ideia, estará perdido."
+ },
+ {
+  "ko": "não faço ideia = 전혀 모르겠어",
+  "pt": "Não faço ideia, estará perdido."
+ },
+ {
+  "ko": "술 마시러 갔을 거야, 아마.",
+  "pt": "Terá ido beber, se calhar."
+ },
+ {
+  "ko": "terá ido = 갔을 것이다",
+  "pt": "Terá ido beber, se calhar."
+ },
+ {
+  "ko": "봐, 아마 애들이랑 있을 거야.",
+  "pt": "Olha, se calhar está com a malta."
+ },
+ {
+  "ko": "se calhar = 아마",
+  "pt": "Olha, se calhar está com a malta."
+ },
+ {
+  "ko": "나한테도 말 안 했어.",
+  "pt": "Nem me avisou."
+ },
+ {
+  "ko": "그렇지, 나랑 춤춰.",
+  "pt": "Pois, quero que dance comigo."
+ },
+ {
+  "ko": "나타나면 얘기하자.",
+  "pt": "Se aparecer, falamos."
+ },
+ {
+  "ko": "se + 미래 접속법",
+  "pt": "Se aparecer, falamos."
+ },
+ {
+  "ko": "알아서 하겠지, 봐.",
+  "pt": "Ele que se desenrasque, olha."
+ },
+ {
+  "ko": "desenrascar = 알아서 하다",
+  "pt": "Ele que se desenrasque, olha."
+ },
+ {
+  "ko": "아주머니랑 춤추고 있어!",
+  "pt": "Está a dançar com a senhora!"
+ },
+ {
+  "ko": "내가 춤춘다고!",
+  "pt": "Que eu dance, pá!"
+ },
+ {
+  "ko": "말도 안 돼! 그러니까 귀엽지만 아니야.",
+  "pt": "Nem pensar! Quer dizer, giro, mas não."
+ },
+ {
+  "ko": "nem pensar = 말도 안 돼",
+  "pt": "Nem pensar! Quer dizer, giro, mas não."
+ },
+ {
+  "ko": "원하면 데리러 가자.",
+  "pt": "Se quiseres, vamos buscá-lo."
+ },
+ {
+  "ko": "나 재미있어!",
+  "pt": "Estou a divertir-me!"
+ },
+ {
+  "ko": "복권에 당첨되면"
+ },
+ {
+  "ko": "금요일 밤, Tiago 카페. 셋이 복권 한 장을 앞에 두고 결과 발표를 기다린다."
+ },
+ {
+  "ko": "접속법·조건법 가볍게 — 접속법 과거 + 조건법(se ganhássemos… comprava/compraria)"
+ },
+ {
+  "ko": "당첨되면 뭘 할 거야?",
+  "pt": "Se ganhássemos, o que fazíamos?"
+ },
+ {
+  "ko": "se ganhássemos = 만약 우리가 이긴다면",
+  "pt": "Se ganhássemos, o que fazíamos?"
+ },
+ {
+  "ko": "나는 바닷가에 카페를 살 거야.",
+  "pt": "Eu compraria um café à beira-mar."
+ },
+ {
+  "ko": "compraria = 살 것이다",
+  "pt": "Eu compraria um café à beira-mar."
+ },
+ {
+  "ko": "나는 세계 여행을 할 거야.",
+  "pt": "Eu viajaria pelo mundo inteiro."
+ },
+ {
+  "ko": "viajaria = 여행할 것이다",
+  "pt": "Eu viajaria pelo mundo inteiro."
+ },
+ {
+  "ko": "나는 축구팀을 살 거야.",
+  "pt": "Eu comprava uma equipa de futebol."
+ },
+ {
+  "ko": "equipa = 팀",
+  "pt": "Eu comprava uma equipa de futebol."
+ },
+ {
+  "ko": "당첨금 반은 내 몫이야.",
+  "pt": "Metade do prémio é minha."
+ },
+ {
+  "ko": "metade = 절반",
+  "pt": "Metade do prémio é minha."
+ },
+ {
+  "ko": "왜?",
+  "pt": "Porquê?"
+ },
+ {
+  "ko": "porquê = 왜",
+  "pt": "Porquê?"
+ },
+ {
+  "ko": "내 카페에서 산 복권이니까.",
+  "pt": "Porque compraste o bilhete no meu café."
+ },
+ {
+  "ko": "compraste = 네가 샀어",
+  "pt": "Porque compraste o bilhete no meu café."
+ },
+ {
+  "ko": "조용히 해, 번호가 나오고 있어.",
+  "pt": "Cala-te, estão a sair os números."
+ },
+ {
+  "ko": "cala-te = 조용히 해",
+  "pt": "Cala-te, estão a sair os números."
+ },
+ {
+  "ko": "첫 번호 맞았어!",
+  "pt": "Acertámos o primeiro!"
+ },
+ {
+  "ko": "acertámos = 우리가 맞췄어",
+  "pt": "Acertámos o primeiro!"
+ },
+ {
+  "ko": "두 번째도!",
+  "pt": "Também o segundo!"
+ },
+ {
+  "ko": "também = 도",
+  "pt": "Também o segundo!"
+ },
+ {
+  "ko": "상상해 봐! 벌써 팀이 보여.",
+  "pt": "Imagina! Já estou a ver a equipa."
+ },
+ {
+  "ko": "imagina = 상상해 봐",
+  "pt": "Imagina! Já estou a ver a equipa."
+ },
+ {
+  "ko": "잠깐. 이건 지난주 추첨용이야.",
+  "pt": "Espera. Isto é da semana passada."
+ },
+ {
+  "ko": "semana passada = 지난주",
+  "pt": "Espera. Isto é da semana passada."
+ },
+ {
+  "ko": "이 복권 누가 샀어?",
+  "pt": "Quem comprou este bilhete?"
+ },
+ {
+  "ko": "quem = 누구",
+  "pt": "Quem comprou este bilhete?"
+ },
+ {
+  "ko": "글쎄... 내가 아닐지도.",
+  "pt": "Pois... se calhar não fui eu."
+ },
+ {
+  "ko": "pois = 글쎄; se calhar = 어쩌면",
+  "pt": "Pois... se calhar não fui eu."
+ },
+ {
+  "ko": "번호 없인 집 없고 집 없인 번호 없고"
+ },
+ {
+  "ko": "관공서 창구. 집을 구하려면 세금 번호가, 세금 번호를 받으려면 주소가 필요하다."
+ },
+ {
+  "ko": "관공서 존칭(3인칭), 「com certeza」「olhe」「espere lá」「não me diga」, 상대 성별에 맞춘 coitado/coitada"
+ },
+ {
+  "ko": "부탁드려요, 손님 세금 번호 있으세요?",
+  "pt": "Faça favor, o senhor tem número de contribuinte?"
+ },
+ {
+  "ko": "faça favor = 부탁드려요",
+  "pt": "Faça favor, o senhor tem número de contribuinte?"
+ },
+ {
+  "ko": "먼저 집이 필요해요.",
+  "pt": "Preciso de casa primeiro."
+ },
+ {
+  "ko": "precisar de = 필요하다",
+  "pt": "Preciso de casa primeiro."
+ },
+ {
+  "ko": "물론이죠, 주소가 필요하세요.",
+  "pt": "Com certeza, precisa de morada."
+ },
+ {
+  "ko": "com certeza = 물론이죠",
+  "pt": "Com certeza, precisa de morada."
+ },
+ {
+  "ko": "주소를 받으려면 번호가 필요해요.",
+  "pt": "Para terem a morada, preciso do número."
+ },
+ {
+  "ko": "그렇죠, 집주인에게 말씀하세요.",
+  "pt": "Pois, diga-lhe ao senhorio."
+ },
+ {
+  "ko": "pois = 그렇죠",
+  "pt": "Pois, diga-lhe ao senhorio."
+ },
+ {
+  "ko": "집 없이 어떻게 해요?",
+  "pt": "Como é que faço sem casa?"
+ },
+ {
+  "ko": "como é que = 어떻게",
+  "pt": "Como é que faço sem casa?"
+ },
+ {
+  "ko": "보세요, 증명서 가져오세요.",
+  "pt": "Olhe, traga um comprovativo."
+ },
+ {
+  "ko": "olhe = 보세요",
+  "pt": "Olhe, traga um comprovativo."
+ },
+ {
+  "ko": "몇 달째 찾고 있어요!",
+  "pt": "Ando a procurar há meses!"
+ },
+ {
+  "ko": "andar a = ~하고 있다",
+  "pt": "Ando a procurar há meses!"
+ },
+ {
+  "ko": "불쌍해요, 빨리 찾으세요.",
+  "pt": "Coitado, que encontre depressa."
+ },
+ {
+  "ko": "coitado = 불쌍한",
+  "pt": "Coitado, que encontre depressa."
+ },
+ {
+  "ko": "친구 소파에서 자요.",
+  "pt": "Durmo no sofá dos amigos."
+ },
+ {
+  "ko": "dormir = 자다",
+  "pt": "Durmo no sofá dos amigos."
+ },
+ {
+  "ko": "잠깐만요, 이미 종이 드렸잖아요.",
+  "pt": "Espere lá, já lhe dei um papel."
+ },
+ {
+  "ko": "espere lá = 잠깐만요",
+  "pt": "Espere lá, já lhe dei um papel."
+ },
+ {
+  "ko": "잃어버렸다고 하지 마세요.",
+  "pt": "Não me diga que perdi."
+ },
+ {
+  "ko": "não me diga = 하지 마세요",
+  "pt": "Não me diga que perdi."
+ },
+ {
+  "ko": "손님 여기 이미 갖고 계세요.",
+  "pt": "O senhor já o tem aqui."
+ },
+ {
+  "ko": "지금 찾았어요!",
+  "pt": "Encontrei-o agora!"
+ },
+ {
+  "ko": "아마 그랬을 거예요, 불쌍해요.",
+  "pt": "Se calhar, coitado."
+ },
+ {
+  "ko": "방금 찾았어요.",
+  "pt": "Acabei de o achar."
+ },
+ {
+  "ko": "acabar de = 방금 ~했다",
+  "pt": "Acabei de o achar."
+ },
+ {
+  "ko": "이 집이면 좋겠는데"
+ },
+ {
+  "ko": "오후, 집 보러 간 낡은 아파트. 집주인 Fernanda 가 방을 하나씩 보여 준다."
+ },
+ {
+  "ko": "접속법·조건법 가볍게 — 접속법 현재(espero que·talvez seja)"
+ },
+ {
+  "ko": "여기가 거실이에요. 꽤 밝아요.",
+  "pt": "Esta é a sala. É bastante clara."
+ },
+ {
+  "ko": "sala = 거실",
+  "pt": "Esta é a sala. É bastante clara."
+ },
+ {
+  "ko": "마음에 들어요. 조용한 집이었으면 좋겠어요.",
+  "pt": "Gosto. Espero que seja uma casa calma."
+ },
+ {
+  "ko": "espero que seja = ~이기를 바라다",
+  "pt": "Gosto. Espero que seja uma casa calma."
+ },
+ {
+  "ko": "아주 조용한 건물이에요.",
+  "pt": "É um prédio muito calmo."
+ },
+ {
+  "ko": "calmo = 조용한",
+  "pt": "É um prédio muito calmo."
+ },
+ {
+  "ko": "이웃은 어떤 사람들이에요?",
+  "pt": "E os vizinhos? Como são?"
+ },
+ {
+  "ko": "vizinhos = 이웃",
+  "pt": "E os vizinhos? Como são?"
+ },
+ {
+  "ko": "옆집에 젊은 남자가 하나 사는데 착해요.",
+  "pt": "Ao lado vive um jovem simpático."
+ },
+ {
+  "ko": "simpático = 친절한",
+  "pt": "Ao lado vive um jovem simpático."
+ },
+ {
+  "ko": "밤에 시끄럽지 않기를 바라요.",
+  "pt": "Tomara que não faça barulho à noite."
+ },
+ {
+  "ko": "tomara que não = ~하지 않기를",
+  "pt": "Tomara que não faça barulho à noite."
+ },
+ {
+  "ko": "보통은 조용해요.",
+  "pt": "Normalmente é silêncio."
+ },
+ {
+  "ko": "normalmente = 보통",
+  "pt": "Normalmente é silêncio."
+ },
+ {
+  "ko": "월세가 얼마예요?",
+  "pt": "Quanto é a renda?"
+ },
+ {
+  "ko": "renda = 월세",
+  "pt": "Quanto é a renda?"
+ },
+ {
+  "ko": "오래 살아 주시면 더 싸게 해 드릴게요.",
+  "pt": "Se ficar muito tempo, faço mais barato."
+ },
+ {
+  "ko": "que fique = 머물다",
+  "pt": "Se ficar muito tempo, faço mais barato."
+ },
+ {
+  "ko": "좋아요!",
+  "pt": "Que bom!"
+ },
+ {
+  "ko": "너야? 믿을 수 없어!",
+  "pt": "És tu? Não acredito!"
+ },
+ {
+  "ko": "és tu = 너야",
+  "pt": "És tu? Não acredito!"
+ },
+ {
+  "ko": "저 청년이 제 아들이에요.",
+  "pt": "Esse jovem é o meu filho."
+ },
+ {
+  "ko": "filho = 아들",
+  "pt": "Esse jovem é o meu filho."
+ },
+ {
+  "ko": "어쩌면 재미있을지도요.",
+  "pt": "Se calhar vai ser interessante."
+ },
+ {
+  "ko": "se calhar = 어쩌면",
+  "pt": "Se calhar vai ser interessante."
+ },
+ {
+  "ko": "축구는 일주일에 세 번만 크게 볼게요.",
+  "pt": "Prometo que só vejo futebol três vezes por semana."
+ },
+ {
+  "ko": "그럼 계약할게요. 대신 경기 표는 네가 사.",
+  "pt": "Então alugo. Mas o bilhete é contigo."
+ },
+ {
+  "ko": "bilhete = 표",
+  "pt": "Então alugo. Mas o bilhete é contigo."
+ },
+ {
+  "ko": "그 메시지는 고양이가"
+ },
+ {
+  "ko": "밤 11시 40분, Inês 가 먼저 「가정법」 질문을 보낸다. 들뜬 다음 메시지는 엉뚱한 방으로 간다."
+ },
+ {
+  "ko": "접속법 과거(se eu pedisse·como se), 조건법(dirias·gostarias), 미래 접속법(se fores·como quiseres)으로 조심스러운 데이트 신청"
+ },
+ {
+  "ko": "봐, 내가 저녁 먹자고 하면 너 응할 거야?",
+  "pt": "Olha, se eu te pedisse para jantar, tu dirias que sim?"
+ },
+ {
+  "ko": "pedisse = 가정법 과거",
+  "pt": "Olha, se eu te pedisse para jantar, tu dirias que sim?"
+ },
+ {
+  "ko": "진짜? 놀리는 거야? 나는 연습일 뿐이라고 할 거야.",
+  "pt": "A sério? Estás a gozar? Eu diria que era só prática."
+ },
+ {
+  "ko": "diria = 조건법",
+  "pt": "A sério? Estás a gozar? Eu diria que era só prática."
+ },
+ {
+  "ko": "됐어, 그냥 가정법이었어. 어떻게 말할지 알았으면...",
+  "pt": "Pronto, era só o conjuntivo. Se eu soubesse como dizer..."
+ },
+ {
+  "ko": "soubesse = 가정법 과거",
+  "pt": "Pronto, era só o conjuntivo. Se eu soubesse como dizer..."
+ },
+ {
+  "ko": "그럴 리 없어. 솔직하다면 지금 인정해.",
+  "pt": "Nem pensar. Se fores sincera, admite já."
+ },
+ {
+  "ko": "fores = 미래 가정법",
+  "pt": "Nem pensar. Se fores sincera, admite já."
+ },
+ {
+  "ko": "좋아, 그럼 나랑 나가고 싶을 거야?",
+  "pt": "Fixe, então gostarias de sair comigo?"
+ },
+ {
+  "ko": "gostarias = 조건법",
+  "pt": "Fixe, então gostarias de sair comigo?"
+ },
+ {
+  "ko": "문제없이 응할 거야.",
+  "pt": "Eu diria que sim, sem problema."
+ },
+ {
+  "ko": "지금 영화 보러 가자고 하면 너 갈 거야?!",
+  "pt": "Se eu pedisse para irmos ao cinema, tu irias agora?!"
+ },
+ {
+  "ko": "잠깐, 아니야! 그건 다른 채팅으로 간 거야!",
+  "pt": "Espera, não! Isso foi para outra conversa!"
+ },
+ {
+  "ko": "고양이가 썼어! 폰 위에 있잖아!",
+  "pt": "A gata escreveu! Ela está no telemóvel!"
+ },
+ {
+  "ko": "고양이? 무슨 이야기야.",
+  "pt": "A gata? Que história."
+ },
+ {
+  "ko": "됐어, 진짜로 부탁하면 너 아니라고 할 거야?",
+  "pt": "Pronto, se eu pedisse mesmo, tu dirias que não?"
+ },
+ {
+  "ko": "얼굴 빨개지고 있어? 고양이, 진짜?",
+  "pt": "Estás a corar? A gata, a sério?"
+ },
+ {
+  "ko": "너가 가면 나도 같이 가고 싶어.",
+  "pt": "Se fores, eu gostaria de ir contigo."
+ },
+ {
+  "ko": "...알겠어, 그럴지도.",
+  "pt": "...Tá bem, se calhar."
+ },
+ {
+  "ko": "누구의 시험인가"
+ },
+ {
+  "ko": "시험 전날 밤, 룸메이트 Duarte 가 저녁 당번 일주일을 걸고 과외를 부탁한다. 책은 아직 펴지도 않았다."
+ },
+ {
+  "ko": "미래 접속법(se me ajudares·se perceberes), como se + 접속법 과거, 인칭 부정사(até acabarmos·para tu ficares), 조건법(teria de)"
+ },
+ {
+  "ko": "이거 도와주면 일주일 저녁 내가 할게.",
+  "pt": "Se me ajudares com isto, faço o jantar a semana toda."
+ },
+ {
+  "ko": "ajudares = 미래 접속법",
+  "pt": "Se me ajudares com isto, faço o jantar a semana toda."
+ },
+ {
+  "ko": "나도 시험 없는 것처럼 말이야.",
+  "pt": "Como se eu não tivesse exame também."
+ },
+ {
+  "ko": "tivesse = 접속법 과거",
+  "pt": "Como se eu não tivesse exame também."
+ },
+ {
+  "ko": "책 펴고 있어, 진짜로.",
+  "pt": "Estou a abrir o livro, a sério."
+ },
+ {
+  "ko": "야, 책 열리지도 않았잖아.",
+  "pt": "Pá, o livro nem sequer está aberto."
+ },
+ {
+  "ko": "그렇지, 시험이 내일인 것처럼.",
+  "pt": "Pois, é como se o exame fosse já amanhã."
+ },
+ {
+  "ko": "fosse = 접속법 과거",
+  "pt": "Pois, é como se o exame fosse já amanhã."
+ },
+ {
+  "ko": "알겠어, 네가 좀 더 진정하려고.",
+  "pt": "Está bem, para tu ficares mais calmo."
+ },
+ {
+  "ko": "ficares = 인칭 부정사",
+  "pt": "Está bem, para tu ficares mais calmo."
+ },
+ {
+  "ko": "됐어, 그럼 너랑 같이 공부해야겠네.",
+  "pt": "Pronto, então teria de estudar contigo."
+ },
+ {
+  "ko": "teria = 조건법",
+  "pt": "Pronto, então teria de estudar contigo."
+ },
+ {
+  "ko": "그 장 이해하면 끝이야.",
+  "pt": "Se perceberes o capítulo, está feito."
+ },
+ {
+  "ko": "perceberes = 미래 접속법",
+  "pt": "Se perceberes o capítulo, está feito."
+ },
+ {
+  "ko": "에이, 이미 아는 것처럼 하지 마.",
+  "pt": "Vá lá, como se não soubesses isto já."
+ },
+ {
+  "ko": "soubesses = 접속법 과거",
+  "pt": "Vá lá, como se não soubesses isto já."
+ },
+ {
+  "ko": "잠깐, 시험은 네 거야, 내 거 아니야.",
+  "pt": "Espera, o exame é teu, não é meu."
+ },
+ {
+  "ko": "뭐? 진짜?",
+  "pt": "O quê? A sério?"
+ },
+ {
+  "ko": "그냥 네가 좀 공부하길 바랐어.",
+  "pt": "Eu só queria que estudasses um bocado."
+ },
+ {
+  "ko": "이거 다 끝날 때까지 저녁 없어.",
+  "pt": "Até acabarmos isto, não há jantar."
+ },
+ {
+  "ko": "acabarmos = 인칭 부정사",
+  "pt": "Até acabarmos isto, não há jantar."
+ },
+ {
+  "ko": "도와주라고 하면 내가 있을게.",
+  "pt": "Se me deixares ajudar, eu fico."
+ },
+ {
+  "ko": "deixares = 미래 접속법",
+  "pt": "Se me deixares ajudar, eu fico."
+ },
+ {
+  "ko": "가방이 안 나왔어요"
+ },
+ {
+  "ko": "공항 수하물 창구. 학습자의 노란 가방만 안 나왔다. 직원 Fernanda 가 서류를 내민다."
+ },
+ {
+  "ko": "접속법·조건법 가볍게 — 접속법(antes que·quando chegar)과 조건법(poderia)"
+ },
+ {
+  "ko": "실례합니다, 제 가방이 안 나왔어요.",
+  "pt": "Desculpe, a minha mala não saiu."
+ },
+ {
+  "ko": "desculpe = 실례합니다",
+  "pt": "Desculpe, a minha mala não saiu."
+ },
+ {
+  "ko": "탑승권 보여 주실 수 있나요?",
+  "pt": "Poderia mostrar-me o cartão de embarque?"
+ },
+ {
+  "ko": "poderia = ~할 수 있을까요",
+  "pt": "Poderia mostrar-me o cartão de embarque?"
+ },
+ {
+  "ko": "여기 있어요.",
+  "pt": "Aqui está."
+ },
+ {
+  "ko": "aqui = 여기",
+  "pt": "Aqui está."
+ },
+ {
+  "ko": "가방이 무슨 색인가요?",
+  "pt": "De que cor é a mala?"
+ },
+ {
+  "ko": "cor = 색깔",
+  "pt": "De que cor é a mala?"
+ },
+ {
+  "ko": "크고 노란색이에요.",
+  "pt": "É grande e amarela."
+ },
+ {
+  "ko": "amarela = 노란색",
+  "pt": "É grande e amarela."
+ },
+ {
+  "ko": "도착하면 바로 연락드릴게요.",
+  "pt": "Quando chegar, contactamo-la logo."
+ },
+ {
+  "ko": "quando chegar = 도착하면",
+  "pt": "Quando chegar, contactamo-la logo."
+ },
+ {
+  "ko": "오늘 안에 왔으면 좋겠어요.",
+  "pt": "Espero que chegue ainda hoje."
+ },
+ {
+  "ko": "que chegue = 도착하기를",
+  "pt": "Espero que chegue ainda hoje."
+ },
+ {
+  "ko": "장담은 못 해요. 유감이에요.",
+  "pt": "Não posso garantir. Que pena."
+ },
+ {
+  "ko": "que pena = 유감이다",
+  "pt": "Não posso garantir. Que pena."
+ },
+ {
+  "ko": "봐, 이 노란 가방 찾았어.",
+  "pt": "Olha, encontrei esta mala amarela."
+ },
+ {
+  "ko": "서핑보드 넣으려고 가져가던 중이었어.",
+  "pt": "Ia levá-la para a prancha de surf."
+ },
+ {
+  "ko": "levar = 가져가다",
+  "pt": "Ia levá-la para a prancha de surf."
+ },
+ {
+  "ko": "그건 내 거야!",
+  "pt": "Essa é minha!"
+ },
+ {
+  "ko": "é minha = 내 것이다",
+  "pt": "Essa é minha!"
+ },
+ {
+  "ko": "다행이네요. 문제 해결됐어요.",
+  "pt": "Ainda bem. Problema resolvido."
+ },
+ {
+  "ko": "그럼 보드는 어디에 넣지?",
+  "pt": "E agora onde meto a prancha?"
+ },
+ {
+  "ko": "절대 안 돼.",
+  "pt": "Nem pensar."
+ },
+ {
+  "ko": "넥타이 맨 재앙"
+ },
+ {
+  "ko": "화상 회의 끝자락. 상사 Marta 가 제안서에 대한 의견을 묻는다. 쉬는 시간에 마이크가 켜져 있던 줄은 모른다."
+ },
+ {
+  "ko": "완곡 표현과 접속법(embora·talvez·caso), 인칭 부정사, 미래형 추측"
+ },
+ {
+  "ko": "마무리하려면, 제안서에 대한 의견은요?",
+  "pt": "Para terminarmos, qual a sua opinião sobre a proposta?"
+ },
+ {
+  "ko": "terminarmos = 인칭 부정사",
+  "pt": "Para terminarmos, qual a sua opinião sobre a proposta?"
+ },
+ {
+  "ko": "존경을 담아, 탄탄하다고 말하겠어요.",
+  "pt": "Com todo o respeito, eu diria que está sólida."
+ },
+ {
+  "ko": "더 자세한 내용을 기다리고 있어요.",
+  "pt": "Estou à espera de mais pormenores."
+ },
+ {
+  "ko": "다 보진 못했지만, 괜찮아 보여요.",
+  "pt": "Embora não tivesse visto tudo, parece boa."
+ },
+ {
+  "ko": "강조하고 싶은 점 있나요?",
+  "pt": "Algum ponto que queira destacar?"
+ },
+ {
+  "ko": "삭감이 있을 경우 재검토하는 게 나을지도요.",
+  "pt": "Talvez seja melhor revermos, caso haja cortes."
+ },
+ {
+  "ko": "haja = 접속법",
+  "pt": "Talvez seja melhor revermos, caso haja cortes."
+ },
+ {
+  "ko": "보이는 것보다 훨씬 덜 명확해요.",
+  "pt": "É bem menos claro do que parece."
+ },
+ {
+  "ko": "진짜요? 이미 그렇게 논의됐을까요?",
+  "pt": "A sério? Terá sido já discutido assim?"
+ },
+ {
+  "ko": "terá sido = 미래 완료",
+  "pt": "A sério? Terá sido já discutido assim?"
+ },
+ {
+  "ko": "그 점에 꽤 망설이고 계시네요.",
+  "pt": "Está a hesitar bastante nisso."
+ },
+ {
+  "ko": "그게 잘 될지 전혀 모르겠어요.",
+  "pt": "Não faço ideia se isso funcione bem."
+ },
+ {
+  "ko": "funcione = 접속법",
+  "pt": "Não faço ideia se isso funcione bem."
+ },
+ {
+  "ko": "쉬는 시간에 마이크가 켜져 있었어요.",
+  "pt": "O microfone esteve ligado durante a pausa."
+ },
+ {
+  "ko": "아... 뭘 들으셨어요?",
+  "pt": "Oh... o que é que ouviu?"
+ },
+ {
+  "ko": "믿기 어렵겠지만, 넥타이에 대해 말했어요.",
+  "pt": "Por incrível que pareça, falou da gravata."
+ },
+ {
+  "ko": "그러니까, 제 넥타이요?",
+  "pt": "Quer dizer, a minha gravata?"
  }
 ]
