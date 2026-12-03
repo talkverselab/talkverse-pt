@@ -3,6 +3,12 @@
 기준 = `~/talkverse/VI_STANDARD.md`·`~/talkverse/NOTICES.md`·이 파일. 저장소의 CLAUDE.md 는 12-02 밤 사용자 지시로 지움(새로 만들지 않음).
 
 ## ▶ 12-03 저녁 상태
+## ▶ 12-04 상태 — 토큰 부족으로 추가 작업 중지(uk 전달). 다시 시작은 사용자가 말할 때
+- 메뉴 번역표 반영 끝(MENU_DONE 72a6dea). 요일 띠 일요일 칸 = 키 `일(요일)`.
+- 뜻풀이(c 묶음 5,089줄 = 회화·낱말): **en·ja·zh-Hant·es 끝**(커밋). 남은 16 = th id ms fil my km lo hi uz kk mn de fr it nl vi — Sonnet 에이전트 언어당 1개·동시 2개, 지침 data/i18n/TRANSLATE_CONTENT_BRIEF.md, 검사 tools/i18n/check_content.py.
+- **서버에 안 올림·빌드 안 함·TR_DONE 안 적음.** 다 끝나면 `pack_content.py --upload` → 빌드·Zealot → TR_DONE → uk 한 줄. g 묶음(문법·글자 701줄)은 범위 밖.
+- 원문 확인 필요(고치지 않음): r2_love_c3 여성판 「Era a minha primo」, 「Isto está pesada」, 「Divertime」, 「Não faça mal」, 낱말 mil 뜻 「천 · 1」, praia 뜻 「바다」, 낱말 목록의 비속어(12세 검토). es 번역은 중남미식 중립에 스페인식 표현이 섞임.
+
 ## ▶ 12-03 밤 상태
 - **세션 닫음(허브 전달)**. 다음 할 일: ① 메뉴 Fable 다시 옮기기 — 12-08 09:00 이후, `data/i18n/redo/` 목록 중 efa8021 값과 같은 키만(lo·uz·kk·mn·de·fr·it·nl 0) ② MOSS 는 uk 가 모아 돌림(moss_pending/pt.tsv) ③ iOS 빌드(디스크 30GB 이상일 때) ④ 뜻풀이 번역(나중, Sonnet) ⑤ 옛 회화 술 대사 2줄 ⑥ 키 `일`·`어` 겹침 고치기 ⑦ 사용자 결정: L0 녹음 9조각·L3 보충 편.
 - **회화 마무리(사용자 「회화만 쓰고 마무리」)**: 새 회화 100편 앱·서버 반영(4004b57, rev 13, 회화 165편·화면 193) → Android 40(Zealot KtegX/946·PC 백업·SHA-1 확인), CONV_DONE·BUILD_DONE 적음. MOSS 대기 2,380줄 = ~/talkverse/train/moss_pending/pt.tsv(새 2,340·low 40) — 그동안 기기 음성. iOS 는 디스크 부족으로 아직. 다음 지시 대기.
