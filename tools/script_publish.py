@@ -2,6 +2,8 @@
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
 대상(포르투갈어앱): 회화 성별판 묶음 `assets/data/pt-PT/dialogues/{male,female}.json`(편 전부가 한 파일 안). 새 편은 묶음 안에 더한다.
+L0 자주 쓰는 문장(상황 묶음) `assets/data/sentences/l0_sentences_pt.json`·부록 여행 낱말 `assets/data/wordsets/travel_pt.json`(12-03)도 올린다.
+문법(언어감각·스텝)과 절벽구간 자료 `assets/data/cliff/*.json`(tools/build_cliff_app_pt.py)도 올린다.
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -29,6 +31,8 @@ PREFIX = 'script/pt'
 
 def current():
     paths = sorted(glob.glob(str(DATA / 'pt-PT/dialogues/*.json'))) + [str(DATA / 'grammar/sense_course.json'), str(DATA / 'grammar/lessons.json')] + sorted(glob.glob(str(DATA / 'grammar/lesson[0-9]*.json')))   # 언어감각(11-22)·문법 스텝 목록·스텝 1~10(11-23)도 서버로
+    paths += [str(DATA / 'sentences/l0_sentences_pt.json'), str(DATA / 'wordsets/travel_pt.json')]   # L0 자주 쓰는 문장(상황 묶음)·부록 여행 낱말(12-03)
+    paths += sorted(glob.glob(str(DATA / 'cliff/*.json')))   # 절벽구간 낱말·분야·소개 글(12-03, vi 18931a6 이식)
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

@@ -1,23 +1,19 @@
 import 'dart:math';
 
-import 'package:csv/csv.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
-import '../services/word_lookup.dart' as lookup;
-import 'word_freq_screen.dart' show kCliffsPt, kWordCap;
+import 'word_freq_screen.dart' show kCliffEnds, kWordCap, loadCliffWords;
 import '../core/word_filter.dart';
 
 /// 단어 퀴즈 복습(베트남어앱 word_quiz_screen 이식, 2026-11-22).
-/// 단어 = 절벽 단어표 `assets/data/freq/cliff_pt_PT.csv`(pt-PT 빈도 2,000위, 한국어 뜻 있는 것만).
-/// 3단계 = 핵심(R1~R2) → 중급까지(R1~R4) → 전체(2,000위). 문제 두 꼴, 보기 1~4, 10문제, 틀린 단어 먼저.
+/// 단어 = 절벽 낱말 `assets/data/cliff/words_pt.json`(pt-PT 1~2,063위, 제외 낱말 빼고 — 절벽 단어 화면과 같은 자료·독음).
+/// 3단계 = 핵심(L0~L1) → 중급까지(L0~L3) → 전체(L4 까지 2,063위). 문제 두 꼴, 보기 1~4, 10문제, 틀린 단어 먼저.
 ///  · 뜻 — 포르투갈어를 보고 한국어 뜻 고르기
 ///  · 단어 — 한국어 뜻을 보고 포르투갈어 고르기(베트남어판의 「성조」 문제 자리)
 const int kWordQuizSize = 10;
@@ -30,11 +26,11 @@ class QWord {
   QWord(this.rank, this.tl, this.ko, {this.rd = ''});
 }
 
-/// 단계별 끝 순위(절벽 v2 — word_freq_screen kCliffsPt: R2 끝·R4 끝).
+/// 단계별 끝 순위(절벽구간 확정 2026-12-03 — word_freq_screen kCliffEnds: L1 끝·L3 끝·L4 끝).
 List<(String, String, int)> get kQuizStages => [
-      (tr('핵심'), trf('1-{0}위', [kCliffsPt[1]]), kCliffsPt[1]),
-      (tr('중급까지'), trf('1-{0}위', [kCliffsPt[3]]), kCliffsPt[3]),
-      (tr('전체'), trf('1-{0}위', ['2,000']), kWordCap),
+      (tr('핵심'), trf('1-{0}위', [kCliffEnds[1]]), kCliffEnds[1]),
+      (tr('중급까지'), trf('1-{0}위', [kCliffEnds[3]]), kCliffEnds[3]),
+      (tr('전체'), trf('1-{0}위', ['2,063']), kWordCap),
     ];
 
 List<QWord>? _cache;
@@ -42,24 +38,12 @@ List<QWord>? _cache;
 Future<List<QWord>> loadQuizWords() async {
   final c = _cache;
   if (c != null) return c;
-  final raw = await rootBundle.loadString(assetPath('assets/data/freq/cliff_pt_PT.csv'));
-  final rows = const CsvToListConverter(eol: '\n', shouldParseNumbers: false).convert(raw);
   final out = <QWord>[];
-  for (var i = 1; i < rows.length; i++) {
-    final r = rows[i];
-    if (r.length < 5) continue;
-    final ko = '${r[4]}'.trim();
-    final tl = '${r[1]}'.trim();
-    if (ko.isEmpty || tl.isEmpty || isOffensiveWord(tl, ko)) continue; // 12+ — 비속어 제외
-    out.add(QWord(int.tryParse('${r[0]}') ?? 0, tl, ko));
+  for (final w in await loadCliffWords()) {
+    final ko = w.ko.trim(), tl = w.word.trim();
+    if (w.excluded != null || ko.isEmpty || tl.isEmpty || isOffensiveWord(tl, ko)) continue; // 제외 낱말·12+ 비속어는 묻지 않는다
+    out.add(QWord(w.rank, tl, ko, rd: w.rd));
   }
-  // 독음은 단어장에 있는 말만(절벽 단어 화면과 같게)
-  try {
-    final found = await lookup.WordLookup.instance.byLemmas(out.map((e) => e.tl));
-    for (final w in out) {
-      w.rd = found[w.tl]?.rd ?? '';
-    }
-  } catch (_) {}
   return _cache = out;
 }
 

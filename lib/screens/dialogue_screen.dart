@@ -9,7 +9,9 @@ import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
+import '../widgets/episode_grammar_intro.dart';
 import '../widgets/episode_play_pane.dart';
+import '../widgets/episode_word_intro.dart';
 import '../widgets/lemma_text.dart';
 import '../widgets/spanish_decor.dart';
 import 'dialogue_card_screen.dart';
@@ -211,6 +213,7 @@ class DialogueScreen extends StatefulWidget {
 
 class _DialogueScreenState extends State<DialogueScreen> {
   Dialogue get d => widget.dialogue;
+  int _stage = 0; // 0 새 단어 → 1 문법 한 장 → 2 회화(베트남어앱 12-02 흐름)
 
   @override
   void initState() {
@@ -244,7 +247,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
               const SizedBox(height: 12),
               Text(tr('이용권으로 열리는 회화예요'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
               const SizedBox(height: 6),
-              Text(tr('1단계(입문·L1) 회화는 무료예요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+              Text(tr('L1 절반과 L2~L4 다섯 편씩은 무료예요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
               const SizedBox(height: 18),
               FilledButton(
                 onPressed: () async {
@@ -276,11 +279,15 @@ class _DialogueScreenState extends State<DialogueScreen> {
           IconButton(
             tooltip: tr('그림 카드(글자 없이)'),
             icon: const Icon(Icons.style_outlined, color: AppColors.ai),
-            onPressed: () => openFull(context, (_) => DialogueCardScreen(dialogue: d)),
+            onPressed: () => openDialogueCards(context, d), // 플래시카드 → 문장 말하기
           ),
         ],
       ),
-      body: wide
+      body: _stage == 0
+          ? EpisodeWordIntro(key: ValueKey('words-${d.id}'), dialogue: d, onDone: () => setState(() => _stage = 1))
+          : _stage == 1
+              ? EpisodeGrammarIntro(key: ValueKey('grammar-${d.id}'), dialogue: d, onDone: () => setState(() => _stage = 2))
+              : wide
           ? EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false)
           : Column(children: [
               Padding(

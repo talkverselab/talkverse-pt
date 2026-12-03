@@ -5,9 +5,11 @@ import 'package:flutter/material.dart';
 import '../core/prefs.dart';
 
 import '../core/theme.dart';
-import '../data/db/app_database.dart';
 import '../embed.dart';
+import '../services/dialogue_audio.dart';
+import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
+import '../services/learner_prefs.dart';
 import '../services/speak_match.dart';
 import '../services/speech_service.dart';
 import '../services/tts_service.dart';
@@ -192,8 +194,16 @@ class _StageChip extends StatelessWidget {
 
 // ─── 테스트 ────────────────────────────────────────────────────────────────
 
+/// 말할 문장 하나 — 옛 DB 회화 턴(TurnRow)이든 새 회화 편의 턴이든 같은 모양으로.
+class _Line {
+  final String key; // 최고 단계 저장 키
+  final String tl, ko, rd;
+  final Future<void> Function() say;
+  const _Line(this.key, this.tl, this.ko, this.rd, this.say);
+}
+
 class _Result {
-  final TurnRow turn;
+  final _Line turn;
   final bool pass;
   final String heard;
   const _Result(this.turn, this.pass, this.heard);
@@ -202,9 +212,13 @@ class _Result {
 enum _Phase { ready, listening, judged, batchResult, done, error }
 
 class SpeakingTestScreen extends StatefulWidget {
-  final EpisodeMeta meta;
-  final int stage;
-  const SpeakingTestScreen({super.key, required this.meta, required this.stage});
+  final EpisodeMeta? meta;
+  /// 새 회화 편(회화 → 플래시카드 → 문장 말하기 차례, 2026-12-03). [meta] 대신.
+  final Dialogue? dialogue;
+  /// 단계(1·2·3). null 이면 말하기 화면에서 마지막으로 고른 단계.
+  final int? stage;
+  const SpeakingTestScreen({super.key, required EpisodeMeta this.meta, required int this.stage}) : dialogue = null;
+  const SpeakingTestScreen.dialogue({super.key, required Dialogue this.dialogue, this.stage}) : meta = null;
 
   @override
   State<SpeakingTestScreen> createState() => _SpeakingTestScreenState();
@@ -214,7 +228,8 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   static const _kHint = 'speak_show_hint';
   static const _batch = 4;
 
-  List<TurnRow> _turns = [];
+  List<_Line> _turns = [];
+  int _stage = 1;
   int _i = 0;
   _Phase _phase = _Phase.ready;
   String _heard = '';
@@ -227,7 +242,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   bool _disposed = false;
   String? _error;
 
-  int get _seconds => _stageSeconds[widget.stage] ?? 10;
+  int get _seconds => _stageSeconds[_stage] ?? 10;
 
   @override
   void initState() {
@@ -247,10 +262,25 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   Future<void> _load() async {
     final prefs = await Prefs.getInstance();
     _showHint = prefs.getBool(_kHint) ?? false;
-    final q = appDb.select(appDb.turns)
-      ..where((t) => t.level.equals(widget.meta.level) & t.episodeId.equals(widget.meta.id))
-      ..orderBy([(t) => OrderingTerm(expression: t.num)]);
-    _turns = await q.get();
+    _stage = widget.stage ?? prefs.getInt(_SpeakingPracticeScreenState._kStage) ?? 1;
+    final d = widget.dialogue;
+    if (d != null) {
+      _turns = [
+        for (final t in d.turns)
+          if (t.tl.trim().isNotEmpty)
+            _Line('speak_best_${d.id}_${t.num}', LearnerPrefs.fill(t.tl), LearnerPrefs.fill(t.ko, ko: true), LearnerPrefs.fill(t.rd, ko: true), () => speakTurn(d, t)),
+      ];
+    } else {
+      final meta = widget.meta!;
+      final q = appDb.select(appDb.turns)
+        ..where((t) => t.level.equals(meta.level) & t.episodeId.equals(meta.id))
+        ..orderBy([(t) => OrderingTerm(expression: t.num)]);
+      _turns = [
+        for (final t in await q.get())
+          _Line('speak_best_${t.id}', t.es, t.ko ?? '', t.rd ?? '',
+              () => TtsService.instance.speakAs(t.es, gender: EpisodeCatalog.instance.speaker(t.level, t.speaker).gender)),
+      ];
+    }
     if (!mounted) return;
     setState(() {});
     if (_turns.isEmpty) return;
@@ -278,7 +308,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
 
   Future<void> _listen() async {
     if (_disposed) return;
-    final target = _turns[_i].es;
+    final target = _turns[_i].tl;
     final started = await SpeechService.instance.listen(
       maxFor: Duration(seconds: _seconds + 2),
       onResult: (words, isFinal) {
@@ -316,9 +346,8 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     final turn = _turns[_i];
     if (pass) {
       final prefs = await Prefs.getInstance();
-      final key = 'speak_best_${turn.id}';
-      if ((prefs.getInt(key) ?? 0) < widget.stage) {
-        await prefs.setInt(key, widget.stage);
+      if ((prefs.getInt(turn.key) ?? 0) < _stage) {
+        await prefs.setInt(turn.key, _stage);
       }
     }
     _results.add(_Result(turn, pass, _heard));
@@ -328,6 +357,19 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       _phase = _Phase.judged;
     });
     _delay = Timer(const Duration(milliseconds: 900), _next);
+  }
+
+  /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로(베트남어앱 12-02).
+  Future<void> _skip() async {
+    if (_phase != _Phase.listening && _phase != _Phase.ready) return;
+    _timer?.cancel();
+    _delay?.cancel();
+    final heard = _heard;
+    setState(() => _phase = _Phase.judged); // 늦게 오는 인식 결과를 막는다
+    await SpeechService.instance.cancel();
+    _results.add(_Result(_turns[_i], false, heard));
+    if (_disposed) return;
+    _next();
   }
 
   void _next() {
@@ -360,9 +402,9 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     await prefs.setBool(_kHint, _showHint);
   }
 
-  void _say(TurnRow t) {
-    final g = EpisodeCatalog.instance.speaker(t.level, t.speaker).gender;
-    TtsService.instance.speakAs(t.es, gender: g);
+  void _say(_Line t) {
+    DialogueAudio.instance.stop();
+    t.say();
   }
 
   @override
@@ -370,7 +412,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text(trf('{0} · {1}단계', [widget.meta.title, widget.stage])),
+        title: Text(trf('{0} · {1}단계', [widget.meta?.title ?? widget.dialogue?.title ?? '', _stage])),
         actions: [
           const KoReadingToggleAction(),
           IconButton(
@@ -414,16 +456,16 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
           Text('${_i + 1} / ${_turns.length}',
               style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
           const SizedBox(height: 24),
-          Text(t.ko ?? '',
+          Text(t.ko,
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 24, height: 1.4, fontWeight: FontWeight.w800, color: AppColors.tinta)),
           const SizedBox(height: 14),
           if (_showHint || judged) ...[
-            Text(t.es,
+            Text(t.tl,
                 textAlign: TextAlign.center,
                 style: const TextStyle(fontSize: 18, color: AppColors.rojoDeep, fontWeight: FontWeight.w700)),
-            if ((t.rd ?? '').isNotEmpty)
-              KoReadingText(t.rd!,
+            if (t.rd.isNotEmpty)
+              KoReadingText(t.rd,
                   textAlign: TextAlign.center,
                   style: const TextStyle(fontSize: 14, color: AppColors.gualdaDeep)),
           ],
@@ -448,6 +490,22 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
           Text(_heard.isEmpty ? ' ' : '「$_heard」',
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 14, color: AppColors.tintaLight)),
+          const SizedBox(height: 6),
+          // 「말해 보세요」 아래 건너뛰기 — 그 문장은 틀린 것으로 적고 다음으로
+          Center(
+            child: Visibility(
+              visible: !judged,
+              maintainSize: true,
+              maintainAnimation: true,
+              maintainState: true,
+              child: OutlinedButton.icon(
+                key: const ValueKey('speak-skip'),
+                onPressed: _skip,
+                icon: const Icon(Icons.skip_next, size: 18),
+                label: Text(tr('건너뛰기')),
+              ),
+            ),
+          ),
           const Spacer(),
         ],
       ),
@@ -477,9 +535,9 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
                   child: ListTile(
                     leading: Icon(r.pass ? Icons.check_circle : Icons.cancel,
                         color: r.pass ? AppColors.oliva : AppColors.rojo),
-                    title: Text(r.turn.es, style: const TextStyle(fontWeight: FontWeight.w700)),
+                    title: Text(r.turn.tl, style: const TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text(
-                        trf('{0}\n인식: {1}', [r.turn.ko ?? '', r.heard.isEmpty ? '(없음)' : r.heard]),
+                        trf('{0}\n인식: {1}', [r.turn.ko, r.heard.isEmpty ? '(없음)' : r.heard]),
                         style: const TextStyle(fontSize: 12, height: 1.4)),
                     isThreeLine: true,
                     trailing: IconButton(

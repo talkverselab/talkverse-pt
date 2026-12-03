@@ -7,6 +7,7 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/embed_env.dart';
 import '../core/prefs.dart';
+import '../data/access.dart';
 import 'dialogue_service.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22).
@@ -456,12 +457,13 @@ class CurriculumService {
   }
 
   /// 그 단계(레벨)의 편 — 단계 모드면 JSON 의 편 id 순서대로, 앱에 없는 id 는 건너뜀.
+  /// 잠긴 편은 건너뛴다 — 이용권이 없으면 열 수 있는 편만으로 코스 고르기·추천·연습·시험(12-03 uk, vi cec7ff7). 이용권을 사면 전편.
   List<Dialogue> levelList([String? level]) {
     final k = level ?? state.level;
-    if (!stageMode) return DialogueService.instance.list(region: k);
+    if (!stageMode) return DialogueService.instance.list(region: k).where(Access.dialogueOpen).toList();
     final s = k == null ? null : stageOf(k);
     if (s == null) return const [];
-    return [for (final id in s.dialogueIds) ?DialogueService.instance.byId(id)];
+    return [for (final id in s.dialogueIds) ?DialogueService.instance.byId(id)].where(Access.dialogueOpen).toList();
   }
 
   /// 레벨의 편을 모두 통과했나.

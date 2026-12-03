@@ -13,12 +13,23 @@ import '../services/learner_prefs.dart';
 import '../widgets/lemma_chips.dart';
 import '../widgets/lemma_text.dart';
 import '../widgets/spanish_decor.dart';
+import 'speaking_practice_screen.dart';
+
+/// 회화 → 플래시카드 → 문장 말하기(베트남어앱 12-02 차례). 플래시카드 아래 「다음: 문장 말하기」가 그 편의 말하기로 바꿔 연다.
+Future<void> openDialogueCards(BuildContext context, Dialogue d) => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute(
+      builder: (c) => DialogueCardScreen(
+        dialogue: d,
+        onSpeak: () => Navigator.pushReplacement(c, MaterialPageRoute(builder: (_) => SpeakingTestScreen.dialogue(dialogue: d))),
+      ),
+    ));
 
 /// 편의 문장 플래시카드 — 일본어앱에서 옮김(2026-11-02). 앞면 = 그림 + **한국어 뜻**(사용자 지시 2026-11-04 "한국말로 보여줘야지"), 탭하면 포르투갈어·독음·메모·레마 칩.
 /// 그림 = 턴 장면 그림(`art`) → 핵심 단어 그림 → 장면 카드. 틀림/맞음 2단계, 틀린 카드는 끝에 다시.
 class DialogueCardScreen extends StatefulWidget {
   final Dialogue dialogue;
-  const DialogueCardScreen({super.key, required this.dialogue});
+  /// 있으면 아래에 「다음: 문장 말하기」 버튼을 둔다(회화 → 플래시카드 → 말하기 차례).
+  final VoidCallback? onSpeak;
+  const DialogueCardScreen({super.key, required this.dialogue, this.onSpeak});
   @override
   State<DialogueCardScreen> createState() => _DialogueCardScreenState();
 }
@@ -100,13 +111,27 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
           ),
         ),
         Padding(
-          padding: EdgeInsets.fromLTRB(16, 6, 16, 20 + bottomInset(context)),
+          padding: widget.onSpeak != null ? const EdgeInsets.fromLTRB(16, 6, 16, 10) : EdgeInsets.fromLTRB(16, 6, 16, 20 + bottomInset(context)),
           child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
             _Btn(icon: Icons.close, label: tr('틀렸어요'), color: AppColors.beni, onTap: () => _mark(false)),
             _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.ai, onTap: () { DialogueAudio.instance.stop(); speakTurn(d, t); }),
             _Btn(icon: Icons.check, label: tr('맞았어요'), color: AppColors.matcha, onTap: () => _mark(true)),
           ]),
         ),
+        if (widget.onSpeak != null)
+          Padding(
+            padding: EdgeInsets.fromLTRB(16, 0, 16, 16 + bottomInset(context)),
+            child: SizedBox(
+              width: double.infinity,
+              child: FilledButton.icon(
+                key: const ValueKey('flash-speak'),
+                onPressed: widget.onSpeak,
+                style: FilledButton.styleFrom(backgroundColor: AppColors.beni, foregroundColor: Colors.white, shape: const StadiumBorder()),
+                icon: const Icon(Icons.mic, size: 18),
+                label: Text(tr('다음: 문장 말하기'), style: const TextStyle(fontWeight: FontWeight.w800)),
+              ),
+            ),
+          ),
       ]),
     );
   }

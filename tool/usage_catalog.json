@@ -7,32 +7,32 @@
   },
   {
    "page": "r0_friends_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "한 번 더"
   },
   {
    "page": "r0_friends_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "어디야?"
   },
   {
    "page": "r0_friends_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "봤어?!"
   },
   {
    "page": "r0_life_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "누가 했어?"
   },
   {
    "page": "r0_life_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "하나만 더"
   },
   {
    "page": "r0_life_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "너 줄 거 있어"
   },
   {
@@ -42,32 +42,32 @@
   },
   {
    "page": "r0_love_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "오래 봤어"
   },
   {
    "page": "r0_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "네 커피는 알아"
   },
   {
    "page": "r0_love_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "지금 와"
   },
   {
    "page": "r0_love_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "시간은 늘 있어"
   },
   {
    "page": "r1_culture_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "저녁은 아홉 시"
   },
   {
    "page": "r1_friends_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "버스 놓쳤다"
   },
   {
@@ -77,47 +77,47 @@
   },
   {
    "page": "r1_friends_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "새 머리"
   },
   {
    "page": "r1_life_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "엄마랑 통화 중"
   },
   {
    "page": "r1_life_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "세상이 끝난 날"
   },
   {
    "page": "r1_life_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "수박 하나만"
   },
   {
    "page": "r1_life_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "나 죽어 가"
   },
   {
    "page": "r1_love_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "그 문장만"
   },
   {
    "page": "r1_love_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "엄마가 오는 밤"
   },
   {
    "page": "r1_love_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "말 빠른 애가 말을 잃었다"
   },
   {
    "page": "r1_love_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "우산 하나"
   },
   {
@@ -127,7 +127,7 @@
   },
   {
    "page": "r1_love_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "내일 뭐 해?"
   },
   {
@@ -177,7 +177,7 @@
   },
   {
    "page": "r2_life_c3",
-   "tier": "pro",
+   "tier": "free",
    "title": "열쇠 없어"
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "page": "r2_love_c3",
-   "tier": "pro",
+   "tier": "free",
    "title": "어제 그 사람"
   },
   {
@@ -207,7 +207,7 @@
   },
   {
    "page": "r2_travel_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "포르투행 기차"
   },
   {
@@ -222,7 +222,7 @@
   },
   {
    "page": "r3_life_b2",
-   "tier": "pro",
+   "tier": "free",
    "title": "다 「네」라고 했을 뿐인데"
   },
   {
@@ -242,7 +242,7 @@
   },
   {
    "page": "r3_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "32번 창가 자리"
   },
   {
@@ -282,7 +282,7 @@
   },
   {
    "page": "r4_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "가방이 안 나왔어요"
   },
   {
@@ -317,7 +317,7 @@
   },
   {
    "page": "r5_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "네 번째 계획"
   },
   {
@@ -383,52 +383,87 @@
   {
    "page": "l0/day1",
    "tier": "free",
-   "title": "자주 쓰는 문장 1일차"
+   "title": "L0 1. 첫 인사"
   },
   {
    "page": "l0/day2",
    "tier": "free",
-   "title": "자주 쓰는 문장 2일차"
+   "title": "L0 2. 고마워요·미안해요"
   },
   {
    "page": "l0/day3",
    "tier": "free",
-   "title": "자주 쓰는 문장 3일차"
+   "title": "L0 3. 처음 만난 사람"
   },
   {
    "page": "l0/day4",
    "tier": "free",
-   "title": "자주 쓰는 문장 4일차"
+   "title": "L0 4. 못 알아들었을 때"
   },
   {
    "page": "l0/day5",
    "tier": "free",
-   "title": "자주 쓰는 문장 5일차"
+   "title": "L0 5. 카페에서 주문"
   },
   {
    "page": "l0/day6",
    "tier": "free",
-   "title": "자주 쓰는 문장 6일차"
+   "title": "L0 6. 가게에서 고르기"
   },
   {
    "page": "l0/day7",
    "tier": "free",
-   "title": "자주 쓰는 문장 7일차"
+   "title": "L0 7. 어디야? 지금 가!"
   },
   {
    "page": "l0/day8",
    "tier": "free",
-   "title": "자주 쓰는 문장 8일차"
+   "title": "L0 8. 동네 둘러보기"
   },
   {
    "page": "l0/day9",
    "tier": "free",
-   "title": "자주 쓰는 문장 9일차"
+   "title": "L0 9. 약속 잡기"
   },
   {
    "page": "l0/day10",
    "tier": "free",
-   "title": "자주 쓰는 문장 10일차"
+   "title": "L0 10. 집에서 뭐 해?"
+  },
+  {
+   "page": "l0/day11",
+   "tier": "free",
+   "title": "L0 11. 내 생각 말하기"
+  },
+  {
+   "page": "l0/day12",
+   "tier": "free",
+   "title": "L0 12. 누가 그랬어?"
+  },
+  {
+   "page": "l0/day13",
+   "tier": "free",
+   "title": "L0 13. 진지한 이야기"
+  },
+  {
+   "page": "l0/day14",
+   "tier": "free",
+   "title": "L0 14. 왜 안 와? 이유와 조건"
+  },
+  {
+   "page": "l0/day15",
+   "tier": "free",
+   "title": "L0 15. 오랜만에 만난 친구"
+  },
+  {
+   "page": "l0/day16",
+   "tier": "free",
+   "title": "L0 16. 친구 집에 초대"
+  },
+  {
+   "page": "l0/day17",
+   "tier": "free",
+   "title": "L0 17. 헤어질 때"
   }
  ]
 }

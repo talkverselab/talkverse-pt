@@ -80,6 +80,10 @@ class Dialogue {
   final int twist; // 반전 턴 번호(0 = 없음)
   final String twistType;
   final String variant; // pt-PT · pt-BR
+  /// 절벽구간 단계(L1~L4, 편 파일의 `cliff` — tools/cliff_tag_pt.py). 옛 이야기 묶음은 빈 문자열.
+  final String cliff;
+  /// 이용권 없이 열리는 편(편 파일의 `free`) — L1 절반 · L2·L3·L4 다섯 편씩, 서버 원고로 바꿀 수 있다(12-03 vi 기준).
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -96,6 +100,8 @@ class Dialogue {
     this.twist = 0,
     this.twistType = '',
     this.variant = 'pt-PT',
+    this.cliff = '',
+    this.free = false,
   });
 
   /// 새 회화 묶음(`tools/build_dialogues.py` → `assets/data/pt-PT/dialogues/<성별>.json`)의 편 하나.
@@ -118,6 +124,8 @@ class Dialogue {
       twist: j['twist'] as int? ?? 0,
       twistType: j['twist_type'] as String? ?? '',
       variant: j['variant'] as String? ?? 'pt-PT',
+      cliff: j['cliff'] as String? ?? '',
+      free: j['free'] == true,
     );
   }
 

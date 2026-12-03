@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
-import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
@@ -13,6 +12,7 @@ import '../screens/dialogue_card_screen.dart';
 import '../services/achievement_service.dart';
 import '../services/art_service.dart';
 import '../services/dialogue_service.dart';
+import '../services/episode_intro.dart';
 import '../services/content_sync.dart';
 import '../services/learner_prefs.dart';
 import 'learner_setup_dialog.dart';
@@ -183,7 +183,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
           firstTime: _firstDone,
           onCards: () {
             setState(() => _done = false);
-            openFull(context, (_) => DialogueCardScreen(dialogue: d));
+            openDialogueCards(context, d); // 플래시카드 → 문장 말하기(베트남어앱 12-02 차례)
           },
           onClose: () => setState(() => _done = false),
         ),
@@ -431,6 +431,25 @@ class _ControlBar extends StatelessWidget {
           onPressed: () => PtReadingText.showLegend(context),
         ),
       chip('한국어', showKo, onKo),
+      // 「누적 단어 포함」 — 켜면 앞 단계 낱말에도 노란 줄(누르면 단어 창). 자주 쓰는 문장을 건너뛴 사람용(베트남어앱 12-02)
+      const SizedBox(width: 8),
+      ValueListenableBuilder<bool>(
+        valueListenable: CumWordsPrefs.show,
+        builder: (context, on, _) => InkWell(
+          key: const ValueKey('cum-words'),
+          borderRadius: BorderRadius.circular(999),
+          onTap: CumWordsPrefs.toggle,
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+            decoration: BoxDecoration(
+              color: on ? const Color(0xFFFFF3C4) : AppColors.washi,
+              borderRadius: BorderRadius.circular(999),
+              border: Border.all(color: on ? kCumUnderline : AppColors.line, width: on ? 1.6 : 1),
+            ),
+            child: Text(tr('누적 단어 포함'), style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
+          ),
+        ),
+      ),
       // 판 전환(시안 PT-01 칸 ②) — 브라질판 데이터가 생기기 전까지 Portugal 고정
       // 판 전환 칩(Portugal ▾)은 브라질판 데이터가 생길 때까지 감춘다 — 누르면 「준비 중」만 나와서(심사 11-22)
     ]);

@@ -1,0 +1,1475 @@
+{
+ "_meta": "여행 포르투갈어 — 포르투갈 여행에 꼭 쓰는 낱말(유럽 포르투갈어). Claude 가 씀 2026-12-03. 20낱말 × 10묶음. 독음은 규칙으로 만든 것.",
+ "units": [
+  {
+   "id": "airport",
+   "title": "공항·비행기",
+   "emoji": "✈️",
+   "words": [
+    {
+     "tl": "o aeroporto",
+     "w": "aeroporto",
+     "ko": "공항",
+     "rd": "우 아에루뽀르뚜",
+     "ic": "🛫"
+    },
+    {
+     "tl": "o avião",
+     "w": "avião",
+     "ko": "비행기",
+     "rd": "우 아비아웅",
+     "ic": "✈️"
+    },
+    {
+     "tl": "o voo",
+     "w": "voo",
+     "ko": "항공편",
+     "rd": "우 보우",
+     "ic": "🛬"
+    },
+    {
+     "tl": "o passaporte",
+     "w": "passaporte",
+     "ko": "여권",
+     "rd": "우 빠싸뽀르뜨",
+     "ic": "🛂"
+    },
+    {
+     "tl": "o bilhete",
+     "w": "bilhete",
+     "ko": "표 · 티켓",
+     "rd": "우 빌례뜨",
+     "ic": "🎫"
+    },
+    {
+     "tl": "a mala",
+     "w": "mala",
+     "ko": "여행 가방",
+     "rd": "아 말라",
+     "ic": "🧳"
+    },
+    {
+     "tl": "a bagagem",
+     "w": "bagagem",
+     "ko": "짐 · 수하물",
+     "rd": "아 바가젱",
+     "ic": "💼"
+    },
+    {
+     "tl": "a mochila",
+     "w": "mochila",
+     "ko": "배낭",
+     "rd": "아 무실라",
+     "ic": "🎒"
+    },
+    {
+     "tl": "a partida",
+     "w": "partida",
+     "ko": "출발",
+     "rd": "아 빠르띠다",
+     "ic": "🛫"
+    },
+    {
+     "tl": "a chegada",
+     "w": "chegada",
+     "ko": "도착",
+     "rd": "아 쉬가다",
+     "ic": "🛬"
+    },
+    {
+     "tl": "a porta de embarque",
+     "w": "porta de embarque",
+     "ko": "탑승구",
+     "rd": "아 뽀르따 드 엠바르끄",
+     "ic": "🚪"
+    },
+    {
+     "tl": "o cartão de embarque",
+     "w": "cartão de embarque",
+     "ko": "탑승권",
+     "rd": "우 까르따웅 드 엠바르끄",
+     "ic": "🎟️"
+    },
+    {
+     "tl": "a alfândega",
+     "w": "alfândega",
+     "ko": "세관",
+     "rd": "아 알판데가",
+     "ic": "🛃"
+    },
+    {
+     "tl": "o lugar",
+     "w": "lugar",
+     "ko": "자리 · 좌석",
+     "rd": "우 루가르",
+     "ic": "💺"
+    },
+    {
+     "tl": "a janela",
+     "w": "janela",
+     "ko": "창문 · 창가",
+     "rd": "아 자넬라",
+     "ic": "🪟"
+    },
+    {
+     "tl": "o corredor",
+     "w": "corredor",
+     "ko": "통로",
+     "rd": "우 꾸흐도르",
+     "ic": "🚶"
+    },
+    {
+     "tl": "o atraso",
+     "w": "atraso",
+     "ko": "지연 · 늦어짐",
+     "rd": "우 아트라주",
+     "ic": "⏰"
+    },
+    {
+     "tl": "a saída",
+     "w": "saída",
+     "ko": "출구",
+     "rd": "아 싸이다",
+     "ic": "🚪"
+    },
+    {
+     "tl": "a casa de banho",
+     "w": "casa de banho",
+     "ko": "화장실",
+     "rd": "아 까자 드 방유",
+     "ic": "🚻"
+    },
+    {
+     "tl": "o carrinho",
+     "w": "carrinho",
+     "ko": "카트",
+     "rd": "우 까힝유",
+     "ic": "🛒"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "교통",
+   "emoji": "🚇",
+   "words": [
+    {
+     "tl": "o metro",
+     "w": "metro",
+     "ko": "지하철",
+     "rd": "우 메트루",
+     "ic": "🚇"
+    },
+    {
+     "tl": "o comboio",
+     "w": "comboio",
+     "ko": "기차",
+     "rd": "우 꽁보이우",
+     "ic": "🚆"
+    },
+    {
+     "tl": "o autocarro",
+     "w": "autocarro",
+     "ko": "버스",
+     "rd": "우 아우뚜까후",
+     "ic": "🚌"
+    },
+    {
+     "tl": "o elétrico",
+     "w": "elétrico",
+     "ko": "트램 (노면 전차)",
+     "rd": "우 엘레트리꾸",
+     "ic": "🚋"
+    },
+    {
+     "tl": "o táxi",
+     "w": "táxi",
+     "ko": "택시",
+     "rd": "우 딱씨",
+     "ic": "🚕"
+    },
+    {
+     "tl": "a paragem",
+     "w": "paragem",
+     "ko": "정류장",
+     "rd": "아 빠라젱",
+     "ic": "🚏"
+    },
+    {
+     "tl": "a estação",
+     "w": "estação",
+     "ko": "역",
+     "rd": "아 이쉬따싸웅",
+     "ic": "🚉"
+    },
+    {
+     "tl": "a linha",
+     "w": "linha",
+     "ko": "노선",
+     "rd": "아 링야",
+     "ic": "🛤️"
+    },
+    {
+     "tl": "o horário",
+     "w": "horário",
+     "ko": "시간표",
+     "rd": "우 오라리우",
+     "ic": "🗓️"
+    },
+    {
+     "tl": "o cartão",
+     "w": "cartão",
+     "ko": "카드 (교통카드)",
+     "rd": "우 까르따웅",
+     "ic": "💳"
+    },
+    {
+     "tl": "ida e volta",
+     "w": "ida e volta",
+     "ko": "왕복",
+     "rd": "이다 이 볼따",
+     "ic": "🔁"
+    },
+    {
+     "tl": "só ida",
+     "w": "só ida",
+     "ko": "편도",
+     "rd": "쏘 이다",
+     "ic": "➡️"
+    },
+    {
+     "tl": "o barco",
+     "w": "barco",
+     "ko": "배",
+     "rd": "우 바르꾸",
+     "ic": "⛴️"
+    },
+    {
+     "tl": "o carro",
+     "w": "carro",
+     "ko": "자동차",
+     "rd": "우 까후",
+     "ic": "🚗"
+    },
+    {
+     "tl": "alugar",
+     "w": "alugar",
+     "ko": "빌리다",
+     "rd": "알루가르",
+     "ic": "🔑"
+    },
+    {
+     "tl": "a bicicleta",
+     "w": "bicicleta",
+     "ko": "자전거",
+     "rd": "아 비씨끌레따",
+     "ic": "🚲"
+    },
+    {
+     "tl": "a portagem",
+     "w": "portagem",
+     "ko": "통행료",
+     "rd": "아 뿌르따젱",
+     "ic": "🛣️"
+    },
+    {
+     "tl": "a gasolina",
+     "w": "gasolina",
+     "ko": "휘발유",
+     "rd": "아 가줄리나",
+     "ic": "⛽"
+    },
+    {
+     "tl": "o estacionamento",
+     "w": "estacionamento",
+     "ko": "주차장",
+     "rd": "우 이쉬따씨오나멘뚜",
+     "ic": "🅿️"
+    },
+    {
+     "tl": "o mapa",
+     "w": "mapa",
+     "ko": "지도",
+     "rd": "우 마빠",
+     "ic": "🗺️"
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "title": "길 찾기",
+   "emoji": "🧭",
+   "words": [
+    {
+     "tl": "a rua",
+     "w": "rua",
+     "ko": "거리 · 길",
+     "rd": "아 후아",
+     "ic": "🛣️"
+    },
+    {
+     "tl": "a avenida",
+     "w": "avenida",
+     "ko": "큰길 · 대로",
+     "rd": "아 아브니다",
+     "ic": "🏙️"
+    },
+    {
+     "tl": "a praça",
+     "w": "praça",
+     "ko": "광장",
+     "rd": "아 프라싸",
+     "ic": "⛲"
+    },
+    {
+     "tl": "o largo",
+     "w": "largo",
+     "ko": "작은 광장",
+     "rd": "우 라르구",
+     "ic": "🏘️"
+    },
+    {
+     "tl": "a esquina",
+     "w": "esquina",
+     "ko": "모퉁이",
+     "rd": "아 이쉬끼나",
+     "ic": "↩️"
+    },
+    {
+     "tl": "à direita",
+     "w": "à direita",
+     "ko": "오른쪽으로",
+     "rd": "아 디레이따",
+     "ic": "➡️"
+    },
+    {
+     "tl": "à esquerda",
+     "w": "à esquerda",
+     "ko": "왼쪽으로",
+     "rd": "아 이쉬께르다",
+     "ic": "⬅️"
+    },
+    {
+     "tl": "em frente",
+     "w": "em frente",
+     "ko": "앞으로 · 똑바로",
+     "rd": "앵 프렌뜨",
+     "ic": "⬆️"
+    },
+    {
+     "tl": "perto",
+     "w": "perto",
+     "ko": "가까이",
+     "rd": "뻬르뚜",
+     "ic": "📍"
+    },
+    {
+     "tl": "longe",
+     "w": "longe",
+     "ko": "멀리",
+     "rd": "롱즈",
+     "ic": "🔭"
+    },
+    {
+     "tl": "aqui",
+     "w": "aqui",
+     "ko": "여기",
+     "rd": "아끼",
+     "ic": "👇"
+    },
+    {
+     "tl": "ali",
+     "w": "ali",
+     "ko": "저기",
+     "rd": "알리",
+     "ic": "👉"
+    },
+    {
+     "tl": "o semáforo",
+     "w": "semáforo",
+     "ko": "신호등",
+     "rd": "우 쓰마포루",
+     "ic": "🚦"
+    },
+    {
+     "tl": "a passadeira",
+     "w": "passadeira",
+     "ko": "횡단보도",
+     "rd": "아 빠싸데이라",
+     "ic": "🚸"
+    },
+    {
+     "tl": "a ponte",
+     "w": "ponte",
+     "ko": "다리",
+     "rd": "아 뽄뜨",
+     "ic": "🌉"
+    },
+    {
+     "tl": "o miradouro",
+     "w": "miradouro",
+     "ko": "전망대",
+     "rd": "우 미라도우루",
+     "ic": "🏞️"
+    },
+    {
+     "tl": "o centro",
+     "w": "centro",
+     "ko": "시내 · 중심가",
+     "rd": "우 쎈트루",
+     "ic": "🏙️"
+    },
+    {
+     "tl": "o bairro",
+     "w": "bairro",
+     "ko": "동네",
+     "rd": "우 바이후",
+     "ic": "🏘️"
+    },
+    {
+     "tl": "a morada",
+     "w": "morada",
+     "ko": "주소",
+     "rd": "아 무라다",
+     "ic": "📮"
+    },
+    {
+     "tl": "virar",
+     "w": "virar",
+     "ko": "돌다 (방향을 꺾다)",
+     "rd": "비라르",
+     "ic": "↪️"
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "title": "숙소",
+   "emoji": "🏨",
+   "words": [
+    {
+     "tl": "o hotel",
+     "w": "hotel",
+     "ko": "호텔",
+     "rd": "우 오뗄",
+     "ic": "🏨"
+    },
+    {
+     "tl": "o alojamento",
+     "w": "alojamento",
+     "ko": "숙소",
+     "rd": "우 알루자멘뚜",
+     "ic": "🏠"
+    },
+    {
+     "tl": "a reserva",
+     "w": "reserva",
+     "ko": "예약",
+     "rd": "아 흐제르바",
+     "ic": "📋"
+    },
+    {
+     "tl": "o quarto",
+     "w": "quarto",
+     "ko": "방 · 객실",
+     "rd": "우 꽈르뚜",
+     "ic": "🛏️"
+    },
+    {
+     "tl": "a chave",
+     "w": "chave",
+     "ko": "열쇠",
+     "rd": "아 샤브",
+     "ic": "🔑"
+    },
+    {
+     "tl": "a cama",
+     "w": "cama",
+     "ko": "침대",
+     "rd": "아 까마",
+     "ic": "🛌"
+    },
+    {
+     "tl": "o duche",
+     "w": "duche",
+     "ko": "샤워",
+     "rd": "우 두쉬",
+     "ic": "🚿"
+    },
+    {
+     "tl": "a toalha",
+     "w": "toalha",
+     "ko": "수건",
+     "rd": "아 또알랴",
+     "ic": "🛁"
+    },
+    {
+     "tl": "o pequeno-almoço",
+     "w": "pequeno-almoço",
+     "ko": "아침 식사",
+     "rd": "우 쁘께누 알모쑤",
+     "ic": "🥐"
+    },
+    {
+     "tl": "a receção",
+     "w": "receção",
+     "ko": "프런트",
+     "rd": "아 흐쓰싸웅",
+     "ic": "🛎️"
+    },
+    {
+     "tl": "o elevador",
+     "w": "elevador",
+     "ko": "엘리베이터",
+     "rd": "우 엘르바도르",
+     "ic": "🛗"
+    },
+    {
+     "tl": "o andar",
+     "w": "andar",
+     "ko": "층",
+     "rd": "우 안다르",
+     "ic": "🏢"
+    },
+    {
+     "tl": "o ar condicionado",
+     "w": "ar condicionado",
+     "ko": "에어컨",
+     "rd": "우 아르 꽁디씨오나두",
+     "ic": "❄️"
+    },
+    {
+     "tl": "o wi-fi",
+     "w": "wi-fi",
+     "ko": "와이파이",
+     "rd": "우 와이파이",
+     "ic": "📶"
+    },
+    {
+     "tl": "a palavra-passe",
+     "w": "palavra-passe",
+     "ko": "비밀번호",
+     "rd": "아 빨라브라 빠쓰",
+     "ic": "🔒"
+    },
+    {
+     "tl": "a limpeza",
+     "w": "limpeza",
+     "ko": "청소",
+     "rd": "아 림뻬자",
+     "ic": "🧹"
+    },
+    {
+     "tl": "a almofada",
+     "w": "almofada",
+     "ko": "베개",
+     "rd": "아 알무파다",
+     "ic": "💤"
+    },
+    {
+     "tl": "o secador",
+     "w": "secador",
+     "ko": "헤어드라이어",
+     "rd": "우 쓰까도르",
+     "ic": "💨"
+    },
+    {
+     "tl": "a tomada",
+     "w": "tomada",
+     "ko": "콘센트",
+     "rd": "아 뚜마다",
+     "ic": "🔌"
+    },
+    {
+     "tl": "o cofre",
+     "w": "cofre",
+     "ko": "금고",
+     "rd": "우 꼬프르",
+     "ic": "🔐"
+    }
+   ]
+  },
+  {
+   "id": "cafe",
+   "title": "카페·빵집",
+   "emoji": "☕",
+   "words": [
+    {
+     "tl": "o café",
+     "w": "café",
+     "ko": "커피 (에스프레소)",
+     "rd": "우 까페",
+     "ic": "☕"
+    },
+    {
+     "tl": "a bica",
+     "w": "bica",
+     "ko": "에스프레소 (리스본 말)",
+     "rd": "아 비까",
+     "ic": "☕"
+    },
+    {
+     "tl": "o galão",
+     "w": "galão",
+     "ko": "우유를 많이 넣은 커피",
+     "rd": "우 갈라웅",
+     "ic": "🥛"
+    },
+    {
+     "tl": "a meia de leite",
+     "w": "meia de leite",
+     "ko": "카페라테",
+     "rd": "아 메이아 드 레이뜨",
+     "ic": "☕"
+    },
+    {
+     "tl": "o chá",
+     "w": "chá",
+     "ko": "차",
+     "rd": "우 샤",
+     "ic": "🍵"
+    },
+    {
+     "tl": "a água",
+     "w": "água",
+     "ko": "물",
+     "rd": "아 아과",
+     "ic": "💧"
+    },
+    {
+     "tl": "a água com gás",
+     "w": "água com gás",
+     "ko": "탄산수",
+     "rd": "아 아과 꽁 가쉬",
+     "ic": "🫧"
+    },
+    {
+     "tl": "o sumo",
+     "w": "sumo",
+     "ko": "주스",
+     "rd": "우 쑤무",
+     "ic": "🧃"
+    },
+    {
+     "tl": "a cerveja",
+     "w": "cerveja",
+     "ko": "맥주",
+     "rd": "아 쓰르베자",
+     "ic": "🍺"
+    },
+    {
+     "tl": "o vinho",
+     "w": "vinho",
+     "ko": "와인",
+     "rd": "우 빙유",
+     "ic": "🍷"
+    },
+    {
+     "tl": "o pastel de nata",
+     "w": "pastel de nata",
+     "ko": "에그타르트",
+     "rd": "우 빠쉬뗄 드 나따",
+     "ic": "🥧"
+    },
+    {
+     "tl": "a torrada",
+     "w": "torrada",
+     "ko": "토스트",
+     "rd": "아 뚜하다",
+     "ic": "🍞"
+    },
+    {
+     "tl": "o pão",
+     "w": "pão",
+     "ko": "빵",
+     "rd": "우 빠웅",
+     "ic": "🥖"
+    },
+    {
+     "tl": "a sandes",
+     "w": "sandes",
+     "ko": "샌드위치",
+     "rd": "아 싼드쉬",
+     "ic": "🥪"
+    },
+    {
+     "tl": "o croissant",
+     "w": "croissant",
+     "ko": "크루아상",
+     "rd": "우 크루아쌍",
+     "ic": "🥐"
+    },
+    {
+     "tl": "o açúcar",
+     "w": "açúcar",
+     "ko": "설탕",
+     "rd": "우 아쑤까르",
+     "ic": "🍬"
+    },
+    {
+     "tl": "o leite",
+     "w": "leite",
+     "ko": "우유",
+     "rd": "우 레이뜨",
+     "ic": "🥛"
+    },
+    {
+     "tl": "a pastelaria",
+     "w": "pastelaria",
+     "ko": "빵집 · 제과점",
+     "rd": "아 빠쉬뜰라리아",
+     "ic": "🧁"
+    },
+    {
+     "tl": "a esplanada",
+     "w": "esplanada",
+     "ko": "야외 테이블",
+     "rd": "아 이쉬쁠라나다",
+     "ic": "⛱️"
+    },
+    {
+     "tl": "o copo",
+     "w": "copo",
+     "ko": "잔 · 컵",
+     "rd": "우 꼬뿌",
+     "ic": "🥤"
+    }
+   ]
+  },
+  {
+   "id": "restaurant",
+   "title": "식당",
+   "emoji": "🍽️",
+   "words": [
+    {
+     "tl": "o restaurante",
+     "w": "restaurante",
+     "ko": "식당",
+     "rd": "우 흐쉬따우란뜨",
+     "ic": "🍽️"
+    },
+    {
+     "tl": "a mesa",
+     "w": "mesa",
+     "ko": "테이블",
+     "rd": "아 메자",
+     "ic": "🪑"
+    },
+    {
+     "tl": "a ementa",
+     "w": "ementa",
+     "ko": "메뉴판",
+     "rd": "아 이멘따",
+     "ic": "📜"
+    },
+    {
+     "tl": "o prato do dia",
+     "w": "prato do dia",
+     "ko": "오늘의 요리",
+     "rd": "우 프라뚜 두 디아",
+     "ic": "🍛"
+    },
+    {
+     "tl": "a conta",
+     "w": "conta",
+     "ko": "계산서",
+     "rd": "아 꼰따",
+     "ic": "🧾"
+    },
+    {
+     "tl": "a gorjeta",
+     "w": "gorjeta",
+     "ko": "팁",
+     "rd": "아 구르제따",
+     "ic": "💶"
+    },
+    {
+     "tl": "o empregado",
+     "w": "empregado",
+     "ko": "종업원",
+     "rd": "우 엠프르가두",
+     "ic": "🙋"
+    },
+    {
+     "tl": "a sopa",
+     "w": "sopa",
+     "ko": "수프",
+     "rd": "아 쏘빠",
+     "ic": "🥣"
+    },
+    {
+     "tl": "o peixe",
+     "w": "peixe",
+     "ko": "생선",
+     "rd": "우 뻬이쉬",
+     "ic": "🐟"
+    },
+    {
+     "tl": "a carne",
+     "w": "carne",
+     "ko": "고기",
+     "rd": "아 까르느",
+     "ic": "🥩"
+    },
+    {
+     "tl": "o frango",
+     "w": "frango",
+     "ko": "닭고기",
+     "rd": "우 프랑구",
+     "ic": "🍗"
+    },
+    {
+     "tl": "o arroz",
+     "w": "arroz",
+     "ko": "밥 · 쌀",
+     "rd": "우 아호쉬",
+     "ic": "🍚"
+    },
+    {
+     "tl": "a salada",
+     "w": "salada",
+     "ko": "샐러드",
+     "rd": "아 쌀라다",
+     "ic": "🥗"
+    },
+    {
+     "tl": "a sobremesa",
+     "w": "sobremesa",
+     "ko": "디저트",
+     "rd": "아 쑤브르메자",
+     "ic": "🍮"
+    },
+    {
+     "tl": "o bacalhau",
+     "w": "bacalhau",
+     "ko": "대구 (바칼랴우)",
+     "rd": "우 바깔랴우",
+     "ic": "🐟"
+    },
+    {
+     "tl": "as sardinhas",
+     "w": "sardinhas",
+     "ko": "정어리",
+     "rd": "아쉬 싸르딩야쉬",
+     "ic": "🐠"
+    },
+    {
+     "tl": "o polvo",
+     "w": "polvo",
+     "ko": "문어",
+     "rd": "우 뽈부",
+     "ic": "🐙"
+    },
+    {
+     "tl": "o marisco",
+     "w": "marisco",
+     "ko": "해산물",
+     "rd": "우 마리쉬꾸",
+     "ic": "🦐"
+    },
+    {
+     "tl": "o garfo",
+     "w": "garfo",
+     "ko": "포크",
+     "rd": "우 가르푸",
+     "ic": "🍴"
+    },
+    {
+     "tl": "a faca",
+     "w": "faca",
+     "ko": "칼",
+     "rd": "아 파까",
+     "ic": "🔪"
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "title": "쇼핑·돈",
+   "emoji": "🛍️",
+   "words": [
+    {
+     "tl": "a loja",
+     "w": "loja",
+     "ko": "가게",
+     "rd": "아 로자",
+     "ic": "🏪"
+    },
+    {
+     "tl": "o supermercado",
+     "w": "supermercado",
+     "ko": "슈퍼마켓",
+     "rd": "우 쑤쁘르므르까두",
+     "ic": "🛒"
+    },
+    {
+     "tl": "o mercado",
+     "w": "mercado",
+     "ko": "시장",
+     "rd": "우 므르까두",
+     "ic": "🧺"
+    },
+    {
+     "tl": "o preço",
+     "w": "preço",
+     "ko": "가격",
+     "rd": "우 프레쑤",
+     "ic": "🏷️"
+    },
+    {
+     "tl": "caro",
+     "w": "caro",
+     "ko": "비싼",
+     "rd": "까루",
+     "ic": "💸"
+    },
+    {
+     "tl": "barato",
+     "w": "barato",
+     "ko": "싼",
+     "rd": "바라뚜",
+     "ic": "🪙"
+    },
+    {
+     "tl": "o dinheiro",
+     "w": "dinheiro",
+     "ko": "돈",
+     "rd": "우 딩예이루",
+     "ic": "💵"
+    },
+    {
+     "tl": "o euro",
+     "w": "euro",
+     "ko": "유로",
+     "rd": "우 에우루",
+     "ic": "💶"
+    },
+    {
+     "tl": "o cêntimo",
+     "w": "cêntimo",
+     "ko": "센트",
+     "rd": "우 쎈띠무",
+     "ic": "🪙"
+    },
+    {
+     "tl": "o multibanco",
+     "w": "multibanco",
+     "ko": "현금인출기 (ATM)",
+     "rd": "우 물띠방꾸",
+     "ic": "🏧"
+    },
+    {
+     "tl": "o cartão de crédito",
+     "w": "cartão de crédito",
+     "ko": "신용카드",
+     "rd": "우 까르따웅 드 크레디뚜",
+     "ic": "💳"
+    },
+    {
+     "tl": "o troco",
+     "w": "troco",
+     "ko": "거스름돈",
+     "rd": "우 트로꾸",
+     "ic": "🪙"
+    },
+    {
+     "tl": "o saco",
+     "w": "saco",
+     "ko": "봉투 · 봉지",
+     "rd": "우 싸꾸",
+     "ic": "🛍️"
+    },
+    {
+     "tl": "o recibo",
+     "w": "recibo",
+     "ko": "영수증",
+     "rd": "우 흐씨부",
+     "ic": "🧾"
+    },
+    {
+     "tl": "o tamanho",
+     "w": "tamanho",
+     "ko": "크기 · 사이즈",
+     "rd": "우 따망유",
+     "ic": "📏"
+    },
+    {
+     "tl": "experimentar",
+     "w": "experimentar",
+     "ko": "입어 보다 · 해 보다",
+     "rd": "에쉬쁘리멘따르",
+     "ic": "👗"
+    },
+    {
+     "tl": "os saldos",
+     "w": "saldos",
+     "ko": "세일",
+     "rd": "우쉬 쌀두쉬",
+     "ic": "🏷️"
+    },
+    {
+     "tl": "a lembrança",
+     "w": "lembrança",
+     "ko": "기념품",
+     "rd": "아 렘브란싸",
+     "ic": "🎁"
+    },
+    {
+     "tl": "aberto",
+     "w": "aberto",
+     "ko": "열린 (영업 중)",
+     "rd": "아베르뚜",
+     "ic": "🟢"
+    },
+    {
+     "tl": "fechado",
+     "w": "fechado",
+     "ko": "닫힌 (영업 끝)",
+     "rd": "프샤두",
+     "ic": "🔴"
+    }
+   ]
+  },
+  {
+   "id": "sights",
+   "title": "관광·바다",
+   "emoji": "🏖️",
+   "words": [
+    {
+     "tl": "a praia",
+     "w": "praia",
+     "ko": "해변",
+     "rd": "아 프라이아",
+     "ic": "🏖️"
+    },
+    {
+     "tl": "o mar",
+     "w": "mar",
+     "ko": "바다",
+     "rd": "우 마르",
+     "ic": "🌊"
+    },
+    {
+     "tl": "o rio",
+     "w": "rio",
+     "ko": "강",
+     "rd": "우 히우",
+     "ic": "🏞️"
+    },
+    {
+     "tl": "o castelo",
+     "w": "castelo",
+     "ko": "성",
+     "rd": "우 까쉬뗄루",
+     "ic": "🏰"
+    },
+    {
+     "tl": "a igreja",
+     "w": "igreja",
+     "ko": "성당 · 교회",
+     "rd": "아 이그레자",
+     "ic": "⛪"
+    },
+    {
+     "tl": "o museu",
+     "w": "museu",
+     "ko": "박물관",
+     "rd": "우 무제우",
+     "ic": "🏛️"
+    },
+    {
+     "tl": "a entrada",
+     "w": "entrada",
+     "ko": "입구 · 입장",
+     "rd": "아 엔트라다",
+     "ic": "🎟️"
+    },
+    {
+     "tl": "a visita guiada",
+     "w": "visita guiada",
+     "ko": "가이드 투어",
+     "rd": "아 비지따 기아다",
+     "ic": "🚶"
+    },
+    {
+     "tl": "o posto de turismo",
+     "w": "posto de turismo",
+     "ko": "관광 안내소",
+     "rd": "우 뽀쉬뚜 드 뚜리쥬무",
+     "ic": "ℹ️"
+    },
+    {
+     "tl": "a fotografia",
+     "w": "fotografia",
+     "ko": "사진",
+     "rd": "아 푸뚜그라피아",
+     "ic": "📸"
+    },
+    {
+     "tl": "o azulejo",
+     "w": "azulejo",
+     "ko": "아줄레주 (장식 타일)",
+     "rd": "우 아줄레주",
+     "ic": "🟦"
+    },
+    {
+     "tl": "o fado",
+     "w": "fado",
+     "ko": "파두 (포르투갈 노래)",
+     "rd": "우 파두",
+     "ic": "🎶"
+    },
+    {
+     "tl": "o sol",
+     "w": "sol",
+     "ko": "해 · 햇볕",
+     "rd": "우 쏠",
+     "ic": "☀️"
+    },
+    {
+     "tl": "o protetor solar",
+     "w": "protetor solar",
+     "ko": "선크림",
+     "rd": "우 프루뜨또르 쑬라르",
+     "ic": "🧴"
+    },
+    {
+     "tl": "o chapéu",
+     "w": "chapéu",
+     "ko": "모자",
+     "rd": "우 샤뻬우",
+     "ic": "👒"
+    },
+    {
+     "tl": "os óculos de sol",
+     "w": "óculos de sol",
+     "ko": "선글라스",
+     "rd": "우즈 오꿀루쉬 드 쏠",
+     "ic": "🕶️"
+    },
+    {
+     "tl": "a piscina",
+     "w": "piscina",
+     "ko": "수영장",
+     "rd": "아 삐쉬씨나",
+     "ic": "🏊"
+    },
+    {
+     "tl": "o jardim",
+     "w": "jardim",
+     "ko": "공원 · 정원",
+     "rd": "우 자르딩",
+     "ic": "🌳"
+    },
+    {
+     "tl": "a vista",
+     "w": "vista",
+     "ko": "경치",
+     "rd": "아 비쉬따",
+     "ic": "🌅"
+    },
+    {
+     "tl": "o pôr do sol",
+     "w": "pôr do sol",
+     "ko": "해 질 녘",
+     "rd": "우 뽀르 두 쏠",
+     "ic": "🌇"
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "시간·날씨",
+   "emoji": "🕒",
+   "words": [
+    {
+     "tl": "hoje",
+     "w": "hoje",
+     "ko": "오늘",
+     "rd": "오즈",
+     "ic": "📅"
+    },
+    {
+     "tl": "amanhã",
+     "w": "amanhã",
+     "ko": "내일",
+     "rd": "아망양",
+     "ic": "🌅"
+    },
+    {
+     "tl": "ontem",
+     "w": "ontem",
+     "ko": "어제",
+     "rd": "온뗑",
+     "ic": "🗓️"
+    },
+    {
+     "tl": "agora",
+     "w": "agora",
+     "ko": "지금",
+     "rd": "아고라",
+     "ic": "⏱️"
+    },
+    {
+     "tl": "a manhã",
+     "w": "manhã",
+     "ko": "아침 · 오전",
+     "rd": "아 망양",
+     "ic": "🌄"
+    },
+    {
+     "tl": "a tarde",
+     "w": "tarde",
+     "ko": "오후",
+     "rd": "아 따르드",
+     "ic": "🌤️"
+    },
+    {
+     "tl": "a noite",
+     "w": "noite",
+     "ko": "밤 · 저녁",
+     "rd": "아 노이뜨",
+     "ic": "🌙"
+    },
+    {
+     "tl": "o dia",
+     "w": "dia",
+     "ko": "날 · 낮",
+     "rd": "우 디아",
+     "ic": "🌞"
+    },
+    {
+     "tl": "a semana",
+     "w": "semana",
+     "ko": "주 · 일주일",
+     "rd": "아 쓰마나",
+     "ic": "📆"
+    },
+    {
+     "tl": "o fim de semana",
+     "w": "fim de semana",
+     "ko": "주말",
+     "rd": "우 핑 드 쓰마나",
+     "ic": "🎉"
+    },
+    {
+     "tl": "a hora",
+     "w": "hora",
+     "ko": "시 · 시간",
+     "rd": "아 오라",
+     "ic": "🕐"
+    },
+    {
+     "tl": "o minuto",
+     "w": "minuto",
+     "ko": "분",
+     "rd": "우 미누뚜",
+     "ic": "⏲️"
+    },
+    {
+     "tl": "cedo",
+     "w": "cedo",
+     "ko": "일찍",
+     "rd": "쎄두",
+     "ic": "🐓"
+    },
+    {
+     "tl": "o relógio",
+     "w": "relógio",
+     "ko": "시계",
+     "rd": "우 흘로지우",
+     "ic": "⌚"
+    },
+    {
+     "tl": "o tempo",
+     "w": "tempo",
+     "ko": "날씨 · 시간",
+     "rd": "우 뗌뿌",
+     "ic": "🌦️"
+    },
+    {
+     "tl": "a chuva",
+     "w": "chuva",
+     "ko": "비",
+     "rd": "아 슈바",
+     "ic": "🌧️"
+    },
+    {
+     "tl": "o calor",
+     "w": "calor",
+     "ko": "더위",
+     "rd": "우 깔로르",
+     "ic": "🥵"
+    },
+    {
+     "tl": "o frio",
+     "w": "frio",
+     "ko": "추위",
+     "rd": "우 프리우",
+     "ic": "🥶"
+    },
+    {
+     "tl": "o vento",
+     "w": "vento",
+     "ko": "바람",
+     "rd": "우 벤뚜",
+     "ic": "🌬️"
+    },
+    {
+     "tl": "o guarda-chuva",
+     "w": "guarda-chuva",
+     "ko": "우산",
+     "rd": "우 과르다 슈바",
+     "ic": "☂️"
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title": "건강·도움",
+   "emoji": "🆘",
+   "words": [
+    {
+     "tl": "a farmácia",
+     "w": "farmácia",
+     "ko": "약국",
+     "rd": "아 파르마씨아",
+     "ic": "💊"
+    },
+    {
+     "tl": "o hospital",
+     "w": "hospital",
+     "ko": "병원",
+     "rd": "우 오쉬삐딸",
+     "ic": "🏥"
+    },
+    {
+     "tl": "o médico",
+     "w": "médico",
+     "ko": "의사",
+     "rd": "우 메디꾸",
+     "ic": "🩺"
+    },
+    {
+     "tl": "a dor",
+     "w": "dor",
+     "ko": "아픔 · 통증",
+     "rd": "아 도르",
+     "ic": "🤕"
+    },
+    {
+     "tl": "o medicamento",
+     "w": "medicamento",
+     "ko": "약",
+     "rd": "우 므디까멘뚜",
+     "ic": "💊"
+    },
+    {
+     "tl": "a febre",
+     "w": "febre",
+     "ko": "열",
+     "rd": "아 페브르",
+     "ic": "🤒"
+    },
+    {
+     "tl": "a dor de cabeça",
+     "w": "dor de cabeça",
+     "ko": "두통",
+     "rd": "아 도르 드 까베싸",
+     "ic": "🤕"
+    },
+    {
+     "tl": "a alergia",
+     "w": "alergia",
+     "ko": "알레르기",
+     "rd": "아 알레르지아",
+     "ic": "🤧"
+    },
+    {
+     "tl": "o seguro",
+     "w": "seguro",
+     "ko": "보험",
+     "rd": "우 쓰구루",
+     "ic": "📄"
+    },
+    {
+     "tl": "a polícia",
+     "w": "polícia",
+     "ko": "경찰",
+     "rd": "아 뿔리씨아",
+     "ic": "👮"
+    },
+    {
+     "tl": "a embaixada",
+     "w": "embaixada",
+     "ko": "대사관",
+     "rd": "아 엠바이샤다",
+     "ic": "🏢"
+    },
+    {
+     "tl": "a ajuda",
+     "w": "ajuda",
+     "ko": "도움",
+     "rd": "아 아주다",
+     "ic": "🙏"
+    },
+    {
+     "tl": "Socorro!",
+     "w": "socorro",
+     "ko": "살려 주세요!",
+     "rd": "쑤꼬후!",
+     "ic": "🆘"
+    },
+    {
+     "tl": "perdido",
+     "w": "perdido",
+     "ko": "길을 잃은",
+     "rd": "쁘르디두",
+     "ic": "❓"
+    },
+    {
+     "tl": "roubado",
+     "w": "roubado",
+     "ko": "도둑맞은",
+     "rd": "호우바두",
+     "ic": "🦹"
+    },
+    {
+     "tl": "o telemóvel",
+     "w": "telemóvel",
+     "ko": "휴대폰",
+     "rd": "우 뜰르모벨",
+     "ic": "📱"
+    },
+    {
+     "tl": "o carregador",
+     "w": "carregador",
+     "ko": "충전기",
+     "rd": "우 까흐가도르",
+     "ic": "🔌"
+    },
+    {
+     "tl": "a bateria",
+     "w": "bateria",
+     "ko": "배터리",
+     "rd": "아 바떼리아",
+     "ic": "🔋"
+    },
+    {
+     "tl": "a urgência",
+     "w": "urgência",
+     "ko": "응급실",
+     "rd": "아 우르젱씨아",
+     "ic": "🚑"
+    },
+    {
+     "tl": "o número",
+     "w": "número",
+     "ko": "번호",
+     "rd": "우 누메루",
+     "ic": "🔢"
+    }
+   ]
+  }
+ ]
+}

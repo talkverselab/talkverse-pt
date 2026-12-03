@@ -8,7 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// 이용권 잠금 경계(PAYWALL_SPEC §2·§5): 1단계 열림 · 2단계 잠김 · 이용권 있으면 열림.
 void main() {
   final svc = CurriculumService.instance;
-  Dialogue d(String region) => Dialogue.fromJson({'id': 'x_$region', 'region': region, 'turns': []});
+  Dialogue d(String region, {bool free = false}) => Dialogue.fromJson({'id': 'x_$region', 'region': region, 'free': free, 'turns': []});
 
   setUp(() async {
     SharedPreferences.setMockInitialValues({});
@@ -26,12 +26,12 @@ void main() {
   });
   tearDown(() => svc.applyPlan(const {'rev': 0, 'stages': []}));
 
-  test('이용권 없음: 1단계·R0·R1·문법 1~2·언어감각 S1~S5만 열림', () {
+  test('이용권 없음: 1단계·free 편·옛 이야기·문법 1~2·언어감각 S1~S5만 열림', () {
     expect(Access.stageOpen('1'), isTrue);
     expect(Access.stageOpen('2'), isFalse);
     expect(Access.stageOpen('3'), isFalse);
-    expect(Access.dialogueOpen(d('R0')), isTrue);
-    expect(Access.dialogueOpen(d('R1')), isTrue);
+    expect(Access.dialogueOpen(d('R0')), isFalse); // 12-03 vi 기준: 편 파일의 free 만 무료
+    expect(Access.dialogueOpen(d('R1', free: true)), isTrue);
     expect(Access.dialogueOpen(d('L1')), isTrue);
     expect(Access.dialogueOpen(d('R2')), isFalse);
     expect(Access.dialogueOpen(d('R5')), isFalse);

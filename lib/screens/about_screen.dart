@@ -1,17 +1,28 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
-import '../core/level_label.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/script_sync.dart';
 import '../widgets/spanish_decor.dart';
-import 'word_freq_screen.dart' show kCapPctBr, kCapPctPt, kCliffsBr, kCliffsPt, kWordCap;
 
-/// 앱 소개 — 이 앱의 뼈대인 **절벽구간**을 설명한다(일본어앱 about_screen 이식, 2026-11-07).
-/// 1. 유럽판 기준  2. 브라질판 기준  3. 산출 방식  4. 앱에서 쓰는 곳. 숫자 출처 `data/cliff/README.md`.
+/// 앱 소개 — 이 앱의 뼈대인 절벽구간과 다섯 단계(L0~L4)의 뜻을 설명한다(2026-12-03 확정 기준, 베트남어앱 18931a6 이식).
+/// 글과 숫자는 `assets/data/cliff/levels_pt.json`(tools/build_cliff_app_pt.py) — 서버 원고(ScriptSync)로도 받아 새 빌드 없이 고친다.
+/// 글은 tr() 로 감싸 표시 언어 사전에 있으면 옮긴 글을 보이고, 없으면(서버에서 바뀐 글) 한국어 그대로.
 /// 공개 저장소 규칙: 말뭉치 제공처·작품 이름은 적지 않는다.
-class AboutScreen extends StatelessWidget {
+class AboutScreen extends StatefulWidget {
   const AboutScreen({super.key});
+
+  @override
+  State<AboutScreen> createState() => _AboutScreenState();
+}
+
+const _levelColors = [AppColors.beni, AppColors.lusa, AppColors.mar, AppColors.oliva, AppColors.irregular];
+
+class _AboutScreenState extends State<AboutScreen> {
+  late final Future<Map<String, dynamic>> _doc = ScriptSync.instance.load('cliff/levels_pt.json').then((s) => jsonDecode(s) as Map<String, dynamic>);
 
   @override
   Widget build(BuildContext context) {
@@ -27,30 +38,41 @@ class AboutScreen extends StatelessWidget {
           ],
         ),
       ),
-      body: ListView(
-        padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
-        children: [
-          _Lead(text: tr('포르투갈 영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 처음 55개 단어가 대사의 55%를 차지하고, 656개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0A~L3)을 나눕니다.')),
-          const SizedBox(height: 18),
-          _H(tr('1. 유럽판 기준')),
-          _CliffTable(cliffs: kCliffsPt, cap: kWordCap, capPct: kCapPctPt, note: tr('기본형 1개 = 단어 1개. L3 은 2,000위에서 끊습니다(누적 88.5%). 지금 앱의 단어·회화는 유럽판입니다.')),
-          const SizedBox(height: 18),
-          _H(tr('2. 브라질판 기준')),
-          _CliffTable(cliffs: kCliffsBr, cap: kWordCap, capPct: kCapPctBr, note: tr('같은 공식으로 브라질 제작 작품만 따로 셌습니다(2,000위 누적 88.2%). 브라질판 학습 자료는 준비 중입니다.')),
-          const SizedBox(height: 18),
-          _H(tr('3. 산출 방식')),
-          _Para(tr('말뭉치 — 포르투갈에서 제작한 영화·드라마의 대사 자막 181편(작품당 1판, 97만 토큰), 브라질에서 제작한 작품 115편(63만 토큰). 문장부호·숫자는 뺐습니다.')),
-          _Para(tr('빈도 — 각 단어의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.')),
-          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝. 80% 밖은 L3. 이 네 비율은 Talkverse 19개 언어 공통 기준입니다(2026-11-03).')),
-          const SizedBox(height: 18),
-          _H(tr('4. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — L0A→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 이 앱의 회화에 나오지만 2,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.')),
-          _Para(tr('회화 — 문장의 밑줄 친 말을 누르면 단어창이 열립니다.')),
-          const SizedBox(height: 24),
-          const BrushDivider(),
-          const SizedBox(height: 10),
-          Center(child: Text(tr('절벽 v2 · 2026-11-03'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, letterSpacing: 2))),
-        ],
+      body: FutureBuilder<Map<String, dynamic>>(
+        future: _doc,
+        builder: (context, snap) {
+          final d = snap.data;
+          if (d == null) {
+            return snap.hasError
+                ? Center(child: Text(tr('소개 글을 불러오지 못했습니다.'), style: const TextStyle(color: AppColors.muted)))
+                : const Center(child: CircularProgressIndicator(color: AppColors.beni));
+          }
+          final levels = (d['levels'] as List).cast<Map<String, dynamic>>();
+          final br = d['br'] as Map<String, dynamic>?;
+          return ListView(
+            padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
+            children: [
+              _Lead(tr(d['lead'] as String)),
+              const SizedBox(height: 18),
+              _H(tr('1. 다섯 단계')),
+              for (var i = 0; i < levels.length; i++) _LevelCard(levels[i], _levelColors[i % _levelColors.length]),
+              const SizedBox(height: 12),
+              _H(tr('2. 절벽구간')),
+              _CliffTable(levels, d['cap'] as int),
+              if (br != null) ...[const SizedBox(height: 8), _P(tr(br['note'] as String))],
+              const SizedBox(height: 18),
+              _H(tr('3. 어떻게 나눴나')),
+              for (final t in (d['method'] as List)) _P(tr(t as String)),
+              const SizedBox(height: 18),
+              _H(tr('4. 앱에서 쓰는 곳')),
+              for (final t in (d['use'] as List)) _P(tr(t as String)),
+              const SizedBox(height: 24),
+              const BrushDivider(),
+              const SizedBox(height: 10),
+              Center(child: Text(tr('절벽구간 확정 · 2026-12-03'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, letterSpacing: 2))),
+            ],
+          );
+        },
       ),
     );
   }
@@ -58,7 +80,7 @@ class AboutScreen extends StatelessWidget {
 
 class _Lead extends StatelessWidget {
   final String text;
-  const _Lead({required this.text});
+  const _Lead(this.text);
   @override
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsets.all(16),
@@ -77,9 +99,9 @@ class _H extends StatelessWidget {
       );
 }
 
-class _Para extends StatelessWidget {
+class _P extends StatelessWidget {
   final String text;
-  const _Para(this.text);
+  const _P(this.text);
   @override
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.only(bottom: 8),
@@ -87,28 +109,54 @@ class _Para extends StatelessWidget {
       );
 }
 
-/// 구간표 — 5줄(R1~R5): 순위 범위 · 개수 · 누적 %. 막대는 구간 등폭 5칸.
-class _CliffTable extends StatelessWidget {
-  final List<int> cliffs; // R1~R4 끝 순위
-  final int cap; // R5 끝
-  final double capPct; // cap 위 누적 %
-  final String note;
-  const _CliffTable({required this.cliffs, required this.cap, required this.capPct, required this.note});
+String _n(int v) => v.toString().replaceAllMapped(RegExp(r'(\d)(?=(\d{3})+$)'), (m) => '${m[1]},');
 
-  static const _pct = [55, 60, 70, 80];
-  static const _colors = [AppColors.beni, AppColors.beniLight, AppColors.kinDeep, AppColors.matcha, AppColors.muted];
+/// 단계 카드: 이름표 · 뜻 · 형식 · 어떤 낱말인가 · 보기.
+class _LevelCard extends StatelessWidget {
+  final Map<String, dynamic> lv;
+  final Color color;
+  const _LevelCard(this.lv, this.color);
+
+  @override
+  Widget build(BuildContext context) => Container(
+        key: ValueKey('about-level-${lv['key']}'),
+        margin: const EdgeInsets.only(bottom: 10),
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(
+          color: Color.alphaBlend(color.withValues(alpha: 0.05), AppColors.washi),
+          border: Border.all(color: AppColors.line),
+          borderRadius: BorderRadius.circular(10),
+        ),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
+              decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(4)),
+              child: Text(lv['key'] as String, style: const TextStyle(color: AppColors.washi, fontSize: 12, fontWeight: FontWeight.w800)),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(tr(lv['meaning'] as String), style: const TextStyle(color: AppColors.sumi, fontSize: 14.5, fontWeight: FontWeight.w800, height: 1.35)),
+            ),
+          ]),
+          const SizedBox(height: 8),
+          Text(tr(lv['form'] as String), style: TextStyle(color: color, fontSize: 12.5, fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          Text(tr(lv['feature'] as String), style: const TextStyle(color: AppColors.sumiLight, fontSize: 13, height: 1.5)),
+          const SizedBox(height: 6),
+          Text(lv['examples'] as String, style: const TextStyle(color: AppColors.muted, fontSize: 12.5, height: 1.4)),
+        ]),
+      );
+}
+
+/// 구간표: 막대(낱말 수 비례) + 단계 · 순위 범위 · 낱말 수 · 누적 %.
+class _CliffTable extends StatelessWidget {
+  final List<Map<String, dynamic>> levels;
+  final int cap;
+  const _CliffTable(this.levels, this.cap);
 
   @override
   Widget build(BuildContext context) {
-    final unit = tr('어');
-    final rows = <(String, String, String, String)>[];
-    var prev = 0;
-    for (var i = 0; i < 4; i++) {
-      final end = cliffs[i];
-      rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${_pct[i]}%'));
-      prev = end;
-    }
-    rows.add((kCliffNames[4], '${prev + 1}-$cap', '${cap - prev}$unit', '$capPct%'));
     return Container(
       decoration: BoxDecoration(border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(8)),
       child: Column(
@@ -117,18 +165,19 @@ class _CliffTable extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 6),
             child: Row(
               children: [
-                for (var i = 0; i < 5; i++)
+                for (var i = 0; i < levels.length; i++)
                   Expanded(
+                    flex: ((levels[i]['words'] as int) ~/ 10).clamp(4, 1000),
                     child: Container(
                       height: 10,
-                      margin: EdgeInsets.only(right: i < 4 ? 2 : 0),
-                      decoration: BoxDecoration(color: _colors[i], borderRadius: BorderRadius.circular(2)),
+                      margin: EdgeInsets.only(right: i < levels.length - 1 ? 2 : 0),
+                      decoration: BoxDecoration(color: _levelColors[i % _levelColors.length], borderRadius: BorderRadius.circular(2)),
                     ),
                   ),
               ],
             ),
           ),
-          for (var i = 0; i < rows.length; i++)
+          for (var i = 0; i < levels.length; i++)
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
               decoration: BoxDecoration(border: Border(top: BorderSide(color: AppColors.line, width: i == 0 ? 0 : 0.6))),
@@ -138,19 +187,30 @@ class _CliffTable extends StatelessWidget {
                     width: 30,
                     padding: const EdgeInsets.symmetric(vertical: 2),
                     alignment: Alignment.center,
-                    decoration: BoxDecoration(color: _colors[i], borderRadius: BorderRadius.circular(2)),
-                    child: Text(rows[i].$1, style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
+                    decoration: BoxDecoration(color: _levelColors[i % _levelColors.length], borderRadius: BorderRadius.circular(2)),
+                    child: Text(levels[i]['key'] as String, style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
                   ),
                   const SizedBox(width: 10),
-                  Expanded(child: Text(rows[i].$2, style: const TextStyle(color: AppColors.sumi, fontSize: 13, fontWeight: FontWeight.w700))),
-                  SizedBox(width: 64, child: Text(rows[i].$3, textAlign: TextAlign.right, style: const TextStyle(color: AppColors.sumiLight, fontSize: 12))),
-                  SizedBox(width: 72, child: Text(trf('누적 {0}', [rows[i].$4]), textAlign: TextAlign.right, style: const TextStyle(color: AppColors.sumi, fontSize: 12, fontWeight: FontWeight.w700))),
+                  Expanded(
+                    child: Text(trf('{0}-{1}위', [_n(levels[i]['from'] as int), _n(levels[i]['to'] as int)]),
+                        style: const TextStyle(color: AppColors.sumi, fontSize: 13, fontWeight: FontWeight.w700)),
+                  ),
+                  SizedBox(
+                    width: 64,
+                    child: Text(trf('{0}개', [_n(levels[i]['words'] as int)]), textAlign: TextAlign.right, style: const TextStyle(color: AppColors.sumiLight, fontSize: 12)),
+                  ),
+                  SizedBox(
+                    width: 84,
+                    child: Text(trf('누적 {0}', ['${levels[i]['cum']}%']),
+                        textAlign: TextAlign.right, style: const TextStyle(color: AppColors.sumi, fontSize: 12, fontWeight: FontWeight.w700)),
+                  ),
                 ],
               ),
             ),
           Padding(
             padding: const EdgeInsets.fromLTRB(12, 6, 12, 12),
-            child: Text(note, style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, height: 1.5)),
+            child: Text(trf('누적은 그 단계까지 익히면 대사에서 아는 낱말의 비율입니다. 학습 범위는 {0}개까지입니다.', [_n(cap)]),
+                style: const TextStyle(color: AppColors.sumiLight, fontSize: 11, height: 1.5)),
           ),
         ],
       ),

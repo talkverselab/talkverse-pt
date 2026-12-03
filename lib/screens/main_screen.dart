@@ -15,7 +15,9 @@ import 'dialogue_screen.dart';
 import 'episode_screen.dart';
 import 'grammar_lesson_screen.dart';
 import 'profile_screen.dart';
-import 'pt_sounds_screen.dart';
+import 'appendix_screen.dart';
+import 'dialogue_level_screen.dart';
+import 'pt_letters_screen.dart';
 import 'sentence_flashcard_screen.dart';
 import 'speaking_practice_screen.dart';
 import 'progress_screen.dart';
@@ -400,15 +402,21 @@ class _MenuGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final sections = <(String, List<_MenuItem>)>[
-      (tr('기초'), [
-        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('200문장 · 하루 20문장'), badge: 'L0', color: AppColors.beni,
-          builder: (_) => const L0CourseScreen()),
-        _MenuItem(label: tr('문자와 발음'), sub: tr('알파벳·비모음·약화'), badge: 'Ãã', color: AppColors.er,
-          builder: (_) => const PtSoundsScreen()),
-      ]),
-      (tr('문법'), [
-        _MenuItem(label: tr('언어감각 익히기'), sub: tr('대화 통째로 외우기 · 10급'), badge: '🧠', color: AppColors.beni,
+      // 정규과정(vi af2e4ad, 사용자 pt 창 12-03 「지금 vi 대로」): 언어감각 익히기 → L0~L4 를 차례로 → 절벽 단어
+      (tr('정규과정'), [
+        _MenuItem(label: tr('언어감각 익히기'), sub: tr('매일 읽으세요'), badge: '🧠', color: AppColors.beni,
           builder: (_) => const SenseCourseScreen()),
+        _MenuItem(label: tr('L0 · 화자들이 가장 많이 쓰는 문장'), sub: tr('200문장 · 상황 17묶음'), badge: 'L0', color: AppColors.beni,
+          builder: (_) => const L0CourseScreen()),
+        for (final lv in DialogueLevel.all)
+          _MenuItem(label: tr(lv.title), sub: tr(lv.sub), badge: lv.code, color: AppColors.beniLight,
+            builder: (_) => DialogueLevelScreen(level: lv)),
+        _MenuItem(label: tr('절벽 단어 L0~L4'), sub: tr('L0~L4 · 2,063낱말'), badge: 'F', color: AppColors.lusa,
+          builder: (_) => const WordFreqScreen()),
+      ]),
+      (tr('기초'), [
+        _MenuItem(label: tr('글자와 발음'), sub: tr('글자 띠 · 입 모양 · 예시 낱말'), badge: 'Ãã', color: AppColors.er,
+          builder: (_) => const PtLettersScreen()),
         _MenuItem(label: tr('문법'), sub: 'Gramática', badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
         // 동사 활용(verbs_core.json 0개)·성·수(준비 중) 는 내용이 찰 때까지 메뉴에서 숨김 — 통합 앱 심사(11-23)에 빈 화면이 보이지 않게(11-22)
@@ -426,8 +434,6 @@ class _MenuGrid extends StatelessWidget {
             builder: (_) => const CustomScriptScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: tr('L0A~L3 · 2,000어'), badge: 'F', color: AppColors.lusa,
-          builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('단어 퀴즈'), sub: tr('3단계 · 4지선다 10문제'), badge: 'Q', color: AppColors.irregular,
           builder: (_) => const WordQuizHome()),
         _MenuItem(label: tr('단어'), sub: 'Vocabulário', badge: 'W', color: AppColors.oliva,
@@ -442,6 +448,8 @@ class _MenuGrid extends StatelessWidget {
       (tr('참고'), [
         _MenuItem(label: tr('청크 검색'), sub: 'Pesquisa', badge: '🔍', color: AppColors.gualdaDeep,
           builder: (_) => const ChunkSearchScreen()),
+        _MenuItem(label: tr('부록'), sub: tr('키보드 연습 · 여행 포르투갈어'), badge: '📎', color: AppColors.tinta,
+          builder: (_) => const AppendixScreen()),
       ]),
     ];
 

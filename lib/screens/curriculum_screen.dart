@@ -79,7 +79,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where(Access.dialogueOpen).toList(); // 잠긴 편은 빼고(vi cec7ff7)
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -282,7 +282,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where(Access.dialogueOpen).toList(); // 잠긴 편은 빼고(vi cec7ff7)
     final lv = _st.level!;
     return [
       Row(children: [
@@ -313,9 +313,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id)) ? _exam : null, // 지금 열 수 있는 편을 모두 연습했으면
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passPercent]) : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id)) ? trf('코스 시험 보기 ({0}% 이상 통과)', [_svc.passPercent]) : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
@@ -450,7 +450,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   @override
   void initState() {
     super.initState();
-    Usage.dialogue(d.id); // 열람 기록 — 커리큘럼으로 연 편도 같은 편 id(잠긴 단계는 고를 수 없음)
+    if (Access.dialogueOpen(d)) Usage.dialogue(d.id); // 열람 기록 — 잠긴 편은 남기지 않는다(12-03 uk: 잠금은 편을 여는 화면에서)
   }
 
   @override
@@ -495,6 +495,33 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // 편 잠금은 편을 여는 화면에서(12-03 uk — 커리큘럼 1단계가 free 라도 편 파일의 free 가 아니면 잠김)
+    if (!Access.dialogueOpen(d)) {
+      return Scaffold(
+        backgroundColor: AppColors.washi,
+        appBar: AppBar(title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(28),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const LockIcon(size: 40),
+              const SizedBox(height: 12),
+              Text(tr('이용권으로 열리는 회화예요'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+              const SizedBox(height: 6),
+              Text(tr('L1 절반과 L2~L4 다섯 편씩은 무료예요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+              const SizedBox(height: 18),
+              FilledButton(
+                onPressed: () async {
+                  await Access.unlock(context, false);
+                  if (mounted) setState(() {});
+                },
+                child: Text(tr('이용권 보기')),
+              ),
+            ]),
+          ),
+        ),
+      );
+    }
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

@@ -64,11 +64,16 @@ flutter:
     - assets/curriculum_pt.json
     - assets/data/dialogues/
     - assets/data/pt-PT/dialogues/
+    - assets/data/pt-PT/episode_intro.json
     - assets/data/freq/
+    - assets/data/cliff/
     - assets/data/grammar/
     - assets/data/sentences/
     - assets/data/vocab/
+    - assets/data/wordsets/
     - assets/images/ipa/
+    - assets/data/alphabet/
+    - assets/images/articulation/
 
 flutter_launcher_icons:
   android: true
