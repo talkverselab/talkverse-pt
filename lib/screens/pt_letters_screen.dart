@@ -1,6 +1,7 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../core/embed_env.dart';

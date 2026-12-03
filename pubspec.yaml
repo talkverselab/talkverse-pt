@@ -71,6 +71,7 @@ flutter:
     - assets/data/sentences/
     - assets/data/vocab/
     - assets/data/wordsets/
+    - assets/data/i18n/
     - assets/images/ipa/
     - assets/data/alphabet/
     - assets/images/articulation/

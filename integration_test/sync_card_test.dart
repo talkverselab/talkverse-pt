@@ -36,7 +36,7 @@ void main() {
     appDb = AppDatabase();
     await SeedLoader(appDb).seedIfNeeded();
     await KoReadingPrefs.load();
-    await AppLangPrefs.load();
+    await UiLang.set('ko'); // 처음 켤 때의 화면 언어 고르기를 건너뛴다
     await Entitlement.load();
     await LearnerPrefs.load();
     await AchievementService.instance.load();

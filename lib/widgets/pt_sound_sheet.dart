@@ -1,7 +1,8 @@
 import '../core/embed_env.dart';
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
 import '../core/platform.dart';

@@ -10,6 +10,7 @@ import 'data/entitlement.dart';
 import 'data/purchase.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
 import 'services/ko_reading.dart';
@@ -40,7 +41,6 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
   await Entitlement.load();
   await LearnerPrefs.load();
   await AchievementService.instance.load();
@@ -66,6 +66,7 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await sync.timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다(vi d0b2495)
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -86,11 +87,11 @@ class PortugueseUniverseApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    // 화면 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감) — const 화면까지 새 언어로.
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
-        key: ValueKey(lang),
+        key: ValueKey('app-$lang'),
         title: tr('포르투갈어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -105,7 +106,13 @@ class PortugueseUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 단독 앱을 처음 켜면 화면 언어부터 고른다(2026-12-03). 고르면 UiLang.notifier 가 앱을 다시 그려 아래로 간다.
+        // 통합 앱(Talkverse)은 언어를 앱 쪽에서 정하므로 여기서 묻지 않는다 — 프로필 · 설정에서 바꿀 수 있다.
+        home: !embedded && !UiLang.chosen
+            ? UiLangSelectScreen(onDone: () {})
+            : syncFirst
+                ? const SyncScreen(next: MainScreen())
+                : const MainScreen(),
       ),
     );
   }

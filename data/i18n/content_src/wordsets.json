@@ -1,0 +1,582 @@
+[
+{
+"ko": "공항·비행기"
+},
+{
+"ko": "항공편",
+"pt": "o voo"
+},
+{
+"ko": "표 · 티켓",
+"pt": "o bilhete"
+},
+{
+"ko": "여행 가방",
+"pt": "a mala"
+},
+{
+"ko": "배낭",
+"pt": "a mochila"
+},
+{
+"ko": "탑승구",
+"pt": "a porta de embarque"
+},
+{
+"ko": "탑승권",
+"pt": "o cartão de embarque"
+},
+{
+"ko": "세관",
+"pt": "a alfândega"
+},
+{
+"ko": "자리 · 좌석",
+"pt": "o lugar"
+},
+{
+"ko": "창문 · 창가",
+"pt": "a janela"
+},
+{
+"ko": "지연 · 늦어짐",
+"pt": "o atraso"
+},
+{
+"ko": "화장실",
+"pt": "a casa de banho"
+},
+{
+"ko": "카트",
+"pt": "o carrinho"
+},
+{
+"ko": "교통"
+},
+{
+"ko": "지하철",
+"pt": "o metro"
+},
+{
+"ko": "트램 (노면 전차)",
+"pt": "o elétrico"
+},
+{
+"ko": "노선",
+"pt": "a linha"
+},
+{
+"ko": "시간표",
+"pt": "o horário"
+},
+{
+"ko": "카드 (교통카드)",
+"pt": "o cartão"
+},
+{
+"ko": "왕복",
+"pt": "ida e volta"
+},
+{
+"ko": "편도",
+"pt": "só ida"
+},
+{
+"ko": "통행료",
+"pt": "a portagem"
+},
+{
+"ko": "주차장",
+"pt": "o estacionamento"
+},
+{
+"ko": "길 찾기"
+},
+{
+"ko": "거리 · 길",
+"pt": "a rua"
+},
+{
+"ko": "큰길 · 대로",
+"pt": "a avenida"
+},
+{
+"ko": "작은 광장",
+"pt": "o largo"
+},
+{
+"ko": "모퉁이",
+"pt": "a esquina"
+},
+{
+"ko": "오른쪽으로",
+"pt": "à direita"
+},
+{
+"ko": "왼쪽으로",
+"pt": "à esquerda"
+},
+{
+"ko": "앞으로 · 똑바로",
+"pt": "em frente"
+},
+{
+"ko": "신호등",
+"pt": "o semáforo"
+},
+{
+"ko": "횡단보도",
+"pt": "a passadeira"
+},
+{
+"ko": "전망대",
+"pt": "o miradouro"
+},
+{
+"ko": "시내 · 중심가",
+"pt": "o centro"
+},
+{
+"ko": "주소",
+"pt": "a morada"
+},
+{
+"ko": "돌다 (방향을 꺾다)",
+"pt": "virar"
+},
+{
+"ko": "숙소"
+},
+{
+"ko": "예약",
+"pt": "a reserva"
+},
+{
+"ko": "방 · 객실",
+"pt": "o quarto"
+},
+{
+"ko": "샤워",
+"pt": "o duche"
+},
+{
+"ko": "수건",
+"pt": "a toalha"
+},
+{
+"ko": "프런트",
+"pt": "a receção"
+},
+{
+"ko": "층",
+"pt": "o andar"
+},
+{
+"ko": "에어컨",
+"pt": "o ar condicionado"
+},
+{
+"ko": "와이파이",
+"pt": "o wi-fi"
+},
+{
+"ko": "비밀번호",
+"pt": "a palavra-passe"
+},
+{
+"ko": "베개",
+"pt": "a almofada"
+},
+{
+"ko": "헤어드라이어",
+"pt": "o secador"
+},
+{
+"ko": "콘센트",
+"pt": "a tomada"
+},
+{
+"ko": "금고",
+"pt": "o cofre"
+},
+{
+"ko": "카페·빵집"
+},
+{
+"ko": "커피 (에스프레소)",
+"pt": "o café"
+},
+{
+"ko": "에스프레소 (리스본 말)",
+"pt": "a bica"
+},
+{
+"ko": "우유를 많이 넣은 커피",
+"pt": "o galão"
+},
+{
+"ko": "카페라테",
+"pt": "a meia de leite"
+},
+{
+"ko": "탄산수",
+"pt": "a água com gás"
+},
+{
+"ko": "주스",
+"pt": "o sumo"
+},
+{
+"ko": "에그타르트",
+"pt": "o pastel de nata"
+},
+{
+"ko": "토스트",
+"pt": "a torrada"
+},
+{
+"ko": "샌드위치",
+"pt": "a sandes"
+},
+{
+"ko": "크루아상",
+"pt": "o croissant"
+},
+{
+"ko": "설탕",
+"pt": "o açúcar"
+},
+{
+"ko": "빵집 · 제과점",
+"pt": "a pastelaria"
+},
+{
+"ko": "야외 테이블",
+"pt": "a esplanada"
+},
+{
+"ko": "잔 · 컵",
+"pt": "o copo"
+},
+{
+"ko": "테이블",
+"pt": "a mesa"
+},
+{
+"ko": "메뉴판",
+"pt": "a ementa"
+},
+{
+"ko": "오늘의 요리",
+"pt": "o prato do dia"
+},
+{
+"ko": "팁",
+"pt": "a gorjeta"
+},
+{
+"ko": "종업원",
+"pt": "o empregado"
+},
+{
+"ko": "생선",
+"pt": "o peixe"
+},
+{
+"ko": "닭고기",
+"pt": "o frango"
+},
+{
+"ko": "밥 · 쌀",
+"pt": "o arroz"
+},
+{
+"ko": "샐러드",
+"pt": "a salada"
+},
+{
+"ko": "디저트",
+"pt": "a sobremesa"
+},
+{
+"ko": "대구 (바칼랴우)",
+"pt": "o bacalhau"
+},
+{
+"ko": "문어",
+"pt": "o polvo"
+},
+{
+"ko": "해산물",
+"pt": "o marisco"
+},
+{
+"ko": "포크",
+"pt": "o garfo"
+},
+{
+"ko": "쇼핑·돈"
+},
+{
+"ko": "슈퍼마켓",
+"pt": "o supermercado"
+},
+{
+"ko": "센트",
+"pt": "o cêntimo"
+},
+{
+"ko": "현금인출기 (ATM)",
+"pt": "o multibanco"
+},
+{
+"ko": "신용카드",
+"pt": "o cartão de crédito"
+},
+{
+"ko": "거스름돈",
+"pt": "o troco"
+},
+{
+"ko": "봉투 · 봉지",
+"pt": "o saco"
+},
+{
+"ko": "영수증",
+"pt": "o recibo"
+},
+{
+"ko": "크기 · 사이즈",
+"pt": "o tamanho"
+},
+{
+"ko": "입어 보다 · 해 보다",
+"pt": "experimentar"
+},
+{
+"ko": "세일",
+"pt": "os saldos"
+},
+{
+"ko": "기념품",
+"pt": "a lembrança"
+},
+{
+"ko": "열린 (영업 중)",
+"pt": "aberto"
+},
+{
+"ko": "닫힌 (영업 끝)",
+"pt": "fechado"
+},
+{
+"ko": "관광·바다"
+},
+{
+"ko": "성당 · 교회",
+"pt": "a igreja"
+},
+{
+"ko": "입구 · 입장",
+"pt": "a entrada"
+},
+{
+"ko": "가이드 투어",
+"pt": "a visita guiada"
+},
+{
+"ko": "관광 안내소",
+"pt": "o posto de turismo"
+},
+{
+"ko": "아줄레주 (장식 타일)",
+"pt": "o azulejo"
+},
+{
+"ko": "파두 (포르투갈 노래)",
+"pt": "o fado"
+},
+{
+"ko": "해 · 햇볕",
+"pt": "o sol"
+},
+{
+"ko": "선크림",
+"pt": "o protetor solar"
+},
+{
+"ko": "선글라스",
+"pt": "os óculos de sol"
+},
+{
+"ko": "공원 · 정원",
+"pt": "o jardim"
+},
+{
+"ko": "경치",
+"pt": "a vista"
+},
+{
+"ko": "해 질 녘",
+"pt": "o pôr do sol"
+},
+{
+"ko": "시간·날씨"
+},
+{
+"ko": "아침 · 오전",
+"pt": "a manhã"
+},
+{
+"ko": "밤 · 저녁",
+"pt": "a noite"
+},
+{
+"ko": "날 · 낮",
+"pt": "o dia"
+},
+{
+"ko": "주 · 일주일",
+"pt": "a semana"
+},
+{
+"ko": "시 · 시간",
+"pt": "a hora"
+},
+{
+"ko": "날씨 · 시간",
+"pt": "o tempo"
+},
+{
+"ko": "추위",
+"pt": "o frio"
+},
+{
+"ko": "우산",
+"pt": "o guarda-chuva"
+},
+{
+"ko": "건강·도움"
+},
+{
+"ko": "아픔 · 통증",
+"pt": "a dor"
+},
+{
+"ko": "두통",
+"pt": "a dor de cabeça"
+},
+{
+"ko": "알레르기",
+"pt": "a alergia"
+},
+{
+"ko": "보험",
+"pt": "o seguro"
+},
+{
+"ko": "대사관",
+"pt": "a embaixada"
+},
+{
+"ko": "살려 주세요!",
+"pt": "Socorro!"
+},
+{
+"ko": "길을 잃은",
+"pt": "perdido"
+},
+{
+"ko": "도둑맞은",
+"pt": "roubado"
+},
+{
+"ko": "휴대폰",
+"pt": "o telemóvel"
+},
+{
+"ko": "충전기",
+"pt": "o carregador"
+},
+{
+"ko": "배터리",
+"pt": "a bateria"
+},
+{
+"ko": "응급실",
+"pt": "a urgência"
+},
+{
+"ko": "번호",
+"pt": "o número"
+},
+{
+"ko": "인사·기본"
+},
+{
+"ko": "안녕(만날 때)"
+},
+{
+"ko": "안녕히"
+},
+{
+"ko": "아니요"
+},
+{
+"ko": "고마워요"
+},
+{
+"ko": "천만에요"
+},
+{
+"ko": "미안해요"
+},
+{
+"ko": "좋은 아침"
+},
+{
+"ko": "잘 자"
+},
+{
+"ko": "곧 봐"
+},
+{
+"ko": "음식·카페"
+},
+{
+"ko": "맛있다"
+},
+{
+"ko": "배고프다"
+},
+{
+"ko": "이동·장소"
+},
+{
+"ko": "오른쪽"
+},
+{
+"ko": "직진"
+},
+{
+"ko": "표"
+},
+{
+"ko": "사람·감정"
+},
+{
+"ko": "기쁘다"
+},
+{
+"ko": "슬프다"
+},
+{
+"ko": "피곤하다"
+},
+{
+"ko": "예쁘다"
+},
+{
+"ko": "다정하다"
+}
+]
