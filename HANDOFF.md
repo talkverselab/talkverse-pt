@@ -3,6 +3,14 @@
 기준 = `~/talkverse/VI_STANDARD.md`·`~/talkverse/NOTICES.md`·이 파일. 저장소의 CLAUDE.md 는 12-02 밤 사용자 지시로 지움(새로 만들지 않음).
 
 ## ▶ 12-03 저녁 상태
+## ▶ 12-03 밤 상태
+- 화면 언어 20개(5702773·efa8021): 틀 + 화면 문구 861/863 × 20개 언어. 빌드 39(Zealot KtegX/937·PC 백업, SHA-1 확인). 서버 원고 rev 12(i18n·cliff·L0·여행).
+- **메뉴 전부 Fable 로 다시(사용자 「메뉴전부다시」)**: vi·옛 사전에서 온 문구 목록 = `data/i18n/redo/<코드>.json`. 일부만 끝남(lo·uz·kk·mn·de·fr·it·nl 은 0) — Fable 한도 **12-08 09:00 KST** 까지. 이어 갈 때: 목록의 키 중 efa8021 값과 같은 것만 Fable 로 새로 번역 → `python3 tools/i18n/pack_ui.py` → `script_publish.py --publish` → script_rev 커밋 → uk 에 「메뉴 다시 옮김 — n문구 × 20」.
+- 알려진 문제: 키 `일`(요일 일요일·주제 work)·`어`(낱말 단위·발음표 â)가 겹쳐 번역 언어에서 한쪽이 어긋나 보임(코드에서 키 나누기 필요).
+- 뜻풀이: 원문 4,393줄 8묶음·지침만(a7cab18) — 번역은 나중(Sonnet, 영어 먼저).
+- 새 회화 100편 본문 확정(89 cg·11 c, d73e8b4), 앱에는 아직 안 넣음. 글쓴이 표시 written_by(3856278), 목록 ~/talkverse/train/written_by/pt.tsv. 바꿔쓰기 학습셋 data/train/paraphrase/pt.jsonl.
+- iOS 는 M6 여유 30GB 미만이라 못 올림.
+
 - 커밋됨: 정규과정 vi 방식 앱(41be9e2) — 홈 차례·L0 17묶음·글자와 발음·부록·새 단어/문법 한 장·무료 편 free·편 화면 잠금·코스는 열 수 있는 편만. **빌드 못 함**(M6 여유 6.7GB < 30GB) — 공간 생기면 Android·iOS·Zealot·PC 백업, 그 뒤 script_publish --publish(cliff/·sentences·wordsets 새로 올라감) + script_rev 커밋.
 - 새 회화: 89편 본문 확정(9bb75e1, final/), 남은 L3 27~37 11편은 uk 「젬마 시작」 받고 세 편씩(en → es → pt). ⚠ 12-03 14:35~15:59 걸어 둔 이어 달리기가 차례 없이 돌아 멈춤·uk 보고함 — 이어 달리기를 걸지 말 것.
 - 커버률(확정 본문): L1 95.8 · L2 91.1 · L3 69.7 · L4 18.5% → 아티팩트 갱신함.
