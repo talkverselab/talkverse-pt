@@ -1,0 +1,17 @@
+{
+ "4": {
+  "text": "Moro em Campo de Ourique, ali perto do mercado.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Essa mesma! És {o|a} que pede sempre dois croissants?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Fui apanhad{o|a}! Então, até amanhã.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

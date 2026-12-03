@@ -1,0 +1,27 @@
+{
+ "1": {
+  "text": "Desculpa lá a mensagem estranha de há bocado!",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "2": {
+  "text": "Qual? Só vi letras sem sentido nenhum.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "3": {
+  "text": "Foi o meu gato. Sentou-se em cima do computador.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Escreve melhor do que eu. Mandou-te um coração.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Então diz ao teu gato que gostei muito.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

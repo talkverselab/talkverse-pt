@@ -1,0 +1,22 @@
+{
+ "1": {
+  "text": "Marta, estou feit{o|a}. Perdi as chaves!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Espera aí. Vou ver aqui uma coisa.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Que alívio! Vou já buscá-las.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Traz pão para o jantar. É o preço.",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

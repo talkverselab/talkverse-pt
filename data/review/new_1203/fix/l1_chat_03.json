@@ -1,0 +1,27 @@
+{
+ "2": {
+  "text": "Que giro! Mas… porque é que está assim preto?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "3": {
+  "text": "É de chocolate, claro!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Queres provar? Guardei-te uma fatia.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "7": {
+  "text": "Confessa lá. Queimei o bolo, não queimei?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "Só um bocadinho!",
+  "from": "gemma_edit",
+  "base": 0
+ }
+}

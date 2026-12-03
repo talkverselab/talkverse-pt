@@ -1,0 +1,281 @@
+{
+ "id": "l1_chat_07",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Estás a estudar para o exame de sexta?",
+   "ko": "금요일 시험 공부하고 있어?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Andas a estudar para o teste de sexta?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "andas",
+      "teste"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estás a dar no estudo para o exame de sexta?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "estudar"
+     ],
+     "out": [
+      "estudo"
+     ]
+    }
+   ],
+   "tl": "Andas a estudar para o exame de sexta?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Sexta? Não é para a semana?",
+   "ko": "금요일? 다음 주 아니야?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Sexta? Não é só na próxima semana?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não é para a semana?"
+     ],
+     "out": [
+      "próximo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Sexta? Julgava que era para a semana.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [
+      "Não é para a semana?"
+     ],
+     "out": [
+      "julgar"
+     ]
+    }
+   ],
+   "tl": "Sexta? Não é só para a semana?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Não, é esta sexta. Daqui a dois dias.",
+   "ko": "아니, 이번 금요일. 이틀 뒤야.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não, é já nesta sexta. Faltam dois dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "faltar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não, é esta sexta mesmo. Daqui a dois dias.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Não, é esta sexta mesmo. Daqui a dois dias.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Estou tramad{o|a}. Não estudei nada!",
+   "ko": "나 망했다. 하나도 공부 안 했어!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou lixad{o|a}. Não estudei nadinha!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou tramad{o|a}."
+     ],
+     "out": [
+      "lixado",
+      "nadinha"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Estou feito{o|a}. Não li nada disto!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estou tramad{o|a}.",
+      "estudar"
+     ],
+     "out": [
+      "feitoo"
+     ]
+    }
+   ],
+   "tl": "Estou tramad{o|a}. Não estudei nadinha!",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Calma, calma. Deixa-me ver outra vez.",
+   "ko": "진정, 진정. 다시 한번 볼게.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Calma, não stresses. Deixa-me confirmar.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "confirmar",
+      "stresses"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Relaxa. Deixa-me ver isso bem.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "relaxa"
+     ]
+    }
+   ],
+   "tl": "Calma, calma. Deixa-me ver isso outra vez.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Diz-me que te enganaste, vá lá!",
+   "ko": "네가 잘못 본 거라고 해 줘, 제발!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Diz-me que te confundiste, anda lá!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vá lá"
+     ],
+     "out": [
+      "confundir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Diz-me que foi erro teu, por favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "vá lá"
+     ],
+     "out": [
+      "erro"
+     ]
+    }
+   ],
+   "tl": "Diz-me que te enganaste, vá lá!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Enganei-me. É sexta da próxima semana.",
+   "ko": "내가 잘못 봤어. 다음 주 금요일이야.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Confundi-me. É na sexta da semana que vem.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Enganei-me."
+     ],
+     "out": [
+      "confundir"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Enganei-me. É só na sexta da próxima semana.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Enganei-me. É só na sexta da próxima semana.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Pedro! Quase morri de susto.",
+   "ko": "페드루! 놀라서 죽는 줄 알았잖아.",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pedro! Quase que me dava um ataque.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Quase morri de susto."
+     ],
+     "out": [
+      "ataque"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Pedro! Que susto, quase morri!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Quase morri de susto."
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Pedro! Ai, quase morri de susto!",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

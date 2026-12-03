@@ -1,0 +1,268 @@
+{
+ "id": "l1_chat_05",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "draft": "Marta, estou feit{o|a}. Perdi as chaves!",
+   "ko": "마르타, 나 큰일 났어. 열쇠 잃어버렸어!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Marta, estou lixad{o|a}. Perdi as chaves!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "estou feit{o|a}"
+     ],
+     "out": [
+      "lixado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Marta, estou tramad{o|a}. Perdi as chaves!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "estou feit{o|a}"
+     ],
+     "out": [
+      "tramado"
+     ]
+    }
+   ],
+   "tl": "Marta, estou feit{o|a}. Perdi as chaves!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "draft": "Outra vez? Onde é que estiveste hoje?",
+   "ko": "또? 오늘 어디어디 갔었는데?",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Novamente? Onde é que andaste hoje?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Outra vez?"
+     ],
+     "out": [
+      "novamente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Outra vez? Por onde é que passaste hoje?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Outra vez? Por onde é que passaste hoje?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "draft": "No café, no autocarro e na tua casa.",
+   "ko": "카페, 버스, 그리고 너희 집.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estive no café, no autocarro e na tua casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "No café, depois no autocarro e na tua casa.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Estive no café, no autocarro e na tua casa.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "draft": "Espera aí. Vou ver uma coisa.",
+   "ko": "잠깐만. 뭐 좀 볼게.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Aguenta aí. Vou dar uma vista de olhos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Espera aí."
+     ],
+     "out": [
+      "aguentar",
+      "vista"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Espera um bocado. Vou ver aqui uma coisa.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Espera aí."
+     ],
+     "out": [
+      "bocado"
+     ]
+    }
+   ],
+   "tl": "Espera aí. Vou ver aqui uma coisa.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "draft": "Diz-me que estão aí, por favor!",
+   "ko": "거기 있다고 말해 줘, 제발!",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Diz-me que as tens aí, por favor!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Por favor, diz-me que estão aí!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Diz-me que as tens aí, por favor!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "draft": "Estão no meu sofá. Com o teu gorro.",
+   "ko": "내 소파에 있네. 네 털모자랑 같이.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estão aqui no sofá. Junto com o teu gorro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Estão em cima do sofá, com o teu gorro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cima"
+     ]
+    }
+   ],
+   "tl": "Estão aqui no sofá. Junto com o teu gorro.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "draft": "Que alívio! Vou já buscá-las.",
+   "ko": "아 다행이다! 지금 바로 가지러 갈게.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda bem! Vou já buscá-las.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que alívio!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ufa! Vou agora buscá-las.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que alívio!"
+     ],
+     "out": [
+      "ufa"
+     ]
+    }
+   ],
+   "tl": "Que alívio! Vou já buscá-las.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "draft": "Traz pão para o jantar. É o preço.",
+   "ko": "저녁에 먹을 빵 사 와. 그게 값이야.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Traz pão para o jantar. É a condição.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É o preço."
+     ],
+     "out": [
+      "condição"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Traz pão para o jantar. É o pagamento.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "É o preço."
+     ],
+     "out": [
+      "pagamento"
+     ]
+    }
+   ],
+   "tl": "Traz pão para o jantar. É o preço.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

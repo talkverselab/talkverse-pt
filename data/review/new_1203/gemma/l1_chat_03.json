@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_03",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olha a foto! Fiz um bolo.",
+   "ko": "사진 봐! 케이크 만들었어.",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Que giro! Mas… porque é que está preto?",
+   "ko": "귀엽다! 근데… 왜 까매?",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "É de chocolate, claro!",
+   "ko": "초콜릿 케이크니까 그렇지!",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ah, pois. Parece ótimo.",
+   "ko": "아, 그렇구나. 맛있어 보인다.",
+   "emo": "polite"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Queres provar? Guardei uma fatia para ti.",
+   "ko": "먹어 볼래? 너 주려고 한 조각 남겨 놨어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Hum… se calhar amanhã. Hoje estou chei{o|a}.",
+   "ko": "음… 아마 내일? 오늘은 배불러.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Confessa lá. Queimei o bolo, não foi?",
+   "ko": "솔직히 말해 봐. 나 케이크 태웠지, 그치?",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Só um bocadinho!",
+   "ko": "아주 쪼금!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olha a foto! Fiz um bolo.",
+   "alts": [
+    "Vê a foto! Fiz um bolo.",
+    "Olha aqui! Fiz um bolo."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Que giro! Mas… porque é que está preto?",
+   "alts": [
+    "Que fixe! Mas… porque é que está preto?",
+    "Está giro! Mas… porque é que está assim preto?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "É de chocolate, claro!",
+   "alts": [
+    "É de chocolate, óbvio!",
+    "É de chocolate,ora forcément!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ah, pois. Parece ótimo.",
+   "alts": [
+    "Ah, verdade. Parece ótimo.",
+    "Ah, pois é. Parece ótimo."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Queres provar? Guardei uma fatia para ti.",
+   "alts": [
+    "Queres experimentar? Guardei-te uma fatia.",
+    "Queres provar? Deixei-te uma fatia."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Hum… se calhar amanhã. Hoje estou chei{o|a}.",
+   "alts": [
+    "Hum… talvez amanhã. Hoje estou chei{o|a}.",
+    "Hum… amanhã se calhar. Hoje estou chei{o|a}."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Confessa lá. Queimei o bolo, não foi?",
+   "alts": [
+    "Diz a verdade. Queimei o bolo, não foi?",
+    "Confessa lá. O bolo ficou queimado, não ficou?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Só um bocadinho!",
+   "alts": [
+    "Só um pouco!",
+    "Só um nadinha!"
+   ]
+  }
+ ],
+ "sec": 358
+}

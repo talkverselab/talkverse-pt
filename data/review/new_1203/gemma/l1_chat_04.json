@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_04",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Então, praia amanhã às dez?",
+   "ko": "그럼 내일 열 시에 바다?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Já viste o tempo? Vai chover bué.",
+   "ko": "날씨 봤어? 비 엄청 온대.",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Tanto faz. Levo o guarda-chuva.",
+   "ko": "상관없어. 우산 챙길게.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Guarda-chuva na praia? Estás maluco?",
+   "ko": "바닷가에서 우산? 너 미쳤어?",
+   "emo": "surprised"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Um bocadinho. Mas a praia vazia é fixe.",
+   "ko": "조금. 근데 텅 빈 바다 멋있잖아.",
+   "emo": "amused"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "E o frio? Tu odeias o frio.",
+   "ko": "추운 건? 너 추운 거 싫어하잖아.",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Pois… tens razão. Café em casa, então?",
+   "ko": "하긴… 네 말이 맞다. 그럼 집에서 커피?",
+   "emo": "gentle"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Combinado! Eu levo os bolos.",
+   "ko": "좋아! 빵은 내가 가져갈게.",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Então, praia amanhã às dez?",
+   "alts": [
+    "Então, vamos à praia amanhã às dez?",
+    "Tudo certo para a praia amanhã às dez?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Já viste o tempo? Vai chover bué.",
+   "alts": [
+    "Já viste a previsão? Vai chover imenso.",
+    "Viste o tempo? Vai chover totil."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Tanto faz. Levo o guarda-chuva.",
+   "alts": [
+    "Para mim é igual. Levo o guarda-chuva.",
+    "Não faz diferença. Levo o guarda-chuva."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Guarda-chuva na praia? Estás maluco?",
+   "alts": [
+    "Um guarda-chuva na praia? Ficaste maluco?",
+    "Guarda-chuva na praia? Estás doido?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Um bocadinho. Mas a praia vazia é fixe.",
+   "alts": [
+    "Só um pouco. Mas a praia vazia é brutal.",
+    "Um bocado. Mas a praia vazia é porreira."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "E o frio? Tu odeias o frio.",
+   "alts": [
+    "E o frio? Tu não suportas o frio.",
+    "E quanto ao frio? Tu detestas o frio."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Pois… tens razão. Café em casa, então?",
+   "alts": [
+    "É verdade... tens razão. Café em casa, então?",
+    "Pois... tens razão. Então, café em casa?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Combinado! Eu levo os bolos.",
+   "alts": [
+    "Fechado! Eu levo os bolos.",
+    "Está combinado! Eu trato dos bolos."
+   ]
+  }
+ ],
+ "sec": 465
+}

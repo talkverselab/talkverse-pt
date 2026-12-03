@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_06",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Desculpa a mensagem estranha de há bocado!",
+   "ko": "아까 이상한 메시지 미안!",
+   "emo": "flustered"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Qual? Só vi letras sem sentido.",
+   "ko": "뭐? 말 안 되는 글자만 보이던데.",
+   "emo": "amused"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Foi o meu gato. Sentou-se no computador.",
+   "ko": "우리 고양이야. 컴퓨터 위에 앉았어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não acredito! O gato escreve bem?",
+   "ko": "말도 안 돼! 고양이가 글 잘 써?",
+   "emo": "amused"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Melhor do que eu. Mandou-te um coração.",
+   "ko": "나보다 낫다니까. 너한테 하트도 보냈어.",
+   "emo": "amused"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Ah, então o coração foi dele?",
+   "ko": "아, 그럼 그 하트는 고양이가 보낸 거야?",
+   "emo": "teasing"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Pois… mais ou menos.",
+   "ko": "음… 반쯤은.",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então diz ao gato que gostei muito.",
+   "ko": "그럼 고양이한테 엄청 좋았다고 전해 줘.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Desculpa a mensagem estranha de há bocado!",
+   "alts": [
+    "Desculpa aquela mensagem esquisita de há pouco!",
+    "Desculpa lá a mensagem estranha de agora a pouco!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Qual? Só vi letras sem sentido.",
+   "alts": [
+    "Qual? Só vi letras todas trocadas.",
+    "Qual? Só vi uns caracteres sem sentido."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Foi o meu gato. Sentou-se no computador.",
+   "alts": [
+    "Foi o meu gato. Deitou-se em cima do computador.",
+    "Foi culpa do meu gato. Sentou-se no teclado."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não acredito! O gato escreve bem?",
+   "alts": [
+    "Não acredito! O gato escreve bem, então?",
+    "A sério? O gato escreve bem?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Melhor do que eu. Mandou-te um coração.",
+   "alts": [
+    "Escreve melhor que eu. Mandou-te um coração.",
+    "Melhor do que eu. Enviou-te um coração."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Ah, então o coração foi dele?",
+   "alts": [
+    "Ah, então o coração foi do gato?",
+    "Ah, então quem mandou o coração foi ele?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Pois… mais ou menos.",
+   "alts": [
+    "Pois... mais ou menos.",
+    "Ya... mais ou menos."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então diz ao gato que gostei muito.",
+   "alts": [
+    "Então diz ao gato que achei giro.",
+    "Então diz ao teu gato que gostei imenso."
+   ]
+  }
+ ],
+ "sec": 469
+}

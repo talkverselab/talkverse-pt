@@ -1,0 +1,32 @@
+{
+ "2": {
+  "text": "Já viste o tempo? Vai chover bué.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "3": {
+  "text": "Tanto faz. Eu levo o guarda-chuva.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Um guarda-chuva na praia? Estás maluco?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Só um bocadinho. Mas a praia vazia é fixe.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "6": {
+  "text": "E o frio? Tu odeias o frio.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Combinado! Eu levo os bolos.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

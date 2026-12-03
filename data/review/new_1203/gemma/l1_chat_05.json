@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_05",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Marta, estou feit{o|a}. Perdi as chaves!",
+   "ko": "마르타, 나 큰일 났어. 열쇠 잃어버렸어!",
+   "emo": "worried"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Outra vez? Onde é que estiveste hoje?",
+   "ko": "또? 오늘 어디어디 갔었는데?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "No café, no autocarro e na tua casa.",
+   "ko": "카페, 버스, 그리고 너희 집.",
+   "emo": "worried"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Espera aí. Vou ver uma coisa.",
+   "ko": "잠깐만. 뭐 좀 볼게.",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Diz-me que estão aí, por favor!",
+   "ko": "거기 있다고 말해 줘, 제발!",
+   "emo": "worried"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Estão no meu sofá. Com o teu gorro.",
+   "ko": "내 소파에 있네. 네 털모자랑 같이.",
+   "emo": "amused"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Que alívio! Vou já buscá-las.",
+   "ko": "아 다행이다! 지금 바로 가지러 갈게.",
+   "emo": "excited"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Traz pão para o jantar. É o preço.",
+   "ko": "저녁에 먹을 빵 사 와. 그게 값이야.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Marta, estou feit{o|a}. Perdi as chaves!",
+   "alts": [
+    "Marta, estou lixad{o|a}. Perdi as chaves!",
+    "Marta, estou tramad{o|a}. Perdi as chaves!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Outra vez? Onde é que estiveste hoje?",
+   "alts": [
+    "Novamente? Onde é que andaste hoje?",
+    "Outra vez? Por onde é que passaste hoje?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "No café, no autocarro e na tua casa.",
+   "alts": [
+    "Estive no café, no autocarro e na tua casa.",
+    "No café, depois no autocarro e na tua casa."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Espera aí. Vou ver uma coisa.",
+   "alts": [
+    "Aguenta aí. Vou dar uma vista de olhos.",
+    "Espera um bocado. Vou ver aqui uma coisa."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Diz-me que estão aí, por favor!",
+   "alts": [
+    "Diz-me que as tens aí, por favor!",
+    "Por favor, diz-me que estão aí!"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Estão no meu sofá. Com o teu gorro.",
+   "alts": [
+    "Estão aqui no sofá. Junto com o teu gorro.",
+    "Estão em cima do sofá, com o teu gorro."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Que alívio! Vou já buscá-las.",
+   "alts": [
+    "Ainda bem! Vou já buscá-las.",
+    "Ufa! Vou agora buscá-las."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Traz pão para o jantar. É o preço.",
+   "alts": [
+    "Traz pão para o jantar. É a condição.",
+    "Traz pão para o jantar. É o pagamento."
+   ]
+  }
+ ],
+ "sec": 540
+}

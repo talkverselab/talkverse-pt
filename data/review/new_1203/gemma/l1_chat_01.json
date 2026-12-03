@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_01",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olá! Vi o teu perfil. Tudo bem?",
+   "ko": "안녕! 네 프로필 봤어. 잘 지내?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Olá, Rita! Tudo bem, e tu?",
+   "ko": "안녕, 히타! 잘 지내, 너는?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Tudo ótimo. Onde é que moras?",
+   "ko": "완전 좋아. 너 어디 살아?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Moro em Campo de Ourique, perto do mercado.",
+   "ko": "캄푸 드 오리크 살아, 시장 근처.",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "A sério? Eu trabalho na padaria ao lado!",
+   "ko": "진짜? 나 바로 옆 빵집에서 일해!",
+   "emo": "surprised"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Espera… a padaria do pão quente às sete?",
+   "ko": "잠깐… 일곱 시에 따끈한 빵 나오는 그 빵집?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Essa mesmo! És {o|a} que pede sempre dois croissants?",
+   "ko": "바로 거기! 너 맨날 크루아상 두 개 시키는 사람이지?",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Fui apanhad{o|a}! Até amanhã, então.",
+   "ko": "딱 걸렸네! 그럼 내일 봐.",
+   "emo": "flustered"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá! Vi o teu perfil. Tudo bem?",
+   "alts": [
+    "Olá! Vi o teu perfil. Está tudo bem?",
+    "Boas! Vi o teu perfil. Tudo bem?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Olá, Rita! Tudo bem, e tu?",
+   "alts": [
+    "Olá, Rita! Tudo bem, e contigo?",
+    "Oi, Rita! Está tudo bem, e tu?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Tudo ótimo. Onde é que moras?",
+   "alts": [
+    "Tudo bem. Por onde é que moras?",
+    "Tudo ótimo. Onde moras?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Moro em Campo de Ourique, perto do mercado.",
+   "alts": [
+    "Vivo em Campo de Ourique, ali perto do mercado.",
+    "Moro em Campo de Ourique, ao pé do mercado."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "A sério? Eu trabalho na padaria ao lado!",
+   "alts": [
+    "A sério? Eu trabalho na padaria ali ao lado!",
+    "Não acredito! Eu trabalho na padaria ao lado."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Espera… a padaria do pão quente às sete?",
+   "alts": [
+    "Espera… aquela padaria do pão quente às sete?",
+    "Espera aí… a padaria do pão quente das sete?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Essa mesmo! És {o|a} que pede sempre dois croissants?",
+   "alts": [
+    "Essa mesma! És {o|a} que costuma pedir dois croissants?",
+    "Exatamente! És {o|a} que pede sempre dois croissants?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Fui apanhad{o|a}! Até amanhã, então.",
+   "alts": [
+    "Apanhaste-me! Até amanhã, então.",
+    "Fui descobert{o|a}! Então, até amanhã."
+   ]
+  }
+ ],
+ "sec": 107
+}

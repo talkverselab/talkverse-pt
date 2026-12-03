@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_02",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Mãe, chego a casa às nove. Beijinhos!",
+   "ko": "엄마, 아홉 시에 집에 가. 뽀뽀!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Olá! Acho que te enganaste no número.",
+   "ko": "안녕! 번호 잘못 보낸 것 같아.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Oh, não! Que vergonha. Desculpa!",
+   "ko": "아, 안 돼! 창피해라. 미안!",
+   "emo": "flustered"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não faz mal. Acontece a toda a gente.",
+   "ko": "괜찮아. 누구나 그럴 수 있지.",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Já agora… qual é o teu nome?",
+   "ko": "근데 말이야… 너 이름이 뭐야?",
+   "emo": "shy"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Primeiro manda a mensagem à tua mãe!",
+   "ko": "먼저 엄마한테 문자부터 보내!",
+   "emo": "teasing"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Já mandei. Ela disse olá para ti.",
+   "ko": "벌써 보냈어. 엄마가 너한테 안녕이래.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "És mesmo rápido! Sou {o|a} {name}.",
+   "ko": "진짜 빠르다! 난 {name}.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Mãe, chego a casa às nove. Beijinhos!",
+   "alts": [
+    "Mãe, chego a casa às nove. Beijos!",
+    "Mãe, estou a chegar a casa às nove. Beijinhos!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Olá! Acho que te enganaste no número.",
+   "alts": [
+    "Olá! Acho que mandaste a mensagem para o número errado.",
+    "Olá! Enganaste-te no número, acho eu."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Oh, não! Que vergonha. Desculpa!",
+   "alts": [
+    "Ai, não! Que mico. Desculpa!",
+    "Oh, a sério? Que vergonha. Desculpa lá!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não faz mal. Acontece a toda a gente.",
+   "alts": [
+    "Não stresses. Isso acontece a qualquer pessoa.",
+    "Tudo bem. Acontece a qualquer um."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Já agora… qual é o teu nome?",
+   "alts": [
+    "Já agora... como te chamas?",
+    "Já agora... qual é o teu nome, se não for incómodo?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Primeiro manda a mensagem à tua mãe!",
+   "alts": [
+    "Manda primeiro a mensagem à tua mãe!",
+    "Primeiro envia a mensagem para a tua mãe!"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Já mandei. Ela disse olá para ti.",
+   "alts": [
+    "Já enviei. Ela mandou-te um olá.",
+    "Já mandei. Ela disse para te dar olá."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "És mesmo rápido! Sou {o|a} {name}.",
+   "alts": [
+    "Que rapidez! Sou {o|a} {name}.",
+    "És mesmo veloz! Chamo-me {name}."
+   ]
+  }
+ ],
+ "sec": 175
+}

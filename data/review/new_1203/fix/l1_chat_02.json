@@ -1,0 +1,22 @@
+{
+ "2": {
+  "text": "Olá! Acho que te enganaste no número.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "4": {
+  "text": "Não faz mal. Isso acontece a toda a gente.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Já agora... qual é o teu nome?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "8": {
+  "text": "És mesmo rápido! Chamo-me {name}.",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

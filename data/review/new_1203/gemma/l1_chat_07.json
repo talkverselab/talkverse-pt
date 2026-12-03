@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_07",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Estás a estudar para o exame de sexta?",
+   "ko": "금요일 시험 공부하고 있어?",
+   "emo": "neutral"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Sexta? Não é para a semana?",
+   "ko": "금요일? 다음 주 아니야?",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Não, é esta sexta. Daqui a dois dias.",
+   "ko": "아니, 이번 금요일. 이틀 뒤야.",
+   "emo": "worried"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Estou tramad{o|a}. Não estudei nada!",
+   "ko": "나 망했다. 하나도 공부 안 했어!",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Calma, calma. Deixa-me ver outra vez.",
+   "ko": "진정, 진정. 다시 한번 볼게.",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Diz-me que te enganaste, vá lá!",
+   "ko": "네가 잘못 본 거라고 해 줘, 제발!",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Enganei-me. É sexta da próxima semana.",
+   "ko": "내가 잘못 봤어. 다음 주 금요일이야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pedro! Quase morri de susto.",
+   "ko": "페드루! 놀라서 죽는 줄 알았잖아.",
+   "emo": "annoyed"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Estás a estudar para o exame de sexta?",
+   "alts": [
+    "Andas a estudar para o teste de sexta?",
+    "Estás a dar no estudo para o exame de sexta?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Sexta? Não é para a semana?",
+   "alts": [
+    "Sexta? Não é só na próxima semana?",
+    "Sexta? Julgava que era para a semana."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Não, é esta sexta. Daqui a dois dias.",
+   "alts": [
+    "Não, é já nesta sexta. Faltam dois dias.",
+    "Não, é esta sexta mesmo. Daqui a dois dias."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Estou tramad{o|a}. Não estudei nada!",
+   "alts": [
+    "Estou lixad{o|a}. Não estudei nadinha!",
+    "Estou feito{o|a}. Não li nada disto!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Calma, calma. Deixa-me ver outra vez.",
+   "alts": [
+    "Calma, não stresses. Deixa-me confirmar.",
+    "Relaxa. Deixa-me ver isso bem."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Diz-me que te enganaste, vá lá!",
+   "alts": [
+    "Diz-me que te confundiste, anda lá!",
+    "Diz-me que foi erro teu, por favor!"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Enganei-me. É sexta da próxima semana.",
+   "alts": [
+    "Confundi-me. É na sexta da semana que vem.",
+    "Enganei-me. É só na sexta da próxima semana."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pedro! Quase morri de susto.",
+   "alts": [
+    "Pedro! Quase que me dava um ataque.",
+    "Pedro! Que susto, quase morri!"
+   ]
+  }
+ ],
+ "sec": 545
+}

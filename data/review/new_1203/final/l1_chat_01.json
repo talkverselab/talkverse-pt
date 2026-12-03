@@ -1,0 +1,251 @@
+{
+ "id": "l1_chat_01",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olá! Vi o teu perfil. Tudo bem?",
+   "ko": "안녕! 네 프로필 봤어. 잘 지내?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá! Vi o teu perfil. Está tudo bem?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Boas! Vi o teu perfil. Tudo bem?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "boas"
+     ]
+    }
+   ],
+   "tl": "Olá! Vi o teu perfil. Está tudo bem?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Olá, Rita! Tudo bem, e tu?",
+   "ko": "안녕, 히타! 잘 지내, 너는?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Olá, Rita! Tudo bem, e contigo?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Oi, Rita! Está tudo bem, e tu?",
+     "st": "hold",
+     "why": "브라질 의심 oi",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Olá, Rita! Tudo bem, e contigo?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Tudo ótimo. Onde é que moras?",
+   "ko": "완전 좋아. 너 어디 살아?",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tudo bem. Por onde é que moras?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tudo ótimo."
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo ótimo. Onde moras?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tudo ótimo. Onde moras?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Moro em Campo de Ourique, perto do mercado.",
+   "ko": "캄푸 드 오리크 살아, 시장 근처.",
+   "emo": "neutral",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vivo em Campo de Ourique, ali perto do mercado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "vivo"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Moro em Campo de Ourique, ao pé do mercado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pé"
+     ]
+    }
+   ],
+   "tl": "Moro em Campo de Ourique, ali perto do mercado.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "A sério? Eu trabalho na padaria ao lado!",
+   "ko": "진짜? 나 바로 옆 빵집에서 일해!",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "A sério? Eu trabalho na padaria ali ao lado!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Não acredito! Eu trabalho na padaria ao lado.",
+     "st": "hold",
+     "why": "물음/느낌 사라짐",
+     "lost": [
+      "A sério?"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "A sério? Eu trabalho na padaria ali ao lado!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Espera… a padaria do pão quente às sete?",
+   "ko": "잠깐… 일곱 시에 따끈한 빵 나오는 그 빵집?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Espera… aquela padaria do pão quente às sete?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espera aí… a padaria do pão quente das sete?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Espera… aquela padaria do pão quente às sete?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Essa mesmo! És {o|a} que pede sempre dois croissants?",
+   "ko": "바로 거기! 너 맨날 크루아상 두 개 시키는 사람이지?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Essa mesma! És {o|a} que costuma pedir dois croissants?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "costumar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Exatamente! És {o|a} que pede sempre dois croissants?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "exatamente"
+     ]
+    }
+   ],
+   "tl": "Essa mesma! És {o|a} que pede sempre dois croissants?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Fui apanhad{o|a}! Até amanhã, então.",
+   "ko": "딱 걸렸네! 그럼 내일 봐.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Apanhaste-me! Até amanhã, então.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fui apanhad{o|a}!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Fui descobert{o|a}! Então, até amanhã.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Fui apanhad{o|a}!"
+     ],
+     "out": [
+      "descobrir"
+     ]
+    }
+   ],
+   "tl": "Fui apanhad{o|a}! Então, até amanhã.",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

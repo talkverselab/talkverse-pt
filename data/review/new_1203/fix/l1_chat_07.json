@@ -1,0 +1,32 @@
+{
+ "1": {
+  "text": "Andas a estudar para o exame de sexta?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "2": {
+  "text": "Sexta? Não é só para a semana?",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "4": {
+  "text": "Estou tramad{o|a}. Não estudei nadinha!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "5": {
+  "text": "Calma, calma. Deixa-me ver isso outra vez.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "6": {
+  "text": "Diz-me que te enganaste, vá lá!",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Pedro! Ai, quase morri de susto!",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}

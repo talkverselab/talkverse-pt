@@ -1,0 +1,261 @@
+{
+ "id": "l1_chat_03",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Olha a foto! Fiz um bolo.",
+   "ko": "사진 봐! 케이크 만들었어.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Vê a foto! Fiz um bolo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Olha aqui! Fiz um bolo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Vê a foto! Fiz um bolo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Que giro! Mas… porque é que está preto?",
+   "ko": "귀엽다! 근데… 왜 까매?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que fixe! Mas… porque é que está preto?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que giro!"
+     ],
+     "out": [
+      "fixe"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está giro! Mas… porque é que está assim preto?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que giro!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Que giro! Mas… porque é que está assim preto?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "É de chocolate, claro!",
+   "ko": "초콜릿 케이크니까 그렇지!",
+   "emo": "annoyed",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É de chocolate, óbvio!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "óbvio"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "É de chocolate,ora forcément!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "forcément",
+      "ora"
+     ]
+    }
+   ],
+   "tl": "É de chocolate, claro!",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Ah, pois. Parece ótimo.",
+   "ko": "아, 그렇구나. 맛있어 보인다.",
+   "emo": "polite",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, verdade. Parece ótimo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ah, pois é. Parece ótimo.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah, verdade. Parece ótimo.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Queres provar? Guardei uma fatia para ti.",
+   "ko": "먹어 볼래? 너 주려고 한 조각 남겨 놨어.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Queres experimentar? Guardei-te uma fatia.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "experimentar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Queres provar? Deixei-te uma fatia.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "guardar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Queres provar? Guardei-te uma fatia.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Hum… se calhar amanhã. Hoje estou chei{o|a}.",
+   "ko": "음… 아마 내일? 오늘은 배불러.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Hum… talvez amanhã. Hoje estou chei{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "se calhar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Hum… amanhã se calhar. Hoje estou chei{o|a}.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Hum… amanhã se calhar. Hoje estou chei{o|a}.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Confessa lá. Queimei o bolo, não foi?",
+   "ko": "솔직히 말해 봐. 나 케이크 태웠지, 그치?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Diz a verdade. Queimei o bolo, não foi?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Confessa lá.",
+      "confessar"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Confessa lá. O bolo ficou queimado, não ficou?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "queimar"
+     ],
+     "out": [
+      "queimado"
+     ]
+    }
+   ],
+   "tl": "Confessa lá. Queimei o bolo, não queimei?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Só um bocadinho!",
+   "ko": "아주 쪼금!",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só um pouco!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Só um bocadinho!"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Só um nadinha!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Só um bocadinho!"
+     ],
+     "out": [
+      "nadinha"
+     ]
+    }
+   ],
+   "tl": "Só um bocadinho!",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

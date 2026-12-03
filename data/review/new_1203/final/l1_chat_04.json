@@ -1,0 +1,270 @@
+{
+ "id": "l1_chat_04",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Então, praia amanhã às dez?",
+   "ko": "그럼 내일 열 시에 바다?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então, vamos à praia amanhã às dez?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Tudo certo para a praia amanhã às dez?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Então, vamos à praia amanhã às dez?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Já viste o tempo? Vai chover bué.",
+   "ko": "날씨 봤어? 비 엄청 온대.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Já viste a previsão? Vai chover imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso",
+      "previsão"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Viste o tempo? Vai chover totil.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "totil"
+     ]
+    }
+   ],
+   "tl": "Já viste o tempo? Vai chover bué.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Tanto faz. Levo o guarda-chuva.",
+   "ko": "상관없어. 우산 챙길게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Para mim é igual. Levo o guarda-chuva.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tanto faz."
+     ],
+     "out": [
+      "igual"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Não faz diferença. Levo o guarda-chuva.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Tanto faz."
+     ],
+     "out": [
+      "diferença"
+     ]
+    }
+   ],
+   "tl": "Tanto faz. Eu levo o guarda-chuva.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Guarda-chuva na praia? Estás maluco?",
+   "ko": "바닷가에서 우산? 너 미쳤어?",
+   "emo": "surprised",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Um guarda-chuva na praia? Ficaste maluco?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás maluco?"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Guarda-chuva na praia? Estás doido?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás maluco?",
+      "maluco"
+     ],
+     "out": [
+      "doido"
+     ]
+    }
+   ],
+   "tl": "Um guarda-chuva na praia? Estás maluco?",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Um bocadinho. Mas a praia vazia é fixe.",
+   "ko": "조금. 근데 텅 빈 바다 멋있잖아.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Só um pouco. Mas a praia vazia é brutal.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "brutal"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Um bocado. Mas a praia vazia é porreira.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "bocado",
+      "porreiro"
+     ]
+    }
+   ],
+   "tl": "Só um bocadinho. Mas a praia vazia é fixe.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "E o frio? Tu odeias o frio.",
+   "ko": "추운 건? 너 추운 거 싫어하잖아.",
+   "emo": "worried",
+   "alts": [
+    {
+     "k": 0,
+     "text": "E o frio? Tu não suportas o frio.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "odiar"
+     ],
+     "out": [
+      "suportar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "E quanto ao frio? Tu detestas o frio.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "odiar"
+     ],
+     "out": [
+      "detestar"
+     ]
+    }
+   ],
+   "tl": "E o frio? Tu odeias o frio.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Pois… tens razão. Café em casa, então?",
+   "ko": "하긴… 네 말이 맞다. 그럼 집에서 커피?",
+   "emo": "gentle",
+   "alts": [
+    {
+     "k": 0,
+     "text": "É verdade... tens razão. Café em casa, então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Pois... tens razão. Então, café em casa?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "É verdade... tens razão. Café em casa, então?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Combinado! Eu levo os bolos.",
+   "ko": "좋아! 빵은 내가 가져갈게.",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Fechado! Eu levo os bolos.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Combinado!"
+     ],
+     "out": [
+      "fechado"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Está combinado! Eu trato dos bolos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "trato"
+     ]
+    }
+   ],
+   "tl": "Combinado! Eu levo os bolos.",
+   "src": "draft",
+   "base": null
+  }
+ ]
+}

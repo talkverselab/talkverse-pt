@@ -1,0 +1,265 @@
+{
+ "id": "l1_chat_06",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Desculpa a mensagem estranha de há bocado!",
+   "ko": "아까 이상한 메시지 미안!",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Desculpa aquela mensagem esquisita de há pouco!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "de há bocado",
+      "estranho"
+     ],
+     "out": [
+      "esquisito"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Desculpa lá a mensagem estranha de agora a pouco!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "de há bocado"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Desculpa lá a mensagem estranha de há bocado!",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Qual? Só vi letras sem sentido.",
+   "ko": "뭐? 말 안 되는 글자만 보이던데.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Qual? Só vi letras todas trocadas.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "sentido"
+     ],
+     "out": [
+      "trocada"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Qual? Só vi uns caracteres sem sentido.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "caracter"
+     ]
+    }
+   ],
+   "tl": "Qual? Só vi letras sem sentido nenhum.",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Foi o meu gato. Sentou-se no computador.",
+   "ko": "우리 고양이야. 컴퓨터 위에 앉았어.",
+   "emo": "flustered",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Foi o meu gato. Deitou-se em cima do computador.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "cima",
+      "deitar"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Foi culpa do meu gato. Sentou-se no teclado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "culpa",
+      "teclado"
+     ]
+    }
+   ],
+   "tl": "Foi o meu gato. Sentou-se em cima do computador.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Não acredito! O gato escreve bem?",
+   "ko": "말도 안 돼! 고양이가 글 잘 써?",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não acredito! O gato escreve bem, então?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "A sério? O gato escreve bem?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Não acredito!"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Não acredito! O gato escreve bem, então?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Melhor do que eu. Mandou-te um coração.",
+   "ko": "나보다 낫다니까. 너한테 하트도 보냈어.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Escreve melhor que eu. Mandou-te um coração.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Melhor do que eu.",
+      "melhor"
+     ],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Melhor do que eu. Enviou-te um coração.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "enviou"
+     ]
+    }
+   ],
+   "tl": "Escreve melhor do que eu. Mandou-te um coração.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Ah, então o coração foi dele?",
+   "ko": "아, 그럼 그 하트는 고양이가 보낸 거야?",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ah, então o coração foi do gato?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "gato"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ah, então quem mandou o coração foi ele?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Ah, então quem mandou o coração foi ele?",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Pois… mais ou menos.",
+   "ko": "음… 반쯤은.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Pois... mais ou menos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Ya... mais ou menos.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ya"
+     ]
+    }
+   ],
+   "tl": "Pois... mais ou menos.",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Então diz ao gato que gostei muito.",
+   "ko": "그럼 고양이한테 엄청 좋았다고 전해 줘.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então diz ao gato que achei giro.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "giro"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Então diz ao teu gato que gostei imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "imenso"
+     ]
+    }
+   ],
+   "tl": "Então diz ao teu gato que gostei muito.",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}
