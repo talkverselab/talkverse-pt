@@ -2,6 +2,10 @@
 
 기준 = `~/talkverse/VI_STANDARD.md`·`~/talkverse/NOTICES.md`·이 파일. 저장소의 CLAUDE.md 는 12-02 밤 사용자 지시로 지움(새로 만들지 않음).
 
+## ▶ 12-03 vi 일주일 체크리스트 맞추기(사용자 pt 창 결정)
+- 체크리스트 `~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`(vi 읽기만). 사용자 답: **iOS 도 함께 빌드**(단독 iOS 멈춤 해제) · **화면은 지금 vi 대로**(홈 차례·L0~L4·무료 범위) · OPI 메뉴 **안 만듦** · L0 **vi 구조로**(12문장 묶음·상황 지도) · **구간 = 상위 2,500 · vi 방식 확정**(L0 1~45 · L1 ~260 · L2 ~454 · L3 ~863 · L4 ~2,063) · 부록 = **키보드 연습 + 여행 포르투갈어** · 옛 회화 65편의 한국 이름·출신도 **지금 고침**(음성 다시) · 글자와 발음 **지금 만듦**.
+- uk 12-03: L0A·L0B 를 L0 하나로(학습 기록·저장 키는 잃지 않게, 옛 빌드가 읽는 서버 자료는 깨지지 않게).
+
 ## 운영 사실(12-02 CLAUDE.md 에서 옮김)
 - **이름·ID**: Zealot 앱 이름 「포르투갈어유니버스」(바꾸면 Zealot 에 새 앱이 생김). Android applicationId `com.talkverse.portuguese_universe`, iOS 번들 ID `com.talkverse.portugueseUniverse`. 로그인 client_id `pt`. 공개 저장소 `talkverselab/talkverse-pt` — 자막·말뭉치 제공처·작품 이름과 원문은 어디에도 넣지 않는다.
 - **서명 키 — 새로 만들지 말 것**: SHA-1 `9cc4bc932638be43a3982df20b71c4750288476b`(alias `androiddebugkey`). CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64` 로 복원해 서명. 백업 = Doppler `keys/prd` 의 `SIGNKEY_*`(내용이 같은 다른 앱 이름으로 저장 — `SIGNKEY_INDEX` 참조) + PC `D:\backup\signing_keys\talkverse-pt\`. 로컬 `android/key.properties`·`signing-key.jks` 는 이미 같은 키(커밋 금지). **M4·M6 의 `~/.android/debug.keystore` 는 다른 키 — 복사하지 말 것.** 설치 실패 시 앱을 지우지 말고 `apksigner verify --print-certs` 로 SHA-1 부터 확인.
