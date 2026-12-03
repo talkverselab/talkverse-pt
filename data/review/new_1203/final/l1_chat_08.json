@@ -1,0 +1,269 @@
+{
+ "id": "l1_chat_08",
+ "level": "L1",
+ "model": "gemma4:31b-it-qat",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "draft": "Tenho dois bilhetes para o concerto de sábado.",
+   "ko": "토요일 콘서트 표 두 장 있어.",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Tenho dois ingressos para o concerto de sábado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "ingresso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Consegui dois bilhetes para o concerto de sábado.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Consegui dois bilhetes para o concerto de sábado.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "draft": "Que sorte! Vais com quem?",
+   "ko": "운 좋다! 누구랑 가?",
+   "emo": "cheerful",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Que sorte! Com quem é que vais?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Espetáculo! Vais com quem?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Que sorte!"
+     ],
+     "out": [
+      "espetáculo"
+     ]
+    }
+   ],
+   "tl": "Que sorte! Com quem é que vais?",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "draft": "Ainda não sei. Estás livre?",
+   "ko": "아직 몰라. 너 그날 시간 돼?",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Ainda não decidi. Estás disponível?",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Estás livre?"
+     ],
+     "out": [
+      "decidir",
+      "disponível"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Ainda não sei. Estás livre no sábado?",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "sábado"
+     ]
+    }
+   ],
+   "tl": "Ainda não sei. Estás livre no sábado?",
+   "src": "gemma_edit",
+   "base": 1
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "draft": "Eu? A sério? Claro que estou!",
+   "ko": "나? 진짜? 당연히 되지!",
+   "emo": "excited",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Eu? A sério? Claro que sim!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    },
+    {
+     "k": 1,
+     "text": "Eu? Estás a falar a sério? Claro que estou!",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Eu? A sério? Claro que sim!",
+   "src": "gemma",
+   "base": 0
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "draft": "Fixe! Mas atenção, eu canto bué alto.",
+   "ko": "좋아! 근데 조심해, 나 노래 엄청 크게 불러.",
+   "emo": "teasing",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Boa! Mas olha, eu canto imenso.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "alto",
+      "atenção"
+     ],
+     "out": [
+      "imenso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Fixe! Só aviso que eu canto bué alto.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "atenção"
+     ],
+     "out": [
+      "aviso"
+     ]
+    }
+   ],
+   "tl": "Fixe! Mas atenção, eu canto bué alto.",
+   "src": "draft",
+   "base": null
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "draft": "Não faz mal. Eu danço muito mal.",
+   "ko": "괜찮아. 난 춤 엄청 못 춰.",
+   "emo": "amused",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Não tem problema. Eu danço pessimamente.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": [
+      "pessimamente"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Tudo bem. Eu é que danço muito mal.",
+     "st": "ok",
+     "why": "",
+     "lost": [],
+     "out": []
+    }
+   ],
+   "tl": "Tudo bem. Eu é que danço muito mal.",
+   "src": "gemma",
+   "base": 1
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "draft": "Somos a dupla perfeita, então.",
+   "ko": "그럼 우리 완벽한 짝이네.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Então somos a dupla ideal.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Somos a dupla perfeita"
+     ],
+     "out": [
+      "ideal"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Somos a combinação perfeita, então.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Somos a dupla perfeita"
+     ],
+     "out": [
+      "combinação"
+     ]
+    }
+   ],
+   "tl": "Então somos a dupla perfeita.",
+   "src": "gemma_edit",
+   "base": 0
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "draft": "Mal posso esperar por sábado.",
+   "ko": "토요일이 너무 기다려진다.",
+   "emo": "shy",
+   "alts": [
+    {
+     "k": 0,
+     "text": "Estou ansios{o|a} por sábado.",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Mal posso esperar"
+     ],
+     "out": [
+      "ansioso"
+     ]
+    },
+    {
+     "k": 1,
+     "text": "Já quero que chegue sábado!",
+     "st": "ok",
+     "why": "",
+     "lost": [
+      "Mal posso esperar"
+     ],
+     "out": []
+    }
+   ],
+   "tl": "Mal posso esperar que chegue sábado!",
+   "src": "gemma_edit",
+   "base": 1
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_08",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Tenho dois bilhetes para o concerto de sábado.",
+   "ko": "토요일 콘서트 표 두 장 있어.",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Que sorte! Vais com quem?",
+   "ko": "운 좋다! 누구랑 가?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Ainda não sei. Estás livre?",
+   "ko": "아직 몰라. 너 그날 시간 돼?",
+   "emo": "shy"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Eu? A sério? Claro que estou!",
+   "ko": "나? 진짜? 당연히 되지!",
+   "emo": "excited"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Fixe! Mas atenção, eu canto bué alto.",
+   "ko": "좋아! 근데 조심해, 나 노래 엄청 크게 불러.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Não faz mal. Eu danço muito mal.",
+   "ko": "괜찮아. 난 춤 엄청 못 춰.",
+   "emo": "amused"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Somos a dupla perfeita, então.",
+   "ko": "그럼 우리 완벽한 짝이네.",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Mal posso esperar por sábado.",
+   "ko": "토요일이 너무 기다려진다.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Tenho dois bilhetes para o concerto de sábado.",
+   "alts": [
+    "Tenho dois ingressos para o concerto de sábado.",
+    "Consegui dois bilhetes para o concerto de sábado."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Que sorte! Vais com quem?",
+   "alts": [
+    "Que sorte! Com quem é que vais?",
+    "Espetáculo! Vais com quem?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Ainda não sei. Estás livre?",
+   "alts": [
+    "Ainda não decidi. Estás disponível?",
+    "Ainda não sei. Estás livre no sábado?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Eu? A sério? Claro que estou!",
+   "alts": [
+    "Eu? A sério? Claro que sim!",
+    "Eu? Estás a falar a sério? Claro que estou!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Fixe! Mas atenção, eu canto bué alto.",
+   "alts": [
+    "Boa! Mas olha, eu canto imenso.",
+    "Fixe! Só aviso que eu canto bué alto."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Não faz mal. Eu danço muito mal.",
+   "alts": [
+    "Não tem problema. Eu danço pessimamente.",
+    "Tudo bem. Eu é que danço muito mal."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Somos a dupla perfeita, então.",
+   "alts": [
+    "Então somos a dupla ideal.",
+    "Somos a combinação perfeita, então."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Mal posso esperar por sábado.",
+   "alts": [
+    "Estou ansios{o|a} por sábado.",
+    "Já quero que chegue sábado!"
+   ]
+  }
+ ],
+ "sec": 383
+}

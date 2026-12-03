@@ -1,0 +1,22 @@
+{
+ "3": {
+  "text": "Ainda não sei. Estás livre no sábado?",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "5": {
+  "text": "Fixe! Mas atenção, eu canto bué alto.",
+  "from": "gemma_edit",
+  "base": 1
+ },
+ "7": {
+  "text": "Então somos a dupla perfeita.",
+  "from": "gemma_edit",
+  "base": 0
+ },
+ "8": {
+  "text": "Mal posso esperar que chegue sábado!",
+  "from": "gemma_edit",
+  "base": 1
+ }
+}
