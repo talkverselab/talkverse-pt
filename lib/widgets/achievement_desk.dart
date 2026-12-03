@@ -94,9 +94,13 @@ class _WeekLine extends StatelessWidget {
 class _WeekDots extends StatelessWidget {
   final AchievementService a;
   const _WeekDots({required this.a});
+  static String _day(String k) {
+    final v = tr(k);
+    return v == '일(요일)' ? '일' : v; // 한국어 화면(번역 없음)
+  }
   @override
   Widget build(BuildContext context) {
-    const names = ['월', '화', '수', '목', '금', '토', '일'];
+    const names = ['월', '화', '수', '목', '금', '토', '일(요일)']; // 「일」은 주제 이름(work)과 겹쳐 요일 칸만 따로
     final week = a.week();
     return _card(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -110,7 +114,7 @@ class _WeekDots extends StatelessWidget {
                   margin: const EdgeInsets.symmetric(horizontal: 3),
                   alignment: Alignment.center,
                   decoration: BoxDecoration(color: n > 0 ? AppColors.beni.withValues(alpha: 0.14) : AppColors.washi, border: Border.all(color: n > 0 ? AppColors.beni : AppColors.line), borderRadius: BorderRadius.circular(8)),
-                  child: Text(tr(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(_day(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 const SizedBox(height: 3),
                 Text(n > 0 ? trf('{0}편', [n]) : ' ', style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w800, color: AppColors.beni)),
