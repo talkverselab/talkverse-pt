@@ -40,10 +40,10 @@
 "i18n/uz.json": "2fa96fad61a3",
 "i18n/vi.json": "12ed0d3f05a6",
 "i18n/zh-Hant.json": "4e587f0ee2a8",
-"pt-PT/dialogues/female.json": "ead1a6a77ff5",
-"pt-PT/dialogues/male.json": "47ff6b66f2b2",
+"pt-PT/dialogues/female.json": "2ce3a984eac5",
+"pt-PT/dialogues/male.json": "be566444b7c9",
 "sentences/l0_sentences_pt.json": "4fabe4d386df",
 "wordsets/travel_pt.json": "f6132ab180f1"
 },
-"rev": 12
+"rev": 13
 }
