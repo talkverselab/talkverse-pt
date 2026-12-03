@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_11",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Bom dia. Quanto custa esta máquina fotográfica antiga?",
+   "ko": "안녕하세요. 이 옛날 카메라 얼마예요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Essa? Cinquenta euros. Era do meu avô.",
+   "ko": "그거요? 50유로요. 우리 할아버지 거였어요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Cinquenta? É muito caro. Dou-lhe vinte.",
+   "ko": "50유로요? 너무 비싸요. 20유로 드릴게요.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Vinte? Está a brincar comigo! Ainda funciona.",
+   "ko": "20유로요? 농담하시는 거죠! 아직 작동도 되는데.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Funciona mesmo? Posso experimentar?",
+   "ko": "진짜 돼요? 해 봐도 돼요?",
+   "emo": "polite"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Pode. Olhe, carregue aqui.",
+   "ko": "그럼요. 보세요, 여기 누르세요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Funciona! Está bem, vinte e cinco.",
+   "ko": "되네요! 좋아요, 25유로.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Quarenta. É uma peça com história. O meu avô ia ficar triste.",
+   "ko": "40유로요. 사연 있는 물건이에요. 우리 할아버지가 슬퍼하실 거예요.",
+   "emo": "sad"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Trinta, e não se fala mais nisso.",
+   "ko": "30유로, 더는 말 안 하기로 해요.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Trinta e cinco, e ofereço a capa.",
+   "ko": "35유로, 케이스는 덤으로 드릴게요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Combinado! Negócio fechado.",
+   "ko": "좋아요! 거래 성사!",
+   "emo": "excited"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Obrigado. Fez uma boa compra. Isto é uma obra de arte.",
+   "ko": "고맙습니다. 잘 사셨어요. 이건 예술 작품이에요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Espere… o senhor tem outra igual ali na caixa?",
+   "ko": "잠깐만요… 저 상자에 똑같은 거 또 있네요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Ah, essa… também era do meu avô.",
+   "ko": "아, 그건… 그것도 우리 할아버지 거였어요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "tl": "O seu avô tinha muitas máquinas… ou o senhor está a mentir-me?",
+   "ko": "할아버지가 카메라가 많으셨나 봐요… 아니면 저한테 거짓말하시는 거예요?",
+   "emo": "teasing"
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "tl": "Tinha dez. Era um homem com muitos interesses!",
+   "ko": "열 대 있었죠. 관심사가 많은 분이셨어요!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia. Quanto custa esta máquina fotográfica antiga?",
+   "alts": [
+    "Bom dia. Qual é o preço desta máquina fotográfica antiga?",
+    "Bom dia. A quanto é que vende esta máquina fotográfica antiga?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Essa? Cinquenta euros. Era do meu avô.",
+   "alts": [
+    "Essa? São cinquenta euros. Era do meu avô.",
+    "Essa? Fica em cinquenta euros. Pertenceu ao meu avô."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Cinquenta? É muito caro. Dou-lhe vinte.",
+   "alts": [
+    "Cinquenta? É caro demais. Dou-lhe vinte euros.",
+    "Cinquenta? Acho isso caro. Ofereço-lhe vinte."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Vinte? Está a brincar comigo! Ainda funciona.",
+   "alts": [
+    "Vinte? Está a gozar comigo! Ainda está a funcionar.",
+    "Vinte? Não está a falar a sério! Ainda funciona."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Funciona mesmo? Posso experimentar?",
+   "alts": [
+    "Funciona mesmo? Posso dar-lhe um toque?",
+    "Está mesmo a funcionar? Posso testá-la?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pode. Olhe, carregue aqui.",
+   "alts": [
+    "Claro. Veja, é só carregar aqui.",
+    "Pode. Olhe, prima aqui."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Funciona! Está bem, vinte e cinco.",
+   "alts": [
+    "Funciona mesmo! Pronto, vinte e cinco.",
+    "Está a funcionar! Ok, faço vinte e cinco."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Quarenta. É uma peça com história. O meu avô ia ficar triste.",
+   "alts": [
+    "Quarenta. Tem muita história. O meu avô ficava triste.",
+    "Quarenta. É um objeto com história. O meu avô ia ficar triste."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Trinta, e não se fala mais nisso.",
+   "alts": [
+    "Trinta, e não digam mais nada.",
+    "Trinta, e é a minha última oferta."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Trinta e cinco, e ofereço a capa.",
+   "alts": [
+    "Trinta e cinco, e dou-lhe a capa de oferta.",
+    "Trinta e cinco, e incluo a capa."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Combinado! Negócio fechado.",
+   "alts": [
+    "Feito! Ficamos assim.",
+    "Está combinado! Negócio feito."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Obrigado. Fez uma boa compra. Isto é uma obra de arte.",
+   "alts": [
+    "Obrigad{o|a}. Fez um ótimo negócio. Isto é quase uma obra de arte.",
+    "Obrigad{o|a}. Comprou bem. Isto é uma verdadeira obra de arte."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Espere… o senhor tem outra igual ali na caixa?",
+   "alts": [
+    "Espere aí… o senhor tem outra igual naquela caixa?",
+    "Aguarde… tem outra igual ali na caixa?"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Ah, essa… também era do meu avô.",
+   "alts": [
+    "Ah, aquela… também pertencia ao meu avô.",
+    "Ah, essa aí… também era do meu avô."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "O seu avô tinha muitas máquinas… ou o senhor está a mentir-me?",
+   "alts": [
+    "O seu avô tinha máquinas que eram! Ou está a mentir-me?",
+    "Tinha muitas máquinas o seu avô… ou está a tentar enganar-me?"
+   ]
+  },
+  {
+   "n": 16,
+   "src": "Tinha dez. Era um homem com muitos interesses!",
+   "alts": [
+    "Tinha dez. Era alguém com muitos interesses!",
+    "Tinha dez. Era um homem de muitos gostos!"
+   ]
+  }
+ ],
+ "sec": 198
+}

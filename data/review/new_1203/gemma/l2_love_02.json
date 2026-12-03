@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_02",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olá outra vez! O costume? Um galão?",
+   "ko": "또 왔네! 늘 먹던 걸로? 갈랑?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Sim, o costume. E… posso fazer uma pergunta?",
+   "ko": "응, 늘 먹던 걸로. 그리고… 하나 물어봐도 돼?",
+   "emo": "shy"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Claro. Diz lá.",
+   "ko": "그럼. 말해 봐.",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "A que horas é que sais hoje? É importante.",
+   "ko": "오늘 몇 시에 끝나? 중요한 거야.",
+   "emo": "shy"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Às seis, quando o patrão regressar. Porquê?",
+   "ko": "여섯 시, 사장님 돌아오면. 왜?",
+   "emo": "surprised"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Queria convidar-te para beber qualquer coisa. Sem pressão, tá?",
+   "ko": "뭐 한잔하자고 하고 싶어서. 부담 갖지 말고, 알았지?",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Estás a brincar? Há duas semanas que quero perguntar o mesmo.",
+   "ko": "장난해? 나 2주째 똑같은 거 물어보고 싶었는데.",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "A sério? Então porque é que não perguntaste?",
+   "ko": "진짜? 그럼 왜 안 물어봤어?",
+   "emo": "amused"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Fiquei com vergonha. E tu pedes e vais embora tão depressa!",
+   "ko": "부끄러웠지. 그리고 넌 주문하고 너무 빨리 가 버리잖아!",
+   "emo": "shy"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Pronto, às seis aqui à porta.",
+   "ko": "알았어, 여섯 시에 여기 문 앞에서.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Fica combinado. E o galão hoje é por minha conta.",
+   "ko": "그렇게 하자. 그리고 오늘 갈랑은 내가 쏠게.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá outra vez! O costume? Um galão?",
+   "alts": [
+    "Olá novamente! O de sempre? Um galão?",
+    "Boas! O costume? Queres o galão?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Sim, o costume. E… posso fazer uma pergunta?",
+   "alts": [
+    "Sim, o de sempre. E... posso perguntar-te uma coisa?",
+    "Sim, o costume. Olha... posso fazer-te uma pergunta?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Claro. Diz lá.",
+   "alts": [
+    "Claro. Força, diz.",
+    "Com certeza. Diz lá."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "A que horas é que sais hoje? É importante.",
+   "alts": [
+    "A que horas é que acabas hoje? É que é importante.",
+    "A que horas é que sais daqui hoje? É importante."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Às seis, quando o patrão regressar. Porquê?",
+   "alts": [
+    "Às seis, quando o patrão voltar. Porquê?",
+    "Às seis, assim que o patrão chegar. Porque?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Queria convidar-te para beber qualquer coisa. Sem pressão, tá?",
+   "alts": [
+    "Queria perguntar se queres ir beber alguma coisa. Sem pressões, ok?",
+    "Queria convidar-te para irmos beber um copo. Sem pressão, ya?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Estás a brincar? Há duas semanas que quero perguntar o mesmo.",
+   "alts": [
+    "Estás a gozar? Já quero perguntar o mesmo há duas semanas.",
+    "A sério? Há duas semanas que estou a querer perguntar o mesmo."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "A sério? Então porque é que não perguntaste?",
+   "alts": [
+    "A sério? Então porque é que não disseste nada?",
+    "Mesmo? Então porque é que não perguntaste antes?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Fiquei com vergonha. E tu pedes e vais embora tão depressa!",
+   "alts": [
+    "Tive vergonha. E tu pedes o café e vais embora num instante!",
+    "Fiquei com vergonha. É que tu pedes e sais logo a disparar!"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Pronto, às seis aqui à porta.",
+   "alts": [
+    "Combinado, às seis aqui à porta.",
+    "Ok, então às seis aqui à porta."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Fica combinado. E o galão hoje é por minha conta.",
+   "alts": [
+    "Combinadíssimo. E o galão hoje é por minha conta.",
+    "Fica assim. E hoje o galão é oferta minha."
+   ]
+  }
+ ],
+ "sec": 119
+}

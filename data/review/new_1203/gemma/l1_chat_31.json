@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_31",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Vens ao arraial hoje à noite?",
+   "ko": "오늘 밤 동네 축제 올래?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "O de Alfama? Claro que sim!",
+   "ko": "알파마 거? 당연하지!",
+   "emo": "excited"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Vai haver sardinhas e música até tarde.",
+   "ko": "정어리 구이랑 음악이 늦게까지 있대.",
+   "emo": "excited"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Adoro sardinhas! Mas não sei dançar.",
+   "ko": "정어리 완전 좋아! 근데 나 춤 못 춰.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não há crise. Eu ensino-te.",
+   "ko": "걱정 마. 내가 가르쳐 줄게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Tu sabes dançar? Desde quando?",
+   "ko": "너 춤출 줄 알아? 언제부터?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Desde ontem. Vi uns vídeos.",
+   "ko": "어제부터. 영상 몇 개 봤어.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então vamos os dois fazer figuras tristes!",
+   "ko": "그럼 둘이 같이 망신당하자!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Vens ao arraial hoje à noite?",
+   "alts": [
+    "Vais ao arraial logo à noite?",
+    "Apareces no arraial hoje à noite?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "O de Alfama? Claro que sim!",
+   "alts": [
+    "O de Alfama? Com certeza!",
+    "O de Alfama? Claro que vou!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Vai haver sardinhas e música até tarde.",
+   "alts": [
+    "Haverá sardinhas e música até altas horas.",
+    "Vai estar a haver sardinhas e música até tarde."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Adoro sardinhas! Mas não sei dançar.",
+   "alts": [
+    "Adoro sardinhas! Mas não me sei mexer.",
+    "Sardinhas são o meu ponto fraco! Mas não sei dançar."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não há crise. Eu ensino-te.",
+   "alts": [
+    "Não problemas. Eu ensino-te.",
+    "Não stresses. Eu ensino-te."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Tu sabes dançar? Desde quando?",
+   "alts": [
+    "Sabes dançar? Desde quando é que sabes?",
+    "Tu sabes dançar? Quando é que aprendeste?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Desde ontem. Vi uns vídeos.",
+   "alts": [
+    "Desde ontem. Estive a ver uns vídeos.",
+    "Desde ontem. Vi uns vídeos no YouTube."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então vamos os dois fazer figuras tristes!",
+   "alts": [
+    "Então vamos os dois fazer figuras ridículas!",
+    "Então vamos os dois passar figuras!"
+   ]
+  }
+ ],
+ "sec": 164
+}

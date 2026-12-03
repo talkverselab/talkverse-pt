@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_19",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Amanhã mudo de casa. Dás-me uma mão?",
+   "ko": "나 내일 이사해. 좀 도와줄래?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Amanhã? Hum… tenho muito que fazer.",
+   "ko": "내일? 음… 할 일이 많은데.",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "É só um sofá. E umas caixas.",
+   "ko": "소파 하나야. 상자 몇 개랑.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "O sofá grande? Estás a gozar?",
+   "ko": "그 큰 소파? 장난해?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "No fim, há pizza e gelado para todos.",
+   "ko": "끝나면 다 같이 피자랑 아이스크림 먹어.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Pizza? A que horas começamos?",
+   "ko": "피자? 몇 시에 시작해?",
+   "emo": "excited"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Às oito. Já sabia que vinhas.",
+   "ko": "여덟 시. 올 줄 알았지.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Eu só vou pela pizza, atenção!",
+   "ko": "난 피자 때문에 가는 거다, 알았지!",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Amanhã mudo de casa. Dás-me uma mão?",
+   "alts": [
+    "Amanhã mudo-me. Podes dar-me uma ajuda?",
+    "Amanhã vou mudar de casa. Dás-me um jeito?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Amanhã? Hum… tenho muito que fazer.",
+   "alts": [
+    "Amanhã? Hum... estou cheio de coisas para fazer.",
+    "Amanhã? Epá... tenho imensa coisa para fazer."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "É só um sofá. E umas caixas.",
+   "alts": [
+    "É só levar um sofá e umas caixas.",
+    "É só um sofá e algumas caixas, nada mais."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "O sofá grande? Estás a gozar?",
+   "alts": [
+    "Aquele sofá grande? Estás a brincar comigo?",
+    "O sofá enorme? Estás a gozar, não estás?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "No fim, há pizza e gelado para todos.",
+   "alts": [
+    "Depois há pizza e gelados para a malta.",
+    "No final, pago pizza e gelados para todos."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pizza? A que horas começamos?",
+   "alts": [
+    "Pizza? A que horas é que começamos?",
+    "Pizza? A que horas é que me encontro contigo?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Às oito. Já sabia que vinhas.",
+   "alts": [
+    "Às oito. Sabia que não resistias.",
+    "Às oito. Já estava a ver que vinhas."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Eu só vou pela pizza, atenção!",
+   "alts": [
+    "Olha que eu só vou por causa da pizza!",
+    "Atenção que eu só vou para comer a pizza!"
+   ]
+  }
+ ],
+ "sec": 49
+}

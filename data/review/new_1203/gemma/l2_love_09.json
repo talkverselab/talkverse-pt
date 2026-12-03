@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_09",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Amanhã é o jantar com os teus amigos, certo?",
+   "ko": "내일 네 친구들이랑 저녁이지, 맞지?",
+   "emo": "worried"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Sim, às oito. Estás nervoso?",
+   "ko": "응, 여덟 시. 긴장돼?",
+   "emo": "teasing"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Um bocadinho. Acho que não vão gostar de mim.",
+   "ko": "좀. 걔네가 나 안 좋아할 것 같아.",
+   "emo": "worried"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não te preocupes. Eles são bué simpáticos.",
+   "ko": "걱정 마. 애들 엄청 착해.",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "O que é que levo? Vinho? Sobremesa? Não sou capaz de decidir.",
+   "ko": "뭐 가져가? 와인? 디저트? 못 정하겠어.",
+   "emo": "worried"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Leva só boa disposição. O resto não importa.",
+   "ko": "기분 좋은 얼굴만 가져와. 나머지는 상관없어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Isso não se compra na loja.",
+   "ko": "그건 가게에서 안 팔잖아.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Tens razão. Então leva aquele bolo de chocolate que fazes.",
+   "ko": "맞네. 그럼 너 만드는 그 초코 케이크 가져와.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "O bolo? Ficou queimado da última vez!",
+   "ko": "케이크? 지난번에 탔잖아!",
+   "emo": "flustered"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Pois, e eu comi tudo. Foi aí que me apaixonei.",
+   "ko": "응, 그리고 내가 다 먹었지. 그때 반했어.",
+   "emo": "shy"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "…Pronto, faço outro hoje à noite.",
+   "ko": "…알았어, 오늘 밤에 하나 더 구울게.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Amanhã é o jantar com os teus amigos, certo?",
+   "alts": [
+    "Amanhã tens o jantar com os teus amigos, não é?",
+    "Amanhã é o jantar com o teu grupo, certo?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Sim, às oito. Estás nervoso?",
+   "alts": [
+    "Sim, às oito. Estás ansioso?",
+    "Sim, às oito. Estás com nervos?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Um bocadinho. Acho que não vão gostar de mim.",
+   "alts": [
+    "Um pouco. Tenho medo que não gostem de mim.",
+    "Um bocadinho. Acho que não vou cair-lhes bem."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não te preocupes. Eles são bué simpáticos.",
+   "alts": [
+    "Não stresses. Eles são super simpáticos.",
+    "Não te preocupes. Eles são mesmo fixes."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "O que é que levo? Vinho? Sobremesa? Não sou capaz de decidir.",
+   "alts": [
+    "O que é que eu levo? Vinho? Sobremesa? Não consigo decidir-me.",
+    "O que é que eu levo? Vinho ou sobremesa? Não sei o que escolher."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Leva só boa disposição. O resto não importa.",
+   "alts": [
+    "Leva só a tua boa disposição. O resto é secundário.",
+    "Leva só boa disposição. O resto não interessa."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Isso não se compra na loja.",
+   "alts": [
+    "Isso não se compra no supermercado.",
+    "Isso não se vende em lado nenhum."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Tens razão. Então leva aquele bolo de chocolate que fazes.",
+   "alts": [
+    "Tens razão. Então leva aquele bolo de chocolate que tu fazes.",
+    "É verdade. Então leva aquele teu bolo de chocolate."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "O bolo? Ficou queimado da última vez!",
+   "alts": [
+    "O bolo? A última vez queimou-se!",
+    "O bolo? Da última vez ficou todo queimado!"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Pois, e eu comi tudo. Foi aí que me apaixonei.",
+   "alts": [
+    "Pois, e eu comi aquilo tudo. Foi aí que me apaixonei por ti.",
+    "Sim, e eu comi tudo. Foi nesse momento que me apaixonei."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "…Pronto, faço outro hoje à noite.",
+   "alts": [
+    "...Pronto, vou fazer outro logo à noite.",
+    "...Está bem, faço outro hoje à noite."
+   ]
+  }
+ ],
+ "sec": 145
+}

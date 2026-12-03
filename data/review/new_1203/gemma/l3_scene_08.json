@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_08",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Desculpe! Pode trazer a conta, por favor?",
+   "ko": "저기요! 계산서 좀 갖다주실래요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Com certeza. Gostou da comida?",
+   "ko": "네. 음식은 괜찮으셨어요?",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Gostei muito. O bacalhau estava ótimo.",
+   "ko": "아주 좋았어요. 바칼라우가 정말 맛있었어요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Fico contente. Aqui tem: vinte e dois euros.",
+   "ko": "다행이네요. 여기 있습니다, 22유로예요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Vinte e dois? Pensava que eram dezoito. Pode explicar-me?",
+   "ko": "22유로요? 18유로인 줄 알았는데요. 설명 좀 해 주실래요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "São mais quatro euros do pão, das azeitonas e do queijo.",
+   "ko": "빵이랑 올리브, 치즈 값 4유로가 더해졌어요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Mas eu não pedi isso. Estava na mesa quando cheguei.",
+   "ko": "근데 저 그거 안 시켰어요. 왔을 때 테이블에 있었는데요.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Pois, em Portugal o sistema é simples: se comer, paga.",
+   "ko": "네, 포르투갈은 방식이 간단해요. 드시면 내시는 거예요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "E se não comer?",
+   "ko": "안 먹으면요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Não paga. Mas, de facto, comeu o queijo todo.",
+   "ko": "안 내시죠. 근데 사실 치즈를 다 드셨잖아요.",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "É verdade, não tenho desculpa. Estava delicioso.",
+   "ko": "맞아요, 할 말 없네요. 너무 맛있었어요.",
+   "emo": "amused"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Agora fica a saber para a próxima vez.",
+   "ko": "이제 다음번엔 아시겠죠.",
+   "emo": "teasing"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Fiquei. Posso pagar com cartão?",
+   "ko": "알았어요. 카드로 돼요?",
+   "emo": "amused"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Pode, claro. Quer contribuinte na fatura?",
+   "ko": "물론이죠. 영수증에 납세자 번호 넣으세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "tl": "Não é preciso, obrigad{o|a}. Fique com o troco… ah, é cartão.",
+   "ko": "괜찮아요, 고맙습니다. 잔돈은 넣어 두… 아, 카드구나.",
+   "emo": "flustered"
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "tl": "Não faz mal! O serviço não está incluído, e gorjetas aceitamos em dinheiro.",
+   "ko": "괜찮아요! 봉사료는 포함 안 돼 있고, 팁은 현금으로도 받아요.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Desculpe! Pode trazer a conta, por favor?",
+   "alts": [
+    "Com licença! Pode dar-me a conta, por favor?",
+    "Desculpe! Pode trazer a conta, se faz favor?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Com certeza. Gostou da comida?",
+   "alts": [
+    "Com certeza. A comida estava boa?",
+    "Claro. Gostou do jantar?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Gostei muito. O bacalhau estava ótimo.",
+   "alts": [
+    "Gostei imenso. O bacalhau estava excelente.",
+    "Estava tudo ótimo. O bacalhau estava muito bom."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Fico contente. Aqui tem: vinte e dois euros.",
+   "alts": [
+    "Fico feliz. Aqui está: são vinte e dois euros.",
+    "Que bom. Fica em vinte e dois euros."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Vinte e dois? Pensava que eram dezoito. Pode explicar-me?",
+   "alts": [
+    "Vinte e dois? Achei que fossem dezoito. Pode dizer-me porquê?",
+    "Vinte e dois? Estava à espera de dezoito. Pode explicar-me o valor?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "São mais quatro euros do pão, das azeitonas e do queijo.",
+   "alts": [
+    "São quatro euros extra do pão, das azeitonas e do queijo.",
+    "São mais quatro euros referentes ao pão, às azeitonas e ao queijo."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Mas eu não pedi isso. Estava na mesa quando cheguei.",
+   "alts": [
+    "Mas eu não pedi nada disso. Já estava na mesa quando cheguei.",
+    "Mas isso eu não pedi. Já estava aqui na mesa quando cheguei."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pois, em Portugal o sistema é simples: se comer, paga.",
+   "alts": [
+    "Pois, em Portugal funciona assim: se comer, paga.",
+    "Sim, em Portugal é simples: se comer, tem de pagar."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "E se não comer?",
+   "alts": [
+    "E se eu não comer?",
+    "E se a pessoa não comer?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Não paga. Mas, de facto, comeu o queijo todo.",
+   "alts": [
+    "Não paga. Mas a verdade é que comeu o queijo todo.",
+    "Não paga. Mas, na verdade, comeu o queijo todo."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "É verdade, não tenho desculpa. Estava delicioso.",
+   "alts": [
+    "É verdade, não tenho como negar. Estava delicioso.",
+    "Tem razão, não tenho desculpa. Estava ótimo."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Agora fica a saber para a próxima vez.",
+   "alts": [
+    "Agora já sabe para a próxima.",
+    "Fica a dica para a próxima vez."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Fiquei. Posso pagar com cartão?",
+   "alts": [
+    "Já sei. Aceitam pagamento com cartão?",
+    "Compreendido. Posso pagar com cartão?"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Pode, claro. Quer contribuinte na fatura?",
+   "alts": [
+    "Pode, claro. Quer NIF na fatura?",
+    "Claro que pode. Precisa de colocar o contribuinte na fatura?"
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Não é preciso, obrigad{o|a}. Fique com o troco… ah, é cartão.",
+   "alts": [
+    "Não precisa, obrigad{o|a}. Fique com o troco... ah, é com cartão.",
+    "Não é necessário, obrigad{o|a}. Guarde o troco... ah, esqueci-me que é cartão."
+   ]
+  },
+  {
+   "n": 16,
+   "src": "Não faz mal! O serviço não está incluído, e gorjetas aceitamos em dinheiro.",
+   "alts": [
+    "Não tem problema! O serviço não está incluído, e as gorjetas são só em dinheiro.",
+    "Não faça mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro."
+   ]
+  }
+ ],
+ "sec": 126
+}

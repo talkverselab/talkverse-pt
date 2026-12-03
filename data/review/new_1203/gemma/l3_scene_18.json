@@ -1,0 +1,233 @@
+{
+ "id": "l3_scene_18",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "{name}, no sábado faço uma festa lá em casa. Estás livre?",
+   "ko": "{name}, 토요일에 우리 집에서 파티해. 시간 돼?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Estou! É a festa da casa nova?",
+   "ko": "돼! 집들이야?",
+   "emo": "excited"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "É. Vem às nove.",
+   "ko": "응. 아홉 시에 와.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Às nove da noite? Levo uma garrafa de vinho.",
+   "ko": "밤 아홉 시? 와인 한 병 가져갈게.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não, às nove da manhã. E traz roupa velha.",
+   "ko": "아니, 아침 아홉 시. 그리고 헌 옷 입고 와.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Roupa velha? Que espécie de festa é essa?",
+   "ko": "헌 옷? 그게 무슨 파티야?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Bem… ainda tenho trinta caixas para levar ao terceiro andar. Algumas pesam como pedras.",
+   "ko": "음… 아직 3층으로 옮길 상자가 서른 개 있어. 몇 개는 돌처럼 무거워.",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Já estou a perceber. Não é uma festa, é uma mudança!",
+   "ko": "이제 알겠다. 파티가 아니라 이사구나!",
+   "emo": "annoyed"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "É uma festa com caixas! No fim há pizza e cerveja.",
+   "ko": "상자 있는 파티야! 끝나면 피자랑 맥주도 있어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "E o prédio tem elevador?",
+   "ko": "건물에 엘리베이터는 있어?",
+   "emo": "worried"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Tem… mas está avariado desde março.",
+   "ko": "있는데… 3월부터 고장이야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Que sorte a minha!",
+   "ko": "운도 좋지, 나!",
+   "emo": "amused"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Por favor, por favor! És {o meu melhor amigo|a minha melhor amiga}!",
+   "ko": "제발, 제발! 넌 내 베프잖아!",
+   "emo": "shy"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Está bem, eu vou. Mas quero duas fatias de pizza.",
+   "ko": "알았어, 갈게. 근데 피자 두 조각은 먹을 거야.",
+   "emo": "amused"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Três! Prometido.",
+   "ko": "세 조각! 약속해.",
+   "emo": "excited"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "{name}, no sábado faço uma festa lá em casa. Estás livre?",
+   "alts": [
+    "{name}, vou fazer uma festa lá em casa no sábado. Estás disponível?",
+    "{name}, no sábado vou ter uma festa em minha casa. Estás livre?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Estou! É a festa da casa nova?",
+   "alts": [
+    "Estou! É para celebrar a casa nova?",
+    "Sim! É a festa da casa nova?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "É. Vem às nove.",
+   "alts": [
+    "É. Aparece às nove.",
+    "Sim. Vem por volta das nove."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Às nove da noite? Levo uma garrafa de vinho.",
+   "alts": [
+    "Às nove da noite? Eu levo um vinho.",
+    "Às nove da noite? Levo uma garrafa de vinho."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não, às nove da manhã. E traz roupa velha.",
+   "alts": [
+    "Não, às nove da manhã. E traz roupa que não importe sujar.",
+    "Não, são nove da manhã. E traz roupa velha."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Roupa velha? Que espécie de festa é essa?",
+   "alts": [
+    "Roupa velha? Que festa é essa, afinal?",
+    "Roupa velha? Que tipo de festa é essa?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Bem… ainda tenho trinta caixas para levar ao terceiro andar. Algumas pesam como pedras.",
+   "alts": [
+    "Bem... ainda tenho trinta caixas para subir ao terceiro andar. Algumas pesam imenso.",
+    "Bem... ainda tenho trinta caixas para levar para o terceiro andar. Algumas são pesadíssimas."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Já estou a perceber. Não é uma festa, é uma mudança!",
+   "alts": [
+    "Já percebi. Isto não é uma festa, é uma mudança!",
+    "Já estou a ver. Não é festa nenhuma, é uma mudança!"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "É uma festa com caixas! No fim há pizza e cerveja.",
+   "alts": [
+    "É uma festa de caixas! No fim há pizza e cerveja.",
+    "É uma festa com caixas! No final damos pizza e cerveja."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "E o prédio tem elevador?",
+   "alts": [
+    "E o prédio tem elevador?",
+    "O prédio tem elevador, não tem?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Tem… mas está avariado desde março.",
+   "alts": [
+    "Tem... mas está estragado desde março.",
+    "Tem... mas não funciona desde março."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Que sorte a minha!",
+   "alts": [
+    "Que grande sorte a minha!",
+    "Olha que sorte a minha!"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Por favor, por favor! És {o meu melhor amigo|a minha melhor amiga}!",
+   "alts": [
+    "Por favor, por favor! Tu és {o meu melhor amigo|a minha melhor amiga}!",
+    "Faz isso, por favor! És {o meu melhor amigo|a minha melhor amiga}!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Está bem, eu vou. Mas quero duas fatias de pizza.",
+   "alts": [
+    "Ok, eu vou. Mas quero duas fatias de pizza.",
+    "Está bem, eu vou. Mas faço questão de duas fatias de pizza."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Três! Prometido.",
+   "alts": [
+    "Três! Está prometido.",
+    "Três! Fica prometido."
+   ]
+  }
+ ],
+ "sec": 159
+}

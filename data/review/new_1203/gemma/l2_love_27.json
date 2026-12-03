@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_27",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Estás acordad{o|a}?",
+   "ko": "안 자?",
+   "emo": "shy"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Estou. Não consigo dormir. E tu?",
+   "ko": "응. 잠이 안 와. 너는?",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Também não. Estava a pensar em hoje.",
+   "ko": "나도. 오늘 생각하고 있었어.",
+   "emo": "shy"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "No museu? Foi giro, não foi? Aquelas armas antigas!",
+   "ko": "박물관? 재밌었지, 그치? 그 옛날 무기들!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Foi. Mas não estava a pensar no museu.",
+   "ko": "응. 근데 박물관 생각한 건 아니야.",
+   "emo": "shy"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Então em quê? Na guerra dos romanos?",
+   "ko": "그럼 뭐? 로마 전쟁?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Em quando me deste a mão nas escadas.",
+   "ko": "계단에서 네가 내 손 잡았을 때.",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Ah, isso foi para não caíres!",
+   "ko": "아, 그건 너 안 넘어지게 하려고!",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Hum, tu é que sabes. Mas depois não a largaste.",
+   "ko": "흠, 네가 그렇다면야. 근데 그 뒤로 안 놓더라.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "…Pois não. Não me apeteceu largar.",
+   "ko": "…안 놨지. 놓기 싫었어.",
+   "emo": "shy"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Ainda bem. Amanhã há mais escadas?",
+   "ko": "다행이다. 내일도 계단 있어?",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Arranjo umas. Boa noite, Hugo.",
+   "ko": "찾아볼게. 잘 자, 우구.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Estás acordad{o|a}?",
+   "alts": [
+    "Ainda estás acordad{o|a}?",
+    "Não estás a dormir?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Estou. Não consigo dormir. E tu?",
+   "alts": [
+    "Estou. Não me consegue dar sono. E tu?",
+    "Sim. Não estou a conseguir dormir. E tu?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Também não. Estava a pensar em hoje.",
+   "alts": [
+    "Eu também não. Estava aqui a pensar no dia de hoje.",
+    "Igual. Estava a pensar no que aconteceu hoje."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "No museu? Foi giro, não foi? Aquelas armas antigas!",
+   "alts": [
+    "No museu? Foi fixe, não foi? Aquelas armas antigas!",
+    "No museu? Foi engraçado, não foi? Aquelas armas antigas!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Foi. Mas não estava a pensar no museu.",
+   "alts": [
+    "Foi. Mas não era no museu que estava a pensar.",
+    "Sim, foi. Mas não estava a pensar nisso."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Então em quê? Na guerra dos romanos?",
+   "alts": [
+    "Então em quê? Naquela guerra dos romanos?",
+    "Então no quê? Na parte dos romanos?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Em quando me deste a mão nas escadas.",
+   "alts": [
+    "Em quando me seguraste a mão nas escadas.",
+    "No momento em que me deste a mão nas escadas."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Ah, isso foi para não caíres!",
+   "alts": [
+    "Ah, foi só para tu não caíres!",
+    "Ah, isso foi para evitar que caísses!"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Hum, tu que sabes. Mas depois não a largaste.",
+   "alts": [
+    "Hum, se tu dizes. Mas depois não soltaste a minha mão.",
+    "Hum, tu é que sabes. Mas depois não a largaste logo."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "…Pois não. Não me apeteceu largar.",
+   "alts": [
+    "...É verdade. Não me apetecia soltar.",
+    "...Pois. Não tive vontade de largar."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Ainda bem. Amanhã há mais escadas?",
+   "alts": [
+    "Ainda bem. Amanhã vamos encontrar mais escadas?",
+    "Boa. Amanhã há mais escadas por aí?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Arranjo umas. Boa noite, Hugo.",
+   "alts": [
+    "Eu trato de arranjar umas. Boa noite, Hugo.",
+    "Eu procuro umas. Boa noite, Hugo."
+   ]
+  }
+ ],
+ "sec": 166
+}

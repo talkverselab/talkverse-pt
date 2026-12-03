@@ -1,0 +1,218 @@
+{
+ "id": "l3_scene_04",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Boa tarde. Em que posso ajudar?",
+   "ko": "안녕하세요. 뭘 도와드릴까요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Boa tarde. Tem alguma coisa para a pele queimada do sol?",
+   "ko": "안녕하세요. 햇볕에 탄 피부에 바르는 거 있어요?",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Tenho, sim. Deixe-me ver… Ai, está mesmo vermelh{o|a}!",
+   "ko": "있어요. 어디 봐요… 아이고, 정말 빨갛네요!",
+   "emo": "surprised"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Pois. Ontem adormeci na praia.",
+   "ko": "네. 어제 해변에서 잠들어 버렸어요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Quanto tempo esteve ao sol?",
+   "ko": "햇볕에 얼마나 계셨어요?",
+   "emo": "worried"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Três horas, mais ou menos. Foi sem querer.",
+   "ko": "세 시간쯤이요. 일부러 그런 건 아니에요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Três horas! Isso é perigoso. E pôs protetor?",
+   "ko": "세 시간이요! 그거 위험해요. 선크림은 바르셨어요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pus… mas só na cara.",
+   "ko": "발랐죠… 근데 얼굴에만요.",
+   "emo": "shy"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Então a cara está ótima e o resto não.",
+   "ko": "그럼 얼굴은 멀쩡하고 나머지가 문제네요.",
+   "emo": "amused"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Exatamente. As costas e as pernas doem muito. É grave?",
+   "ko": "맞아요. 등이랑 다리가 너무 아파요. 심각한가요?",
+   "emo": "sad"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Não precisa de ir ao hospital. Ponha este creme três vezes por dia e beba muita água.",
+   "ko": "병원 갈 정도는 아니에요. 이 크림 하루 세 번 바르시고 물 많이 드세요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "E posso ir à praia amanhã?",
+   "ko": "내일 해변 가도 돼요?",
+   "emo": "polite"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Nem pensar! Pelo menos dois dias à sombra, a descansar.",
+   "ko": "절대 안 돼요! 최소 이틀은 그늘에서 쉬셔야 해요.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Está bem, senhora doutora. Fica prometido.",
+   "ko": "알겠어요, 약사님. 약속할게요.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa tarde. Em que posso ajudar?",
+   "alts": [
+    "Boa tarde. Como posso ajudar?",
+    "Boa tarde. O que é que precisa?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Boa tarde. Tem alguma coisa para a pele queimada do sol?",
+   "alts": [
+    "Boa tarde. Tem algo para queimaduras de sol?",
+    "Boa tarde. Tem algum produto para a pele queimada do sol?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Tenho, sim. Deixe-me ver… Ai, está mesmo vermelh{o|a}!",
+   "alts": [
+    "Tenho, sim. Deixe-me ver… Uau, está mesmo vermelh{o|a}!",
+    "Tenho. Deixe-me ver… Nossa, está tudo muito vermelh{o|a}!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Pois. Ontem adormeci na praia.",
+   "alts": [
+    "Pois é. Ontem fiquei adormecid{o|a} na praia.",
+    "Sim. É que ontem adormeci na praia."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Quanto tempo esteve ao sol?",
+   "alts": [
+    "Quanto tempo é que ficou ao sol?",
+    "Esteve quanto tempo ao sol?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Três horas, mais ou menos. Foi sem querer.",
+   "alts": [
+    "Mais ou menos três horas. Não foi por querer.",
+    "Três horas, mais ou menos. Foi sem querer."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Três horas! Isso é perigoso. E pôs protetor?",
+   "alts": [
+    "Três horas! É perigoso. Usou protetor?",
+    "Três horas! Isso é arriscado. E pôs protetor solar?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pus… mas só na cara.",
+   "alts": [
+    "Pus… mas apenas na cara.",
+    "Usei… mas só na cara."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Então a cara está ótima e o resto não.",
+   "alts": [
+    "Então a cara está bem e o resto não.",
+    "Então a cara ficou ótima, mas o resto não."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Exatamente. As costas e as pernas doem muito. É grave?",
+   "alts": [
+    "Exatamente. Sinto muita dor nas costas e nas pernas. É grave?",
+    "Isso mesmo. As costas e as pernas doem imenso. É grave?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Não precisa de ir ao hospital. Ponha este creme três vezes por dia e beba muita água.",
+   "alts": [
+    "Não tem de ir ao hospital. Use este creme três vezes por dia e beba muita água.",
+    "Não é preciso ir ao hospital. Aplique este creme três vezes por dia e beba muita água."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "E posso ir à praia amanhã?",
+   "alts": [
+    "E amanhã já posso ir à praia?",
+    "E posso voltar à praia amanhã?"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Nem pensar! Pelo menos dois dias à sombra, a descansar.",
+   "alts": [
+    "De nada! Pelo menos dois dias à sombra, a descansar.",
+    "Nada disso! Fique pelo menos dois dias à sombra, a descansar."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Está bem, senhora doutora. Fica prometido.",
+   "alts": [
+    "Está bem, senhora doutora. Prometo.",
+    "Tudo bem, senhora doutora. Fica prometido."
+   ]
+  }
+ ],
+ "sec": 121
+}

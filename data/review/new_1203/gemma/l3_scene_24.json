@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_24",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Boa tarde. Um bilhete, por favor. Tem troco para cinquenta?",
+   "ko": "안녕하세요. 표 한 장이요. 50유로 거스름돈 있으세요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Cinquenta euros? Não tenho, não. Não há hipótese.",
+   "ko": "50유로요? 없어요. 그건 안 돼요.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Não tenho mais nada. Saio, então?",
+   "ko": "다른 건 없는데요. 그럼 내릴까요?",
+   "emo": "sad"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Espere. Qual é o seu destino?",
+   "ko": "잠깐만요. 어디까지 가세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Para a Graça. É a quarta paragem, acho.",
+   "ko": "그라사요. 네 번째 정류장인 것 같아요.",
+   "emo": "polite"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Pronto, sente-se. Paga da próxima vez.",
+   "ko": "됐어요, 앉으세요. 다음에 내세요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "A sério? É muito amável.",
+   "ko": "정말요? 정말 친절하시네요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Mas faça-me um favor: diga-me qual é a paragem da Graça.",
+   "ko": "근데 부탁 하나만요. 그라사 정류장이 어딘지 알려 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Eu? Mas o senhor é o motorista!",
+   "ko": "제가요? 기사님이시잖아요!",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Pois sou. Mas é o meu primeiro dia nesta linha.",
+   "ko": "그렇죠. 근데 이 노선은 오늘이 처음이에요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Estamos bem arranjados!",
+   "ko": "우리 큰일 났네요!",
+   "emo": "amused"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Tenho o mapa aqui, mas não consigo ler e conduzir ao mesmo tempo.",
+   "ko": "지도는 있는데, 읽으면서 운전은 못 하겠어요.",
+   "emo": "amused"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Está bem. Hoje sou o seu mapa. Olhos na estrada!",
+   "ko": "알겠어요. 오늘은 제가 기사님 지도예요. 길만 보세요!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Combinado. Se nos perdemos, a culpa é dos dois.",
+   "ko": "좋아요. 길 잃으면 둘 다 책임이에요.",
+   "emo": "teasing"
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "tl": "Olhe, a próxima é a Graça! Pode parar, se faz favor.",
+   "ko": "저기요, 다음이 그라사예요! 세워 주세요.",
+   "emo": "excited"
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "tl": "Missão cumprida! E amanhã traga moedas.",
+   "ko": "임무 완수! 내일은 동전 가져오세요.",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa tarde. Um bilhete, por favor. Tem troco para cinquenta?",
+   "alts": [
+    "Boa tarde. Queria um bilhete, por favor. Tem troco de cinquenta?",
+    "Boa tarde. Um bilhete, se faz favor. Tem troco para cinquenta?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Cinquenta euros? Não tenho, não. Não há hipótese.",
+   "alts": [
+    "Cinquenta euros? Não tenho, não. Não é possível.",
+    "Cinquenta euros? Não tenho, não. Esqueça isso."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Não tenho mais nada. Saio, então?",
+   "alts": [
+    "Não tenho mais dinheiro. Vou sair, então?",
+    "Não tenho mais nada. Tenho de sair, então?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Espere. Qual é o seu destino?",
+   "alts": [
+    "Espere aí. Para onde é que vai?",
+    "Aguarde. Qual é a sua paragem?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Para a Graça. É a quarta paragem, acho.",
+   "alts": [
+    "Vou para a Graça. Acho que é a quarta paragem.",
+    "Para a Graça. É a quarta paragem, creio eu."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pronto, sente-se. Paga da próxima vez.",
+   "alts": [
+    "Pronto, ponha-se. Paga na próxima vez.",
+    "Está bem, sente-se. Depois paga na próxima."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "A sério? É muito amável.",
+   "alts": [
+    "A sério? É muito simpático.",
+    "Mesmo? É muito gentil."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Mas faça-me um favor: diga-me qual é a paragem da Graça.",
+   "alts": [
+    "Mas faça-me um favor: avise-me quando for a paragem da Graça.",
+    "Mas faça-me um favor: diga-me onde é a paragem da Graça."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Eu? Mas o senhor é o motorista!",
+   "alts": [
+    "Eu? Mas o senhor é que é o motorista!",
+    "Eu? Mas o senhor é quem conduz!"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Pois sou. Mas é o meu primeiro dia nesta linha.",
+   "alts": [
+    "Sou, sim. Mas é a minha primeira vez nesta linha.",
+    "Pois sou. Mas estou no meu primeiro dia nesta rota."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Estamos bem arranjados!",
+   "alts": [
+    "Estamos bem lixados!",
+    "Agora é que estamos bem!"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Tenho o mapa aqui, mas não consigo ler e conduzir ao mesmo tempo.",
+   "alts": [
+    "Tenho o mapa aqui, mas não dá para ler e conduzir ao mesmo tempo.",
+    "Tenho o mapa aqui, mas não consigo ler enquanto conduzo."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Está bem. Hoje sou o seu mapa. Olhos na estrada!",
+   "alts": [
+    "Tudo bem. Hoje eu sou o seu mapa. Atenção à estrada!",
+    "Está bem. Hoje faço de mapa. Olhos na estrada!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Combinado. Se nos perdemos, a culpa é dos dois.",
+   "alts": [
+    "Combinado. Se nos perdermos, a culpa é nossa.",
+    "Fechado. Se nos perdemos, a culpa é dos dois."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Olhe, a próxima é a Graça! Pode parar, se faz favor.",
+   "alts": [
+    "Olhe, a próxima paragem é a Graça! Pode parar, por favor.",
+    "Olhe, agora é a Graça! Pare aqui, se faz favor."
+   ]
+  },
+  {
+   "n": 16,
+   "src": "Missão cumprida! E amanhã traga moedas.",
+   "alts": [
+    "Missão cumprida! E amanhã não se esqueça das moedas.",
+    "Missão cumprida! Amanhã traga troco."
+   ]
+  }
+ ],
+ "sec": 171
+}

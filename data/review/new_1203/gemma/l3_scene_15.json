@@ -1,0 +1,233 @@
+{
+ "id": "l3_scene_15",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Boa tarde! Faça favor de entrar.",
+   "ko": "안녕하세요! 들어오세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Boa tarde. Então este é o apartamento do anúncio?",
+   "ko": "안녕하세요. 여기가 광고에 나온 집이죠?",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "É, sim. Dois quartos, cozinha nova e vista para o rio.",
+   "ko": "네, 맞아요. 방 두 개, 새 주방, 그리고 강이 보여요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Que bom! Onde é a vista? Na sala? Da janela?",
+   "ko": "좋네요! 경치는 어디서 보여요? 거실에서요? 창문으로요?",
+   "emo": "excited"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não exatamente… na casa de banho.",
+   "ko": "꼭 그렇진 않고요… 화장실에서요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Na casa de banho?",
+   "ko": "화장실에서요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Sim. Sobe-se para cima da banheira e vê-se o rio entre os prédios.",
+   "ko": "네. 욕조 위에 올라서면 건물 사이로 강이 보여요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Hum… estou a ver. Um bocadinho azul, sim.",
+   "ko": "음… 보이네요. 파란 게 쪼끔요.",
+   "emo": "amused"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "É pequenino, mas é rio! E o chão é todo novo.",
+   "ko": "조그맣지만 강은 강이에요! 그리고 바닥은 전부 새거예요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "E a renda? Quanto é por mês?",
+   "ko": "월세는요? 한 달에 얼마예요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Novecentos euros, com a água incluída. E há muito espaço.",
+   "ko": "900유로요, 수도세 포함이에요. 그리고 공간이 넓어요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Novecentos? É um bocado puxado.",
+   "ko": "900유로요? 좀 부담되네요.",
+   "emo": "worried"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Para si posso fazer oitocentos e cinquenta. O prédio está em ótimo estado.",
+   "ko": "손님한텐 850유로로 해 드릴 수 있어요. 건물 상태도 아주 좋아요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "E se eu não usar a vista da banheira, faz oitocentos?",
+   "ko": "욕조 전망은 안 쓸 테니 800유로 해 주실래요?",
+   "emo": "teasing"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Que piada! Está bem, vou pensar nisso.",
+   "ko": "재밌으시네! 알겠어요, 생각해 볼게요.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa tarde! Faça favor de entrar.",
+   "alts": [
+    "Boa tarde! Pode entrar, por favor.",
+    "Boa tarde! Entre, por favor."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Boa tarde. Então este é o apartamento do anúncio?",
+   "alts": [
+    "Boa tarde. Então é este o apartamento do anúncio?",
+    "Boa tarde. Este é o apartamento que vi no anúncio?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "É, sim. Dois quartos, cozinha nova e vista para o rio.",
+   "alts": [
+    "Sim, é este. Tem dois quartos, cozinha nova e vista para o rio.",
+    "Sim. São dois quartos, a cozinha é nova e tem vista para o rio."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Que bom! Onde é a vista? Na sala? Da janela?",
+   "alts": [
+    "Que ótimo! De onde se vê? Da sala? Da janela?",
+    "Espetáculo! E a vista, onde é? Na sala? Pela janela?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não exatamente… na casa de banho.",
+   "alts": [
+    "Não bem... é na casa de banho.",
+    "Não precisamente... é na casa de banho."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Na casa de banho?",
+   "alts": [
+    "Na casa de banho?",
+    "Como é que é? Na casa de banho?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Sim. Sobe-se para cima da banheira e vê-se o rio entre os prédios.",
+   "alts": [
+    "Sim. Se subir para cima da banheira, consegue ver o rio entre os prédios.",
+    "Sim. Basta subir para cima da banheira e vê-se o rio entre os prédios."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Hum… estou a ver. Um bocadinho azul, sim.",
+   "alts": [
+    "Hum... estou a perceber. Vê-se um bocadinho de azul, sim.",
+    "Hum... ya, estou a ver. Dá para ver um bocadinho de azul."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "É pequenino, mas é rio! E o chão é todo novo.",
+   "alts": [
+    "É pequeno, mas é rio! E o chão foi todo trocado.",
+    "É só um bocadinho, mas é rio! E o chão é novinho."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "E a renda? Quanto é por mês?",
+   "alts": [
+    "E quanto é a renda mensal?",
+    "E a renda, quanto é por mês?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Novecentos euros, com a água incluída. E há muito espaço.",
+   "alts": [
+    "São novecentos euros, com a água já incluída. E tem imenso espaço.",
+    "Novecentos euros, incluindo a água. E há bastante espaço."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Novecentos? É um bocado puxado.",
+   "alts": [
+    "Novecentos? É um bocado caro.",
+    "Novecentos? Acho isso um bocado puxado."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Para si posso fazer oitocentos e cinquenta. O prédio está em ótimo estado.",
+   "alts": [
+    "Para o senhor/a senhora posso fazer oitocentos e cinquenta. O prédio está impecável.",
+    "Posso fazer oitocentos e cinquenta para si. O prédio está num estado ótimo."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "E se eu não usar a vista da banheira, faz oitocentos?",
+   "alts": [
+    "E se eu ignorar a vista da banheira, faz oitocentos?",
+    "E se eu não contar com a vista da banheira, consegue fazer oitocentos?"
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Que piada! Está bem, vou pensar nisso.",
+   "alts": [
+    "Que engraçado! Está bem, vou pensar.",
+    "Que piada! Ok, vou pensar no assunto."
+   ]
+  }
+ ],
+ "sec": 236
+}

@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_33",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olá! Qual é a tua comida preferida em Lisboa?",
+   "ko": "안녕! 리스본에서 제일 좋아하는 음식 뭐야?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Pastel de nata, sem dúvida!",
+   "ko": "에그타르트, 두말할 것도 없지!",
+   "emo": "excited"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Eu também! Conheço a melhor padaria da cidade.",
+   "ko": "나도! 이 도시 최고의 빵집 알아.",
+   "emo": "excited"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "A melhor? Isso é o que todos dizem.",
+   "ko": "최고? 다들 그렇게 말하던데.",
+   "emo": "teasing"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Então prova e diz-me depois.",
+   "ko": "그럼 먹어 보고 나중에 말해 줘.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Estás a convidar-me?",
+   "ko": "지금 나 초대하는 거야?",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Talvez. Sábado de manhã?",
+   "ko": "어쩌면. 토요일 아침 어때?",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Está combinado! Mas pagas tu os pastéis.",
+   "ko": "좋아, 그러자! 근데 에그타르트는 네가 사.",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá! Qual é a tua comida preferida em Lisboa?",
+   "alts": [
+    "Olá! O que é que mais gostas de comer em Lisboa?",
+    "Olá! Qual é o teu prato favorito aqui em Lisboa?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Pastel de nata, sem dúvida!",
+   "alts": [
+    "Pastel de nata, com certeza!",
+    "Pastéis de nata, sem dúvida nenhuma!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Eu também! Conheço a melhor padaria da cidade.",
+   "alts": [
+    "Eu também! Sei onde fica a melhor pastelaria da cidade.",
+    "Eu também! Conheço a melhor padaria de Lisboa."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "A melhor? Isso é o que todos dizem.",
+   "alts": [
+    "A melhor? Toda a gente diz isso.",
+    "A melhor? É o que todos costumam dizer."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Então prova e diz-me depois.",
+   "alts": [
+    "Então experimenta e depois dizes-me.",
+    "Então prova e depois dás-me a tua opinião."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Estás a convidar-me?",
+   "alts": [
+    "Estás a fazer-me um convite?",
+    "Isso é um convite?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Talvez. Sábado de manhã?",
+   "alts": [
+    "Se calhar. Sábado de manhã pode ser?",
+    "Talvez. Que tal sábado de manhã?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Está combinado! Mas pagas tu os pastéis.",
+   "alts": [
+    "Combinado! Mas os pastéis ficam por tua conta.",
+    "Está fechado! Mas pagas tu os pastéis."
+   ]
+  }
+ ],
+ "sec": 62
+}

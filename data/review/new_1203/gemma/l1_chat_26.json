@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_26",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "O plano para o Porto está feito!",
+   "ko": "포르투 여행 계획 다 짰어!",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Que fixe! A que horas é o comboio?",
+   "ko": "좋다! 기차 몇 시야?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Às seis da manhã.",
+   "ko": "아침 여섯 시.",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Às seis? Estás a brincar comigo!",
+   "ko": "여섯 시? 장난하지 마!",
+   "emo": "surprised"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "O bilhete era muito mais barato.",
+   "ko": "표가 훨씬 쌌단 말이야.",
+   "emo": "neutral"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Pronto. Mas eu durmo no comboio todo.",
+   "ko": "알았어. 근데 나 기차에서 내내 잘 거야.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Sem problema. Eu tiro fotos tuas a dormir.",
+   "ko": "문제없어. 너 자는 사진 찍어 줄게.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Nem te atrevas!",
+   "ko": "그러기만 해 봐!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "O plano para o Porto está feito!",
+   "alts": [
+    "O plano para o Porto já está tratado!",
+    "Já organizei tudo para o Porto!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Que fixe! A que horas é o comboio?",
+   "alts": [
+    "Espetáculo! A que horas sai o comboio?",
+    "Que giro! A que horas é que é o comboio?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Às seis da manhã.",
+   "alts": [
+    "Às seis da matina.",
+    "São seis da manhã."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Às seis? Estás a brincar comigo!",
+   "alts": [
+    "Às seis? Estás a gozar comigo!",
+    "Às seis? Não estou a acreditar!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "O bilhete era muito mais barato.",
+   "alts": [
+    "O bilhete estava muito mais barato.",
+    "É que o bilhete era bem mais barato."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pronto. Mas eu durmo no comboio todo.",
+   "alts": [
+    "Ok. Mas eu vou dormir a viagem toda.",
+    "Pronto. Mas eu durmo o comboio inteiro."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Sem problema. Eu tiro fotos tuas a dormir.",
+   "alts": [
+    "Na boa. Eu tiro-te fotos a dormir.",
+    "Não há problema. Eu tiro fotos tuas enquanto dormes."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Nem te atrevas!",
+   "alts": [
+    "Nem penses nisso!",
+    "Nem te atrevas a fazer isso!"
+   ]
+  }
+ ],
+ "sec": 36
+}

@@ -1,0 +1,158 @@
+{
+ "id": "l2_love_01",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Bom dia! Sou a Inês, da festa de ontem. Lembras-te de mim?",
+   "ko": "좋은 아침! 나 이네쉬야, 어제 파티에서. 나 기억나?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Claro que sim! Contaste-me a história do teu tio na varanda.",
+   "ko": "당연하지! 베란다에서 너희 삼촌 얘기 해 줬잖아.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Pois. Olha, acho que fiquei com o teu casaco.",
+   "ko": "그치. 있잖아, 내가 네 재킷 가져온 것 같아.",
+   "emo": "flustered"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ah, então estava contigo! Procurei-o pelo mundo todo.",
+   "ko": "아, 너한테 있었구나! 온 세상을 다 뒤졌어.",
+   "emo": "surprised"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Desculpa. Se calhar posso devolvê-lo hoje à tarde?",
+   "ko": "미안. 오늘 오후에 돌려줘도 될까?",
+   "emo": "polite"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Pode ser. Onde é que nos encontramos?",
+   "ko": "좋아. 어디서 만날까?",
+   "emo": "neutral"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "No café ao pé da faculdade, às cinco?",
+   "ko": "학교 앞 카페에서, 다섯 시?",
+   "emo": "neutral"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Combinado. Obrigad{o|a} por me escreveres.",
+   "ko": "그래. 연락해 줘서 고마워.",
+   "emo": "gentle"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Para ser sincera… não foi sem querer.",
+   "ko": "솔직히 말하면… 실수로 가져간 거 아니야.",
+   "emo": "shy"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "A sério? Então até às cinco. Também tenho algo para te dizer.",
+   "ko": "진짜? 그럼 다섯 시에 봐. 나도 할 말 있어.",
+   "emo": "excited"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia! Sou a Inês, da festa de ontem. Lembras-te de mim?",
+   "alts": [
+    "Bom dia! Sou a Inês, da festa de ontem. Lembras-te de mim?",
+    "Olá! Sou a Inês, estive na festa ontem. Lembras-te de mim?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Claro que sim! Contaste-me a história do teu tio na varanda.",
+   "alts": [
+    "Claro! Contaste-me aquela história do teu tio na varanda.",
+    "Com certeza! Lembro-me de me contares a história do teu tio na varanda."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Pois. Olha, acho que fiquei com o teu casaco.",
+   "alts": [
+    "Pois. Olha, acho que fiquei com o teu casaco por engano.",
+    "Sim. Olha, acho que trouxe o teu casaco comigo."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ah, então estava contigo! Procurei-o pelo mundo todo.",
+   "alts": [
+    "Ah, então estava contigo! Andei a procurá-lo por todo o lado.",
+    "Ah, então estava contigo! Procurei-o em todo o lado."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Desculpa. Se calhar posso devolvê-lo hoje à tarde?",
+   "alts": [
+    "Desculpa. Se calhar posso entregar-to hoje à tarde?",
+    "Desculpa. Queres que te devolva o casaco hoje à tarde?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pode ser. Onde é que nos encontramos?",
+   "alts": [
+    "Tudo bem. Onde é que nos encontramos?",
+    "Sim, pode ser. Onde é que nos vemos?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "No café ao pé da faculdade, às cinco?",
+   "alts": [
+    "No café ao lado da faculdade, às cinco?",
+    "No café perto da faculdade, às cinco?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Combinado. Obrigad{o|a} por me escreveres.",
+   "alts": [
+    "Combinado. Obrigad{o|a} por me teres mandado mensagem.",
+    "Está combinado. Obrigad{o|a} por me escreveres."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Para ser sincera… não foi sem querer.",
+   "alts": [
+    "Para ser honesta… não foi por acaso.",
+    "Sinceramente… não foi sem querer."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "A sério? Então até às cinco. Também tenho algo para te dizer.",
+   "alts": [
+    "A sério? Então até às cinco. Também tenho uma coisa para te dizer.",
+    "Mesmo? Então até às cinco. Também tenho algo para te contar."
+   ]
+  }
+ ],
+ "sec": 140
+}

@@ -1,0 +1,218 @@
+{
+ "id": "l3_scene_03",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olhe que morangos tão bonitos! Prove, prove!",
+   "ko": "이 딸기 좀 보세요! 드셔 보세요, 드셔 보세요!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}. Hum… estão muito doces!",
+   "ko": "고맙습니다. 음… 엄청 달아요!",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "São da minha aldeia, no Algarve. E prove também estas laranjas.",
+   "ko": "제 고향 마을, 알가르브에서 온 거예요. 이 오렌지도 드셔 보세요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Que sabor tão natural! Quanto custa o quilo dos morangos?",
+   "ko": "맛이 정말 자연 그대로네요! 딸기 1킬로에 얼마예요?",
+   "emo": "polite"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Quatro euros. Mas prove primeiro esta pera, é da árvore do meu quintal.",
+   "ko": "4유로요. 근데 먼저 이 배 드셔 보세요, 우리 집 마당 나무에서 딴 거예요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Já não posso mais! Comi metade da sua banca.",
+   "ko": "이제 더는 못 먹겠어요! 가게 반은 먹은 것 같아요.",
+   "emo": "amused"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Ai, não faz mal. É por conta da casa.",
+   "ko": "아유, 괜찮아요. 그건 그냥 드리는 거예요.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então levo meio quilo de morangos e um quilo de laranjas.",
+   "ko": "그럼 딸기 반 킬로랑 오렌지 1킬로 살게요.",
+   "emo": "polite"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "E peras? Gostou tanto…",
+   "ko": "배는요? 그렇게 맛있어 하시더니…",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Pronto, duas peras também. A senhora sabe vender!",
+   "ko": "알겠어요, 배도 두 개요. 장사 정말 잘하시네요!",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Quarenta anos neste mercado, querid{o|a}.",
+   "ko": "이 시장에서 40년이에요, 우리 손님.",
+   "emo": "gentle"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Nota-se, realmente! Quanto é tudo?",
+   "ko": "정말 티가 나네요! 전부 얼마예요?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Seis euros e meio. E leve este limão, é oferta.",
+   "ko": "6유로 50센트요. 이 레몬도 가져가요, 덤이에요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}! Amanhã volto, mas venho com fome.",
+   "ko": "고맙습니다! 내일 또 올게요, 배고플 때 올게요.",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olhe que morangos tão bonitos! Prove, prove!",
+   "alts": [
+    "Olhe que morangos lindos! Prove, prove!",
+    "Veja só estes morangos! Prove, prove!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Obrigad{o|a}. Hum… estão muito doces!",
+   "alts": [
+    "Obrigad{o|a}. Hum... estão bem docinhos!",
+    "Obrigad{o|a}. Hum... estão super doces!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "São da minha aldeia, no Algarve. E prove também estas laranjas.",
+   "alts": [
+    "Vêm da minha aldeia, no Algarve. E prove também estas laranjas.",
+    "São da minha terra, no Algarve. Experimente também estas laranjas."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Que sabor tão natural! Quanto custa o quilo dos morangos?",
+   "alts": [
+    "Que sabor tão natural! A quanto estão os morangos por quilo?",
+    "Têm um sabor tão natural! Quanto é o quilo dos morangos?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Quatro euros. Mas prove primeiro esta pera, é da árvore do meu quintal.",
+   "alts": [
+    "Quatro euros. Mas experimente primeiro esta pera, é da árvore do meu quintal.",
+    "São quatro euros. Mas prove primeiro esta pera, que é do meu quintal."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Já não posso mais! Comi metade da sua banca.",
+   "alts": [
+    "Já não aguento mais! Já comi metade da sua banca.",
+    "Já estou cheio{a}! Comi metade da banca toda."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Ai, não faz mal. É por conta da casa.",
+   "alts": [
+    "Ai, não tem problema. É oferta da casa.",
+    "Ai, não faz mal nenhum. É por minha conta."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então levo meio quilo de morangos e um quilo de laranjas.",
+   "alts": [
+    "Então vou levar meio quilo de morangos e um quilo de laranjas.",
+    "Então dê-me meio quilo de morangos e um quilo de laranjas."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "E peras? Gostou tanto…",
+   "alts": [
+    "E as peras? Gostou tanto delas...",
+    "E não quer peras? Gostou tanto..."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Pronto, duas peras também. A senhora sabe vender!",
+   "alts": [
+    "Pronto, dê-me duas peras também. A senhora sabe mesmo vender!",
+    "Pronto, levo duas peras também. A senhora é boa vendedora!"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Quarenta anos neste mercado, querid{o|a}.",
+   "alts": [
+    "São quarenta anos neste mercado, querid{o|a}.",
+    "Tenho quarenta anos neste mercado, querid{o|a}."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Nota-se, realmente! Quanto é tudo?",
+   "alts": [
+    "Nota-se mesmo! Quanto fica tudo?",
+    "Dá para notar, realmente! Quanto é no total?"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Seis euros e meio. E leve este limão, é oferta.",
+   "alts": [
+    "Seis euros e cinquenta. E leve este limão, é grátis.",
+    "São seis euros e meio. E leve este limão, é um miminho."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Obrigad{o|a}! Amanhã volto, mas venho com fome.",
+   "alts": [
+    "Obrigad{o|a}! Volto amanhã, mas venho com mais fome.",
+    "Obrigad{o|a}! Amanhã volto cá, mas trago fome."
+   ]
+  }
+ ],
+ "sec": 128
+}

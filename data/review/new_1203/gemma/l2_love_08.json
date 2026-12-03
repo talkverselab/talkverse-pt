@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_08",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Olá. Obrigad{o|a} por teres vindo.",
+   "ko": "안녕. 와 줘서 고마워.",
+   "emo": "shy"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Hum. Tenho apenas dez minutos.",
+   "ko": "흠. 10분밖에 없어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Ontem passei das marcas. Desculpa.",
+   "ko": "어제 내가 선 넘었어. 미안해.",
+   "emo": "sad"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Disseste que eu nunca te ouço. Isso doeu.",
+   "ko": "내가 네 말 절대 안 듣는다고 했잖아. 그거 아팠어.",
+   "emo": "sad"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Eu sei. Estava cansad{o|a} e descarreguei em ti.",
+   "ko": "알아. 피곤해서 너한테 화풀이했어.",
+   "emo": "sad"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Pois foi. Continua.",
+   "ko": "그래, 그랬지. 계속해.",
+   "emo": "neutral"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Trouxe-te uma coisa para fazermos as pazes. Não é grande coisa, mas…",
+   "ko": "화해하자고 뭐 가져왔어. 별건 아닌데…",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Um pastel de nata? Ainda quente?",
+   "ko": "에그타르트? 아직 따뜻해?",
+   "emo": "surprised"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Levantei-me cedo e fui à pastelaria às oito só por isso.",
+   "ko": "일찍 일어나서 이거 하나 사려고 여덟 시에 빵집 갔어.",
+   "emo": "gentle"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Tu sabes mesmo como me ganhar.",
+   "ko": "넌 진짜 날 어떻게 풀어 주는지 안다니까.",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Então… ainda tens só dez minutos?",
+   "ko": "그럼… 아직도 10분밖에 없어?",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Se calhar tenho a tarde toda.",
+   "ko": "어쩌면 오후 내내 있을지도.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá. Obrigad{o|a} por teres vindo.",
+   "alts": [
+    "Olá. Obrigad{o|a} por teres aparecido.",
+    "Oi. Obrigad{o|a} por vires."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Hum. Tenho apenas dez minutos.",
+   "alts": [
+    "Hum. Só tenho dez minutos.",
+    "Hum. Tenho só dez minutinhos."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Ontem passei das marcas. Desculpa.",
+   "alts": [
+    "Ontem exagerei. Desculpa.",
+    "Ontem passei-me um bocado. Desculpa."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Disseste que eu nunca te ouço. Isso doeu.",
+   "alts": [
+    "Disseste que eu nunca te escuto. Aquilo magoou.",
+    "Disseste que eu não te ouço nunca. Aquilo doeu."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Eu sei. Estava cansad{o|a} e descarreguei em ti.",
+   "alts": [
+    "Eu sei. Estava cansad{o|a} e desabafei-me contigo.",
+    "Eu sei. Estava cansad{o|a} e descarreguei tudo em ti."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pois foi. Continua.",
+   "alts": [
+    "Pois, foi isso. Continua.",
+    "É verdade. Continua."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Trouxe-te uma coisa para fazermos as pazes. Não é grande coisa, mas…",
+   "alts": [
+    "Trouxe-te isto para fazermos as pazes. Não é nada de especial, mas…",
+    "Trouxe-te um miminho para fazermos as pazes. Não é grande coisa, mas…"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Um pastel de nata? Ainda quente?",
+   "alts": [
+    "Um pastel de nata? Ainda está quente?",
+    "Um pastel de nata? Está quente?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Levantei-me cedo e fui à pastelaria às oito só por isso.",
+   "alts": [
+    "Acordei cedo e fui à pastelaria às oito só por causa disto.",
+    "Levantei-me cedo e passei na pastelaria às oito só por isso."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Tu sabes mesmo como me ganhar.",
+   "alts": [
+    "Sabes mesmo como me conquistar.",
+    "Sabes mesmo como me convencer."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Então… ainda tens só dez minutos?",
+   "alts": [
+    "Então… ainda só tens dez minutos?",
+    "Então… continuas a ter só dez minutos?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Se calhar tenho a tarde toda.",
+   "alts": [
+    "Talvez tenha a tarde toda.",
+    "Se calhar agora tenho a tarde toda."
+   ]
+  }
+ ],
+ "sec": 77
+}

@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_22",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Boa noite, bem-vind{o|a}. Tem reserva?",
+   "ko": "안녕하세요, 어서 오세요. 예약하셨어요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Boa noite. Tenho, sim. Em nome de {name}.",
+   "ko": "안녕하세요. 네, 했어요. {name} 이름으로요.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Um momento… Sim, aqui está. Quarto duplo, três noites.",
+   "ko": "잠시만요… 네, 여기 있네요. 더블룸, 3박이요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Isso mesmo. Ainda bem. Estou muito cansad{o|a}.",
+   "ko": "맞아요. 다행이다. 너무 피곤해요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Só há um pequeno problema.",
+   "ko": "근데 작은 문제가 하나 있어요.",
+   "emo": "worried"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Problema?",
+   "ko": "문제요?",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "A reserva é para doze de junho. Hoje é doze de maio.",
+   "ko": "예약이 6월 12일로 돼 있어요. 오늘은 5월 12일이고요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Junho? Não pode ser! Deixe-me ver… Ai, é verdade!",
+   "ko": "6월이요? 그럴 리가요! 잠깐만요… 아, 진짜네요!",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Acontece. Mas não se preocupe, nesta altura do ano ainda temos quartos livres.",
+   "ko": "그럴 수 있죠. 걱정 마세요, 이맘때는 아직 빈방이 있어요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "A sério? E o preço é o mesmo?",
+   "ko": "정말요? 가격은 같아요?",
+   "emo": "worried"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Hoje é um pouco mais caro. Há um concerto no parque da cidade.",
+   "ko": "오늘은 조금 더 비싸요. 시내 공원에서 콘서트가 있거든요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Mais quanto?",
+   "ko": "얼마나 더요?",
+   "emo": "worried"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Vinte euros por noite. Mas o quarto tem varanda.",
+   "ko": "1박에 20유로요. 대신 방에 발코니가 있어요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Com varanda? Então fico. E a reserva de junho?",
+   "ko": "발코니요? 그럼 묵을게요. 6월 예약은요?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Fica para a próxima. Assim regressa a Lisboa!",
+   "ko": "다음으로 미루죠. 그럼 리스본에 또 오시는 거예요!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 16,
+   "speaker": "A",
+   "tl": "Boa ideia. Duas viagens em vez de uma!",
+   "ko": "좋은 생각이네요. 여행 한 번이 두 번이 됐네요!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa noite, bem-vind{o|a}. Tem reserva?",
+   "alts": [
+    "Boa noite, bem-vindo{a}. Fez reserva?",
+    "Boa noite, bem-vind{o|a}. Tem alguma reserva?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Boa noite. Tenho, sim. Em nome de {name}.",
+   "alts": [
+    "Boa noite. Tenho, sim. Está em nome de {name}.",
+    "Boa noite. Sim, tenho. A reserva é para {name}."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Um momento… Sim, aqui está. Quarto duplo, três noites.",
+   "alts": [
+    "Só um momento… Sim, já encontrei. Quarto duplo por três noites.",
+    "Um segundo… Sim, aqui está. Quarto duplo, durante três noites."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Isso mesmo. Ainda bem. Estou muito cansad{o|a}.",
+   "alts": [
+    "Exatamente. Ainda bem. Estou exaust{o|a}.",
+    "Isso mesmo. Que bom. Estou cansad{o|a} demais."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Só há um pequeno problema.",
+   "alts": [
+    "Só que há aqui um pequeno problema.",
+    "Há apenas um pequeno problema."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Problema?",
+   "alts": [
+    "Que problema?",
+    "Como assim, problema?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "A reserva é para doze de junho. Hoje é doze de maio.",
+   "alts": [
+    "A reserva está marcada para doze de junho. Hoje é doze de maio.",
+    "A reserva é para o dia doze de junho, mas hoje é doze de maio."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Junho? Não pode ser! Deixe-me ver… Ai, é verdade!",
+   "alts": [
+    "Junho? Não é possível! Deixe-me ver… Ai, é mesmo!",
+    "Junho? Não acredito! Deixe-me confirmar… Ai, é verdade!"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Acontece. Mas não se preocupe, nesta altura do ano ainda temos quartos livres.",
+   "alts": [
+    "Isso acontece. Mas não se preocupe, nesta época ainda temos quartos disponíveis.",
+    "É normal acontecer. Mas não se preocupe, nesta altura do ano ainda há quartos livres."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "A sério? E o preço é o mesmo?",
+   "alts": [
+    "A sério? E mantém-se o preço?",
+    "É verdade? E o preço continua a ser o mesmo?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Hoje é um pouco mais caro. Há um concerto no parque da cidade.",
+   "alts": [
+    "Hoje está um pouco mais caro. Está a haver um concerto no parque da cidade.",
+    "Hoje o preço é um pouco mais alto. Há um concerto no parque da cidade."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Mais quanto?",
+   "alts": [
+    "Quanto é a diferença?",
+    "Quanto é a mais?"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Vinte euros por noite. Mas o quarto tem varanda.",
+   "alts": [
+    "Mais vinte euros por noite. Mas o quarto tem varanda.",
+    "Vinte euros a mais por noite. Só que o quarto tem varanda."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Com varanda? Então fico. E a reserva de junho?",
+   "alts": [
+    "Tem varanda? Então aceito. E quanto à reserva de junho?",
+    "Com varanda? Então fico por aqui. E a reserva de junho?"
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Fica para a próxima. Assim regressa a Lisboa!",
+   "alts": [
+    "Fica para a próxima vez. Assim volta a Lisboa!",
+    "Fica para a próxima. Assim tem de regressar a Lisboa!"
+   ]
+  },
+  {
+   "n": 16,
+   "src": "Boa ideia. Duas viagens em vez de uma!",
+   "alts": [
+    "Boa ideia. Faço duas viagens em vez de uma!",
+    "É boa ideia. Duas viagens em vez de só uma!"
+   ]
+  }
+ ],
+ "sec": 210
+}

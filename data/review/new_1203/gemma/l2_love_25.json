@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_25",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Estavas online há uma hora e não respondeste.",
+   "ko": "한 시간 전에 접속해 있었는데 답 안 했네.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Desculpa! Estava nas compras com a minha irmã e a filha dela.",
+   "ko": "미안! 여동생이랑 조카랑 쇼핑하고 있었어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Hum. Podias ter dito.",
+   "ko": "흠. 말이라도 해 주지.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Tens razão. Não volta a acontecer.",
+   "ko": "네 말 맞아. 다신 안 그럴게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Pronto. Desculpa também, fiquei a pensar coisas.",
+   "ko": "알았어. 나도 미안, 괜한 생각 했어.",
+   "emo": "sad"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Que coisas?",
+   "ko": "무슨 생각?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Que já estavas fart{o|a} de mim.",
+   "ko": "네가 나한테 질렸나 하고.",
+   "emo": "sad"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Que disparate! Comprei uma coisa para ti hoje.",
+   "ko": "말도 안 돼! 오늘 너 줄 거 샀어.",
+   "emo": "gentle"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "A sério? O quê?",
+   "ko": "진짜? 뭔데?",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Não digo. Mas é azul, como tu gostas.",
+   "ko": "말 안 할래. 근데 파란색이야, 너 좋아하는.",
+   "emo": "teasing"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Agora vou ficar a noite toda a pensar nisso!",
+   "ko": "이제 밤새 그 생각만 하겠다!",
+   "emo": "excited"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Bem feito. Assim pensas em mim.",
+   "ko": "쌤통이다. 그러면 내 생각 하잖아.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Estavas online há uma hora e não respondeste.",
+   "alts": [
+    "Estavas ligad{o|a} há uma hora e não disseste nada.",
+    "Há uma hora que estás online e não respondeste."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Desculpa! Estava nas compras com a minha irmã e a filha dela.",
+   "alts": [
+    "Desculpa! Fui fazer compras com a minha irmã e a sobrinha.",
+    "Desculpa! Estava a fazer compras com a minha irmã e a filha dela."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Hum. Podias ter dito.",
+   "alts": [
+    "Hum. Podias ter avisado.",
+    "Hum. Bastava teres dito."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Tens razão. Não volta a acontecer.",
+   "alts": [
+    "Tens razão. Não acontece mais.",
+    "Tens razão. Não volto a fazer isso."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Pronto. Desculpa também, fiquei a pensar coisas.",
+   "alts": [
+    "Pronto. Desculpa também, comecei a imaginar coisas.",
+    "Pronto. Desculpa também, fiquei com ideias na cabeça."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Que coisas?",
+   "alts": [
+    "Que coisas, pois?",
+    "O que é que pensaste?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Que já estavas fart{o|a} de mim.",
+   "alts": [
+    "Que já não me suportavas.",
+    "Que já estavas cansad{o|a} de mim."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Que disparate! Comprei uma coisa para ti hoje.",
+   "alts": [
+    "Que coisa! Comprei-te qualquer coisa hoje.",
+    "Estás a dizer asneiras! Comprei-te um presente hoje."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "A sério? O quê?",
+   "alts": [
+    "A sério? O que é?",
+    "Mesmo? O que compraste?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Não digo. Mas é azul, como tu gostas.",
+   "alts": [
+    "Não vou dizer. Mas é azul, que é a tua cor.",
+    "Não conto. Mas é azul, como tu preferes."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Agora vou ficar a noite toda a pensar nisso!",
+   "alts": [
+    "Agora vou passar a noite toda a pensar nisso!",
+    "Agora não vou conseguir dormir a pensar nisso!"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Bem feito. Assim pensas em mim.",
+   "alts": [
+    "Bem feito. Agora pensas em mim.",
+    "É para isso mesmo. Assim não me esqueces."
+   ]
+  }
+ ],
+ "sec": 166
+}

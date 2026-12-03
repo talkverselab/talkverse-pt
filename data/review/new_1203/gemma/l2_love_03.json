@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_03",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Onde é que estás? O filme começa daqui a dez minutos.",
+   "ko": "어디야? 영화 10분 뒤에 시작해.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Estou quase a chegar! Juro.",
+   "ko": "거의 다 왔어! 진짜야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Disseste o mesmo há vinte minutos.",
+   "ko": "20분 전에도 똑같이 말했잖아.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "O metro parou por falta de luz. Não foi culpa minha.",
+   "ko": "지하철이 정전으로 멈췄어. 내 잘못 아니야.",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Outra vez? O metro deve amar-te.",
+   "ko": "또? 지하철이 널 사랑하나 보다.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Vá lá, fica calma. Compro as pipocas.",
+   "ko": "에이, 진정해. 팝콘 내가 살게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Hum… pipocas grandes?",
+   "ko": "흠… 큰 걸로?",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Fechado. Já estou na rua do cinema.",
+   "ko": "콜. 벌써 극장 앞 길이야.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Espera. Que rua? Eu ainda estou em casa.",
+   "ko": "잠깐. 무슨 길? 나 아직 집인데.",
+   "emo": "flustered"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Estás a gozar comigo?",
+   "ko": "지금 나 놀리는 거야?",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Desculpa! Saio já. As pipocas pago eu.",
+   "ko": "미안! 바로 나갈게. 팝콘은 내가 낼게.",
+   "emo": "flustered"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Onde é que estás? O filme começa daqui a dez minutos.",
+   "alts": [
+    "Onde estás? O filme começa dentro de dez minutos.",
+    "Onde é que andas? O filme começa daqui a dez minutos."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Estou quase a chegar! Juro.",
+   "alts": [
+    "Estou quase aí! Juro-te.",
+    "Já estou quase a chegar! A sério."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Disseste o mesmo há vinte minutos.",
+   "alts": [
+    "Já tinhas dito isso há vinte minutos.",
+    "Disseste a mesma coisa há vinte minutos."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "O metro parou por falta de luz. Não foi culpa minha.",
+   "alts": [
+    "O metro ficou parado por falta de luz. Não tive culpa.",
+    "O metro parou porque faltou a luz. Não foi por minha causa."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Outra vez? O metro deve amar-te.",
+   "alts": [
+    "De novo? O metro deve gostar mesmo de ti.",
+    "Outra vez? Tu e o metro devem ser melhores amigos."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Vá lá, fica calma. Compro as pipocas.",
+   "alts": [
+    "Vá, não te stresses. Eu pago as pipocas.",
+    "Calma, não te irrites. Eu trato das pipocas."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Hum… pipocas grandes?",
+   "alts": [
+    "Hum... mas são pipocas grandes?",
+    "Hum... e as pipocas são do tamanho grande?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Fechado. Já estou na rua do cinema.",
+   "alts": [
+    "Combinado. Já estou na rua do cinema.",
+    "Está dito. Já cheguei à rua do cinema."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Espera. Que rua? Eu ainda estou em casa.",
+   "alts": [
+    "Espera aí. Que rua? Eu ainda nem saí de casa.",
+    "Para tudo. Que rua? Eu ainda estou aqui em casa."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Estás a gozar comigo?",
+   "alts": [
+    "Estás a brincar comigo?",
+    "Estás a dar-me música?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Desculpa! Saio já. As pipocas pago eu.",
+   "alts": [
+    "Desculpa! Vou já sair. Eu pago as pipocas.",
+    "Perdão! Saio agora mesmo. As pipocas ficam por minha conta."
+   ]
+  }
+ ],
+ "sec": 122
+}

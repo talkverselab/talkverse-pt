@@ -1,0 +1,184 @@
+{
+ "id": "l2_love_05",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olá! Acho que somos do mesmo ginásio. Sou a Beatriz.",
+   "ko": "안녕! 우리 같은 헬스장 다니는 것 같아. 나 베아트리쉬야.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Olá! Sim, a das aulas de terça?",
+   "ko": "안녕! 응, 화요일 수업 듣는 사람?",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Essa mesma. Não faz mal escrever-te assim?",
+   "ko": "바로 그 사람. 이렇게 연락해도 괜찮지?",
+   "emo": "shy"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Nada! Até fico feliz.",
+   "ko": "전혀! 오히려 기뻐.",
+   "emo": "shy"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Ainda bem. Tu ris-te sempre durante os exercícios difíceis.",
+   "ko": "다행이다. 넌 어려운 운동 하는 동안 맨날 웃더라.",
+   "emo": "amused"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "É dos nervos! Quando me dói o corpo todo, rio-me.",
+   "ko": "긴장해서 그래! 온몸이 아프면 웃음이 나.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Tem piada. Também reparei noutra coisa…",
+   "ko": "재밌네. 나 다른 것도 봤어…",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Ai é? O quê?",
+   "ko": "그래? 뭔데?",
+   "emo": "surprised"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Olhas sempre para o espelho… mas para o meu lado.",
+   "ko": "너 맨날 거울 보더라… 근데 내 쪽으로.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Que vergonha! Não sabia que se notava tanto.",
+   "ko": "창피해라! 그렇게 티 나는 줄 몰랐어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Notava-se bué. Terça, depois da aula, um sumo?",
+   "ko": "엄청 티 났어. 화요일 수업 끝나고 주스 한잔?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Contigo, sempre.",
+   "ko": "너랑이면 언제든.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá! Acho que somos do mesmo ginásio. Sou a Beatriz.",
+   "alts": [
+    "Olá! Acho que andamos no mesmo ginásio. Sou a Beatriz.",
+    "Olá! Parece-me que vamos ao mesmo ginásio. Chamo-me Beatriz."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Olá! Sim, a das aulas de terça?",
+   "alts": [
+    "Olá! Sim, és a rapariga das aulas de terça?",
+    "Olá! Sim, andas nas aulas de terça, certo?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Essa mesma. Não faz mal escrever-te assim?",
+   "alts": [
+    "Essa mesma. Não te importas que te escreva por aqui?",
+    "Sim, sou eu. Não é chato escrever-te assim?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Nada! Até fico feliz.",
+   "alts": [
+    "Nada! Fico até contente.",
+    "De nada! Fico até feliz por isso."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Ainda bem. Tu ris-te sempre durante os exercícios difíceis.",
+   "alts": [
+    "Ainda bem. Tu estás sempre a rir nos exercícios mais difíceis.",
+    "Que bom. Tu ris-te sempre quando os exercícios são difíceis."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "É dos nervos! Quando me dói o corpo todo, rio-me.",
+   "alts": "São os nervos! Quando sinto o corpo todo a doer, rio-me.",
+   "É por causa dos nervos! Começo a rir quando me dói tudo.": "+"
+  },
+  {
+   "n": 7,
+   "src": "Tem piada. Também reparei noutra coisa…",
+   "alts": [
+    "É engraçado. Também notei outra coisa…",
+    "Tem graça. Também reparei numa coisa…"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Ai é? O quê?",
+   "alts": [
+    "A sério? O quê?",
+    "Ah, é? O que é?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Olhas sempre para o espelho… mas para o meu lado.",
+   "alts": [
+    "Estás sempre a olhar para o espelho… mas na minha direção.",
+    "Olhas sempre para o espelho… mas para onde eu estou."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Que vergonha! Não sabia que se notava tanto.",
+   "alts": "Que mico! Não sabia que era tão óbvio.",
+   "Ai que vergonha! Não achei que se notasse tanto.": null
+  },
+  {
+   "n": 11,
+   "src": "Notava-se bué. Terça, depois da aula, um sumo?",
+   "alts": [
+    "Notava-se imenso. Queres ir beber um sumo na terça, depois da aula?",
+    "Era super óbvio. Terça, depois da aula, vamos beber um sumo?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Contigo, sempre.",
+   "alts": [
+    "Contigo, com certeza.",
+    "Contigo, claro que sim."
+   ]
+  }
+ ],
+ "sec": 144
+}

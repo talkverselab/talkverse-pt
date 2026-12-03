@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_18",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Desculpa, este elétrico vai para Belém?",
+   "ko": "저기, 미안한데 이 트램 벨렝 가?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Vai, sim. Eu também vou para lá. Segue-me.",
+   "ko": "응, 가. 나도 거기 가. 따라와.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Ainda bem! Estou um bocado perdida.",
+   "ko": "다행이다! 나 좀 길을 잃었거든.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não és de Lisboa? Julgava que sim.",
+   "ko": "리스본 사람 아니야? 그런 줄 알았는데.",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Sou do Porto. Vim cá por uma semana.",
+   "ko": "포르투 사람이야. 일주일 놀러 왔어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+   "ko": "기념물 말고 거기서 제일 맛있는 빵집도 보여 줄 수 있어.",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "A sério? Era ótimo!",
+   "ko": "진짜? 그럼 너무 좋지!",
+   "emo": "excited"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então saímos na mesma paragem.",
+   "ko": "그럼 같은 정거장에서 내리자.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Espera, tens o meu número? Para não me perder outra vez.",
+   "ko": "잠깐, 내 번호 있어? 또 길 안 잃게.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Boa desculpa.",
+   "ko": "좋은 핑계네.",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Não é desculpa nenhuma. É estratégia.",
+   "ko": "핑계 아니야. 전략이야.",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Pronto, gosto da estratégia. Dá cá o telemóvel.",
+   "ko": "좋아, 그 전략 마음에 들어. 폰 줘 봐.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Desculpa, este elétrico vai para Belém?",
+   "alts": [
+    "Desculpa, este elétrico vai para Belém?",
+    "Com licença, este elétrico vai para Belém?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Vai, sim. Eu também vou para lá. Segue-me.",
+   "alts": [
+    "Vai, sim. Eu também vou para lá. Vem comigo.",
+    "Vai, sim. Vou para o mesmo sítio. Segue-me."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Ainda bem! Estou um bocado perdida.",
+   "alts": [
+    "Ainda bem! Estou um bocado baralhada.",
+    "Que bom! Estou um bocado perdida."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não és de Lisboa? Julgava que sim.",
+   "alts": [
+    "Não és de Lisboa? Achei que fosses.",
+    "Não és daqui? Julgava que sim."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Sou do Porto. Vim cá por uma semana.",
+   "alts": [
+    "Sou do Porto. Estou cá por uma semana.",
+    "Sou do Porto. Vim passar aqui uma semana."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+   "alts": [
+    "Posso levar-te à melhor pastelaria de lá, para além dos monumentos.",
+    "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "A sério? Era ótimo!",
+   "alts": [
+    "A sério? Era espetacular!",
+    "A sério? Gostava imenso!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então saímos na mesma paragem.",
+   "alts": [
+    "Então saímos na mesma paragem.",
+    "Então descemos na mesma paragem."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Espera, tens o meu número? Para não me perder outra vez.",
+   "alts": [
+    "Espera, tens o meu número? Para eu não me perder outra vez.",
+    "Espera, tens o meu contacto? Para não me perder mais."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Boa desculpa.",
+   "alts": [
+    "Bela desculpa.",
+    "Boa essa desculpa."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Não é desculpa nenhuma. É estratégia.",
+   "alts": [
+    "Não é desculpa nenhuma. É pura estratégia.",
+    "Não é desculpa. É estratégia."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Pronto, gosto da estratégia. Dá cá o telemóvel.",
+   "alts": [
+    "Pronto, gosto da estratégia. Passa-me aí o telemóvel.",
+    "Ok, gosto da estratégia. Dá-me aqui o telemóvel."
+   ]
+  }
+ ],
+ "sec": 213
+}

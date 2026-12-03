@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_09",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Rui, onde estás? Estou à tua espera.",
+   "ko": "후이, 어디야? 나 너 기다리고 있어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Estou a chegar! Cinco minutos.",
+   "ko": "거의 다 왔어! 오 분.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "No teu áudio ouço um chuveiro.",
+   "ko": "네 음성 메시지에 샤워 소리가 들리는데.",
+   "emo": "surprised"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Chuveiro? Não, é… a chuva.",
+   "ko": "샤워? 아니, 그건… 비 소리야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Aqui está sol, Rui.",
+   "ko": "여기 해 쨍쨍한데, 후이.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Pronto, fui apanhado. Acordei agora.",
+   "ko": "그래, 걸렸다. 방금 일어났어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "És impossível. Tens vinte minutos.",
+   "ko": "너 진짜 못 말린다. 이십 분 준다.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Quinze! E pago eu o almoço.",
+   "ko": "십오 분! 그리고 점심은 내가 살게.",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Rui, onde estás? Estou à tua espera.",
+   "alts": [
+    "Rui, onde andas? Estou aqui à tua espera.",
+    "Rui, onde é que estás? Estou a esperares por ti."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Estou a chegar! Cinco minutos.",
+   "alts": [
+    "Já estou a chegar! Cinco minutinhos.",
+    "Estou quase aí! Cinco minutos."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "No teu áudio ouço um chuveiro.",
+   "alts": [
+    "Estou a ouvir um chuveiro no teu áudio.",
+    "Dá para ouvir um chuveiro no teu áudio."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Chuveiro? Não, é… a chuva.",
+   "alts": [
+    "Chuveiro? Não, é... a chuva que está.",
+    "Chuveiro? Não, é... o barulho da chuva."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Aqui está sol, Rui.",
+   "alts": [
+    "Aqui está um solão, Rui.",
+    "Está sol aqui, Rui."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pronto, fui apanhado. Acordei agora.",
+   "alts": [
+    "Pronto, apanhaste-me. Acabei de acordar.",
+    "Pronto, já me viste. Acordei agora mesmo."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "És impossível. Tens vinte minutos.",
+   "alts": [
+    "Não tens jeito nenhum. Tens vinte minutos.",
+    "És incrível. Tens vinte minutos para chegar."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Quinze! E pago eu o almoço.",
+   "alts": [
+    "Quinze! E o almoço é por minha conta.",
+    "Quinze! E eu pago o almoço."
+   ]
+  }
+ ],
+ "sec": 102
+}

@@ -1,0 +1,186 @@
+{
+ "id": "l2_love_14",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Outra vez a loiça por lavar?",
+   "ko": "또 설거지 안 했어?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Ia lavar agora mesmo!",
+   "ko": "지금 막 하려던 참이야!",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Ias sempre. Há três dias que ias.",
+   "ko": "맨날 하려던 참이지. 3일째 하려던 참이었어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ontem cheguei tarde do trabalho. Não é justo.",
+   "ko": "어제 회사에서 늦게 왔잖아. 그건 불공평해.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "E eu fiz o jantar todos os dias.",
+   "ko": "그리고 나는 매일 저녁 했어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Pronto, tens toda a razão. Lavo eu, que tal?",
+   "ko": "알았어, 네 말이 다 맞아. 내가 씻을게, 어때?",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "E eu seco. Assim é mais rápido.",
+   "ko": "그럼 난 닦을게. 그게 더 빨라.",
+   "emo": "neutral"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Vês? Juntos somos uma equipa contra a loiça.",
+   "ko": "봐? 우린 같이 설거지랑 싸우는 팀이야.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Não mudes de assunto.",
+   "ko": "말 돌리지 마.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Ora, não mudo. Amanhã faço eu o jantar.",
+   "ko": "아니거든, 안 돌려. 내일은 내가 저녁 할게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Tu? Da última vez, os bombeiros quase vieram.",
+   "ko": "너? 지난번엔 소방관 거의 올 뻔했잖아.",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Foi só um bocadinho de fumo. Exageras sempre!",
+   "ko": "연기 쪼끔이었거든. 넌 맨날 과장해!",
+   "emo": "flustered"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Outra vez a loiça por lavar?",
+   "alts": [
+    "A loiça continua por lavar?",
+    "Toda a loiça aqui acumulada outra vez?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Ia lavar agora mesmo!",
+   "alts": [
+    "Estava mesmo a ir lavar!",
+    "Vou lavar isso agora mesmo!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Ias sempre. Há três dias que ias.",
+   "alts": [
+    "Dizes sempre isso. Há três dias que dizes o mesmo.",
+    "Estás sempre a dizer que vais. Já passou três dias."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ontem cheguei tarde do trabalho. Não é justo.",
+   "alts": [
+    "Ontem cheguei tarde do serviço. Não é justo.",
+    "Cheguei tarde do trabalho ontem. Não é justo."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "E eu fiz o jantar todos os dias.",
+   "alts": [
+    "E fui eu que fiz o jantar todos os dias.",
+    "E eu tenho feito o jantar todos os dias."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pronto, tens toda a razão. Lavo eu, que tal?",
+   "alts": [
+    "Pronto, tens razão. Eu lavo, pode ser?",
+    "Ok, tens toda a razão. Deixa que eu lavo, sim?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "E eu seco. Assim é mais rápido.",
+   "alts": [
+    "Eu seco então. Assim despachamos isto.",
+    "Eu ajudo a secar. É mais rápido assim."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Vês? Juntos somos uma equipa contra a loiça.",
+   "alts": [
+    "Vês? Somos uma equipa contra a loiça.",
+    "Viste? Juntos somos imbatíveis contra a loiça."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Não mudes de assunto.",
+   "alts": [
+    "Não tentes mudar de assunto.",
+    "Não comeces a mudar de conversa."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Ora, não mudo. Amanhã faço eu o jantar.",
+   "alts": "Não estou a mudar. Amanhã eu trato do jantar.",
+   "Não mudo nada. Amanhã faço eu o jantar.": -1
+  },
+  {
+   "n": 11,
+   "src": "Tu? Da última vez, os bombeiros quase vieram.",
+   "alts": [
+    "Tu? Da última vez quase que chamámos os bombeiros.",
+    "Tu a cozinhar? Da última vez quase que vieram os bombeiros."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Foi só um bocadinho de fumo. Exageras sempre!",
+   "alts": [
+    "Foi só um pouco de fumo. Estás sempre a exagerar!",
+    "Só saiu um bocadinho de fumo. Exageras sempre!"
+   ]
+  }
+ ],
+ "sec": 83
+}

@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_17",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Então, sabes que dia é hoje?",
+   "ko": "그래서, 오늘 무슨 날인지 알아?",
+   "emo": "teasing"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Hoje? Hum… quinta-feira?",
+   "ko": "오늘? 음… 목요일?",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Estás a brincar comigo.",
+   "ko": "장난하는 거지.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Espera! Já sei! Faz um ano que nos conhecemos!",
+   "ko": "잠깐! 알았다! 우리 만난 지 1년 됐어!",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Hum, e o que é que me compraste?",
+   "ko": "흠, 그래서 나한테 뭐 사 줬어?",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "É surpresa. Logo vês.",
+   "ko": "서프라이즈야. 이따 봐.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Já descobri: não compraste nada.",
+   "ko": "다 알아냈어. 아무것도 안 샀지.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Dá-me só uma hora. Por favor.",
+   "ko": "딱 한 시간만 줘. 제발.",
+   "emo": "worried"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Calma. Faz um ano amanhã, não hoje.",
+   "ko": "진정해. 1년은 내일이야, 오늘 아니고.",
+   "emo": "amused"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Que susto! Quase me mataste do coração!",
+   "ko": "깜짝이야! 심장 멎는 줄 알았잖아!",
+   "emo": "annoyed"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Para ver a tua cara. Agora tens um dia inteiro.",
+   "ko": "네 반응 보려고. 이제 하루 통째로 있네.",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "És mesmo terrível. Mas gosto de ti.",
+   "ko": "너 진짜 못됐다. 근데 좋아해.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Então, sabes que dia é hoje?",
+   "alts": [
+    "Então, sabes que dia é hoje, não sabes?",
+    "Olha, sabes que dia é hoje?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Hoje? Hum… quinta-feira?",
+   "alts": [
+    "Hoje? Hum... é quinta?",
+    "Hoje? Deixa-me ver... quinta-feira?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Estás a brincar comigo.",
+   "alts": [
+    "Estás a gozar comigo.",
+    "Estás a brincar, não estás?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Espera! Já sei! Faz um ano que nos conhecemos!",
+   "alts": [
+    "Espera! Lembrei-me! Faz um ano que nos conhecemos!",
+    "Aguenta! Já sei! Faz um ano que nos conhecemos!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Hum, e o que é que me compraste?",
+   "alts": [
+    "Hum, e o que é que me trouxeste?",
+    "Hum, e o que é que compraste para mim?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "É surpresa. Logo vês.",
+   "alts": [
+    "É surpresa. Já vais ver.",
+    "É segredo. Logo vais saber."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Já descobri: não compraste nada.",
+   "alts": [
+    "Já percebi: não compraste nada.",
+    "Já sei: não compraste nada nenhum."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Dá-me só uma hora. Por favor.",
+   "alts": [
+    "Dá-me só uma horinha. Por favor.",
+    "Dá-me só uma hora, sff."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Calma. Faz um ano amanhã, não hoje.",
+   "alts": [
+    "Calma. O aniversário é amanhã, não hoje.",
+    "Relaxa. Faz um ano amanhã, não é hoje."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Que susto! Quase me mataste do coração!",
+   "alts": [
+    "Que susto! Quase me dás um enfarte!",
+    "Que susto! Quase me matou o coração!"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Para ver a tua cara. Agora tens um dia inteiro.",
+   "alts": [
+    "Foi para ver a tua cara. Agora tens o dia todo.",
+    "Só para ver a tua cara. Agora tens um dia inteiro."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "És mesmo terrível. Mas gosto de ti.",
+   "alts": [
+    "És mesmo mau. Mas gosto de ti.",
+    "És terrível, a sério. Mas gosto de ti."
+   ]
+  }
+ ],
+ "sec": 128
+}

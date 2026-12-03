@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_16",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Leonor, levaste o meu guarda-chuva?",
+   "ko": "레오노르, 너 내 우산 가져갔어?",
+   "emo": "neutral"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "O azul? Pensei que era o meu!",
+   "ko": "파란 거? 내 건 줄 알았어!",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "O teu é verde, Leonor.",
+   "ko": "네 건 초록색이잖아, 레오노르.",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Ai, que vergonha! Estás a apanhar chuva?",
+   "ko": "아, 창피해! 너 비 맞고 있어?",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Estou mesmo encharcad{o|a}!",
+   "ko": "나 완전 홀딱 젖었어!",
+   "emo": "sad"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Desculpa! Vou já ter contigo.",
+   "ko": "미안! 지금 바로 너한테 갈게.",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Traz também um café quente, por favor.",
+   "ko": "따뜻한 커피도 가져와 줘.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Café e guarda-chuva. Fica por minha conta!",
+   "ko": "커피랑 우산. 내가 쏜다!",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Leonor, levaste o meu guarda-chuva?",
+   "alts": [
+    "Leonor, ficaste com o meu guarda-chuva?",
+    "Leonor, pegaste no meu guarda-chuva?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "O azul? Pensei que era o meu!",
+   "alts": [
+    "O azul? Achei que fosse o meu!",
+    "O azul? Pensei que fosse meu!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "O teu é verde, Leonor.",
+   "alts": [
+    "O teu é que é verde, Leonor.",
+    "Mas o teu é verde, Leonor."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ai, que vergonha! Estás a apanhar chuva?",
+   "alts": [
+    "Ai, que moca! Estás a levar com a chuva?",
+    "Ai, que seca! Estás a apanhar chuva?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Estou mesmo encharcad{o|a}!",
+   "alts": [
+    "Estou completamente ensopad{o|a}!",
+    "Estou todo{a} molhad{o|a}!"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Desculpa! Vou já ter contigo.",
+   "alts": [
+    "Desculpa! Vou já aí ter contigo.",
+    "Desculpa! Vou já ter aí."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Traz também um café quente, por favor.",
+   "alts": [
+    "Traz-me também um café quente, sff.",
+    "Traz um café quente também, por favor."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Café e guarda-chuva. Fica por minha conta!",
+   "alts": [
+    "Café e guarda-chuva. Eu pago!",
+    "Café e guarda-chuva. É por minha conta!"
+   ]
+  }
+ ],
+ "sec": 79
+}

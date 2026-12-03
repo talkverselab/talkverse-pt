@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_13",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Gonçalo, sabes fazer bacalhau com natas?",
+   "ko": "곤살루, 바칼랴우 크림 요리 만들 줄 알아?",
+   "emo": "neutral"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Claro! É fácil, é a receita da minha avó.",
+   "ko": "당연하지! 쉬워, 우리 할머니 레시피야.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Dás-me a receita? Por favorzinho!",
+   "ko": "레시피 알려 줄래? 제발~!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Hum… a receita é segredo de família.",
+   "ko": "음… 그 레시피는 집안 비밀이야.",
+   "emo": "teasing"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Vá lá! Eu não digo a ninguém.",
+   "ko": "에이, 좀! 아무한테도 말 안 할게.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Pronto. Primeiro, ligas à minha avó.",
+   "ko": "알았어. 먼저 우리 할머니한테 전화해.",
+   "emo": "amused"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "À tua avó? E depois?",
+   "ko": "너희 할머니한테? 그다음엔?",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Ela convida-te para jantar. É sempre assim.",
+   "ko": "할머니가 저녁 먹으러 오라고 하셔. 항상 그래.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Gonçalo, sabes fazer bacalhau com natas?",
+   "alts": [
+    "Gonçalo, sabes preparar bacalhau com natas?",
+    "Gonçalo, dominas a receita do bacalhau com natas?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Claro! É fácil, é a receita da minha avó.",
+   "alts": [
+    "Claro! É canja, é a receita da minha avó.",
+    "Com certeza! É simples, é a receita da minha avó."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Dás-me a receita? Por favorzinho!",
+   "alts": [
+    "Passas-me a receita? Por favorzinho!",
+    "Dás-me a receita? Faz esse favor!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Hum… a receita é segredo de família.",
+   "alts": [
+    "Hum… essa receita é um segredo de família.",
+    "Hum… a receita é secreta na minha família."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Vá lá! Eu não digo a ninguém.",
+   "alts": [
+    "Vá lá! Prometo que não digo a ninguém.",
+    "Anda lá! Eu guardo segredo."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Pronto. Primeiro, ligas à minha avó.",
+   "alts": [
+    "Está bem. Primeiro, tens de ligar à minha avó.",
+    "Ok. Primeiro, fazes uma chamada para a minha avó."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "À tua avó? E depois?",
+   "alts": [
+    "À tua avó? E o que faço depois?",
+    "Ligar à tua avó? E depois disso?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Ela convida-te para jantar. É sempre assim.",
+   "alts": [
+    "Ela convida-te para vir jantar. É sempre desta maneira.",
+    "Ela convida-te para o jantar. É assim que funciona."
+   ]
+  }
+ ],
+ "sec": 125
+}

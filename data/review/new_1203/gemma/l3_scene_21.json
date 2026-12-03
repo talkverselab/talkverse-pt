@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_21",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Bom dia. Perdi um guarda-chuva ontem no metro. O guarda disse para vir cá.",
+   "ko": "안녕하세요. 어제 지하철에서 우산을 잃어버렸어요. 역 직원이 여기 가 보라고 해서요.",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Um guarda-chuva? Boa sorte. Temos mais de cem.",
+   "ko": "우산이요? 행운을 빌어요. 백 개도 넘게 있거든요.",
+   "emo": "amused"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Cem? O meu é azul, com bolinhas brancas.",
+   "ko": "백 개요? 제 건 파란색에 하얀 물방울무늬예요.",
+   "emo": "worried"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Azul com bolinhas… deixe-me ver nesta caixa.",
+   "ko": "파란색에 물방울무늬라… 이 상자 좀 볼게요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "E tem um nome escrito por dentro: {name}.",
+   "ko": "그리고 안쪽에 이름이 쓰여 있어요. {name}.",
+   "emo": "polite"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Não… aqui não está. Lamento imenso.",
+   "ko": "아니요… 여기엔 없네요. 정말 유감이에요.",
+   "emo": "sad"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Que pena. Era um presente da minha mãe.",
+   "ko": "아쉽다. 엄마가 준 선물이었는데.",
+   "emo": "sad"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Espere… azul com bolinhas brancas, disse?",
+   "ko": "잠깐만요… 파란색에 하얀 물방울무늬라고 하셨죠?",
+   "emo": "surprised"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Sim. Porquê?",
+   "ko": "네. 왜요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Esta manhã choveu e eu… usei um da caixa para vir trabalhar.",
+   "ko": "오늘 아침에 비가 와서 제가… 출근하려고 상자에서 하나 썼거든요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Não me diga! E onde está?",
+   "ko": "설마요! 그럼 어디 있어요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Está aqui, atrás da minha cadeira. Tem o seu nome, olhe.",
+   "ko": "여기요, 제 의자 뒤에요. 이름 있네요, 보세요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "É mesmo o meu! Que alívio!",
+   "ko": "진짜 제 거예요! 휴, 다행이다!",
+   "emo": "excited"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Peço desculpa. E hoje à tarde vai chover outra vez, sabe?",
+   "ko": "죄송해요. 그런데 오늘 오후에 또 비 온대요, 아세요?",
+   "emo": "teasing"
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "tl": "Então hoje fica com ele. Amanhã venho buscá-lo.",
+   "ko": "그럼 오늘은 쓰세요. 내일 가지러 올게요.",
+   "emo": "amused"
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "tl": "A sério? É muito simpátic{o|a}. Obrigado!",
+   "ko": "정말요? 정말 친절하시네요. 고마워요!",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia. Perdi um guarda-chuva ontem no metro. O guarda disse para vir cá.",
+   "alts": [
+    "Bom dia. Esqueci-me de um guarda-chuva ontem no metro. O guarda mandou-me vir aqui.",
+    "Bom dia. Deixei cair um guarda-chuva ontem no metro. O guarda disse que era para vir aqui."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Um guarda-chuva? Boa sorte. Temos mais de cem.",
+   "alts": [
+    "Um guarda-chuva? Boa sorte com isso. Temos aqui mais de cem.",
+    "Um guarda-chuva? Vai ser difícil. Temos mais de cem por aqui."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Cem? O meu é azul, com bolinhas brancas.",
+   "alts": [
+    "Cem? O meu é azul e tem bolinhas brancas.",
+    "Cem? O meu é azul com uns pontinhos brancos."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Azul com bolinhas… deixe-me ver nesta caixa.",
+   "alts": [
+    "Azul com bolinhas… deixe-me dar uma vista de olhos nesta caixa.",
+    "Azul com bolinhas… deixe-me procurar nesta caixa."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "E tem um nome escrito por dentro: {name}.",
+   "alts": [
+    "E tem o nome escrito no interior: {name}.",
+    "E está escrito o nome lá dentro: {name()."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Não… aqui não está. Lamento imenso.",
+   "alts": [
+    "Não… não está por aqui. Peço imensa desculpa.",
+    "Não… não o encontro aqui. Sinto muito."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Que pena. Era um presente da minha mãe.",
+   "alts": [
+    "Que chatice. Tinha sido um presente da minha mãe.",
+    "Que azar. A minha mãe é que mo tinha oferecido."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Espere… azul com bolinhas brancas, disse?",
+   "alts": [
+    "Espere aí… disse que era azul com bolinhas brancas?",
+    "Aguarde… azul com bolinhas brancas, foi isso que disse?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Sim. Porquê?",
+   "alts": [
+    "Sim. Aconteceu alguma coisa?",
+    "Sim. Porque é que pergunta?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Esta manhã choveu e eu… usei um da caixa para vir trabalhar.",
+   "alts": [
+    "Hoje de manhã choveu e eu… peguei num da caixa para vir para o trabalho.",
+    "Esta manhã choveu e eu… acabei por usar um da caixa para vir trabalhar."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Não me diga! E onde está?",
+   "alts": [
+    "Não acredito! E onde é que ele está?",
+    "A sério? E onde é que o pôs?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Está aqui, atrás da minha cadeira. Tem o seu nome, olhe.",
+   "alts": [
+    "Está aqui, atrás da cadeira. Veja, tem o seu nome.",
+    "Está aqui atrás da minha cadeira. Olhe, tem o seu nome escrito."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "É mesmo o meu! Que alívio!",
+   "alts": [
+    "É mesmo esse! Ainda bem!",
+    "É mesmo o meu! Que sorte!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Peço desculpa. E hoje à tarde vai chover outra vez, sabe?",
+   "alts": [
+    "Desculpe lá. E olhe que hoje à tarde vai chover outra vez.",
+    "Peço imensa desculpa. Sabia que hoje à tarde volta a chover?"
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Então hoje fica com ele. Amanhã venho buscá-lo.",
+   "alts": [
+    "Então pode ficar com ele hoje. Eu venho buscá-lo amanhã.",
+    "Então fique com ele por hoje. Amanhã passo aqui para o levantar."
+   ]
+  },
+  {
+   "n": 16,
+   "src": "A sério? É muito simpátic{o|a}. Obrigado!",
+   "alts": [
+    "A sério? É mesmo muito simpátic{o|a}. Obrigad{o|a}!",
+    "Não brinca? É muito gentil. Obrigad{o|a}!"
+   ]
+  }
+ ],
+ "sec": 189
+}

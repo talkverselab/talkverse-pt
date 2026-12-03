@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_11",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Ai, não! Mandei-te um áudio sem querer.",
+   "ko": "아, 안 돼! 실수로 음성 메시지 보냈어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Já ouvi. Tarde demais.",
+   "ko": "벌써 들었어. 너무 늦었어.",
+   "emo": "teasing"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Não! Ouviste tudo? Responde!",
+   "ko": "안 돼! 다 들었어? 대답해!",
+   "emo": "flustered"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Tudo. Estavas a falar com a tua irmã sobre alguém…",
+   "ko": "다. 언니한테 누구 얘기하고 있더라…",
+   "emo": "teasing"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não faço ideia do que estás a falar.",
+   "ko": "무슨 말인지 하나도 모르겠는데.",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "\"Tem uns olhos lindos e ri-se bué.\" Quem é?",
+   "ko": "\"눈이 예쁘고 엄청 잘 웃어.\" 누구야?",
+   "emo": "amused"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Um colega. Não tem nada a ver contigo.",
+   "ko": "그냥 동기야. 너랑은 아무 상관 없어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pena. Eu também me rio bué.",
+   "ko": "아쉽다. 나도 엄청 잘 웃는데.",
+   "emo": "teasing"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "…Está bem, eras tu. Pronto, já disse.",
+   "ko": "…그래, 너였어. 됐지, 말했어.",
+   "emo": "shy"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Eu sei. Ouvi o meu nome no fim.",
+   "ko": "알아. 마지막에 내 이름 들었거든.",
+   "emo": "gentle"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Que vergonha! Quero desaparecer da face da terra.",
+   "ko": "창피해! 지구상에서 사라지고 싶어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Não vale. Amanhã quero ouvir isso da tua boca.",
+   "ko": "그건 반칙이야. 내일 네 입으로 직접 듣고 싶어.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Ai, não! Mandei-te um áudio sem querer.",
+   "alts": [
+    "Ai, que erro! Enviei-te um áudio por engano.",
+    "Ai, não! Mandei-te um áudio sem querer."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Já ouvi. Tarde demais.",
+   "alts": [
+    "Já ouvi. Já não há volta a dar.",
+    "Já ouvi. Agora é tarde demais."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Não! Ouviste tudo? Responde!",
+   "alts": [
+    "Não! Ouviste tudo? Diz alguma coisa!",
+    "Não! Ouviste tudo? Responde-me!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Tudo. Estavas a falar com a tua irmã sobre alguém…",
+   "alts": [
+    "Tudo. Estavas a falar com a tua irmã de alguém…",
+    "Tudo. Estavas a comentar alguém com a tua irmã…"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não faço ideia do que estás a falar.",
+   "alts": [
+    "Não faço a mínima ideia do que estás a dizer.",
+    "Não sei do que é que estás a falar."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "\"Tem uns olhos lindos e ri-se bué.\" Quem é?",
+   "alts": [
+    "\"Tem uns olhos lindos e ri-se imenso.\" Quem é?",
+    "\"Tem olhos lindos e ri-se bué.\" De quem é que falas?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Um colega. Não tem nada a ver contigo.",
+   "alts": [
+    "É um colega. Não tem nada a ver contigo.",
+    "Um colega. Não tem nada que ver contigo."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pena. Eu também me rio bué.",
+   "alts": [
+    "Que pena. Eu também me rio imenso.",
+    "Pena. Eu também me rio bué."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "…Está bem, eras tu. Pronto, já disse.",
+   "alts": [
+    "…Está bem, eras tu. Pronto, já admiti.",
+    "…Pronto, eras tu. Já disse, está satisfeito{o|a}?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Eu sei. Ouvi o meu nome no fim.",
+   "alts": [
+    "Eu sei. Ouvi o meu nome no final.",
+    "Eu sei. No fim, ouvi o meu nome."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Que vergonha! Quero desaparecer da face da terra.",
+   "alts": [
+    "Que moca! Quero desaparecer da face da terra.",
+    "Que vergonha! Quero enfiar-me num buraco."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Não vale. Amanhã quero ouvir isso da tua boca.",
+   "alts": [
+    "Não vale. Amanhã quero que me digas isso ao vivo.",
+    "Não vale. Amanhã quero ouvir isso diretamente de ti."
+   ]
+  }
+ ],
+ "sec": 90
+}

@@ -1,0 +1,126 @@
+{
+ "id": "l1_chat_23",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Qual levo hoje? A camisa amarela ou a laranja?",
+   "ko": "오늘 뭐 입을까? 노란 셔츠, 아니면 주황?",
+   "emo": "neutral"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Hum… posso ser sincer{o|a}?",
+   "ko": "음… 솔직하게 말해도 돼?",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Claro. Para isso é que servem os amigos.",
+   "ko": "당연하지. 친구 좋다는 게 뭐야.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "As duas são horríveis.",
+   "ko": "둘 다 별로야.",
+   "emo": "amused"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "O quê? Comprei as duas ontem!",
+   "ko": "뭐? 어제 둘 다 샀는데!",
+   "emo": "surprised"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Ainda podes trocar, não podes?",
+   "ko": "아직 바꿀 수 있잖아, 그치?",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Não posso. Estavam em promoção.",
+   "ko": "안 돼. 세일 상품이었어.",
+   "emo": "sad"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então leva a amarela. Pelo menos é alegre.",
+   "ko": "그럼 노란 거 입어. 적어도 밝잖아.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Qual levo hoje? A camisa amarela ou a laranja?",
+   "alts": [
+    "Qual é que uso hoje? A amarela ou a laranja?",
+    "Qual escolho para hoje? A camisa amarela ou a laranja?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Hum… posso ser sincer{o|a}?",
+   "alts": [
+    "Hum... posso ser honest{o|a}?",
+    "Hum... queres que seja sincer{o|a}?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Claro. Para isso é que servem os amigos.",
+   "alts": [
+    "Claro. Para isso é que existem os amigos.",
+    "Com certeza. É para isso que servem os amigos."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "As duas são horríveis.",
+   "alts": [
+    "As duas são péssimas.",
+    "São as duas horríveis."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "O quê? Comprei as duas ontem!",
+   "alts": [
+    "Como assim? Comprei as duas ontem!",
+    "Quê? Comprei as duas ontem!"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Ainda podes trocar, não podes?",
+   "alts": [
+    "Ainda as podes trocar, não podes?",
+    "Ainda consegues trocá-las, não consegues?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Não posso. Estavam em promoção.",
+   "alts": "Não dá. Estavam em saldo.",
+   "Não posso. Estavam em promoção.": -1
+  },
+  {
+   "n": 8,
+   "src": "Então leva a amarela. Pelo menos é alegre.",
+   "alts": [
+    "Então usa a amarela. Pelo menos é alegre.",
+    "Então leva a amarela. Sempre é alegre."
+   ]
+  }
+ ],
+ "sec": 101
+}

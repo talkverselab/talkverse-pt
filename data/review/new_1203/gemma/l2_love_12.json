@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_12",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Comédia ou terror? Tu escolhes.",
+   "ko": "코미디 아니면 공포? 네가 골라.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Comédia. Não gosto nada de terror, tenho um medo de morte.",
+   "ko": "코미디. 나 공포 진짜 싫어, 죽을 만큼 무서워.",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Medricas!",
+   "ko": "겁쟁이!",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não sou medricas. Só não durmo depois.",
+   "ko": "겁쟁이 아니야. 그냥 보고 나면 잠을 못 자.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Isso é ser medricas. Mas tudo bem, não te quero ver sofrer.",
+   "ko": "그게 겁쟁이인 거야. 근데 알았어, 너 고생하는 건 보기 싫어.",
+   "emo": "amused"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Espera… a sessão da comédia já esgotou.",
+   "ko": "잠깐… 코미디는 벌써 매진이야.",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Que pena. Então só sobra o terror: zombies e mortos.",
+   "ko": "아쉽다. 그럼 공포만 남았네. 좀비랑 시체.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Tu és um diabo. Planeaste isto, não foi?",
+   "ko": "너 악마야. 이거 계획했지, 그치?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Talvez. Mas há uma vantagem.",
+   "ko": "어쩌면. 근데 좋은 점도 있어.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Qual?",
+   "ko": "뭔데?",
+   "emo": "neutral"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Se tens medo, a minha mão está aqui.",
+   "ko": "무서우면, 내 손 여기 있어.",
+   "emo": "gentle"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Está bem, convenceste-me. Dois bilhetes.",
+   "ko": "좋아, 넘어갔어. 표 두 장.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Comédia ou terror? Tu escolhes.",
+   "alts": [
+    "Comédia ou terror? Tu que escolhas.",
+    "Comédia ou terror? Fica ao teu critério."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Comédia. Não gosto nada de terror, tenho um medo de morte.",
+   "alts": [
+    "Comédia. Odeio filmes de terror, morro de medo.",
+    "Comédia. Não suporto terror, fico com um medo terrível."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Medricas!",
+   "alts": [
+    "És um{a} medricas!",
+    "Que medricas!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não sou medricas. Só não durmo depois.",
+   "alts": [
+    "Não sou medricas. É que depois não consigo dormir.",
+    "Não sou medricas. Só fico sem dormir depois."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Isso é ser medricas. Mas tudo bem, não te quero ver sofrer.",
+   "alts": [
+    "Isso é mesmo ser medricas. Mas pronto, não quero que sofras.",
+    "Isso é ser medricas. Mas não faz mal, não te quero ver a sofrer."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Espera… a sessão da comédia já esgotou.",
+   "alts": [
+    "Espera aí… os bilhetes para a comédia já acabaram.",
+    "Espera… a sessão da comédia já está esgotada."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Que pena. Então só sobra o terror: zombies e mortos.",
+   "alts": [
+    "Que chatice. Então agora só resta o terror: zombies e mortos.",
+    "Que azar. Agora só sobrou o terror: zombies e mortos."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Tu és um diabo. Planeaste isto, não foi?",
+   "alts": [
+    "És um diabo. Planeaste isto tudo, não foi?",
+    "Tu és mau. Isto foi planeado, não foi?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Talvez. Mas há uma vantagem.",
+   "alts": [
+    "Se calhar. Mas há aqui uma vantagem.",
+    "Talvez. Mas olha que há uma vantagem."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Qual?",
+   "alts": [
+    "Que vantagem?",
+    "Qual é?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Se tens medo, a minha mão está aqui.",
+   "alts": [
+    "Se tiveres medo, podes dar-me a mão.",
+    "Se tiveres medo, eu empresto-te a mão."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Está bem, convenceste-me. Dois bilhetes.",
+   "alts": [
+    "Pronto, convenceste-me. Dois bilhetes, por favor.",
+    "Ok, convenceste-me. Quero dois bilhetes."
+   ]
+  }
+ ],
+ "sec": 79
+}

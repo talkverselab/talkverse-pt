@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_23",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "A minha mãe quer conhecer-te. Almoço no domingo?",
+   "ko": "우리 엄마가 너 보고 싶대. 일요일 점심 어때?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Já? Estou a tremer só de pensar.",
+   "ko": "벌써? 생각만 해도 떨려.",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Calma, ela é simpática. O meu pai é que fala pouco.",
+   "ko": "진정해, 엄마는 착해. 말 없는 건 아빠야.",
+   "emo": "amused"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Isso é pior! O que é que eu digo?",
+   "ko": "그게 더 무섭잖아! 나 무슨 말 해?",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Fala de futebol. Ele é doido por futebol.",
+   "ko": "축구 얘기 해. 아빠 축구에 미쳤어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Mas eu não percebo nada de futebol. Nem sei jogar.",
+   "ko": "근데 나 축구 하나도 몰라. 할 줄도 몰라.",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Então come tudo e elogia a comida.",
+   "ko": "그럼 다 먹고 음식 칭찬해.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Isso consigo. Deixa comigo.",
+   "ko": "그건 할 수 있어. 나한테 맡겨.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Ah, e ela vai mostrar fotos de quando eu era menina.",
+   "ko": "아, 그리고 엄마가 내 어릴 때 사진 보여 줄 거야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Agora sim, quero mesmo ir!",
+   "ko": "이제야 진짜 가고 싶어졌어!",
+   "emo": "excited"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Nem penses em rir-te delas!",
+   "ko": "그거 보고 웃을 생각도 하지 마!",
+   "emo": "annoyed"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Prometo. Só um bocadinho.",
+   "ko": "약속. 아주 쪼끔만 웃을게.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "A minha mãe quer conhecer-te. Almoço no domingo?",
+   "alts": [
+    "A minha mãe quer conhecer-te. Almoças connosco no domingo?",
+    "A minha mãe quer ver-te. Almoço no domingo, que dizes?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Já? Estou a tremer só de pensar.",
+   "alts": [
+    "Já? Fico logo nervoso só de pensar.",
+    "Já? Estou a ficar ansioso só de imaginar."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Calma, ela é simpática. O meu pai é que fala pouco.",
+   "alts": [
+    "Relaxa, ela é fixe. É o meu pai que é mais calado.",
+    "Não stresses, ela é simpática. O meu pai é que não fala muito."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Isso é pior! O que é que eu digo?",
+   "alts": [
+    "Ainda pior! O que é que eu vou dizer?",
+    "Isso é que é mau! O que é que eu falo?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Fala de futebol. Ele é doido por futebol.",
+   "alts": [
+    "Fala de futebol. Ele é maluco por futebol.",
+    "Tenta falar de futebol. Ele adora aquilo."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Mas eu não percebo nada de futebol. Nem sei jogar.",
+   "alts": [
+    "Mas eu não entendo nada de futebol. Nem sequer sei jogar.",
+    "Mas eu não percebo nada daquilo. Nem sei jogar nada."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Então come tudo e elogia a comida.",
+   "alts": [
+    "Então come tudo e diz que a comida está ótima.",
+    "Então come tudo e faz elogios à comida."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Isso consigo. Deixa comigo.",
+   "alts": [
+    "Isso é fácil. Deixa estar comigo.",
+    "Isso eu consigo fazer. Não te preocupes."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Ah, e ela vai mostrar fotos de quando eu era menina.",
+   "alts": [
+    "Ah, e ela vai tirar fotos de quando eu era pequena.",
+    "Ah, e ela vai mostrar-te fotos de quando eu era miúda."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Agora sim, quero mesmo ir!",
+   "alts": [
+    "Agora é que eu quero mesmo ir!",
+    "Agora sim, estou mesmo com vontade de ir!"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Nem penses em rir-te delas!",
+   "alts": [
+    "Nem sequer penses em rir-te!",
+    "Não te atrevas a rir-te delas!"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Prometo. Só um bocadinho.",
+   "alts": [
+    "Prometo. Só um bocadinho, juro.",
+    "Prometo. Mas só rir um bocadinho."
+   ]
+  }
+ ],
+ "sec": 161
+}

@@ -1,0 +1,218 @@
+{
+ "id": "l3_scene_06",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Boa tarde. Dois bilhetes para Sintra, ida e volta, por favor.",
+   "ko": "안녕하세요. 신트라 왕복표 두 장 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Com certeza. O comboio sai daqui a três minutos.",
+   "ko": "네. 기차는 3분 뒤에 출발해요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Três minutos? Ai, meu Deus! A minha amiga ainda não chegou.",
+   "ko": "3분이요? 어머나! 제 친구가 아직 안 왔는데요.",
+   "emo": "worried"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "O próximo é daqui a vinte minutos. Querem esse?",
+   "ko": "다음 건 20분 뒤예요. 그걸로 하실래요?",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Espere, ela está a telefonar-me…",
+   "ko": "잠깐만요, 친구가 전화하네요…",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Esteja à vontade.",
+   "ko": "편하게 받으세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Ela diz que já está dentro do comboio!",
+   "ko": "친구가 벌써 기차 안이래요!",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Então quem está atrasad{o|a} é {o senhor|a senhora}.",
+   "ko": "그럼 늦은 건 손님이시네요.",
+   "emo": "amused"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Pois é! E ela vai viajar sem bilhete.",
+   "ko": "그러니까요! 근데 걔는 표도 없이 가고 있어요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Aqui estão os dois. São oito euros e oitenta.",
+   "ko": "여기 두 장이요. 8유로 80센트입니다.",
+   "emo": "neutral"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Posso pagar com cartão? Estou mesmo à rasca!",
+   "ko": "카드로 돼요? 지금 진짜 급해요!",
+   "emo": "worried"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Pode. Pronto, já está. Linha dois, à esquerda, depois do balcão de informações.",
+   "ko": "네. 자, 됐습니다. 2번 선, 왼쪽이에요, 안내 데스크 지나서요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}! Até à próxima!",
+   "ko": "고맙습니다! 다음에 또 봬요!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Corra! E diga à sua amiga que da próxima vez compra ela.",
+   "ko": "뛰세요! 그리고 친구분한테 다음엔 친구분이 사라고 하세요.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa tarde. Dois bilhetes para Sintra, ida e volta, por favor.",
+   "alts": [
+    "Boa tarde. Queria dois bilhetes para Sintra, ida e volta, por favor.",
+    "Boa tarde. Dois bilhetes de ida e volta para Sintra, se faz favor."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Com certeza. O comboio sai daqui a três minutos.",
+   "alts": [
+    "Com certeza. O comboio parte daqui a três minutos.",
+    "Claro. O comboio sai dentro de três minutos."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Três minutos? Ai, meu Deus! A minha amiga ainda não chegou.",
+   "alts": [
+    "Três minutos? Valha-me Deus! A minha amiga ainda não chegou.",
+    "Três minutos? Ai, que stress! A minha amiga ainda não chegou."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "O próximo é daqui a vinte minutos. Querem esse?",
+   "alts": [
+    "O próximo sai daqui a vinte minutos. Preferem esse?",
+    "O seguinte é daqui a vinte minutos. Querem esse?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Espere, ela está a telefonar-me…",
+   "alts": [
+    "Espere aí, ela está a ligar-me…",
+    "Aguarde um momento, ela está a telefonar-me…"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Esteja à vontade.",
+   "alts": [
+    "Não tenha pressa.",
+    "Fique à vontade."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Ela diz que já está dentro do comboio!",
+   "alts": [
+    "Ela diz que já entrou no comboio!",
+    "Ela diz que já está no comboio!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então quem está atrasad{o|a} é {o senhor|a senhora}.",
+   "alts": [
+    "Então quem se atrasou foi {o senhor|a senhora}.",
+    "Então quem está com atraso é {o senhor|a senhora}."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Pois é! E ela vai viajar sem bilhete.",
+   "alts": [
+    "Pois é! E ela vai no comboio sem bilhete.",
+    "É verdade! E ela vai viajar sem bilhete."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Aqui estão os dois. São oito euros e oitenta.",
+   "alts": [
+    "Aqui tem os dois. Fica em oito euros e oitenta.",
+    "Aqui estão. São oito euros e oitenta cêntimos."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Posso pagar com cartão? Estou mesmo à rasca!",
+   "alts": [
+    "Aceitam cartão? Estou mesmo sem dinheiro!",
+    "Posso pagar com cartão? Estou mesmo apertad{o|a}!"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Pode. Pronto, já está. Linha dois, à esquerda, depois do balcão de informações.",
+   "alts": [
+    "Pode sim. Pronto, aqui tem. Linha dois, à esquerda, a seguir ao balcão de informações.",
+    "Sim, pode. Já está. Linha dois, à esquerda, depois do balcão de informações."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Obrigad{o|a}! Até à próxima!",
+   "alts": [
+    "Muito obrigad{o|a}! Até à próxima!",
+    "Obrigad{o|a}! Fique bem!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Corra! E diga à sua amiga que da próxima vez compra ela.",
+   "alts": [
+    "Despache-se! E diga à sua amiga que da próxima vez é ela que compra.",
+    "Corra! E diga à sua amiga que da próxima compra ela o bilhete."
+   ]
+  }
+ ],
+ "sec": 128
+}

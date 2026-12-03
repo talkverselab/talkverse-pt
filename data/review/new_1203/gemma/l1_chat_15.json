@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_15",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Diogo, perdi o autocarro!",
+   "ko": "디오구, 나 버스 놓쳤어!",
+   "emo": "worried"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Outra vez? O próximo é daqui a meia hora.",
+   "ko": "또? 다음 버스 삼십 분 뒤야.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Eu sei. Que azar. Vou chegar tarde.",
+   "ko": "알아. 운도 없지. 늦겠다.",
+   "emo": "sad"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Espera… onde estás agora?",
+   "ko": "잠깐… 지금 어디야?",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Na paragem perto da escola.",
+   "ko": "학교 근처 정류장.",
+   "emo": "neutral"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Estou de carro aqui ao lado. Vou buscar-te.",
+   "ko": "나 차 타고 바로 옆에 있어. 데리러 갈게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "A sério? Salvaste-me o dia!",
+   "ko": "진짜? 네가 오늘 날 살렸다!",
+   "emo": "excited"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Mas tu pagas o café, tá?",
+   "ko": "대신 커피는 네가 사는 거다?",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Diogo, perdi o autocarro!",
+   "alts": [
+    "Diogo, falhei o autocarro!",
+    "Diogo, perdi o bus!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Outra vez? O próximo é daqui a meia hora.",
+   "alts": [
+    "De novo? O próximo só passa daqui a meia hora.",
+    "Outra vez? O próximo vem daqui a meia hora."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Eu sei. Que azar. Vou chegar tarde.",
+   "alts": [
+    "Eu sei. Que seca. Vou chegar atrasad{o|a}.",
+    "Ya, eu sei. Que azar. Vou chegar tarde."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Espera… onde estás agora?",
+   "alts": [
+    "Espera aí… onde é que estás agora?",
+    "Espera… onde estás agora mesmo?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Na paragem perto da escola.",
+   "alts": [
+    "Estou na paragem ao lado da escola.",
+    "Na paragem que fica perto da escola."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Estou de carro aqui ao lado. Vou buscar-te.",
+   "alts": [
+    "Estou aqui perto de carro. Vou buscar-te.",
+    "Estou aqui ao lado com o carro. Vou buscar-te."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "A sério? Salvaste-me o dia!",
+   "alts": [
+    "A sério? Salvaste-me a vida!",
+    "Mesmo? Salvaste-me o dia!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Mas tu pagas o café, tá?",
+   "alts": [
+    "Mas pagas tu o café, ok?",
+    "Mas depois pagas o café, combinado?"
+   ]
+  }
+ ],
+ "sec": 76
+}

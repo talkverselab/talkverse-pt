@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_20",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Então? Não reparaste em nada?",
+   "ko": "어때? 뭐 달라진 거 못 느꼈어?",
+   "emo": "teasing"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Hum… mudaste de telemóvel?",
+   "ko": "음… 핸드폰 바꿨어?",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Não! Olha bem para a foto.",
+   "ko": "아니! 사진 잘 봐.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Já sei! Cortaste o cabelo!",
+   "ko": "알았다! 머리 잘랐구나!",
+   "emo": "excited"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Finalmente! Cortei quinze centímetros.",
+   "ko": "드디어! 십오 센티나 잘랐어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Fica-te muito bem. A sério.",
+   "ko": "너한테 진짜 잘 어울려. 진심으로.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Hum… dizes isso só para me agradar?",
+   "ko": "흠… 나 기분 좋으라고 하는 말이지?",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Não! Agora estás ainda mais gira.",
+   "ko": "아니야! 지금 더 예뻐졌어.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Então? Não reparaste em nada?",
+   "alts": [
+    "Então? Não notaste nada de diferente?",
+    "Então? Não viste nada de novo?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Hum… mudaste de telemóvel?",
+   "alts": [
+    "Hum... compraste telemóvel novo?",
+    "Hum... trocaste de telemóvel?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Não! Olha bem para a foto.",
+   "alts": [
+    "Não! Olha com atenção para a foto.",
+    "Não! Repara bem na foto."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Já sei! Cortaste o cabelo!",
+   "alts": [
+    "Já percebi! Cortaste o cabelo!",
+    "Aha! Cortaste o cabelo!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Finalmente! Cortei quinze centímetros.",
+   "alts": [
+    "Finalmente! Tirei quinze centímetros.",
+    "Até que enfim! Cortei quinze centímetros."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Fica-te muito bem. A sério.",
+   "alts": [
+    "Fica-te super bem. A sério.",
+    "Fica-te mesmo bem. Juro."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Hum… dizes isso só para me agradar?",
+   "alts": [
+    "Hum... estás a dizer isso só para seres simpátic{o|a}?",
+    "Hum... dizes isso só para me dar confiança?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Não! Agora estás ainda mais gira.",
+   "alts": [
+    "Não! Agora estás ainda mais bonita.",
+    "Não! Agora estás mesmo mais gira."
+   ]
+  }
+ ],
+ "sec": 41
+}

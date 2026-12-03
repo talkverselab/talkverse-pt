@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_18",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Vi a tua foto na praia. Que bonita!",
+   "ko": "바닷가 사진 봤어. 예쁘다!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}! Foi no fim de semana.",
+   "ko": "고마워! 주말에 찍었어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "E quem é o rapaz ao teu lado?",
+   "ko": "근데 네 옆에 남자 누구야?",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ah, esse? Porque queres saber?",
+   "ko": "아, 그 사람? 왜 알고 싶은데?",
+   "emo": "teasing"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Por nada. Só curiosidade.",
+   "ko": "그냥. 궁금해서.",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "É o meu irmão, Mariana.",
+   "ko": "내 동생이야, 마리아나.",
+   "emo": "amused"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "O teu irmão? Ainda bem! Ele é solteiro?",
+   "ko": "동생? 다행이다! 걔 싱글이야?",
+   "emo": "excited"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Ah, então a curiosidade era por ele!",
+   "ko": "아, 그러니까 궁금했던 게 걔였구나!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Vi a tua foto na praia. Que bonita!",
+   "alts": [
+    "Vi a tua fotografia na praia. Que gira!",
+    "Vi a foto que puseste da praia. Está linda!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Obrigad{o|a}! Foi no fim de semana.",
+   "alts": [
+    "Obrigad{o|a}! Foi no último fim de semana.",
+    "Obrigad{o|a}! Tirei-a no fim de semana."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "E quem é o rapaz ao teu lado?",
+   "alts": [
+    "E quem é aquele rapaz ao teu lado?",
+    "Quem é que está aí ao teu lado na foto?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ah, esse? Porque queres saber?",
+   "alts": [
+    "Ah, aquele? Por que é que queres saber?",
+    "Ah, estás a falar dele? Por que a pergunta?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Por nada. Só curiosidade.",
+   "alts": [
+    "Por nada. É só curiosidade.",
+    "Nada, é só porque fiquei curiosa."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "É o meu irmão, Mariana.",
+   "alts": [
+    "É o meu irmão, Mariana.",
+    "É apenas o meu irmão, Mariana."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "O teu irmão? Ainda bem! Ele é solteiro?",
+   "alts": [
+    "O teu irmão? Que bom! Ele é solteiro?",
+    "O teu irmão? Ah, ok! Ele está solteiro?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Ah, então a curiosidade era por ele!",
+   "alts": [
+    "Ah, então era dele que estavas curiosa!",
+    "Ah, então a curiosidade era por causa dele!"
+   ]
+  }
+ ],
+ "sec": 85
+}

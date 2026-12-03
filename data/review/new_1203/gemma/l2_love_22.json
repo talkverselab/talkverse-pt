@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_22",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Bruno, estás a ouvir?",
+   "ko": "브루누, 듣고 있어?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Sim, sim. Sou todo ouvidos.",
+   "ko": "응, 응. 다 듣고 있어.",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "O que é que eu acabei de dizer?",
+   "ko": "내가 방금 뭐라고 했는데?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Hum… que o jantar estava bom?",
+   "ko": "음… 저녁 맛있었다고?",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Disse que já chega de telemóvel à mesa.",
+   "ko": "밥 먹을 때 폰은 이제 그만하라고 했어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Tens razão. Desculpa, era um caso do trabalho.",
+   "ko": "네 말이 맞아. 미안, 일 문제였어.",
+   "emo": "sad"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Às dez da noite? Que raio de trabalho é esse?",
+   "ko": "밤 열 시에? 무슨 놈의 일이 그래?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Pronto, não era. Estava a ver uma coisa para ti.",
+   "ko": "알았어, 아니었어. 너 줄 거 보고 있었어.",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Para mim? Não acredito.",
+   "ko": "나 줄 거? 못 믿겠는데.",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Olha. Bilhetes para o concerto que tu querias.",
+   "ko": "봐. 너 가고 싶어 했던 콘서트 표.",
+   "emo": "gentle"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala.",
+   "ko": "아, 너무 다정해! 그래도 폰은 가방에 넣어.",
+   "emo": "amused"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Já está. Sou todo teu.",
+   "ko": "넣었어. 이제 온전히 네 거야.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bruno, estás a ouvir?",
+   "alts": [
+    "Bruno, estás atento?",
+    "Bruno, estás a prestar atenção?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Sim, sim. Sou todo ouvidos.",
+   "alts": [
+    "Sim, sim. Estou a ouvir.",
+    "Sim, sim. Estou atento."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "O que é que eu acabei de dizer?",
+   "alts": [
+    "O que é que eu disse agora?",
+    "O que é que eu acabei de falar?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Hum… que o jantar estava bom?",
+   "alts": [
+    "Hum... que a comida estava boa?",
+    "Hum... que o jantar estava ótimo?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Disse que já chega de telemóvel à mesa.",
+   "alts": [
+    "Disse que já basta de telemóvel à mesa.",
+    "Disse que larga já esse telemóvel."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Tens razão. Desculpa, era um caso do trabalho.",
+   "alts": [
+    "Tens razão. Desculpa, era uma coisa do trabalho.",
+    "É verdade. Desculpa, era um assunto do trabalho."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Às dez da noite? Que raio de trabalho é esse?",
+   "alts": [
+    "Às dez da noite? Que raio de emprego é esse?",
+    "Às dez da noite? Que cena de trabalho é essa?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pronto, não era. Estava a ver uma coisa para ti.",
+   "alts": [
+    "Pronto, não era. Estava a procurar uma coisa para ti.",
+    "Pronto, mentira. Estava a ver aqui uma coisa para ti."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Para mim? Não acredito.",
+   "alts": [
+    "Para mim? Não acredito mesmo.",
+    "Para mim? Estás a brincar."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Olha. Bilhetes para o concerto que tu querias.",
+   "alts": [
+    "Vê lá. Bilhetes para aquele concerto que querias.",
+    "Olha aqui. Bilhetes para o concerto que tu querias."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala.",
+   "alts": [
+    "Ai, que fofo! Mas mesmo assim, guarda o telemóvel na mala.",
+    "Ai, és um querido! Mas agora guarda o telemóvel na mala."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Já está. Sou todo teu.",
+   "alts": [
+    "Já está. Agora sou todo teu.",
+    "Pronto. Agora estou todo para ti."
+   ]
+  }
+ ],
+ "sec": 92
+}

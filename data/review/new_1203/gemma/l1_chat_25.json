@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_25",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "{name}, tenho uma notícia! Adivinha!",
+   "ko": "{name}, 나 소식 있어! 맞혀 봐!",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Hum… arranjaste namorada?",
+   "ko": "음… 여자친구 생겼어?",
+   "emo": "teasing"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Não! Consegui o trabalho no hotel!",
+   "ko": "아니! 호텔에 붙었어!",
+   "emo": "excited"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Parabéns! Sabia que ias conseguir!",
+   "ko": "축하해! 될 줄 알았어!",
+   "emo": "excited"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Começo na segunda. Estou nervoso.",
+   "ko": "월요일부터 출근이야. 떨려.",
+   "emo": "worried"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Vai correr bem, vais ver.",
+   "ko": "잘될 거야, 두고 봐.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "E a namorada… se calhar arranjo lá também.",
+   "ko": "그리고 여자친구도… 거기서 생길지도.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Primeiro o trabalho, André!",
+   "ko": "일이 먼저야, 안드레!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "{name}, tenho uma notícia! Adivinha!",
+   "alts": [
+    "{name}, tenho novidades! Adivinha lá!",
+    "{name}, tenho uma coisa para te contar! Adivinha!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Hum… arranjaste namorada?",
+   "alts": [
+    "Hum... arranjaste namorada?",
+    "Hum... tens namorada agora?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Não! Consegui o trabalho no hotel!",
+   "alts": [
+    "Não! Fiquei com o trabalho no hotel!",
+    "Não! Conseguia a vaga no hotel!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Parabéns! Sabia que ias conseguir!",
+   "alts": [
+    "Parabéns! Sabia que ias conseguir!",
+    "Muitos parabéns! Eu sabia que conseguias!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Começo na segunda. Estou nervoso.",
+   "alts": [
+    "Começo na segunda-feira. Estou todo nervoso.",
+    "Entro na segunda. Estou com os nervos todos."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Vai correr bem, vais ver.",
+   "alts": [
+    "Vai correr tudo bem, vais ver.",
+    "Vai correr bem, vais ver que sim."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "E a namorada… se calhar arranjo lá também.",
+   "alts": [
+    "E a namorada... se calhar arranjo uma lá também.",
+    "E quanto à namorada... se calhar arranjo lá alguma."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Primeiro o trabalho, André!",
+   "alts": [
+    "Foca-te primeiro no trabalho, André!",
+    "Primeiro tens de tratar do trabalho, André!"
+   ]
+  }
+ ],
+ "sec": 39
+}

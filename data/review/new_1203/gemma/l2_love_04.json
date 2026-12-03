@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_04",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Então, onde é que vamos jantar?",
+   "ko": "그래서, 저녁 어디서 먹을까?",
+   "emo": "neutral"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Tanto faz. Escolhe tu.",
+   "ko": "아무 데나. 네가 골라.",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Pizza?",
+   "ko": "피자?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Hum… comi pizza ontem com a minha tia.",
+   "ko": "음… 어제 이모랑 피자 먹었어.",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Sushi, então?",
+   "ko": "그럼 스시?",
+   "emo": "neutral"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Está muito frio para sushi, não achas?",
+   "ko": "스시 먹기엔 너무 춥지 않아?",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Disseste \"tanto faz\"! Decide-te lá!",
+   "ko": "\"아무 데나\"라며! 좀 정해!",
+   "emo": "annoyed"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pronto, pronto. Aquela tasca ao pé da tua casa?",
+   "ko": "알았어, 알았어. 너희 집 근처 그 작은 식당?",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Era mesmo o que eu queria dizer.",
+   "ko": "딱 내가 말하려던 거야.",
+   "emo": "amused"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Então porque é que perguntaste? Explica lá.",
+   "ko": "그럼 왜 물어봤어? 설명해 봐.",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Era um jogo, para ver se me conheces. Passaste no teste.",
+   "ko": "게임이었어, 네가 날 아는지 보려고. 테스트 통과야.",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Que malandro! Vá, a minha barriga já não se cala.",
+   "ko": "이 능구렁이! 가자, 배에서 꼬르륵 소리가 안 멈춰.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Então, onde é que vamos jantar?",
+   "alts": [
+    "Então, onde vamos comer?",
+    "Então, onde é que se janta?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Tanto faz. Escolhe tu.",
+   "alts": [
+    "Para mim é igual. Escolhe tu.",
+    "Tanto me serve. Decide tu."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Pizza?",
+   "alts": [
+    "Uma pizza?",
+    "Que tal pizza?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Hum… comi pizza ontem com a minha tia.",
+   "alts": [
+    "Hum... ontem já comi pizza com a minha tia.",
+    "Hum... comi pizza com a minha tia ontem."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Sushi, então?",
+   "alts": [
+    "Então, sushi?",
+    "Sushi, então?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Está muito frio para sushi, não achas?",
+   "alts": [
+    "Está frio demais para sushi, não achas?",
+    "Está demasiado frio para sushi, não achas?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Disseste \"tanto faz\"! Decide-te lá!",
+   "alts": [
+    "Disseste que era igual! Decide-te lá!",
+    "Disseste \"tanto faz\"! Decide-te, anda!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pronto, pronto. Aquela tasca ao pé da tua casa?",
+   "alts": [
+    "Pronto, pronto. Aquela tasca perto da tua casa?",
+    "Ok, ok. Aquela tasca ali ao lado da tua casa?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Era mesmo o que eu queria dizer.",
+   "alts": [
+    "Era exatamente isso que eu queria dizer.",
+    "Era mesmo isso que eu estava a pensar."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Então porque é que perguntaste? Explica lá.",
+   "alts": [
+    "Então porque é que perguntaste? Diz lá.",
+    "Então para que é que perguntaste? Explica lá."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Era um jogo, para ver se me conheces. Passaste no teste.",
+   "alts": [
+    "Era só um jogo, para ver se me conhecias. Passaste no teste.",
+    "Estava a jogar, para ver se me conheces. Passaste no teste."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Que malandro! Vá, a minha barriga já não se cala.",
+   "alts": [
+    "Que ranhoso! Vá, já estou com uma fome terrível.",
+    "Que esperto! Vá, a minha barriga já está a reclamar."
+   ]
+  }
+ ],
+ "sec": 132
+}

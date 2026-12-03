@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_14",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Amanhã vamos correr às sete?",
+   "ko": "내일 일곱 시에 달리기할래?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Às sete da manhã? Nem pensar!",
+   "ko": "아침 일곱 시? 절대 안 돼!",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Vá, é bom para a saúde!",
+   "ko": "에이, 건강에 좋잖아!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ao domingo eu durmo até ao meio-dia.",
+   "ko": "일요일엔 나 열두 시까지 자.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Depois da corrida há pequeno-almoço. Eu pago.",
+   "ko": "다 뛰고 아침 먹자. 내가 살게.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Com torradas e galão?",
+   "ko": "토스트랑 갈랑도?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Torradas, galão, pastéis de nata. Tudo.",
+   "ko": "토스트, 갈랑, 에그타르트. 전부 다.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pronto, convenceste-me. Mas só corro dez minutos.",
+   "ko": "알았어, 넘어갔다. 근데 십 분만 뛸 거야.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Amanhã vamos correr às sete?",
+   "alts": [
+    "Bora correr amanhã às sete?",
+    "Queres ir correr amanhã às sete?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Às sete da manhã? Nem pensar!",
+   "alts": [
+    "Às sete da manhã? Nem pensar!",
+    "Às sete da manhã? Estás a brincar!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Vá, é bom para a saúde!",
+   "alts": [
+    "Anda lá, faz bem à saúde!",
+    "Vá, é saudável!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ao domingo eu durmo até ao meio-dia.",
+   "alts": [
+    "Aos domingos eu durmo até ao meio-dia.",
+    "Ao domingo eu fico na cama até ao meio-dia."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Depois da corrida há pequeno-almoço. Eu pago.",
+   "alts": [
+    "Depois da corrida vamos tomar o pequeno-almoço. Eu pago.",
+    "Há pequeno-almoço depois da corrida. É por minha conta."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Com torradas e galão?",
+   "alts": [
+    "Com torradas e um galão?",
+    "Torradas e galão?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Torradas, galão, pastéis de nata. Tudo.",
+   "alts": [
+    "Torradas, galão e pastéis de nata. Tudo isso.",
+    "Torradas, galão e até pastéis de nata. Tudo."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pronto, convenceste-me. Mas só corro dez minutos.",
+   "alts": [
+    "Ok, convenceste-me. Mas só corro dez minutos.",
+    "Pronto, estás convencid{o|a}. Mas só corro dez minutos."
+   ]
+  }
+ ],
+ "sec": 90
+}

@@ -1,0 +1,218 @@
+{
+ "id": "l3_scene_17",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Rui, há um bolo na cozinha do escritório. Posso comer uma fatia?",
+   "ko": "후이, 사무실 탕비실에 케이크 있던데. 한 조각 먹어도 돼?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Um bolo de chocolate, com velas?",
+   "ko": "초콜릿 케이크, 초 꽂힌 거?",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Esse. Aliás, já comi. Estava ótimo.",
+   "ko": "그거. 사실 벌써 먹었어. 진짜 맛있더라.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Estás a brincar! É para os anos da chefe!",
+   "ko": "농담이지! 그거 팀장님 생일 케이크야!",
+   "emo": "surprised"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Para os anos da chefe? Ninguém me disse nada! Que cena!",
+   "ko": "팀장님 생일? 아무도 말 안 해 줬어! 이게 무슨 일이야!",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Era surpresa. A festa é daqui a dez minutos, no final da reunião.",
+   "ko": "깜짝 파티였어. 10분 뒤에 회의 끝나고 해.",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Ai… comi uma fatia grande. E agora?",
+   "ko": "아… 큰 조각으로 먹었는데. 이제 어떡해?",
+   "emo": "worried"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Calma. Viramos o bolo para o outro lado.",
+   "ko": "진정해. 케이크를 반대쪽으로 돌려 놓자.",
+   "emo": "gentle"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "E ela não vai reparar?",
+   "ko": "팀장님이 눈치 못 챌까?",
+   "emo": "worried"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Com as velas acesas e todos a cantar? Ninguém repara.",
+   "ko": "촛불 켜고 다 같이 노래하는데? 아무도 몰라.",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Tens razão. És um génio.",
+   "ko": "맞네. 너 천재다.",
+   "emo": "excited"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Mas és tu que cortas o bolo. Assim ninguém vê o buraco.",
+   "ko": "근데 케이크는 네가 잘라. 그래야 구멍이 안 보이지.",
+   "emo": "teasing"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Combinado. E dou-te a fatia maior.",
+   "ko": "좋아. 너한테 제일 큰 조각 줄게.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Fazes bem. O meu silêncio tem preço!",
+   "ko": "잘 생각했어. 내 침묵은 공짜가 아니거든!",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Rui, há um bolo na cozinha do escritório. Posso comer uma fatia?",
+   "alts": [
+    "Rui, está um bolo na copa. Posso comer um bocado?",
+    "Rui, há um bolo na cozinha. Importas-te que eu coma uma fatia?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Um bolo de chocolate, com velas?",
+   "alts": [
+    "Aquele de chocolate, que tem velas?",
+    "O bolo de chocolate com velas?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Esse. Aliás, já comi. Estava ótimo.",
+   "alts": [
+    "Esse mesmo. Na verdade, já comi. Estava delicioso.",
+    "Esse. Já agora, já comi. Estava muito bom."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Estás a brincar! É para os anos da chefe!",
+   "alts": [
+    "Estás a gozar! É para o aniversário da chefe!",
+    "Não digas! É para os anos da chefe!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Para os anos da chefe? Ninguém me disse nada! Que cena!",
+   "alts": [
+    "Para o aniversário da chefe? Ninguém me avisou! Que azar!",
+    "Para os anos da chefe? Não me disse ninguém! Que situação!"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Era surpresa. A festa é daqui a dez minutos, no final da reunião.",
+   "alts": [
+    "Era para ser surpresa. A festa é daqui a dez minutos, quando acabar a reunião.",
+    "Era surpresa. A festa começa daqui a dez minutos, depois da reunião."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Ai… comi uma fatia grande. E agora?",
+   "alts": [
+    "Ai... comi um pedaço enorme. O que é que eu faço agora?",
+    "Ai... comi uma fatia bem grande. E agora, como é que fica?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Calma. Viramos o bolo para o outro lado.",
+   "alts": [
+    "Relaxa. É só virar o bolo para o lado oposto.",
+    "Não stresses. Viramos o bolo ao contrário."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "E ela não vai reparar?",
+   "alts": [
+    "E ela não vai notar?",
+    "Achas que ela não percebe?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Com as velas acesas e todos a cantar? Ninguém repara.",
+   "alts": [
+    "Com as velas ligadas e toda a gente a cantar? Ninguém nota.",
+    "Com as velas acesas e todos a cantar? Não vai reparar ninguém."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Tens razão. És um génio.",
+   "alts": [
+    "Tens toda a razão. És um craque.",
+    "É verdade. És um génio."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Mas és tu que cortas o bolo. Assim ninguém vê o buraco.",
+   "alts": [
+    "Mas és tu que vais cortar o bolo. Assim ninguém vê onde falta um pedaço.",
+    "Mas cortas tu o bolo. Assim ninguém nota o buraco."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Combinado. E dou-te a fatia maior.",
+   "alts": [
+    "Está combinado. E dou-te o pedaço maior.",
+    "Fechado. E dou-te a maior fatia."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Fazes bem. O meu silêncio tem preço!",
+   "alts": [
+    "Estás a fazer bem. O meu silêncio custa caro!",
+    "É isso mesmo. O meu silêncio tem um preço!"
+   ]
+  }
+ ],
+ "sec": 169
+}

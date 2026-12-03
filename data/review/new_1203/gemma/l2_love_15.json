@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_15",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Obrigado pela conversa de hoje! Aprendi bué.",
+   "ko": "오늘 대화 고마워! 엄청 많이 배웠어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Eu também. Foste uma ajuda enorme.",
+   "ko": "나도. 진짜 큰 도움 됐어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Para a semana, à mesma hora?",
+   "ko": "다음 주에, 같은 시간?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Pode ser. Ou… se te interessar, sábado à noite?",
+   "ko": "좋아. 아니면… 괜찮으면, 토요일 밤?",
+   "emo": "shy"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Sábado? Para praticar?",
+   "ko": "토요일? 연습하려고?",
+   "emo": "surprised"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Para jantar. Sem livros, sem exercícios.",
+   "ko": "저녁 먹으려고. 책도 연습 문제도 없이.",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Espera, isso é… um encontro?",
+   "ko": "잠깐, 그거… 데이트야?",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Se calhar é. O que achas?",
+   "ko": "그런가 봐. 어때?",
+   "emo": "teasing"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Acho que estou sem palavras. Em português e em inglês.",
+   "ko": "나 할 말을 잃었어. 포르투갈어로도 영어로도.",
+   "emo": "flustered"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Basta uma palavra. Sim ou não?",
+   "ko": "한 마디면 돼. 응이야 아니야?",
+   "emo": "teasing"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Sim, claro que sim! Parece um sonho.",
+   "ko": "응, 당연하지! 꿈만 같아.",
+   "emo": "excited"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Obrigado pela conversa de hoje! Aprendi bué.",
+   "alts": [
+    "Obrigad{o|a} pelo chat de hoje! Aprendi imenso.",
+    "Valeu a conversa de hoje! Aprendi totil."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Eu também. Foste uma ajuda enorme.",
+   "alts": [
+    "Eu também. Ajudaste-me imenso.",
+    "Igualmente. Foste uma ajuda preciosa."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Para a semana, à mesma hora?",
+   "alts": [
+    "Sexta que vem, à mesma hora?",
+    "Na próxima semana, à mesma hora?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Pode ser. Ou… se te interessar, sábado à noite?",
+   "alts": [
+    "Pode ser. Ou... se quiseres, sábado à noite?",
+    "Tudo bem. Mas... se te apetecer, sábado à noite?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Sábado? Para praticar?",
+   "alts": [
+    "Sábado? Para darmos prática?",
+    "Sábado? Para estudarmos?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Para jantar. Sem livros, sem exercícios.",
+   "alts": [
+    "Para irmos jantar. Nada de livros nem exercícios.",
+    "Para um jantar. Sem manuais, sem exercícios."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Espera, isso é… um encontro?",
+   "alts": [
+    "Espera aí, isso é... um date?",
+    "Para, isso é... um encontro?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Se calhar é. O que achas?",
+   "alts": [
+    "Talvez seja. O que é que achas?",
+    "Se calhar sim. Que dizes?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Acho que estou sem palavras. Em português e em inglês.",
+   "alts": [
+    "Acho que nem sei o que dizer. Nem em português, nem em inglês.",
+    "Estou sem palavras. Tanto em português como em inglês."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Basta uma palavra. Sim ou não?",
+   "alts": [
+    "Só preciso de uma palavra. Sim ou não?",
+    "Chega uma palavra. Sim ou não?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Sim, claro que sim! Parece um sonho.",
+   "alts": [
+    "Sim, claro! Parece um sonho.",
+    "Sim, com certeza! Parece que estou a sonhar."
+   ]
+  }
+ ],
+ "sec": 68
+}

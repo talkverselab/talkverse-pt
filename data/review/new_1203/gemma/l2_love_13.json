@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_13",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Marta, desculpa. Hoje não posso ir ao jantar.",
+   "ko": "마르따, 미안. 오늘 저녁 못 가.",
+   "emo": "sad"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "O que é que aconteceu?",
+   "ko": "무슨 일 있어?",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Estou com febre e dói-me tudo.",
+   "ko": "열 나고 온몸이 아파.",
+   "emo": "sad"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Coitadinh{o|a}! Já foste ao médico?",
+   "ko": "아이고! 병원은 갔어?",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Não, só bebi chá. Não te preocupes, fica para a próxima.",
+   "ko": "아니, 차만 마셨어. 걱정 마, 다음에 하자.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Está bem. Força! As melhoras!",
+   "ko": "알았어. 힘내! 빨리 나아!",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}. Vou deitar-me um bocado.",
+   "ko": "고마워. 좀 누워 있을게.",
+   "emo": "sad"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Antes disso… abre a porta.",
+   "ko": "그 전에… 문 열어.",
+   "emo": "teasing"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "O quê? Estás aqui?",
+   "ko": "뭐? 여기 와 있어?",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Trouxe a sopa da minha avó. Cura tudo.",
+   "ko": "우리 할머니 수프 가져왔어. 이거면 다 나아.",
+   "emo": "gentle"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Mas vais apanhar a minha febre!",
+   "ko": "근데 너 열 옮을 거야!",
+   "emo": "worried"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Então ficamos doentes os dois. Abre lá!",
+   "ko": "그럼 둘이 같이 아프면 되지. 얼른 열어!",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Marta, desculpa. Hoje não posso ir ao jantar.",
+   "alts": [
+    "Marta, desculpa. Não consigo ir ao jantar hoje.",
+    "Marta, desculpa lá. Hoje não dá para ir ao jantar."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "O que é que aconteceu?",
+   "alts": [
+    "O que é que se passa?",
+    "Aconteceu alguma coisa?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Estou com febre e dói-me tudo.",
+   "alts": [
+    "Tenho febre e sinto tudo a doer.",
+    "Estou com febre e sinto-me todo{a} mal."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Coitadinh{o|a}! Já foste ao médico?",
+   "alts": [
+    "Pobrezinho{a}! Já foste às urgências?",
+    "Coitado{a}! Já foste ver isso ao médico?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não, só bebi chá. Não te preocupes, fica para a próxima.",
+   "alts": [
+    "Não, só tomei um chá. Não te preocupes, combinamos outra altura.",
+    "Não, bebi só um chá. Não stresses, fica para a próxima."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Está bem. Força! As melhoras!",
+   "alts": [
+    "Tudo bem. As melhoras! Fica bem.",
+    "Ok. Recupera depressa! As melhoras."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Obrigad{o|a}. Vou deitar-me um bocado.",
+   "alts": [
+    "Obrigad{o|a}. Vou descansar um pouco.",
+    "Obrigad{o|a}. Vou para a cama um bocado."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Antes disso… abre a porta.",
+   "alts": [
+    "Mas antes… abre aí a porta.",
+    "Espera aí… abre a porta primeiro."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "O quê? Estás aqui?",
+   "alts": [
+    "Como assim? Estás aí?",
+    "O quê? Estás à porta?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Trouxe a sopa da minha avó. Cura tudo.",
+   "alts": [
+    "Trago a sopa da minha avó. Isto cura tudo.",
+    "Trouxe-te a sopa da minha avó. É a cura para tudo."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Mas vais apanhar a minha febre!",
+   "alts": [
+    "Mas vais acabar por ficar doente!",
+    "Mas vais apanhar a doença!"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Então ficamos doentes os dois. Abre lá!",
+   "alts": [
+    "Então ficamos os dois doentes. Abre lá isso!",
+    "Então ficamos doentes juntos. Abre a porta!"
+   ]
+  }
+ ],
+ "sec": 126
+}

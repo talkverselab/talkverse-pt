@@ -1,0 +1,231 @@
+{
+ "id": "l3_scene_13",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olá! És nov{o|a} aqui, não és?",
+   "ko": "안녕! 여기 처음이지?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Sou. Inscrevi-me ontem. Podes ajudar-me com as máquinas?",
+   "ko": "응. 어제 등록했어. 기구 쓰는 거 좀 도와줄래?",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Claro. Jogas futebol ou fazes outro desporto?",
+   "ko": "그럼. 축구 해, 아니면 다른 운동 해?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Faço. Corro todos os dias.",
+   "ko": "하지. 매일 뛰어.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Boa! Quantos quilómetros?",
+   "ko": "오, 좋은데! 몇 킬로나?",
+   "emo": "excited"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Hum… da minha casa até à paragem do autocarro.",
+   "ko": "음… 우리 집에서 버스 정류장까지.",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Isso conta? Estás a gozar comigo.",
+   "ko": "그것도 쳐줘? 나 놀리는 거지.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Conta! O autocarro nunca espera por mim.",
+   "ko": "쳐줘야지! 버스가 절대 안 기다려 주거든.",
+   "emo": "amused"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Pronto, então começamos devagar. Dez minutos na bicicleta.",
+   "ko": "좋아, 그럼 천천히 시작하자. 자전거 10분.",
+   "emo": "gentle"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Só dez? Isso é canja.",
+   "ko": "겨우 10분? 그건 식은 죽 먹기지.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Depois vinte agachamentos e um minuto de prancha, para ganhar força.",
+   "ko": "그다음 스쿼트 스무 개랑 플랭크 1분, 힘 기르게.",
+   "emo": "neutral"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Um minuto inteiro? Na minha idade? Não aguento!",
+   "ko": "1분 내내? 내 나이에? 못 버텨!",
+   "emo": "worried"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Ninguém morre. Respira fundo. Vá lá, coragem!",
+   "ko": "아무도 안 죽어. 숨 깊이 쉬고. 자, 힘내!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Está bem… mas se amanhã não conseguir andar, a culpa é tua.",
+   "ko": "알았어… 근데 내일 못 걸으면 네 탓이다.",
+   "emo": "teasing"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Combinado. E amanhã vens a correr… até à paragem!",
+   "ko": "좋아. 그리고 내일은 뛰어서 와… 정류장까지!",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá! És nov{o|a} aqui, não és?",
+   "alts": [
+    "Olá! És nov{o|a} por aqui, certo?",
+    "Oi! És nov{o|a} aqui, não és?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Sou. Inscrevi-me ontem. Podes ajudar-me com as máquinas?",
+   "alts": [
+    "Sim. Inscrevi-me ontem. Podes dar-me uma ajuda com as máquinas?",
+    "Sou. Fiz a inscrição ontem. Consegues ajudar-me com as máquinas?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Claro. Jogas futebol ou fazes outro desporto?",
+   "alts": [
+    "Claro. Jogas futebol ou praticas outro desporto?",
+    "Com certeza. Jogas futebol ou fazes mais alguma coisa?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Faço. Corro todos os dias.",
+   "alts": [
+    "Sim. Vou correr todos os dias.",
+    "Faço. Costumo correr todos os dias."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Boa! Quantos quilómetros?",
+   "alts": [
+    "Boa! Quantos quilómetros fazes?",
+    "Fixe! Quantos quilómetros corres?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Hum… da minha casa até à paragem do autocarro.",
+   "alts": [
+    "Hum… vou de casa até à paragem do autocarro.",
+    "Hum… conto a distância de casa até à paragem do autocarro."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Isso conta? Estás a gozar comigo.",
+   "alts": [
+    "Isso conta? Estás a brincar comigo.",
+    "A sério? Estás a gozar comigo."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Conta! O autocarro nunca espera por mim.",
+   "alts": [
+    "Conta, sim! O autocarro nunca me espera.",
+    "Conta! É que o autocarro nunca espera por mim."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Pronto, então começamos devagar. Dez minutos na bicicleta.",
+   "alts": [
+    "Pronto, então vamos começar devagar. Dez minutos de bicicleta.",
+    "Ok, então começamos com calma. Dez minutos na bicicleta."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Só dez? Isso é canja.",
+   "alts": [
+    "Só dez? Isso é mel.",
+    "Só dez? Isso é super fácil."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Depois vinte agachamentos e um minuto de prancha, para ganhar força.",
+   "alts": [
+    "Depois fazem-se vinte agachamentos e um minuto de prancha, para dares força.",
+    "A seguir, vinte agachamentos e um minuto de prancha, para ganhares força."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Um minuto inteiro? Na minha idade? Não aguento!",
+   "alts": [
+    "Um minuto todo? Com a minha idade? Não consigo!",
+    "Um minuto completo? Na minha idade? Não aguento isso!"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Ninguém morre. Respira fundo. Vá lá, coragem!",
+   "alts": [
+    "Não vais morrer. Respira fundo. Força nisso!",
+    "Ninguém morre por isso. Respira fundo. Vá, coragem!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Está bem… mas se amanhã não conseguir andar, a culpa é tua.",
+   "alts": "Ok... mas se amanhã não conseguir caminhar, a culpa é tua.",
+   "Está bem... mas se amanhã não me conseguir mexer, a culpa é tua.": -1
+  },
+  {
+   "n": 15,
+   "src": "Combinado. E amanhã vens a correr… até à paragem!",
+   "alts": [
+    "Combinado. E amanhã vens a correr... até à paragem!",
+    "Fechado. E amanhã vens a correr... até à paragem!"
+   ]
+  }
+ ],
+ "sec": 118
+}

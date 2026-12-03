@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_27",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Olá, vizinho! É meia-noite. Ainda estás a tocar?",
+   "ko": "안녕, 이웃! 자정이야. 아직도 연주해?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Desculpa! Ouve-se muito?",
+   "ko": "미안! 많이 들려?",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Um bocadinho. Amanhã tenho aula às oito.",
+   "ko": "좀. 내일 여덟 시에 수업 있어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Tens razão. Paro já.",
+   "ko": "맞아. 지금 바로 그만할게.",
+   "emo": "polite"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}. A música era bonita, na verdade.",
+   "ko": "고마워. 사실 음악은 좋았어.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "A sério? Era uma canção nova minha.",
+   "ko": "진짜? 내가 새로 만든 노래였어.",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Então toca outra vez amanhã. Mas mais cedo!",
+   "ko": "그럼 내일 또 쳐 줘. 대신 좀 일찍!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Combinado. Às sete, na varanda?",
+   "ko": "좋아. 일곱 시, 베란다에서?",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá, vizinho! É meia-noite. Ainda estás a tocar?",
+   "alts": [
+    "Olá, vizinho! Já é meia-noite. Ainda estás a tocar?",
+    "Ei, vizinho! Já são doze. Ainda estás a tocar guitarra?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Desculpa! Ouve-se muito?",
+   "alts": [
+    "Desculpa! Está a ouvir-se muito?",
+    "Ups, desculpa! Ouve-se muito aí?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Um bocadinho. Amanhã tenho aula às oito.",
+   "alts": [
+    "Um pouco. Tenho aula amanhã às oito.",
+    "Sim, ouve-se. É que amanhã tenho aula às oito."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Tens razão. Paro já.",
+   "alts": [
+    "Tens razão. Vou parar agora mesmo.",
+    "É verdade. Paro já."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Obrigad{o|a}. A música era bonita, na verdade.",
+   "alts": [
+    "Obrigad{o|a}. Mas a música era gira, na verdade.",
+    "Obrigad{o|a}. Na verdade, a música era bem bonita."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "A sério? Era uma canção nova minha.",
+   "alts": [
+    "A sério? É que era uma música nova minha.",
+    "Mesmo? Era uma composição nova minha."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Então toca outra vez amanhã. Mas mais cedo!",
+   "alts": [
+    "Então toca amanhã outra vez. Mas mais cedo!",
+    "Então amanhã toca outra vez, mas mais cedo!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Combinado. Às sete, na varanda?",
+   "alts": [
+    "Combinado. Às sete, na varanda então?",
+    "Está combinado. Às sete, na varanda?"
+   ]
+  }
+ ],
+ "sec": 57
+}

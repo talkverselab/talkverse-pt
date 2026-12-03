@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_21",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Nuno, recebi um áudio teu. Estavas a cantar?",
+   "ko": "누누, 너한테 음성 메시지 왔어. 노래 불렀어?",
+   "emo": "amused"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "O quê? Não mandei nada!",
+   "ko": "뭐? 나 아무것도 안 보냈는데!",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Mandaste. Três minutos a cantar na cozinha.",
+   "ko": "보냈어. 부엌에서 삼 분 동안 노래하던데.",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Ai, não! Apaga isso, por favor!",
+   "ko": "아, 안 돼! 그거 지워 줘, 제발!",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Não apago nada. Cantas mesmo bem!",
+   "ko": "절대 안 지워. 너 노래 진짜 잘하더라!",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "A sério? Não estás a gozar?",
+   "ko": "진짜? 놀리는 거 아니지?",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "A sério. Mas desafinaste um bocadinho no fim.",
+   "ko": "진짜. 근데 마지막에 음이 살짝 나갔어.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Pronto, nunca mais canto na cozinha.",
+   "ko": "알았어, 다시는 부엌에서 노래 안 해.",
+   "emo": "flustered"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Nuno, recebi um áudio teu. Estavas a cantar?",
+   "alts": [
+    "Nuno, chegou-me um áudio teu. Estavas a cantar?",
+    "Nuno, mandaste-me um áudio. Estavas a cantar?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "O quê? Não mandei nada!",
+   "alts": [
+    "Como assim? Não mandei nada!",
+    "O quê? Eu não mandei nada!"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Mandaste. Três minutos a cantar na cozinha.",
+   "alts": [
+    "Mandaste sim. São três minutos a cantar na cozinha.",
+    "Mandaste. Estás aí três minutos a cantar na cozinha."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ai, não! Apaga isso, por favor!",
+   "alts": [
+    "Ai, não! Apaga isso, faz favor!",
+    "Não acredito! Apaga isso, por favor!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não apago nada. Cantas mesmo bem!",
+   "alts": [
+    "Não vou apagar nada. Cantas mesmo bem!",
+    "Não apago. Cantas mesmo muito bem!"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "A sério? Não estás a gozar?",
+   "alts": [
+    "A sério? Não estás a brincar?",
+    "É verdade? Não estás a gozar comigo?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "A sério. Mas desafinaste um bocadinho no fim.",
+   "alts": [
+    "A sério. Mas desafinaste um pouco no final.",
+    "É verdade. Só que desafinaste um bocadinho no fim."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pronto, nunca mais canto na cozinha.",
+   "alts": [
+    "Pronto, já não canto mais na cozinha.",
+    "Pronto, nunca mais volto a cantar na cozinha."
+   ]
+  }
+ ],
+ "sec": 81
+}

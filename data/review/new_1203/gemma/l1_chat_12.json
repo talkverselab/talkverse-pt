@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_12",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Logo à noite, filme cá em casa?",
+   "ko": "이따 밤에 우리 집에서 영화 볼래?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Boa ideia! Que filme?",
+   "ko": "좋은 생각! 무슨 영화?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Um de terror. Dizem que é bué assustador.",
+   "ko": "공포 영화. 엄청 무섭대.",
+   "emo": "excited"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Terror? Hum… não sou grande fã.",
+   "ko": "공포? 음… 별로 안 좋아하는데.",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Tens medo, {name}?",
+   "ko": "무서워, {name}?",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Eu? Nada! Só prefiro comédias.",
+   "ko": "내가? 전혀! 그냥 코미디가 더 좋을 뿐이야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Está bem. Eu seguro a tua mão.",
+   "ko": "알았어. 내가 손 잡아 줄게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então… pode ser terror.",
+   "ko": "그럼… 공포도 괜찮아.",
+   "emo": "shy"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Logo à noite, filme cá em casa?",
+   "alts": [
+    "Alinhas num filme cá em casa logo à noite?",
+    "Bora ver um filme cá em casa logo?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Boa ideia! Que filme?",
+   "alts": [
+    "Bora! Qual é o filme?",
+    "Top! Que filme é que vemos?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Um de terror. Dizem que é bué assustador.",
+   "alts": [
+    "Um de terror. Dizem que dá imenso medo.",
+    "Um de terror. Dizem que é super assustador."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Terror? Hum… não sou grande fã.",
+   "alts": [
+    "Terror? Hum... não curto muito.",
+    "Terror? Epá... não é bem a minha cena."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Tens medo, {name}?",
+   "alts": [
+    "Estás com medo, {name}?",
+    "Tens medo, é? {name}."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Eu? Nada! Só prefiro comédias.",
+   "alts": [
+    "Eu? De maneira nenhuma! Só gosto mais de comédias.",
+    "Eu? Nada disso! É que prefiro comédias."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Está bem. Eu seguro a tua mão.",
+   "alts": [
+    "Tudo bem. Eu seguro-te a mão.",
+    "Ok. Eu dou-te a mão."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então… pode ser terror.",
+   "alts": [
+    "Então... pronto, pode ser terror.",
+    "Então... bora lá ver terror."
+   ]
+  }
+ ],
+ "sec": 94
+}

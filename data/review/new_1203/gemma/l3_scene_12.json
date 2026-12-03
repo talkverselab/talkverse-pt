@@ -1,0 +1,233 @@
+{
+ "id": "l3_scene_12",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Olá! Sente-se aqui. O que vamos fazer hoje?",
+   "ko": "안녕하세요! 여기 앉으세요. 오늘 어떻게 해 드릴까요?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Quero cortar só as pontas. Sobretudo, não muito curto.",
+   "ko": "끝만 다듬고 싶어요. 무엇보다, 너무 짧지 않게요.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Só as pontas. E tem alguma imagem do estilo que quer?",
+   "ko": "끝만요. 원하시는 스타일 사진 같은 거 있으세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Tenho uma fotografia. Espere… aqui está.",
+   "ko": "사진이 있어요. 잠깐만요… 여기요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Hum… isto é um gato.",
+   "ko": "음… 이건 고양이인데요.",
+   "emo": "amused"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "O quê? Ai, enganei-me na fotografia! É o meu gato.",
+   "ko": "네? 아, 사진 잘못 보여 드렸네요! 우리 고양이예요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "É muito giro. Mas o corte dele é um bocado difícil.",
+   "ko": "엄청 귀엽네요. 근데 이 친구 스타일은 좀 어려워요.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pois, ele tem pelo por todo o lado. Pronto, esta é a certa.",
+   "ko": "그렇죠, 털이 사방에 있으니까. 자, 이게 맞는 사진이에요.",
+   "emo": "amused"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Ah, isto sim. Mais curto à frente e comprido atrás? Fica bem com o seu rosto.",
+   "ko": "아, 이거요. 앞은 짧게, 뒤는 길게요? 얼굴형에 잘 어울리겠네요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Isso. Confio em si.",
+   "ko": "네. 믿고 맡길게요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Vamos lavar primeiro. A água está boa?",
+   "ko": "먼저 감을게요. 물 온도 괜찮으세요?",
+   "emo": "polite"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Está ótima. Que bom! Estou quase a adormecer.",
+   "ko": "딱 좋아요. 아, 좋다! 거의 잠들 것 같아요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Pode dormir à vontade. Eu acordo-{o|a} quando acabar.",
+   "ko": "편하게 주무세요. 끝나면 깨워 드릴게요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Só não me corte como o gato, por favor!",
+   "ko": "고양이처럼만 자르지 말아 주세요!",
+   "emo": "teasing"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Não se preocupe. Bigodes não estão incluídos.",
+   "ko": "걱정 마세요. 수염은 포함 안 돼 있어요.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Olá! Sente-se aqui. O que vamos fazer hoje?",
+   "alts": [
+    "Olá! Sente-se aqui, por favor. O que é que quer fazer hoje?",
+    "Olá! Pode sentar-se aqui. O que vamos fazer ao cabelo hoje?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Quero cortar só as pontas. Sobretudo, não muito curto.",
+   "alts": [
+    "Quero só aparar as pontas. Mas não corte muito, por favor.",
+    "Só quero cortar as pontas. Principalmente, que não fique muito curto."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Só as pontas. E tem alguma imagem do estilo que quer?",
+   "alts": [
+    "Só as pontas, certo. Tem alguma foto do corte que pretende?",
+    "Só as pontas. Tem alguma imagem do estilo que quer fazer?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Tenho uma fotografia. Espere… aqui está.",
+   "alts": [
+    "Tenho aqui uma foto. Espere um segundo... aqui está.",
+    "Tenho uma fotografia. Espere aí... já está."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Hum… isto é um gato.",
+   "alts": [
+    "Hum... isto é a foto de um gato.",
+    "Hum... mas isto é um gato."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "O quê? Ai, enganei-me na fotografia! É o meu gato.",
+   "alts": [
+    "O quê? Ai, enganei-me de foto! É o meu gato.",
+    "Como é? Ai, escolhi a foto errada! É o meu gato."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "É muito giro. Mas o corte dele é um bocado difícil.",
+   "alts": [
+    "É muito fofo. Mas o corte dele é um bocado complicado.",
+    "É muito giro. Mas fazer aquele corte é difícil."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pois, ele tem pelo por todo o lado. Pronto, esta é a certa.",
+   "alts": [
+    "Pois, ele deixa pelos por todo o lado. Pronto, agora sim, esta é a foto.",
+    "É verdade, ele tem pelos por todo o lado. Pronto, aqui está a certa."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Ah, isto sim. Mais curto à frente e comprido atrás? Fica bem com o seu rosto.",
+   "alts": [
+    "Ah, agora sim. Mais curto na frente e comprido atrás? Fica bem com a sua cara.",
+    "Ah, isto é que é. Mais curto à frente e comprido atrás? Combina com o seu rosto."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Isso. Confio em si.",
+   "alts": [
+    "Isso mesmo. Confio no seu trabalho.",
+    "É isso. Fica ao seu critério."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Vamos lavar primeiro. A água está boa?",
+   "alts": [
+    "Vamos lavar o cabelo primeiro. A temperatura da água está boa?",
+    "Primeiro vamos lavar. A água não está nem muito quente nem fria?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Está ótima. Que bom! Estou quase a adormecer.",
+   "alts": [
+    "Está perfeita. Que maravilha! Estou quase a cair no sono.",
+    "Está ótima. Que relaxante! Estou quase a adormecer."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Pode dormir à vontade. Eu acordo-{o|a} quando acabar.",
+   "alts": [
+    "Sinta-se à vontade para dormir. Eu acordo-{o|a} quando terminar.",
+    "Pode dormir descansada{o}. Eu aviso-{o|a} quando acabar."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Só não me corte como o gato, por favor!",
+   "alts": [
+    "Só peço que não me corte o cabelo como o gato!",
+    "Só não me deixe com o corte do gato, por favor!"
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Não se preocupe. Bigodes não estão incluídos.",
+   "alts": [
+    "Não se preocupe. Os bigodes não fazem parte do serviço.",
+    "Fique descansada{o}. Bigodes não estão incluídos no preço."
+   ]
+  }
+ ],
+ "sec": 150
+}

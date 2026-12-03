@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_20",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Tu cortas a cebola, eu faço o arroz.",
+   "ko": "넌 양파 썰어, 난 밥 할게.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Combinado. Mas a cebola faz-me chorar.",
+   "ko": "좋아. 근데 양파 썰면 눈물 나.",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Chorar? Por mim, espero.",
+   "ko": "울어? 나 때문이면 좋겠는데.",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não te armes em engraçado.",
+   "ko": "웃긴 척하지 마.",
+   "emo": "amused"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Desculpa, não resisti.",
+   "ko": "미안, 참을 수가 없었어.",
+   "emo": "amused"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Afonso… que cheiro é aquilo?",
+   "ko": "아폰수… 저거 무슨 냄새야?",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "O arroz! Esqueci-me completamente! Pobre arroz.",
+   "ko": "밥! 완전 잊어버렸어! 불쌍한 밥.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Estavas a olhar para mim em vez de olhar para o tacho.",
+   "ko": "냄비 대신 나만 보고 있었잖아.",
+   "emo": "teasing"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "A culpa é tua. És demasiado bonit{o|a}.",
+   "ko": "네 잘못이야. 네가 너무 멋져서 그래.",
+   "emo": "shy"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Pronto, adeus arroz. Hoje jantamos pizza.",
+   "ko": "그래, 잘 가 밥아. 오늘 저녁은 피자다.",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Eu pago. É o mínimo.",
+   "ko": "내가 낼게. 그 정도는 해야지.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Tu cortas a cebola, eu faço o arroz.",
+   "alts": [
+    "Tu picas a cebola e eu trato do arroz.",
+    "Tu ficas com a cebola, eu faço o arroz."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Combinado. Mas a cebola faz-me chorar.",
+   "alts": [
+    "Fechado. Mas a cebola deixa-me a chorar.",
+    "Está combinado. Mas eu fico sempre a chorar com a cebola."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Chorar? Por mim, espero.",
+   "alts": [
+    "Chorar? Por mim, tudo bem.",
+    "A chorar? Eu não me importo."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não te armes em engraçado.",
+   "alts": [
+    "Não tente ser engraçado.",
+    "Não te armes em cómico."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Desculpa, não resisti.",
+   "alts": [
+    "Desculpa, não me aguentei.",
+    "Foi mal, não resisti."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Afonso… que cheiro é aquilo?",
+   "alts": [
+    "Afonso… que cheiro é esse?",
+    "Afonso… o que é que está a cheirar assim?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "O arroz! Esqueci-me completamente! Pobre arroz.",
+   "alts": [
+    "O arroz! Esqueci-me todo! Coitado do arroz.",
+    "O arroz! Esqueci-me mesmo! Pobre do arroz."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Estavas a olhar para mim em vez de olhar para o tacho.",
+   "alts": [
+    "Estavas a olhar para mim em vez de estares atento ao tacho.",
+    "Estavas a olhar para mim e esqueceste-te do tacho."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "A culpa é tua. És demasiado bonit{o|a}.",
+   "alts": [
+    "A culpa é tua. És demasiado lind{o|a}.",
+    "É culpa tua. Estás demasiado bonit{o|a}."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Pronto, adeus arroz. Hoje jantamos pizza.",
+   "alts": [
+    "Pronto, já foste, arroz. Hoje vamos comer pizza.",
+    "Pronto, já era o arroz. Hoje o jantar é pizza."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Eu pago. É o mínimo.",
+   "alts": [
+    "Eu pago. É o menos que posso fazer.",
+    "Eu trato da conta. É o mínimo."
+   ]
+  }
+ ],
+ "sec": 102
+}

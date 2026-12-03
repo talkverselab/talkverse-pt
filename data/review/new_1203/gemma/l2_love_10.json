@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_10",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Que vista! Nunca tinha visto Lisboa tão bela à noite.",
+   "ko": "경치 봐! 밤의 리스본이 이렇게 예쁜 줄 몰랐어.",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "É o meu sítio preferido no país todo.",
+   "ko": "온 나라에서 내가 제일 좋아하는 곳이야.",
+   "emo": "gentle"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Trazes cá todas as raparigas com quem sais?",
+   "ko": "만나는 여자마다 여기 데려와?",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não! És a primeira. Juro por tudo.",
+   "ko": "아니! 네가 처음이야. 진짜 맹세해.",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Hum, vou fingir que acredito.",
+   "ko": "흠, 믿는 척해 줄게.",
+   "emo": "teasing"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Está um bocado frio. Queres o meu casaco?",
+   "ko": "좀 춥다. 내 재킷 입을래?",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Não, obrigada. Mas podes ficar mais perto.",
+   "ko": "아니, 괜찮아. 근데 좀 더 가까이 와도 돼.",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Assim?",
+   "ko": "이렇게?",
+   "emo": "shy"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Assim está bem. Estava a ver que não.",
+   "ko": "이 정도면 됐어. 안 오는 줄 알았네.",
+   "emo": "amused"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Estiveste à espera disto a noite toda?",
+   "ko": "밤새 이거 기다렸어?",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Desde o primeiro café. Demoraste bué.",
+   "ko": "첫 커피 때부터. 너 엄청 오래 걸렸어.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Que vista! Nunca tinha visto Lisboa tão bela à noite.",
+   "alts": [
+    "Que vista! Nunca tinha visto Lisboa assim tão bonita à noite.",
+    "Espetáculo de vista! Nunca vi Lisboa tão linda à noite."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "É o meu sítio preferido no país todo.",
+   "alts": [
+    "É o meu lugar favorito de todo o país.",
+    "É o sítio que eu mais gosto em Portugal."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Trazes cá todas as raparigas com quem sais?",
+   "alts": [
+    "Trazes todas as raparigas aqui quando sais com elas?",
+    "Trazes todas as raparigas aqui, é?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não! És a primeira. Juro por tudo.",
+   "alts": [
+    "Não! És a primeira pessoa. Juro-te mesmo.",
+    "Nada disso! És a primeira. Juro por tudo."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Hum, vou fingir que acredito.",
+   "alts": [
+    "Hum, vou fingir que acredito em ti.",
+    "Hum, vou fazer de conta que acredito."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Está um bocado frio. Queres o meu casaco?",
+   "alts": [
+    "Está aqui um bocado de frio. Queres o meu casaco?",
+    "Está fresco. Queres que te empreste o meu casaco?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Não, obrigada. Mas podes ficar mais perto.",
+   "alts": [
+    "Não, obrigada. Mas podes chegar-te mais perto.",
+    "Não, obrigada. Mas podes aproximar-te mais."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Assim?",
+   "alts": [
+    "Desta maneira?",
+    "Assim está bom?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Assim está bem. Estava a ver que não.",
+   "alts": [
+    "Assim está ótimo. Já estava a ver que não.",
+    "Assim está perfeito. Já estava a achar que não."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Estiveste à espera disto a noite toda?",
+   "alts": [
+    "Estiveste a desejar isto a noite toda?",
+    "Passaste a noite toda à espera disto?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Desde o primeiro café. Demoraste bué.",
+   "alts": [
+    "Desde o primeiro café. Demoraste imenso.",
+    "Desde que bebemos o primeiro café. Demoraste totil."
+   ]
+  }
+ ],
+ "sec": 106
+}

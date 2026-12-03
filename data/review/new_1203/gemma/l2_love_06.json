@@ -1,0 +1,186 @@
+{
+ "id": "l2_love_06",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Só mais uma loja, prometo!",
+   "ko": "가게 하나만 더, 약속해!",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Disseste isso há três lojas. Já não posso mais.",
+   "ko": "세 가게 전에도 그 말 했어. 나 더는 못 하겠어.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Vá lá, é só ver umas calças.",
+   "ko": "에이, 바지 좀 보기만 하는 거야.",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Sofia, estou de rastos. Preciso de ar.",
+   "ko": "소피아, 나 완전 녹초야. 바람 좀 쐬어야겠어.",
+   "emo": "sad"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Coitadinh{o|a}. Senta-te ali, eu sou rápida.",
+   "ko": "불쌍해라. 저기 앉아 있어, 나 금방 해.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Rápida como da última vez? Uma hora?",
+   "ko": "저번처럼 금방? 한 시간?",
+   "emo": "teasing"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Isso foi diferente! Eram sapatos para a minha prima, que vai casar.",
+   "ko": "그건 달랐지! 결혼하는 사촌 언니 신발이었잖아.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pronto. Espero aqui com os teus sacos enquanto vais.",
+   "ko": "알았어. 너 갔다 올 동안 여기서 쇼핑백 들고 기다릴게.",
+   "emo": "neutral"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Já está! E olha… isto é para ti.",
+   "ko": "다 됐어! 그리고 봐… 이거 네 거야.",
+   "emo": "shy"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Para mim? Uma camisola?",
+   "ko": "나한테? 스웨터?",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Andava à procura dela desde manhã. Valeu a pena, não valeu?",
+   "ko": "아침부터 이거 찾고 있었어. 보람 있었지, 그치?",
+   "emo": "gentle"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Retiro tudo o que disse.",
+   "ko": "내가 한 말 다 취소할게.",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Só mais uma loja, prometo!",
+   "alts": [
+    "Só mais esta loja, juro!",
+    "Só mais uma, prometo!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Disseste isso há três lojas. Já não posso mais.",
+   "alts": [
+    "Já disseste isso há três lojas. Não aguento mais.",
+    "Disseste o mesmo há três lojas. Já estou exausto{o|a}."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Vá lá, é só ver umas calças.",
+   "alts": [
+    "Anda lá, é só dar uma vista de olhos nunsas calças.",
+    "Vá, é só ver umas calças rapidinho."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Sofia, estou de rastos. Preciso de ar.",
+   "alts": "Sofia, estou morto{a}. Preciso de sair daqui.",
+   "Sofia, estou acabado{a}. Preciso de respirar.": -1
+  },
+  {
+   "n": 5,
+   "src": "Coitadinh{o|a}. Senta-te ali, eu sou rápida.",
+   "alts": [
+    "Coitadinho{o|a}. Senta-te ali que eu não demoro.",
+    "Pobrezinho{o|a}. Senta-te ali, sou num instante."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Rápida como da última vez? Uma hora?",
+   "alts": [
+    "Rápida como daquela vez? Demoraste uma hora!",
+    "Tão rápida como da última? Uma hora inteira?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Isso foi diferente! Eram sapatos para a minha prima, que vai casar.",
+   "alts": [
+    "Aquilo foi diferente! Eram uns sapatos para a minha prima que se vai casar.",
+    "Isso não conta! Eram sapatos para a minha prima, que vai casar."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pronto. Espero aqui com os teus sacos enquanto vais.",
+   "alts": [
+    "Está bem. Fico aqui com os teus sacos enquanto vais.",
+    "Pronto. Espero aqui com os sacos enquanto tu vais."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Já está! E olha… isto é para ti.",
+   "alts": [
+    "Prontinho! E olha… isto é para ti.",
+    "Já voltei! E olha… trouxe isto para ti."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Para mim? Uma camisola?",
+   "alts": [
+    "Para mim? É uma camisola?",
+    "Para mim? Uma camisola, a sério?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Andava à procura dela desde manhã. Valeu a pena, não valeu?",
+   "alts": [
+    "Estava à procura dela desde que acordei. Valeu a pena, não?",
+    "Andava a procurá-la desde manhã. Valeu a pena, pois não?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Retiro tudo o que disse.",
+   "alts": [
+    "Tiro tudo o que disse.",
+    "Esquece tudo o que eu disse."
+   ]
+  }
+ ],
+ "sec": 124
+}

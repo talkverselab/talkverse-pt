@@ -1,0 +1,233 @@
+{
+ "id": "l3_scene_25",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Boa tarde. Tem cartão de cliente?",
+   "ko": "안녕하세요. 회원 카드 있으세요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Não tenho. Só isto, por favor.",
+   "ko": "없어요. 이것만 계산해 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "As bananas… não estão pesadas.",
+   "ko": "바나나가… 무게를 안 다셨네요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Pesadas? Não percebi.",
+   "ko": "무게요? 무슨 말인지 모르겠어요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Aqui a fruta pesa-se antes, na balança ao pé da fruta.",
+   "ko": "여기선 과일을 미리 달아요, 과일 옆 저울에서요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Ah, não sabia! No meu bairro é na caixa.",
+   "ko": "아, 몰랐어요! 우리 동네 마트에선 계산대에서 하거든요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Cada loja tem as suas regras. Não faz mal.",
+   "ko": "가게마다 규칙이 달라요. 괜찮아요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Vou lá agora. Peço desculpa às pessoas da fila.",
+   "ko": "지금 가서 할게요. 줄 선 분들께 죄송하네요.",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Não é preciso, eu vou. Num instante estou de volta.",
+   "ko": "안 가셔도 돼요, 제가 갈게요. 금방 올게요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Que simpática! Obrigad{o|a}.",
+   "ko": "친절하시네요! 고맙습니다.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Pronto. Um euro e dez de bananas. Mais alguma coisa?",
+   "ko": "됐어요. 바나나 1유로 10센트예요. 더 필요한 거 있으세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Só um saco, por favor.",
+   "ko": "봉투 하나만 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "São dez cêntimos. No total, quatro euros e trinta.",
+   "ko": "10센트예요. 합계 4유로 30센트예요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Aqui tem. E para a próxima já sei como é.",
+   "ko": "여기요. 다음번엔 어떻게 하는지 알겠어요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Não se esqueça: primeiro a balança, depois a caixa!",
+   "ko": "잊지 마세요. 먼저 저울, 그다음 계산대!",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa tarde. Tem cartão de cliente?",
+   "alts": [
+    "Boa tarde. Tem o cartão de cliente?",
+    "Boa tarde. Usa cartão de cliente?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Não tenho. Só isto, por favor.",
+   "alts": [
+    "Não tenho. É só isto, por favor.",
+    "Não, não tenho. Só isto, se faz favor."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "As bananas… não estão pesadas.",
+   "alts": [
+    "As bananas… não foram pesadas.",
+    "As bananas… não têm peso."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Pesadas? Não percebi.",
+   "alts": [
+    "Pesadas? Não entendi.",
+    "Como assim, pesadas? Não percebi."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Aqui a fruta pesa-se antes, na balança ao pé da fruta.",
+   "alts": [
+    "Aqui tem de pesar a fruta antes, na balança ao lado.",
+    "Aqui a fruta é pesada antes, naquelas balanças ali ao pé."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Ah, não sabia! No meu bairro é na caixa.",
+   "alts": [
+    "Ah, não sabia! Onde eu moro é na caixa.",
+    "Ah, não fazia ideia! No meu bairro pesa-se na caixa."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Cada loja tem as suas regras. Não faz mal.",
+   "alts": [
+    "Cada loja é de uma maneira. Não tem problema.",
+    "Cada loja tem o seu sistema. Não worries."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Vou lá agora. Peço desculpa às pessoas da fila.",
+   "alts": [
+    "Vou já lá. Peço desculpa a quem está na fila.",
+    "Vou ali num instante. Desculpem, pessoal da fila."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Não é preciso, eu vou. Num instante estou de volta.",
+   "alts": [
+    "Não se preocupe, eu trato disso. Volto já.",
+    "Não é preciso, eu vou lá. Num segundo estou aqui."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Que simpática! Obrigad{o|a}.",
+   "alts": [
+    "É muito simpática! Obrigad{o|a}.",
+    "Que amável! Obrigad{o|a}."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Pronto. Um euro e dez de bananas. Mais alguma coisa?",
+   "alts": [
+    "Prontinho. Um euro e dez das bananas. Quer mais alguma coisa?",
+    "Aqui está. As bananas são um euro e dez. Algo mais?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Só um saco, por favor.",
+   "alts": [
+    "Só preciso de um saco, se faz favor.",
+    "Só queria um saco, por favor."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "São dez cêntimos. No total, quatro euros e trinta.",
+   "alts": [
+    "O saco são dez cêntimos. Fica tudo em quatro euros e trinta.",
+    "São dez cêntimos. Dá quatro euros e trinta ao todo."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Aqui tem. E para a próxima já sei como é.",
+   "alts": [
+    "Aqui está. Da próxima vez já sei como funciona.",
+    "Tome. Já sei como é para a próxima."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Não se esqueça: primeiro a balança, depois a caixa!",
+   "alts": [
+    "Não se esqueça: primeiro pesa, depois paga!",
+    "Lembre-se: primeiro a balança e depois a caixa!"
+   ]
+  }
+ ],
+ "sec": 159
+}

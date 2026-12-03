@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_30",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Tenho uma coisa para ti. Fecha os olhos.",
+   "ko": "너 줄 거 있어. 눈 감아.",
+   "emo": "shy"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Outra surpresa? Ainda não é o meu aniversário.",
+   "ko": "또 서프라이즈? 아직 내 생일 아닌데.",
+   "emo": "amused"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Faz o que te digo. Pronto, abre.",
+   "ko": "하라는 대로 해. 됐어, 떠.",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Uma chave? De quê?",
+   "ko": "열쇠? 무슨 열쇠야?",
+   "emo": "surprised"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Da minha casa. Assim tens a tua própria chave e não esperas à porta.",
+   "ko": "우리 집 열쇠. 이제 네 열쇠가 있으니 문 앞에서 안 기다려도 돼.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Henrique… isto torna tudo sério.",
+   "ko": "엔히크… 이거 진짜 진지해지는 거잖아.",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Eu sei. Estás sempre cá em casa, de qualquer maneira.",
+   "ko": "알아. 어차피 너 맨날 우리 집에 있잖아.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Isso é verdade. Mas e o Zé?",
+   "ko": "그건 맞아. 근데 제는?",
+   "emo": "worried"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "O Zé já sabe. Até ficou contente.",
+   "ko": "제는 벌써 알아. 오히려 좋아하더라.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Contente porquê?",
+   "ko": "왜 좋아해?",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Diz que assim és tu a lavar a loiça.",
+   "ko": "그럼 설거지는 네가 할 거래.",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Já calculava! Havia uma armadilha.",
+   "ko": "그럴 줄 알았어! 함정이 있었네.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Tenho uma coisa para ti. Fecha os olhos.",
+   "alts": [
+    "Tenho aqui qualquer coisa para ti. Fecha os olhos.",
+    "Tenho um presente para ti. Fecha os olhos."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Outra surpresa? Ainda não é o meu aniversário.",
+   "alts": [
+    "Mais uma surpresa? Ainda nem é o meu aniversário.",
+    "Outra surpresa? O meu aniversário ainda não chegou."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Faz o que te digo. Pronto, abre.",
+   "alts": [
+    "Faz o que eu digo. Pronto, abre agora.",
+    "Ouve o que eu digo. Pronto, podes abrir."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Uma chave? De quê?",
+   "alts": [
+    "Uma chave? De onde é?",
+    "Uma chave? De que porta é?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Da minha casa. Assim tens a tua própria chave e não esperas à porta.",
+   "alts": [
+    "Da minha casa. Assim já tens a tua chave e não precisas de esperar à porta.",
+    "Da minha casa. Assim ficas com a tua chave e não tens de esperar à porta."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Henrique… isto torna tudo sério.",
+   "alts": [
+    "Henrique… isto torna as coisas sérias.",
+    "Henrique… agora isto tornou-se sério."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Eu sei. Estás sempre cá em casa, de qualquer maneira.",
+   "alts": [
+    "Eu sei. Tu já estás quase sempre cá, na mesma.",
+    "Eu sei. Estás sempre por cá, de qualquer forma."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Isso é verdade. Mas e o Zé?",
+   "alts": [
+    "É verdade. Mas e quanto ao Zé?",
+    "Tens razão. Mas e o Zé, o que diz?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "O Zé já sabe. Até ficou contente.",
+   "alts": [
+    "O Zé já está a par. Até ficou contente.",
+    "O Zé já sabe disso. Até gostou da ideia."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Contente porquê?",
+   "alts": [
+    "Por que é que ele ficou contente?",
+    "E ficou contente porquê?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Diz que assim és tu a lavar a loiça.",
+   "alts": [
+    "Diz que agora és tu que vais lavar a loiça.",
+    "Diz que assim passas a lavar tu a loiça."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Já calculava! Havia uma armadilha.",
+   "alts": [
+    "Já previa! Era uma armadilha.",
+    "Eu já sabia! Isto era uma armadilha."
+   ]
+  }
+ ],
+ "sec": 135
+}

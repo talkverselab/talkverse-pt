@@ -1,0 +1,233 @@
+{
+ "id": "l3_scene_26",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Bom dia. Faça favor de se sentar.",
+   "ko": "안녕하세요. 앉으세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Bom dia. Queria abrir uma conta neste banco.",
+   "ko": "안녕하세요. 이 은행에서 계좌를 하나 만들고 싶어요.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Com certeza. Trouxe o passaporte e o número de contribuinte?",
+   "ko": "네. 여권이랑 납세자 번호 가져오셨어요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Trouxe. Estão aqui os dois.",
+   "ko": "네. 여기 둘 다 있어요.",
+   "emo": "polite"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Ótimo. Agora é necessário um comprovativo de morada.",
+   "ko": "좋아요. 이제 주소 증명 서류가 필요해요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Trouxe isto: uma fotografia da porta da minha casa.",
+   "ko": "이거 가져왔어요. 우리 집 현관문 사진이요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Uma fotografia da porta?",
+   "ko": "현관문 사진이요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Sim! Olhe, até se vê o número.",
+   "ko": "네! 보세요, 번지수도 보여요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "É uma porta muito bonita, mas não serve.",
+   "ko": "아주 예쁜 문이긴 한데, 이건 안 돼요.",
+   "emo": "amused"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Não serve? Então o que é preciso?",
+   "ko": "안 돼요? 그럼 뭐가 필요해요?",
+   "emo": "flustered"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Uma conta da luz ou da água, ou o contrato da casa.",
+   "ko": "전기나 수도 요금 고지서, 아니면 집 계약서요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Ah, tenho o contrato no e-mail! Pode ser?",
+   "ko": "아, 계약서 메일에 있어요! 그걸로 될까요?",
+   "emo": "excited"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Pode. Mande para este endereço e eu imprimo.",
+   "ko": "돼요. 이 주소로 보내 주시면 제가 출력할게요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Já está! E desculpe a fotografia…",
+   "ko": "보냈어요! 그리고 사진은 죄송해요…",
+   "emo": "shy"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Não faz mal. Foi a melhor coisa do meu dia.",
+   "ko": "괜찮아요. 오늘 제일 재밌는 일이었어요.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia. Faça favor de se sentar.",
+   "alts": [
+    "Bom dia. Sente-se, por favor.",
+    "Bom dia. Pode sentar-se, por favor."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Bom dia. Queria abrir uma conta neste banco.",
+   "alts": [
+    "Bom dia. Gostaria de abrir uma conta neste banco.",
+    "Bom dia. Vim abrir uma conta aqui no banco."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Com certeza. Trouxe o passaporte e o número de contribuinte?",
+   "alts": [
+    "Com certeza. Tem consigo o passaporte e o número de contribuinte?",
+    "Sim, claro. Trouxe o passaporte e o NIF?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Trouxe. Estão aqui os dois.",
+   "alts": [
+    "Sim, trouxe. Aqui estão os dois.",
+    "Trouxe, sim. Tenho os dois aqui."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Ótimo. Agora é necessário um comprovativo de morada.",
+   "alts": [
+    "Ótimo. Agora preciso de um comprovativo de morada.",
+    "Perfeito. Agora faz-se necessário um comprovativo de morada."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Trouxe isto: uma fotografia da porta da minha casa.",
+   "alts": [
+    "Trouxe isto: tirei uma fotografia à porta da minha casa.",
+    "Tenho isto: é uma foto da porta da minha casa."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Uma fotografia da porta?",
+   "alts": [
+    "Uma foto da porta?",
+    "Uma fotografia da porta, a sério?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Sim! Olhe, até se vê o número.",
+   "alts": [
+    "Sim! Veja, até dá para ver o número.",
+    "Sim! Olhe bem, o número até aparece."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "É uma porta muito bonita, mas não serve.",
+   "alts": [
+    "A porta é muito gira, mas não serve.",
+    "É uma porta bem bonita, mas não serve para isto."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Não serve? Então o que é preciso?",
+   "alts": [
+    "Não serve? E o que é que é preciso então?",
+    "Não serve? Então o que é que eu preciso de trazer?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Uma conta da luz ou da água, ou o contrato da casa.",
+   "alts": [
+    "Uma fatura da luz ou da água, ou então o contrato da casa.",
+    "Uma conta de luz, de água ou o contrato de arrendamento."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Ah, tenho o contrato no e-mail! Pode ser?",
+   "alts": [
+    "Ah, tenho o contrato no meu e-mail! Serve?",
+    "Ah, o contrato está no e-mail! Pode ser assim?"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Pode. Mande para este endereço e eu imprimo.",
+   "alts": [
+    "Pode ser. Envie para este endereço que eu imprimo.",
+    "Sim, pode. Mande para este e-mail e eu trato de imprimir."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Já está! E desculpe a fotografia…",
+   "alts": [
+    "Prontinho! E peço desculpa pela fotografia...",
+    "Já enviei! E desculpe lá a foto..."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Não faz mal. Foi a melhor coisa do meu dia.",
+   "alts": [
+    "Não tem problema. Foi a melhor parte do meu dia.",
+    "Não faça mal. Foi a coisa mais engraçada do meu dia."
+   ]
+  }
+ ],
+ "sec": 141
+}

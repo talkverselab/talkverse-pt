@@ -1,0 +1,218 @@
+{
+ "id": "l3_scene_01",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Bom dia! O que vai ser?",
+   "ko": "안녕하세요! 뭐로 드릴까요?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Bom dia. Queria um galão e uma torrada, se faz favor.",
+   "ko": "안녕하세요. 갈랑 하나랑 토스트 하나 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Para comer aqui ou para levar?",
+   "ko": "드시고 가세요, 가져가세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Para comer aqui. Posso sentar-me lá fora, ao pé da janela?",
+   "ko": "여기서 먹을게요. 밖에 창가 쪽에 앉아도 돼요?",
+   "emo": "polite"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Claro que sim. Eu levo-lhe tudo à mesa.",
+   "ko": "물론이죠. 제가 테이블로 다 갖다 드릴게요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Obrigad{o|a}. Quanto é?",
+   "ko": "고맙습니다. 얼마예요?",
+   "emo": "polite"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Ah, já está pago.",
+   "ko": "아, 이미 계산됐어요.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Pago? Como assim? Ainda não paguei nada.",
+   "ko": "계산됐다고요? 무슨 말이에요? 저 아직 아무것도 안 냈는데요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "O senhor da mesa do canto, o do jornal, pagou. Disse que é seu vizinho.",
+   "ko": "구석 테이블에서 신문 보시는 아저씨가 내셨어요. 이웃이라고 하시던데요.",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer nada.",
+   "ko": "마누엘 아저씨요? 말도 안 돼요! 평소엔 저한테 아무 말 없이 지나가시는데.",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Pois, mas hoje disse que fuma um cigarro à janela e ouve a sua música todas as noites.",
+   "ko": "그러게요, 근데 오늘은 밤마다 창가에서 담배 피우면서 손님 음악을 들으신대요.",
+   "emo": "teasing"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Ai, ele ouve tudo? Que vergonha!",
+   "ko": "아, 다 들리신대요? 창피해라!",
+   "emo": "flustered"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Ouve, sim. Mas parece que gosta. Diz que é a melhor companhia.",
+   "ko": "네, 다 들리신대요. 근데 좋아하시는 것 같아요. 제일 좋은 말동무래요.",
+   "emo": "amused"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Então vou lá agradecer. E baixar o volume hoje à noite!",
+   "ko": "그럼 가서 고맙다고 해야겠네요. 그리고 오늘 밤엔 소리 좀 줄여야지!",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia! O que vai ser?",
+   "alts": [
+    "Bom dia! O que pretende?",
+    "Bom dia! O que deseja?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Bom dia. Queria um galão e uma torrada, se faz favor.",
+   "alts": [
+    "Bom dia. Queria um galão e uma torrada, por favor.",
+    "Bom dia. Vou querer um galão e uma torrada, se faz favor."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Para comer aqui ou para levar?",
+   "alts": [
+    "É para comer aqui ou para levar?",
+    "Para aqui ou para levar?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Para comer aqui. Posso sentar-me lá fora, ao pé da janela?",
+   "alts": [
+    "Para comer aqui. Posso sentar-me ali fora, junto à janela?",
+    "Para comer aqui. Posso pôr-me lá fora, ao pé da janela?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Claro que sim. Eu levo-lhe tudo à mesa.",
+   "alts": [
+    "Com certeza. Eu levo-lhe tudo para a mesa.",
+    "Claro. Eu levo-lhe tudo para lá."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Obrigad{o|a}. Quanto é?",
+   "alts": [
+    "Obrigad{o|a}. Quanto fica?",
+    "Obrigad{o|a}. Qual é o total?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Ah, já está pago.",
+   "alts": [
+    "Ah, já está tudo pago.",
+    "Ah, já pagaram."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Pago? Como assim? Ainda não paguei nada.",
+   "alts": [
+    "Pago? Como é que isso? Ainda não paguei nada.",
+    "Pago? O que quer dizer? Eu ainda não paguei nada."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "O senhor da mesa do canto, o do jornal, pagou. Disse que é seu vizinho.",
+   "alts": [
+    "O senhor da mesa do canto, aquele do jornal, pagou. Disse que é seu vizinho.",
+    "O senhor que está ali no canto com o jornal pagou. Disse que é seu vizinho."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer nada.",
+   "alts": [
+    "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer oi.",
+    "O senhor Manuel? A sério? Ele costuma passar por mim sem dizer palavra."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Pois, mas hoje disse que fuma um cigarro à janela e ouve a sua música todas as noites.",
+   "alts": [
+    "Pois, mas hoje disse que fuma um cigarro à janela e ouve a sua música todas as noites.",
+    "Sim, mas hoje disse que costuma fumar um cigarro à janela e ouvir a sua música todas as noites."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Ai, ele ouve tudo? Que vergonha!",
+   "alts": [
+    "Ai, ele ouve tudo? Que embaraço!",
+    "Ai, ele ouve tudo? Que vergonha a minha!"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Ouve, sim. Mas parece que gosta. Diz que é a melhor companhia.",
+   "alts": [
+    "Ouve, sim. Mas parece que ele gosta. Diz que é a melhor companhia.",
+    "Ouve, sim. Mas parece que gosta. Diz que é a melhor companhia que tem."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Então vou lá agradecer. E baixar o volume hoje à noite!",
+   "alts": [
+    "Então vou lá dar as graças. E baixar o volume logo à noite!",
+    "Então vou lá agradecer. E vou baixar o volume hoje à noite!"
+   ]
+  }
+ ],
+ "sec": 168
+}

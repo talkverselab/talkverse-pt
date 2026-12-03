@@ -1,0 +1,188 @@
+{
+ "id": "l2_love_24",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?",
+   "ko": "비 엄청 온다! 우산 안 가져왔어?",
+   "emo": "surprised"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Não. De manhã o sol apareceu e enganou-me.",
+   "ko": "아니. 아침에 해가 떠서 속았어.",
+   "emo": "sad"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Anda cá, cabemos os dois.",
+   "ko": "이리 와, 둘이 들어갈 수 있어.",
+   "emo": "gentle"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Tens a certeza? Vais ficar molhado.",
+   "ko": "확실해? 너 젖을 거야.",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não faz mal. Para onde vais?",
+   "ko": "괜찮아. 어디 가?",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Para a estação. Fica a dez minutos.",
+   "ko": "역. 10분 거리야.",
+   "emo": "neutral"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Que coincidência. Eu também. Afinal, as coincidências existem.",
+   "ko": "우연이네. 나도야. 우연이란 게 있긴 하네.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "A sério? Tu não moras do outro lado?",
+   "ko": "진짜? 너 반대편에 살지 않아?",
+   "emo": "surprised"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Moro. Apanhaste-me.",
+   "ko": "응. 들켰네.",
+   "emo": "flustered"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Então porque é que vens comigo?",
+   "ko": "그럼 왜 나랑 같이 가?",
+   "emo": "teasing"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Dez minutos contigo valem a chuva toda.",
+   "ko": "너랑 10분이면 비 좀 맞아도 괜찮아.",
+   "emo": "shy"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Que lamechas! Mas pronto, chega-te mais.",
+   "ko": "느끼하긴! 근데 뭐, 더 붙어.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?",
+   "alts": [
+    "Está a chover imenso! Não trouxeste guarda-chuva?",
+    "Que chuvada! Não estás com guarda-chuva?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Não. De manhã o sol apareceu e enganou-me.",
+   "alts": [
+    "Não. O sol estava a brilhar de manhã e enganou-me.",
+    "Não. De manhã parecia que ia estar sol e enganei-me."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Anda cá, cabemos os dois.",
+   "alts": [
+    "Vem cá, cabemos os dois.",
+    "Aproxima-te, cabemos nós os dois."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Tens a certeza? Vais ficar molhado.",
+   "alts": [
+    "Estás certo? Vais acabar por te molhar.",
+    "A sério? Vais ficar todo molhado."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não faz mal. Para onde vais?",
+   "alts": [
+    "Não tem problema. Para onde é que vais?",
+    "Não faz mal nenhum. Aonde vais?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Para a estação. Fica a dez minutos.",
+   "alts": [
+    "Vou para a estação. São dez minutos a pé.",
+    "Para a estação. Fica ali a dez minutos."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Que coincidência. Eu também. Afinal, as coincidências existem.",
+   "alts": [
+    "Que coincidência. Eu também vou. Afinal, as coincidências acontecem.",
+    "Olha que coincidência, eu também. Afinal, as coincidências existem mesmo."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "A sério? Tu não moras do outro lado?",
+   "alts": [
+    "A sério? Não moras do outro lado da cidade?",
+    "É verdade? Tu não moras do outro lado?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Moro. Apanhaste-me.",
+   "alts": [
+    "Moro. Apanhaste-me bem.",
+    "Moro sim. Descobriste-me."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Então porque é que vens comigo?",
+   "alts": [
+    "Então porque é que estás a vir comigo?",
+    "Então qual é a razão de vires comigo?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Dez minutos contigo valem a chuva toda.",
+   "alts": [
+    "Dez minutos ao teu lado valem a chuva toda.",
+    "Passar dez minutos contigo vale a pena a chuva."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Que lamechas! Mas pronto, chega-te mais.",
+   "alts": [
+    "Que romântico! Mas pronto, chega-te mais para cá.",
+    "Que meloso! Mas pronto, aproxima-te mais."
+   ]
+  }
+ ],
+ "sec": 218
+}

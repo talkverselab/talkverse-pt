@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_19",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Boa tarde. Vi o anúncio na montra. Ainda precisam de alguém?",
+   "ko": "안녕하세요. 쇼윈도에 붙은 구인 공고 봤어요. 아직 사람 구하세요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Precisamos, sim. Já trabalhou em cafés ou restaurantes?",
+   "ko": "네, 구해요. 카페나 식당에서 일해 보셨어요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Trabalhei dois anos num café. Sei tirar cafés e servir às mesas.",
+   "ko": "카페에서 2년 일했어요. 커피 내리는 거랑 서빙할 줄 알아요.",
+   "emo": "polite"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Muito bem. E línguas? Fala inglês?",
+   "ko": "좋아요. 외국어는요? 영어 하세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Falo inglês, francês, um pouco de espanhol, e estou a aprender português.",
+   "ko": "영어, 프랑스어, 스페인어 조금 하고, 포르투갈어 배우는 중이에요.",
+   "emo": "polite"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "O seu português já está muito bom.",
+   "ko": "포르투갈어 벌써 아주 잘하시는데요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "É muita simpatia sua. Ainda faço muitos erros.",
+   "ko": "좋게 봐 주셔서 감사해요. 아직 실수 많이 해요.",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "E pode começar quando?",
+   "ko": "언제부터 일할 수 있어요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Na próxima semana, se der jeito. Deixo-lhe o meu contacto.",
+   "ko": "괜찮으시면 다음 주부터요. 제 연락처 남겨 드릴게요.",
+   "emo": "polite"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "E agora? Hoje?",
+   "ko": "지금은요? 오늘?",
+   "emo": "neutral"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Agora? Como assim?",
+   "ko": "지금이요? 무슨 말씀이세요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Olhe para a esplanada. Está cheia, e o meu empregado faltou.",
+   "ko": "테라스 좀 보세요. 꽉 찼는데 직원이 안 나왔어요.",
+   "emo": "worried"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Mas eu nem tenho avental!",
+   "ko": "근데 저 앞치마도 없는데요!",
+   "emo": "flustered"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Tome, aqui tem um. A mesa cinco quer dois cafés.",
+   "ko": "자, 여기 하나 있어요. 5번 테이블에 커피 두 잔이요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 15,
+   "speaker": "A",
+   "tl": "Está bem, vamos lá! Que entrevista tão rápida!",
+   "ko": "알겠어요, 해 보죠! 무슨 면접이 이렇게 빨라요!",
+   "emo": "excited"
+  },
+  {
+   "n": 16,
+   "speaker": "B",
+   "tl": "É a melhor entrevista que há: mãos à obra!",
+   "ko": "이게 최고의 면접이에요. 자, 일 시작!",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa tarde. Vi o anúncio na montra. Ainda precisam de alguém?",
+   "alts": [
+    "Boa tarde. Vi o anúncio na vitrine. Ainda estão a precisar de alguém?",
+    "Boa tarde. Vi o anúncio ali na montra. Ainda procuram alguém?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Precisamos, sim. Já trabalhou em cafés ou restaurantes?",
+   "alts": [
+    "Precisamos, sim. Já tem experiência em cafés ou restaurantes?",
+    "Sim, precisamos. Já trabalhou nalgum café ou restaurante?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Trabalhei dois anos num café. Sei tirar cafés e servir às mesas.",
+   "alts": [
+    "Estive dois anos num café. Sei fazer cafés e servir as mesas.",
+    "Trabalhei dois anos num café. Sei tirar cafés e atender às mesas."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Muito bem. E línguas? Fala inglês?",
+   "alts": [
+    "Muito bem. E quanto às línguas? Fala inglês?",
+    "Tudo bem. E fala línguas? Fala inglês?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Falo inglês, francês, um pouco de espanhol, e estou a aprender português.",
+   "alts": [
+    "Falo inglês, francês, um pouco de espanhol e estou a estudar português.",
+    "Falo inglês e francês, sei um pouco de espanhol e estou a aprender português."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "O seu português já está muito bom.",
+   "alts": [
+    "Já fala português muito bem.",
+    "O seu português já está ótimo."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "É muita simpatia sua. Ainda faço muitos erros.",
+   "alts": [
+    "É muito simpático da sua parte. Ainda cometo muitos erros.",
+    "Muito obrigad{o|a}, mas ainda erro imenso."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "E pode começar quando?",
+   "alts": [
+    "E quando é que pode começar?",
+    "E a partir de quando é que pode começar?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Na próxima semana, se der jeito. Deixo-lhe o meu contacto.",
+   "alts": [
+    "Na semana que vem, se for possível. Deixo-lhe o meu número.",
+    "Na próxima semana, se der. Vou deixar-lhe o meu contacto."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "E agora? Hoje?",
+   "alts": [
+    "E agora? Podia começar hoje?",
+    "E que tal agora? Hoje mesmo?"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Agora? Como assim?",
+   "alts": [
+    "Agora? O que quer dizer com isso?",
+    "Agora? Como é que isso?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Olhe para a esplanada. Está cheia, e o meu empregado faltou.",
+   "alts": [
+    "Veja a esplanada. Está cheia e o meu funcionário não veio.",
+    "Olhe para a esplanada. Está cheia e o meu empregado faltou ao trabalho."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Mas eu nem tenho avental!",
+   "alts": [
+    "Mas eu não tenho sequer avental!",
+    "Mas eu nem sequer estou de avental!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Tome, aqui tem um. A mesa cinco quer dois cafés.",
+   "alts": [
+    "Tome, use este. A mesa cinco quer dois cafés.",
+    "Aqui tem um. Leve dois cafés à mesa cinco."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Está bem, vamos lá! Que entrevista tão rápida!",
+   "alts": [
+    "Está bem, vou a isso! Que entrevista mais rápida!",
+    "Ok, vamos lá! Esta entrevista foi super rápida!"
+   ]
+  },
+  {
+   "n": 16,
+   "src": "É a melhor entrevista que há: mãos à obra!",
+   "alts": [
+    "É a melhor maneira de entrevistar: mãos à obra!",
+    "Não há entrevista melhor: vamos ao trabalho!"
+   ]
+  }
+ ],
+ "sec": 209
+}

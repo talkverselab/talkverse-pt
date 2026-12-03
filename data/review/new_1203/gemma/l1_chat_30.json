@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_30",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Encontramo-nos às oito na praça?",
+   "ko": "여덟 시에 광장에서 만날까?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Sim! Qual praça? Há muitas.",
+   "ko": "응! 어느 광장? 많잖아.",
+   "emo": "neutral"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "A do… tenho pouca bateria!",
+   "ko": "그… 나 배터리 얼마 없어!",
+   "emo": "worried"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Depressa! Diz só o nome!",
+   "ko": "빨리! 이름만 말해!",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Praça do Com…",
+   "ko": "코메… 광장…",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Clara? Clara! Estás aí?",
+   "ko": "클라라? 클라라! 거기 있어?",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Voltei! Estou a carregar o telemóvel. Praça do Comércio!",
+   "ko": "돌아왔어! 핸드폰 충전 중이야. 코메르시우 광장!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Ufa! Até às oito, então.",
+   "ko": "휴! 그럼 여덟 시에 봐.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Encontramo-nos às oito na praça?",
+   "alts": [
+    "Encontramo-nos na praça às oito?",
+    "Vemo-nos às oito na praça?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Sim! Qual praça? Há muitas.",
+   "alts": [
+    "Sim! Em que praça? Há imensas.",
+    "Sim! Qual delas? Há várias."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "A do… tenho pouca bateria!",
+   "alts": [
+    "A do... estou quase sem bateria!",
+    "A do... a minha bateria está a acabar!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Depressa! Diz só o nome!",
+   "alts": [
+    "Rápido! Diz só o nome!",
+    "Anda lá! Diz só o nome!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Praça do Com…",
+   "alts": [
+    "Praça do Com...",
+    "Praça do Com..."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Clara? Clara! Estás aí?",
+   "alts": [
+    "Clara? Clara! Ainda estás aí?",
+    "Clara? Clara! Estás ligada?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Voltei! Estou a carregar o telemóvel. Praça do Comércio!",
+   "alts": [
+    "Já estou! Pus o telemóvel a carregar. Praça do Comércio!",
+    "Já voltei! Estou a carregar o telemóvel. Praça do Comércio!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Ufa! Até às oito, então.",
+   "alts": [
+    "Ainda bem! Até às oito, então.",
+    "Ufa! Vemo-nos às oito, então."
+   ]
+  }
+ ],
+ "sec": 45
+}

@@ -1,0 +1,187 @@
+{
+ "id": "l2_love_28",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Pronto, hoje pago eu. Ai… Não pode ser.",
+   "ko": "자, 오늘은 내가 낼게. 아… 말도 안 돼.",
+   "emo": "flustered"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "O que foi? Roubaram-te?",
+   "ko": "왜 그래? 뭐 도둑맞았어?",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Deixei a carteira em casa. Que vergonha.",
+   "ko": "지갑을 집에 두고 왔어. 창피하다.",
+   "emo": "flustered"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Não faz mal. Hoje pago eu, não sou ric{o|a} mas chega.",
+   "ko": "괜찮아. 오늘은 내가 낼게, 부자는 아니어도 그 정도는 돼.",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não, fui eu que te convidei!",
+   "ko": "아니야, 내가 너 불렀잖아!",
+   "emo": "sad"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Então pagas no próximo jantar.",
+   "ko": "그럼 다음 저녁 때 네가 내.",
+   "emo": "teasing"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Próximo jantar? Então há outro?",
+   "ko": "다음 저녁? 그럼 또 있는 거야?",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Claro. Ficas a dever-me um.",
+   "ko": "당연하지. 너 나한테 한 번 빚진 거야.",
+   "emo": "teasing"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Para ser sincero… a carteira está no bolso.",
+   "ko": "솔직히 말하면… 지갑 주머니에 있어.",
+   "emo": "shy"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Estás a gozar? Mentiste? Isso é crime!",
+   "ko": "장난해? 거짓말한 거야? 그거 범죄야!",
+   "emo": "surprised"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Só queria ter a certeza de que havia segundo encontro.",
+   "ko": "두 번째 데이트가 있는지 확인하고 싶었어.",
+   "emo": "shy"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Pronto, então pagas hoje e no próximo.",
+   "ko": "좋아, 그럼 오늘도 내고 다음에도 내.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Pronto, hoje pago eu. Ai… Não pode ser.",
+   "alts": [
+    "Pronto, eu pago hoje. Ai... não acredito."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "O que foi? Roubaram-te?",
+   "alts": [
+    "O que aconteceu? Roubaram-te a carteira?",
+    "O que se passa? Roubaram-te?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Deixei a carteira em casa. Que vergonha.",
+   "alts": [
+    "Esqueci-me da carteira em casa. Que mico.",
+    "Deixei a carteira em casa. Que vergonha, a sério."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Não faz mal. Hoje pago eu, não sou ric{o|a} mas chega.",
+   "alts": [
+    "Não há problema. Eu pago hoje, não sou ric{o|a} mas dá.",
+    "Tudo bem. Hoje pago eu, não sou ric{o|a} mas chega."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não, fui eu que te convidei!",
+   "alts": [
+    "Não, eu é que te convidei!",
+    "Não, fui eu que te chamei!"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Então pagas no próximo jantar.",
+   "alts": [
+    "Então pagas no próximo jantar, então.",
+    "Então ficas de pagar no próximo jantar."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Próximo jantar? Então há outro?",
+   "alts": [
+    "Próximo jantar? Então vai haver outro?",
+    "Próximo jantar? Então há um segundo?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Claro. Ficas a dever-me um.",
+   "alts": [
+    "Claro. Ficas a dever-me um jantar.",
+    "Com certeza. Agora ficas-me a dever um."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Para ser sincero… a carteira está no bolso.",
+   "alts": [
+    "Para ser honest{o|a}... a carteira está aqui no bolso.",
+    "A verdade é que... a carteira está no bolso."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Estás a gozar? Mentiste? Isso é crime!",
+   "alts": [
+    "Estás a brincar? Mentiste? Isso é crime!",
+    "Estás a gozar comigo? Mentiste? Que crime!"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Só queria ter a certeza de que havia segundo encontro.",
+   "alts": [
+    "Só queria garantir que haveria um segundo encontro.",
+    "Só queria ter a certeza que havia outro encontro."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Pronto, então pagas hoje e no próximo.",
+   "alts": [
+    "Pronto, então pagas hoje e no jantar seguinte.",
+    "Pronto, então pagas hoje e no próximo também."
+   ]
+  }
+ ],
+ "sec": 170
+}

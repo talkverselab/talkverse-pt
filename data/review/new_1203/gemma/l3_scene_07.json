@@ -1,0 +1,233 @@
+{
+ "id": "l3_scene_07",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Boa noite. Já escolheu?",
+   "ko": "안녕하세요. 고르셨어요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Boa noite. Acho que sim. Queria o polvo à lagareiro.",
+   "ko": "안녕하세요. 네. '폴부 아 라가레이루' 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Excelente escolha. É o prato da casa.",
+   "ko": "탁월한 선택이세요. 저희 대표 요리예요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ótimo. Adoro frango.",
+   "ko": "좋네요. 저 닭고기 엄청 좋아해요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Frango? Desculpe, mas polvo não é frango.",
+   "ko": "닭고기요? 죄송한데, 폴부는 닭이 아니에요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Não? Então o que é?",
+   "ko": "아니에요? 그럼 뭔데요?",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "É um animal do mar com oito braços. Não é carne nem peixe.",
+   "ko": "다리가 여덟 개인 바다 동물이에요. 고기도 생선도 아니에요.",
+   "emo": "amused"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Ah, já percebi! Confundi as palavras. Que estúpid{o|a}!",
+   "ko": "아, 이제 알겠어요! 단어를 헷갈렸네요. 바보같이!",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Acontece muito. Quer mudar para frango grelhado?",
+   "ko": "자주 그래요. 닭구이로 바꾸시겠어요?",
+   "emo": "gentle"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Não, vou experimentar o polvo. Quem não arrisca não petisca.",
+   "ko": "아니요, 문어 먹어 볼래요. 모험을 해야 맛있는 것도 먹죠.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Boa! E para beber?",
+   "ko": "좋아요! 음료는요?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Um copo de vinho branco e uma garrafa de água, por favor.",
+   "ko": "화이트 와인 한 잔이랑 물 한 병 주세요.",
+   "emo": "polite"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Com gás ou sem gás?",
+   "ko": "탄산수로 드릴까요, 일반 물로 드릴까요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Sem gás. E se não gostar do polvo, a culpa é sua!",
+   "ko": "일반 물이요. 그리고 문어가 맛없으면 웨이터님 책임이에요!",
+   "emo": "teasing"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Combinado. Mas vai gostar, garanto. Eu corro esse risco.",
+   "ko": "좋아요. 그래도 맛있으실 거예요, 장담해요. 그 위험은 제가 질게요.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Boa noite. Já escolheu?",
+   "alts": [
+    "Boa noite. Já decidiu?",
+    "Boa noite. Já sabe o que quer?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Boa noite. Acho que sim. Queria o polvo à lagareiro.",
+   "alts": [
+    "Boa noite. Penso que sim. Vou querer o polvo à lagareiro.",
+    "Boa noite. Acho que sim. Queria pedir o polvo à lagareiro."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Excelente escolha. É o prato da casa.",
+   "alts": [
+    "Boa escolha. É a nossa especialidade.",
+    "Escolha excelente. É o prato principal da casa."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ótimo. Adoro frango.",
+   "alts": [
+    "Boa. Eu adoro frango.",
+    "Espetáculo. Gosto imenso de frango."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Frango? Desculpe, mas polvo não é frango.",
+   "alts": [
+    "Frango? Com licença, mas o polvo não é frango.",
+    "Frango? Desculpe, mas isso não é frango."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Não? Então o que é?",
+   "alts": [
+    "Não? Então o que é que é?",
+    "A sério? Então o que é isso?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "É um animal do mar com oito braços. Não é carne nem peixe.",
+   "alts": [
+    "É um animal marinho com oito tentáculos. Não é carne nem peixe.",
+    "É um bicho do mar com oito braços. Não conta como carne nem peixe."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Ah, já percebi! Confundi as palavras. Que estúpid{o|a}!",
+   "alts": [
+    "Ah, agora percebi! Confundi os termos. Que estúpid{o|a}!",
+    "Ah, já entendi! Baralhei as palavras. Que estúpid{o|a}!"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Acontece muito. Quer mudar para frango grelhado?",
+   "alts": [
+    "É normal, acontece. Quer trocar por frango grelhado?",
+    "Acontece com frequência. Prefere mudar para frango grelhado?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Não, vou experimentar o polvo. Quem não arrisca não petisca.",
+   "alts": [
+    "Não, quero provar o polvo. Quem não arrisca não petisca.",
+    "Não, vou experimentar o polvo mesmo. Quem não arrisca não petisca."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Boa! E para beber?",
+   "alts": [
+    "Isso! E para beber, o que deseja?",
+    "Boa! E para beber, o que quer?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Um copo de vinho branco e uma garrafa de água, por favor.",
+   "alts": [
+    "Um copo de branco e uma água, por favor.",
+    "Queria um copo de vinho branco e uma garrafa de água, por favor."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Com gás ou sem gás?",
+   "alts": [
+    "Com gás ou natural?",
+    "Prefere com gás ou sem gás?"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Sem gás. E se não gostar do polvo, a culpa é sua!",
+   "alts": [
+    "Sem gás. E se eu não gostar do polvo, a culpa é do senhor!",
+    "Sem gás. E se não gostar do polvo, a culpa é sua, hein?"
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Combinado. Mas vai gostar, garanto. Eu corro esse risco.",
+   "alts": [
+    "Combinado. Mas vai gostar, eu garanto. Aceito o risco.",
+    "Está combinado. Mas vai adorar, garanto-lhe. Eu assumo o risco."
+   ]
+  }
+ ],
+ "sec": 92
+}

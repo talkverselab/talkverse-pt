@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_29",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Jantar cá em casa hoje? Eu cozinho!",
+   "ko": "오늘 우리 집에서 저녁 어때? 내가 요리할게!",
+   "emo": "excited"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Que bom! O que vais fazer?",
+   "ko": "좋다! 뭐 만들 건데?",
+   "emo": "cheerful"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "É surpresa. Confia em mim.",
+   "ko": "비밀이야. 날 믿어.",
+   "emo": "teasing"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Lembras-te que não como carne, certo?",
+   "ko": "나 고기 안 먹는 거 기억하지?",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Claro que… espera um segundo.",
+   "ko": "당연히… 잠깐만 있어 봐.",
+   "emo": "flustered"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Hugo… o que é que está no forno?",
+   "ko": "우구… 오븐에 뭐 들어 있어?",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Era frango. Agora é… salada de batata.",
+   "ko": "닭이었어. 이제는… 감자 샐러드야.",
+   "emo": "flustered"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Não há problema. O frango é todo teu!",
+   "ko": "괜찮아. 닭은 전부 네 거야!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Jantar cá em casa hoje? Eu cozinho!",
+   "alts": [
+    "Queres vir jantar cá hoje? Eu trato do jantar!",
+    "Vens jantar cá a casa hoje? Eu faço a comida!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Que bom! O que vais fazer?",
+   "alts": [
+    "Boa! O que é que vais preparar?",
+    "A sério? E o que é que vais cozinhar?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "É surpresa. Confia em mim.",
+   "alts": [
+    "É segredo. Confia!",
+    "É surpresa. Acredita em mim."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Lembras-te que não como carne, certo?",
+   "alts": [
+    "Lembras-te que sou vegetariano{a}, não lembras?",
+    "Não te esqueceste que não como carne, pois não?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Claro que… espera um segundo.",
+   "alts": [
+    "Claro que sim… espera aí um bocadinho.",
+    "Com certeza… espera lá um momento."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Hugo… o que é que está no forno?",
+   "alts": [
+    "Hugo… o que é que tens aí no forno?",
+    "Hugo… o que é que está a assar no forno?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Era frango. Agora é… salada de batata.",
+   "alts": [
+    "Era frango. Mas agora... passa a ser salada de batata.",
+    "Era frango, mas agora... digamos que é salada de batata."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Não há problema. O frango é todo teu!",
+   "alts": [
+    "Tudo bem. O frango fica todo para ti!",
+    "Não faz mal. Podes comer o frango todo sozinho!"
+   ]
+  }
+ ],
+ "sec": 57
+}

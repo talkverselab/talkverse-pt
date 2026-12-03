@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_10",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Então? Não te esqueceste de nada?",
+   "ko": "저기요? 뭐 잊은 거 없어?",
+   "emo": "annoyed"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Hum… de quê? Dos livros?",
+   "ko": "음… 뭘? 책?",
+   "emo": "flustered"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Hoje é dia vinte. Pensa bem.",
+   "ko": "오늘 이십 일이야. 잘 생각해 봐.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Ai, o teu aniversário! Desculpa mesmo!",
+   "ko": "아, 네 생일! 진짜 미안해!",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Estou muito triste. Não falo contigo.",
+   "ko": "나 엄청 서운해. 너랑 말 안 해.",
+   "emo": "sad"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Hoje pago eu o jantar. Por favor!",
+   "ko": "오늘 저녁은 내가 살게. 제발!",
+   "emo": "worried"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Jantar e bolo? Então estás perdoad{o|a}.",
+   "ko": "저녁이랑 케이크? 그럼 용서해 줄게.",
+   "emo": "teasing"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Parabéns, Joana! Muitos anos de vida!",
+   "ko": "생일 축하해, 조아나! 오래오래 행복해!",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Então? Não te esqueceste de nada?",
+   "alts": [
+    "Então? Não te esqueceste de nada, pois não?",
+    "Então? Não te esqueceste de nada, pois?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Hum… de quê? Dos livros?",
+   "alts": [
+    "Hum... de quê? Esqueci-me dos livros?",
+    "Hum... do quê? Dos livros?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Hoje é dia vinte. Pensa bem.",
+   "alts": [
+    "Hoje é dia vinte. Pensa lá bem.",
+    "Hoje é dia vinte. Pensa um bocadinho."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Ai, o teu aniversário! Desculpa mesmo!",
+   "alts": [
+    "Ai, o teu aniversário! Desculpa mesmo, a sério!",
+    "Ai, o teu aniversário! Mil desculpas!"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Estou muito triste. Não falo contigo.",
+   "alts": [
+    "Estou super triste. Já não falo contigo.",
+    "Estou mesmo triste. Não vou falar contigo."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Hoje pago eu o jantar. Por favor!",
+   "alts": [
+    "Eu pago o jantar hoje. Por favor!",
+    "O jantar hoje é por minha conta. Por favor!"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Jantar e bolo? Então estás perdoad{o|a}.",
+   "alts": [
+    "Jantar e bolo? Pronto, estás perdoad{o|a}.",
+    "Jantar e bolo? Então já estás perdoad{o|a}."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Parabéns, Joana! Muitos anos de vida!",
+   "alts": [
+    "Parabéns, Joana! Muitas felicidades!",
+    "Parabéns, Joana! Muitos anos de vida para ti!"
+   ]
+  }
+ ],
+ "sec": 64
+}

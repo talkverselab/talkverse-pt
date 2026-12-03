@@ -1,0 +1,248 @@
+{
+ "id": "l3_scene_14",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Bom dia. Sente-se. Então, o que se passa?",
+   "ko": "안녕하세요. 앉으세요. 자, 어디가 불편하세요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Bom dia, doutora. Não durmo bem há uma semana.",
+   "ko": "안녕하세요, 선생님. 일주일째 잠을 잘 못 자요.",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "E sente mais alguma coisa?",
+   "ko": "다른 증상도 있으세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "O coração bate muito depressa. Estou preocupad{o|a}. Será alguma doença?",
+   "ko": "심장이 엄청 빨리 뛰어요. 걱정돼요. 무슨 병일까요?",
+   "emo": "worried"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Compreendo. É uma situação comum. Trabalha muito?",
+   "ko": "그렇군요. 흔한 경우예요. 일을 많이 하세요?",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Bastante. E tenho exames no fim do mês.",
+   "ko": "꽤요. 게다가 이번 달 말에 시험이 있어요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "E quantos cafés bebe por dia?",
+   "ko": "하루에 커피 몇 잔 드세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Não sei bem… seis? Sete?",
+   "ko": "잘 모르겠어요… 여섯? 일곱?",
+   "emo": "flustered"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Sete cafés! Já está explicado.",
+   "ko": "커피 일곱 잔이라니! 이유가 나왔네요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Mas o café em Portugal é tão pequeno!",
+   "ko": "근데 포르투갈 커피는 엄청 작잖아요!",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Pequeno, mas forte. Tem de ter cuidado.",
+   "ko": "작지만 진해요. 조심하셔야 해요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 12,
+   "speaker": "A",
+   "tl": "Então não posso beber café? Nem sequer um?",
+   "ko": "그럼 커피 못 마셔요? 한 잔도요?",
+   "emo": "sad"
+  },
+  {
+   "n": 13,
+   "speaker": "B",
+   "tl": "Pode, mas só dois por dia. E nada depois das quatro da tarde.",
+   "ko": "드셔도 돼요, 근데 하루 두 잔만요. 오후 네 시 이후엔 안 되고요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 14,
+   "speaker": "A",
+   "tl": "Dois… Vai ser difícil, mas vou tentar.",
+   "ko": "두 잔이라… 힘들겠지만 해 볼게요.",
+   "emo": "sad"
+  },
+  {
+   "n": 15,
+   "speaker": "B",
+   "tl": "Volte daqui a duas semanas. Até lá, durma bem e cuide de si.",
+   "ko": "2주 뒤에 다시 오세요. 그때까지 잘 주무시고 몸 챙기세요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 16,
+   "speaker": "A",
+   "tl": "Está bem. Agora vou… beber um chá.",
+   "ko": "알겠어요. 그럼 이제… 차 마시러 갈게요.",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia. Sente-se. Então, o que se passa?",
+   "alts": [
+    "Bom dia. Sente-se, por favor. Então, o que é que tem?",
+    "Bom dia. Pode sentar-se. Então, diga-me, o que se passa?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Bom dia, doutora. Não durmo bem há uma semana.",
+   "alts": [
+    "Bom dia, doutora. Não tenho dormido bem há uma semana.",
+    "Bom dia, doutora. Há uma semana que não durmo bem."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "E sente mais alguma coisa?",
+   "alts": [
+    "Sente mais algum sintoma?",
+    "Sente mais alguma coisa além disso?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "O coração bate muito depressa. Estou preocupad{o|a}. Será alguma doença?",
+   "alts": [
+    "O coração bate muito rápido. Estou preocupad{o|a}. Será que é alguma doença?",
+    "Sinto o coração a bater muito depressa. Estou preocupad{o|a}. Será que tenho alguma coisa?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Compreendo. É uma situação comum. Trabalha muito?",
+   "alts": [
+    "Percebo. É algo comum. Tem trabalhado muito?",
+    "Compreendo. Isso acontece com frequência. Trabalha muito?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Bastante. E tenho exames no fim do mês.",
+   "alts": [
+    "Sim, bastante. E ainda tenho exames no final do mês.",
+    "Muito. E tenho exames no fim do mês."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "E quantos cafés bebe por dia?",
+   "alts": [
+    "E quantos cafés é que bebe por dia?",
+    "Quantos cafés costuma beber por dia?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Não sei bem… seis? Sete?",
+   "alts": [
+    "Não tenho a certeza… seis? Sete?",
+    "Não sei bem… talvez seis ou sete?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Sete cafés! Já está explicado.",
+   "alts": [
+    "Sete cafés! Já percebi o problema.",
+    "Sete cafés! Então já está explicado."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Mas o café em Portugal é tão pequeno!",
+   "alts": [
+    "Mas os cafés em Portugal são tão pequenos!",
+    "Mas é que o café aqui em Portugal é muito pequeno!"
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Pequeno, mas forte. Tem de ter cuidado.",
+   "alts": [
+    "É pequeno, mas é forte. Tem de ter atenção.",
+    "Pequeno, mas é intenso. Precisa de ter cuidado."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Então não posso beber café? Nem sequer um?",
+   "alts": [
+    "Então já não posso beber café? Nem mesmo um?",
+    "Então não posso tomar café? Nem sequer um único?"
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Pode, mas só dois por dia. E nada depois das quatro da tarde.",
+   "alts": [
+    "Pode, mas apenas dois por dia. E nada a partir das quatro da tarde.",
+    "Pode, mas no máximo dois por dia. E nada depois das dezasseis horas."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Dois… Vai ser difícil, mas vou tentar.",
+   "alts": [
+    "Dois… Vai ser complicado, mas vou tentar.",
+    "Apenas dois… Vai custar, mas vou tentar."
+   ]
+  },
+  {
+   "n": 15,
+   "src": "Volte daqui a duas semanas. Até lá, durma bem e cuide de si.",
+   "alts": [
+    "Venha voltar daqui a duas semanas. Até lá, tente dormir bem e cuide de si.",
+    "Volte daqui a quinze dias. Até lá, descanse e cuide de si."
+   ]
+  },
+  {
+   "n": 16,
+   "src": "Está bem. Agora vou… beber um chá.",
+   "alts": [
+    "Está bem. Agora vou… tomar um chá.",
+    "Com certeza. Agora vou mas é… beber um chá."
+   ]
+  }
+ ],
+ "sec": 114
+}

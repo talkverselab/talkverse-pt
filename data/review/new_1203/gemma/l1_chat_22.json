@@ -1,0 +1,128 @@
+{
+ "id": "l1_chat_22",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Hoje não vou à aula. Estou doente.",
+   "ko": "오늘 수업 안 가. 아파.",
+   "emo": "sad"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Oh, coitada! O que é que tens?",
+   "ko": "아, 어떡해! 어디 아파?",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Febre e dores de cabeça. Estou de rastos.",
+   "ko": "열 나고 머리 아파. 완전 녹초야.",
+   "emo": "sad"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Levo-te uma sopa, pode ser?",
+   "ko": "수프 가져다줄게, 괜찮지?",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não é preciso. Não te quero dar trabalho.",
+   "ko": "안 그래도 돼. 귀찮게 하기 싫어.",
+   "emo": "gentle"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Não é trabalho nenhum. Daqui a uma hora?",
+   "ko": "하나도 안 귀찮아. 한 시간 뒤 어때?",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "És um amor. Obrigada, {name}.",
+   "ko": "너 진짜 다정하다. 고마워, {name}.",
+   "emo": "gentle"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Melhoras! E fica na cama, tá?",
+   "ko": "빨리 나아! 그리고 누워 있어, 알았지?",
+   "emo": "gentle"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Hoje não vou à aula. Estou doente.",
+   "alts": [
+    "Não vou à aula hoje. Estou mal.",
+    "Hoje não consigo ir à aula. Estou doente."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Oh, coitada! O que é que tens?",
+   "alts": [
+    "Oh, que pena! O que é que tens?",
+    "Coitada de ti! O que é que se passa?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Febre e dores de cabeça. Estou de rastos.",
+   "alts": [
+    "Tenho febre e a cabeça a doer. Estou na miséria.",
+    "Febre e dor de cabeça. Estou feita num oito."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Levo-te uma sopa, pode ser?",
+   "alts": [
+    "Queres que te leve uma sopa?",
+    "Levo-te uma sopa, que achas?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não é preciso. Não te quero dar trabalho.",
+   "alts": [
+    "Não precisas. Não quero dar-te trabalho.",
+    "Não vale a pena. Não quero chatear-te."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Não é trabalho nenhum. Daqui a uma hora?",
+   "alts": [
+    "Não é trabalho nenhum. Passo aí daqui a uma hora?",
+    "Não é nada. Pode ser daqui a uma hora?"
+   ]
+  },
+  {
+   "n": 7,
+   "src": "És um amor. Obrigada, {name}.",
+   "alts": [
+    "És um querido. Obrigada, {name}.",
+    "És demais. Obrigada, {name}."
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Melhoras! E fica na cama, tá?",
+   "alts": [
+    "As melhoras! E não saias da cama, ok?",
+    "Melhoras! Fica descansada na cama, tá?"
+   ]
+  }
+ ],
+ "sec": 76
+}

@@ -1,0 +1,216 @@
+{
+ "id": "l3_scene_05",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Desculpe, este elétrico vai para a Baixa?",
+   "ko": "실례합니다, 이 트램 바이샤로 가나요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Para a Baixa? Não, este vai para o castelo, no sentido contrário.",
+   "ko": "바이샤요? 아니요, 이건 반대 방향, 성 쪽으로 가요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "A sério? Apanhei o elétrico errado!",
+   "ko": "정말요? 트램을 잘못 탔네요!",
+   "emo": "flustered"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Acontece a toda a gente. Tem pressa?",
+   "ko": "누구나 그래요. 급하세요?",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Um bocadinho. Tenho um jantar às oito.",
+   "ko": "조금요. 여덟 시에 저녁 약속이 있어요.",
+   "emo": "worried"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Ainda são seis e meia. Tem tempo de sobra.",
+   "ko": "아직 여섯 시 반이에요. 시간 넉넉해요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Então o que faço? Saio na paragem seguinte?",
+   "ko": "그럼 어떡하죠? 다음 정류장에서 내릴까요?",
+   "emo": "worried"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Eu ficava. O pôr do sol lá em cima é lindo, o céu fica cor de laranja.",
+   "ko": "저라면 그냥 타고 가요. 위에서 보는 해 질 녘이 예쁘거든요, 하늘이 주황색이 돼요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "E depois desço a pé? Tenho de atravessar muitas ruas?",
+   "ko": "그다음엔 걸어서 내려가요? 길을 많이 건너야 하나요?",
+   "emo": "polite"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "São quinze minutos sempre a descer até ao centro. Não custa nada.",
+   "ko": "시내까지 쭉 내리막으로 15분이에요. 하나도 안 힘들어요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "O senhor conhece bem a zona.",
+   "ko": "이 동네 잘 아시네요.",
+   "emo": "polite"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "Moro aqui há cinquenta anos. Desde jovem que apanho este elétrico.",
+   "ko": "여기 50년 살았어요. 젊었을 때부터 이 트램을 탔죠.",
+   "emo": "amused"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Então vou confiar em si. Vamos a isso!",
+   "ko": "그럼 믿고 갈게요. 가 보죠!",
+   "emo": "cheerful"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Boa! E ao jantar diga que se atrasou por causa da vista.",
+   "ko": "좋아요! 저녁 자리에선 경치 때문에 늦었다고 하세요.",
+   "emo": "teasing"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Desculpe, este elétrico vai para a Baixa?",
+   "alts": [
+    "Com licença, este elétrico vai para a Baixa?",
+    "Desculpe, este elétrico segue para a Baixa?"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Para a Baixa? Não, este vai para o castelo, no sentido contrário.",
+   "alts": [
+    "Para a Baixa? Não, este segue para o castelo, vai no sentido oposto.",
+    "Para a Baixa? Não, este vai para o castelo, na direção contrária."
+   ]
+  },
+  {
+   "n": 3,
+   "src": "A sério? Apanhei o elétrico errado!",
+   "alts": [
+    "A sério? Entrei no elétrico errado!",
+    "Não acredito! Apanhei o elétrico errado!"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Acontece a toda a gente. Tem pressa?",
+   "alts": [
+    "Acontece a qualquer pessoa. Tem pressa?",
+    "É normal, acontece a todos. Está com pressa?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Um bocadinho. Tenho um jantar às oito.",
+   "alts": [
+    "Um pouco. Tenho um jantar marcado para as oito.",
+    "Sim, um bocadinho. Tenho de ir a um jantar às oito."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Ainda são seis e meia. Tem tempo de sobra.",
+   "alts": "Ainda são seis e meia. Tem imenso tempo.",
+   "Ainda são seis e meia. Tem tempo mais do que suficiente.": "+"
+  },
+  {
+   "n": 7,
+   "src": "Então o que faço? Saio na paragem seguinte?",
+   "alts": [
+    "Então o que é que eu faço? Saio na próxima paragem?",
+    "E agora, o que faço? Saio na paragem que vem a seguir?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Eu ficava. O pôr do sol lá em cima é lindo, o céu fica cor de laranja.",
+   "alts": [
+    "Eu ficava. O pôr do sol lá em cima é maravilhoso, o céu fica laranja.",
+    "Eu ficava. A vista do pôr do sol lá em cima é linda, o céu fica cor de laranja."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "E depois desço a pé? Tenho de atravessar muitas ruas?",
+   "alts": [
+    "E depois volto a pé? Tenho de passar por muitas ruas?",
+    "E depois desço a pé? Tenho de caminhar por muitas ruas?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "São quinze minutos sempre a descer até ao centro. Não custa nada.",
+   "alts": [
+    "São quinze minutos só a descer até ao centro. É muito fácil.",
+    "Leva uns quinze minutos sempre a descer até ao centro. Não é nada cansativo."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "O senhor conhece bem a zona.",
+   "alts": [
+    "O senhor conhece a zona muito bem.",
+    "O senhor deve conhecer bem esta zona."
+   ]
+  },
+  {
+   "n": 12,
+   "src": "Moro aqui há cinquenta anos. Desde jovem que apanho este elétrico.",
+   "alts": [
+    "Vivo aqui há cinquenta anos. Apanho este elétrico desde que era jovem.",
+    "Moro aqui há cinquenta anos. Uso este elétrico desde a minha juventude."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Então vou confiar em si. Vamos a isso!",
+   "alts": [
+    "Então vou acreditar no senhor. Vamos a isso!",
+    "Então confio no senhor. Bora lá!"
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Boa! E ao jantar diga que se atrasou por causa da vista.",
+   "alts": [
+    "Isso! E no jantar diga que se atrasou por causa da vista.",
+    "Boa! E quando chegar ao jantar, diga que se atrasou por causa da vista."
+   ]
+  }
+ ],
+ "sec": 127
+}

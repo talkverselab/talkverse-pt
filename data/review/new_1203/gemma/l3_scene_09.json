@@ -1,0 +1,218 @@
+{
+ "id": "l3_scene_09",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "A",
+   "tl": "Bom dia. Queria trocar este casaco, se for possível.",
+   "ko": "안녕하세요. 이 재킷 교환하고 싶은데, 가능할까요?",
+   "emo": "polite"
+  },
+  {
+   "n": 2,
+   "speaker": "B",
+   "tl": "Bom dia. Claro. Qual é o problema?",
+   "ko": "안녕하세요. 그럼요. 무슨 문제가 있으세요?",
+   "emo": "polite"
+  },
+  {
+   "n": 3,
+   "speaker": "A",
+   "tl": "Foi um presente, mas é grande demais. A minha mãe acha que ainda estou a crescer.",
+   "ko": "선물받은 건데 너무 커요. 엄마는 제가 아직 크는 중인 줄 아세요.",
+   "emo": "neutral"
+  },
+  {
+   "n": 4,
+   "speaker": "B",
+   "tl": "Tem o talão?",
+   "ko": "영수증 있으세요?",
+   "emo": "neutral"
+  },
+  {
+   "n": 5,
+   "speaker": "A",
+   "tl": "Tenho, está aqui. Há um tamanho mais pequeno? Ou outra cor?",
+   "ko": "있어요, 여기요. 더 작은 사이즈 있어요? 아니면 다른 색이라도요?",
+   "emo": "polite"
+  },
+  {
+   "n": 6,
+   "speaker": "B",
+   "tl": "Há. Mas posso dizer uma coisa? Este modelo é para usar largo.",
+   "ko": "있어요. 근데 한 가지 말씀드려도 될까요? 이건 원래 넉넉하게 입는 거예요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 7,
+   "speaker": "A",
+   "tl": "Largo? Mas as mangas chegam-me aos dedos!",
+   "ko": "넉넉하게요? 근데 소매가 손가락까지 오는데요!",
+   "emo": "surprised"
+  },
+  {
+   "n": 8,
+   "speaker": "B",
+   "tl": "Vista um bocadinho. Dobre as mangas assim.",
+   "ko": "잠깐 입어 보세요. 소매를 이렇게 접으시고요.",
+   "emo": "gentle"
+  },
+  {
+   "n": 9,
+   "speaker": "A",
+   "tl": "Hum… até fica bem.",
+   "ko": "음… 은근 괜찮네요.",
+   "emo": "surprised"
+  },
+  {
+   "n": 10,
+   "speaker": "B",
+   "tl": "Fica muito bem. Está na moda este ano, com saia ou com calças.",
+   "ko": "아주 잘 어울려요. 올해 유행이에요, 치마에도 바지에도요.",
+   "emo": "cheerful"
+  },
+  {
+   "n": 11,
+   "speaker": "A",
+   "tl": "Então, afinal, não troco?",
+   "ko": "그럼, 결국 교환 안 하는 거예요?",
+   "emo": "amused"
+  },
+  {
+   "n": 12,
+   "speaker": "B",
+   "tl": "A decisão é sua. Mas se trocar, eu fico triste.",
+   "ko": "결정은 손님 몫이에요. 근데 바꾸시면 저 서운할 거예요.",
+   "emo": "teasing"
+  },
+  {
+   "n": 13,
+   "speaker": "A",
+   "tl": "Vim para trocar e… pronto, convenceu-me.",
+   "ko": "바꾸러 왔는데… 알겠어요, 설득당했어요.",
+   "emo": "amused"
+  },
+  {
+   "n": 14,
+   "speaker": "B",
+   "tl": "Ótimo! E diga a quem deu o presente que tem bom gosto.",
+   "ko": "좋아요! 선물 주신 분한테 안목이 좋다고 전해 주세요.",
+   "emo": "cheerful"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Bom dia. Queria trocar este casaco, se for possível.",
+   "alts": [
+    "Bom dia. Gostava de trocar este casaco, se for possível.",
+    "Bom dia. Queria fazer uma troca deste casaco, se puder."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Bom dia. Claro. Qual é o problema?",
+   "alts": [
+    "Bom dia. Com certeza. O que é que aconteceu?",
+    "Bom dia. Claro. Qual é o motivo da troca?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Foi um presente, mas é grande demais. A minha mãe acha que ainda estou a crescer.",
+   "alts": [
+    "Ganhei isto, mas é demasiado grande. A minha mãe acha que ainda vou crescer.",
+    "Foi um presente, mas ficou-me grande. A minha mãe diz que eu ainda estou a crescer."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Tem o talão?",
+   "alts": [
+    "Traz o talão?",
+    "Tem o recibo consigo?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Tenho, está aqui. Há um tamanho mais pequeno? Ou outra cor?",
+   "alts": [
+    "Tenho, aqui está. Têm um tamanho menor? Ou talvez outra cor?",
+    "Sim, aqui tem. Há um tamanho mais pequeno? Ou noutra cor?"
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Há. Mas posso dizer uma coisa? Este modelo é para usar largo.",
+   "alts": [
+    "Há, sim. Mas posso dar-lhe uma sugestão? Este modelo é para ser usado largo.",
+    "Temos. Mas posso dizer-lhe algo? Este corte é para ficar largo."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Largo? Mas as mangas chegam-me aos dedos!",
+   "alts": [
+    "Largo? Mas as mangas tapam-me os dedos!",
+    "Largo? Mas as mangas são tão compridas que chegam aos dedos!"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Vista um bocadinho. Dobre as mangas assim.",
+   "alts": [
+    "Experimente só um momento. Dobre as mangas desta maneira.",
+    "Vista-o só um pouco. Dobre as mangas assim."
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Hum… até fica bem.",
+   "alts": [
+    "Hum… na verdade, até fica jeitoso.",
+    "Hum… até que fica bem."
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Fica muito bem. Está na moda este ano, com saia ou com calças.",
+   "alts": [
+    "Fica-lhe lindamente. Este ano a moda é assim, com saia ou calças.",
+    "Fica ótimo. Agora usa-se assim, tanto com saia como com calças."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Então, afinal, não troco?",
+   "alts": [
+    "Então, afinal, não vou trocar?",
+    "Então, quer dizer que não troco?"
+   ]
+  },
+  {
+   "n": 12,
+   "src": "A decisão é sua. Mas se trocar, eu fico triste.",
+   "alts": [
+    "A escolha é sua. Mas se decidir trocar, eu fico triste.",
+    "Fica ao seu critério. Mas se trocar, vou ficar triste."
+   ]
+  },
+  {
+   "n": 13,
+   "src": "Vim para trocar e… pronto, convenceu-me.",
+   "alts": [
+    "Vim para fazer a troca e... pronto, convenceu-me.",
+    "Tinha vindo trocar e... pronto, acabou por me convencer."
+   ]
+  },
+  {
+   "n": 14,
+   "src": "Ótimo! E diga a quem deu o presente que tem bom gosto.",
+   "alts": [
+    "Espetáculo! E diga a quem lhe deu o presente que tem imenso gosto.",
+    "Perfeito! E diga a pessoa que lhe deu o presente que tem muito bom gosto."
+   ]
+  }
+ ],
+ "sec": 159
+}

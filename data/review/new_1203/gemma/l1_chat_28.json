@@ -1,0 +1,129 @@
+{
+ "id": "l1_chat_28",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Socorro! O meu cão fugiu!",
+   "ko": "도와줘! 우리 강아지가 도망갔어!",
+   "emo": "worried"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "O Bolinhas? Desde quando?",
+   "ko": "볼리냐스가? 언제부터?",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Há uma hora. Já procurei por todo o lado.",
+   "ko": "한 시간 전에. 벌써 안 찾아본 데가 없어.",
+   "emo": "sad"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Calma. Eu ajudo-te a procurar.",
+   "ko": "진정해. 내가 같이 찾아 줄게.",
+   "emo": "gentle"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Obrigada, és um anjo.",
+   "ko": "고마워, 너 천사야.",
+   "emo": "sad"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Espera… está um cão à minha porta.",
+   "ko": "잠깐… 우리 집 문 앞에 강아지가 있어.",
+   "emo": "surprised"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Pequeno, branco, com uma orelha preta?",
+   "ko": "작고, 하얗고, 한쪽 귀가 까매?",
+   "emo": "excited"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Esse mesmo. Está a comer o meu pequeno-almoço!",
+   "ko": "바로 걔야. 내 아침밥 먹고 있어!",
+   "emo": "amused"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Socorro! O meu cão fugiu!",
+   "alts": [
+    "Ajuda! O meu cão escapou!",
+    "Socorro! O meu cão fugiu-se!"
+   ]
+  },
+  {
+   "n": 2,
+   "src": "O Bolinhas? Desde quando?",
+   "alts": [
+    "O Bolinhas? Há quanto tempo?",
+    "O Bolinhas? Desde que horas?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Há uma hora. Já procurei por todo o lado.",
+   "alts": [
+    "Há uma hora. Já andei a procurar em todo o lado.",
+    "Há uma hora. Já procurei por todo o lado.",
+    "Há uma hora. Já procurei por todo o lado."
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Calma. Eu ajudo-te a procurar.",
+   "alts": [
+    "Tem calma. Eu ajudo-te a procurá-lo.",
+    "Calma. Eu vou ajudar-te a procurar."
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Obrigada, és um anjo.",
+   "alts": [
+    "Obrigada, és um amor.",
+    "Obrigada, és demais."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Espera… está um cão à minha porta.",
+   "alts": [
+    "Espera aí… tenho um cão à porta.",
+    "Espera… há um cão aqui à minha porta."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Pequeno, branco, com uma orelha preta?",
+   "alts": [
+    "É pequeno, branco e tem uma orelha preta?",
+    "Pequenino, branco, com uma orelha preta?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Esse mesmo. Está a comer o meu pequeno-almoço!",
+   "alts": [
+    "Esse mesmo. Está a comer-me o pequeno-almoço!",
+    "É esse. Está a comer o meu pequeno-almoço!"
+   ]
+  }
+ ],
+ "sec": 67
+}

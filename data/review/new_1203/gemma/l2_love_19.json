@@ -1,0 +1,173 @@
+{
+ "id": "l2_love_19",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "B",
+   "tl": "Posso perguntar uma coisa séria? É sobre o nosso futuro.",
+   "ko": "진지한 거 하나 물어봐도 돼? 우리 미래에 관한 거야.",
+   "emo": "worried"
+  },
+  {
+   "n": 2,
+   "speaker": "A",
+   "tl": "Claro. Assustaste-me. O que foi?",
+   "ko": "당연하지. 놀랐잖아. 무슨 일이야?",
+   "emo": "worried"
+  },
+  {
+   "n": 3,
+   "speaker": "B",
+   "tl": "Saímos há dois meses. O que é que nós somos?",
+   "ko": "우리 두 달째 만나잖아. 우리 무슨 사이야?",
+   "emo": "shy"
+  },
+  {
+   "n": 4,
+   "speaker": "A",
+   "tl": "Hum… boa pergunta. O que achas tu?",
+   "ko": "음… 좋은 질문이네. 넌 어떻게 생각해?",
+   "emo": "flustered"
+  },
+  {
+   "n": 5,
+   "speaker": "B",
+   "tl": "Não. Não me devolvas a pergunta.",
+   "ko": "아니. 질문 나한테 넘기지 마.",
+   "emo": "annoyed"
+  },
+  {
+   "n": 6,
+   "speaker": "A",
+   "tl": "Está bem. Eu… só saio contigo. Mais ninguém.",
+   "ko": "알았어. 나… 너만 만나. 다른 사람 없어.",
+   "emo": "shy"
+  },
+  {
+   "n": 7,
+   "speaker": "B",
+   "tl": "Eu também. Então?",
+   "ko": "나도. 그래서?",
+   "emo": "shy"
+  },
+  {
+   "n": 8,
+   "speaker": "A",
+   "tl": "Então… queres ser minha namorada?",
+   "ko": "그럼… 내 여자 친구 할래?",
+   "emo": "shy"
+  },
+  {
+   "n": 9,
+   "speaker": "B",
+   "tl": "Demoraste dois meses para isso! Para seres meu marido, vinte anos?",
+   "ko": "그 말 하는 데 두 달 걸렸네! 남편 되려면 20년 걸리겠다?",
+   "emo": "teasing"
+  },
+  {
+   "n": 10,
+   "speaker": "A",
+   "tl": "Mais vale tarde do que nunca.",
+   "ko": "늦어도 안 하는 것보단 낫잖아.",
+   "emo": "amused"
+  },
+  {
+   "n": 11,
+   "speaker": "B",
+   "tl": "Sim. A resposta é sim, do fundo da alma.",
+   "ko": "응. 대답은 응이야, 진심으로.",
+   "emo": "excited"
+  }
+ ],
+ "gemma": [
+  {
+   "n": 1,
+   "src": "Posso perguntar uma coisa séria? É sobre o nosso futuro.",
+   "alts": [
+    "Posso perguntar-te algo sério? É sobre o nosso futuro.",
+    "Posso fazer uma pergunta séria? É sobre o nosso futuro."
+   ]
+  },
+  {
+   "n": 2,
+   "src": "Claro. Assustaste-me. O que foi?",
+   "alts": [
+    "Claro. Dei um salto. O que se passa?",
+    "Claro. Assustaste-me. O que é que aconteceu?"
+   ]
+  },
+  {
+   "n": 3,
+   "src": "Saímos há dois meses. O que é que nós somos?",
+   "alts": [
+    "Andamos a sair há dois meses. O que é que nós somos?",
+    "Saímos há dois meses. O que é que nós somos agora?"
+   ]
+  },
+  {
+   "n": 4,
+   "src": "Hum… boa pergunta. O que achas tu?",
+   "alts": [
+    "Hum... boa pergunta. E tu, o que achas?",
+    "Hum... pergunta difícil. O que é que tu achas?"
+   ]
+  },
+  {
+   "n": 5,
+   "src": "Não. Não me devolvas a pergunta.",
+   "alts": [
+    "Não. Não me faças a pergunta de volta.",
+    "Não. Não me respondas com outra pergunta."
+   ]
+  },
+  {
+   "n": 6,
+   "src": "Está bem. Eu… só saio contigo. Mais ninguém.",
+   "alts": [
+    "Está bem. Eu... só ando contigo. Com mais ninguém.",
+    "Pronto. Eu... só saio contigo. Não saio com mais ninguém."
+   ]
+  },
+  {
+   "n": 7,
+   "src": "Eu também. Então?",
+   "alts": [
+    "Eu também. E então?",
+    "Eu também. E agora?"
+   ]
+  },
+  {
+   "n": 8,
+   "src": "Então… queres ser minha namorada?",
+   "alts": [
+    "Então... queres ser a minha namorada?",
+    "Então... queres namorar comigo?"
+   ]
+  },
+  {
+   "n": 9,
+   "src": "Demoraste dois meses para isso! Para seres meu marido, vinte anos?",
+   "alts": [
+    "Demoraste dois meses para dizeres isso! Para seres meu marido, levas vinte anos?",
+    "Demoraste dois meses para isto! Para seres meu marido, vais levar vinte anos?"
+   ]
+  },
+  {
+   "n": 10,
+   "src": "Mais vale tarde do que nunca.",
+   "alts": [
+    "Mais vale tarde do que nunca, não é?",
+    "Tarde, mas chegou."
+   ]
+  },
+  {
+   "n": 11,
+   "src": "Sim. A resposta é sim, do fundo da alma.",
+   "alts": [
+    "Sim. A resposta é sim, do fundo do coração.",
+    "Sim. É sim, com toda a minha alma."
+   ]
+  }
+ ],
+ "sec": 109
+}
