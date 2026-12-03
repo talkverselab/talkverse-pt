@@ -4,18 +4,18 @@ scene: 동네 전자제품 가게 카운터 — 손님과 직원(존댓말)
 1 | B | Boa tarde. **Precisa de ajuda?** | 안녕하세요. 도와드릴까요? | polite
 2 | A | Preciso. O meu telemóvel não carrega desde ontem. | 네. 제 휴대폰이 어제부터 충전이 안 돼요. | worried
 3 | B | Já experimentou outro carregador? | 다른 충전기로 해 보셨어요? | neutral
-4 | A | Já. Experimentei três. Acho que tenho de comprar um novo. | 네. 세 개나 해 봤어요. 새로 사야 할 것 같아요. | sad
+4 | A | Já. Experimentei três. Acho que tenho de comprar um telefone novo. | 해 봤죠. 세 개나요. 새 전화기를 사야 할 것 같아요. | sad
 5 | B | Calma. Deixe-me ver primeiro. | 잠깐만요. 먼저 좀 볼게요. | gentle
 6 | A | Esteve na praia comigo no fim de semana… | 주말에 저랑 해변에 갔었거든요… | worried
 7 | B | Pois, aqui dentro está cheio de areia. | 그렇네요, 안에 모래가 가득해요. | amused
-8 | A | Areia? E isso tem arranjo? | 모래요? 그거 고칠 수 있어요? | surprised
+8 | A | Areia? E isso tem arranjo? Tenho lá as minhas memórias todas! | 모래요? 그거 고칠 수 있어요? 거기 제 추억이 다 있는데요! | surprised
 9 | B | Tem. Um minuto… pronto, está limpo. Experimente agora. | 있죠. 1분만요… 자, 깨끗해졌어요. 이제 해 보세요. | cheerful
 10 | A | Está a carregar! **Salvou-me a vida!** | 충전돼요! 생명의 은인이세요! | excited
 11 | B | Não exagere. Foi só areia. | 과장하지 마세요. 모래였을 뿐이에요. | amused
 12 | A | Quanto lhe devo? | 얼마 드리면 돼요? | polite
 13 | B | Nada, **não é nada.** Mas da próxima vez deixe-o em casa. | 안 주셔도 돼요, 별거 아니에요. 근데 다음엔 집에 두고 가세요. | teasing
 14 | A | Em casa? Sem telemóvel, eu não sei viver! | 집에요? 휴대폰 없으면 저 못 살아요! | amused
-15 | B | Então compre uma capa. **Por acaso** temos aqui várias. | 그럼 케이스를 사세요. 마침 여기 여러 개 있어요. | teasing
+15 | B | Então compre uma capa para o proteger. **Por acaso** temos aqui várias. | 그럼 보호용 케이스를 하나 사세요. 마침 여기 여러 개 있어요. | teasing
 expr: Precisa de ajuda? | Pergunta de quem quer ajudar alguém. | 도와드릴까요?
 expr: Salvou-me a vida! | Forma exagerada de agradecer uma grande ajuda. | 생명의 은인이세요!
 expr: não é nada. | Não tem importância, não precisa de agradecer. | 별거 아니에요.

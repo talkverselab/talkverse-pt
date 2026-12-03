@@ -2,7 +2,7 @@
 cast: A={name} · B=Gonçalo, 남, 택시 기사, 60대
 scene: 호텔 앞에서 탄 택시 안 — 여행자와 베테랑 기사(존댓말)
 1 | B | Boa tarde. **Para onde vamos?** | 안녕하세요. 어디로 모실까요? | polite
-2 | A | Para o aeroporto, por favor. O meu voo é às sete. | 공항이요. 비행기가 일곱 시예요. | polite
+2 | A | Para o aeroporto, por favor. O meu avião sai às sete. | 공항으로 가 주세요. 비행기가 일곱 시에 떠요. | polite
 3 | B | Temos tempo. Ainda são cinco e um quarto. | 시간 충분해요. 아직 다섯 시 15분이에요. | gentle
 4 | A | Ótimo. Gostei muito de Lisboa. **Passou a correr.** | 좋네요. 리스본 정말 좋았어요. 시간이 금방 갔어요. | cheerful
 5 | B | Volte sempre! Tem tudo? Passaporte, bilhete? | 또 오세요! 다 챙기셨어요? 여권, 티켓? | cheerful
@@ -12,10 +12,10 @@ scene: 호텔 앞에서 탄 택시 안 — 여행자와 베테랑 기사(존댓�
 9 | B | Procure com calma. Nos bolsos? | 천천히 찾아보세요. 주머니는요? | gentle
 10 | A | Não está. Ficou no cofre do quarto do hotel! | 없어요. 호텔 방 금고에 두고 왔어요! | worried
 11 | B | **Não há problema.** Voltamos ao hotel, são dez minutos. | 문제없어요. 호텔로 돌아가요, 10분이면 돼요. | gentle
-12 | A | E vamos chegar a tempo? | 제시간에 도착할까요? | worried
+12 | A | E vamos chegar a tempo? Ainda tenho de passar pela segurança. | 제시간에 도착할까요? 보안 검색도 받아야 하는데요. | worried
 13 | B | Vamos. **Conheço os atalhos todos.** | 그럼요. 지름길은 제가 다 알아요. | cheerful
 14 | A | O senhor é um anjo. | 기사님은 천사세요. | gentle
-15 | B | Não sou anjo, sou taxista há trinta anos. Já vi isto mil vezes! | 천사는 아니고, 택시 30년 했어요. 이런 일 천 번은 봤죠! | amused
+15 | B | Não sou anjo, conduzo este táxi há trinta anos. Já vi isto mil vezes! | 천사는 아니고, 이 택시 30년 몰았어요. 이런 거 천 번은 봤죠! | amused
 16 | A | Mil vezes? Então não sou {o único|a única}! | 천 번이요? 그럼 저만 그런 게 아니네요! | amused
 expr: Para onde vamos? | Pergunta do taxista sobre o destino. | 어디로 모실까요?
 expr: Passou a correr. | O tempo passou muito depressa. | 시간이 금방 갔어요.

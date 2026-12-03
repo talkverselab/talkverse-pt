@@ -1,7 +1,7 @@
 === l2_love_19 | L2 | 두 달째 만나는 사람이 묻는다 — "우리 무슨 사이야?"
 cast: A={name} · B=Raquel, 여, 두 달째 만나고 있는 그래픽 디자이너
 scene: 밤 채팅 — 하켈이 진지한 질문을 꺼냄
-1 | B | Posso perguntar uma coisa séria? | 진지한 거 하나 물어봐도 돼? | worried
+1 | B | Posso perguntar uma coisa séria? É sobre o nosso futuro. | 진지한 거 하나 물어봐도 돼? 우리 미래에 관한 거야. | worried
 2 | A | Claro. **Assustaste-me.** O que foi? | 당연하지. 놀랐잖아. 무슨 일이야? | worried
 3 | B | Saímos há dois meses. O que é que nós somos? | 우리 두 달째 만나잖아. 우리 무슨 사이야? | shy
 4 | A | Hum… **boa pergunta**. O que achas tu? | 음… 좋은 질문이네. 넌 어떻게 생각해? | flustered
@@ -9,9 +9,9 @@ scene: 밤 채팅 — 하켈이 진지한 질문을 꺼냄
 6 | A | Está bem. Eu… só saio contigo. Mais ninguém. | 알았어. 나… 너만 만나. 다른 사람 없어. | shy
 7 | B | Eu também. Então? | 나도. 그래서? | shy
 8 | A | Então… **queres ser minha namorada**? | 그럼… 내 여자 친구 할래? | shy
-9 | B | Demoraste dois meses para dizer isso! | 그 말 하는 데 두 달 걸렸네! | teasing
+9 | B | Demoraste dois meses para isso! Para seres meu marido, vinte anos? | 그 말 하는 데 두 달 걸렸네! 남편 되려면 20년 걸리겠다? | teasing
 10 | A | **Mais vale tarde do que nunca.** | 늦어도 안 하는 것보단 낫잖아. | amused
-11 | B | Sim. A resposta é sim. | 응. 대답은 응이야. | excited
+11 | B | Sim. A resposta é sim, do fundo da alma. | 응. 대답은 응이야, 진심으로. | excited
 expr: Assustaste-me. | Quer dizer que fiquei com medo de repente. | 놀랐잖아.
 expr: boa pergunta | Diz-se quando a pergunta é difícil de responder. | 좋은 질문이네
 expr: Não me devolvas a pergunta. | Pedimos uma resposta, não outra pergunta. | 질문 넘기지 마.

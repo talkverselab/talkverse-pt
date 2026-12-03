@@ -10,8 +10,8 @@ scene: 집 부엌 — 출장 온 배관공과 세입자(존댓말)
 7 | B | Hum… e a garrafa de gás? | 음… 가스통은요? | neutral
 8 | A | Que garrafa? | 무슨 통이요? | surprised
 9 | B | Esta, aqui em baixo. Está vazia. **Não tem nem uma gota.** | 이거요, 여기 아래. 비었어요. 한 방울도 없네요. | amused
-10 | A | Vazia? Então o problema era só esse? | 비었다고요? 그럼 문제가 그게 다였어요? | flustered
-11 | B | Era. Compra-se uma nova na loja da esquina. | 네. 모퉁이 가게에서 새 걸로 사면 돼요. | amused
+10 | A | Vazia? Então descobriu o problema num minuto? | 비었다고요? 그럼 1분 만에 문제를 찾아내신 거예요? | flustered
+11 | B | Pois. Compra-se uma nova na loja da esquina e fica resolvido. | 네. 모퉁이 가게에서 새 걸 사면 해결돼요. | amused
 12 | A | **Desculpe o incómodo.** O senhor veio cá por nada. | 번거롭게 해서 죄송해요. 괜히 오시게 했네요. | flustered
 13 | B | Não faz mal. Mas a visita custa vinte euros. | 괜찮아요. 근데 출장비가 20유로예요. | neutral
 14 | A | Vinte euros… **pronto, aprendi a lição.** | 20유로라… 그래요, 교훈 얻었네요. | sad

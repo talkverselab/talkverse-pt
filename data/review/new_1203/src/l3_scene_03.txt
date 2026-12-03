@@ -3,16 +3,16 @@ cast: A={name} · B=Graça, 여, 시장 과일 가게 주인, 60대
 scene: 동네 시장 과일 좌판 — 손님과 인심 좋은 주인 사이(존댓말)
 1 | B | Olhe que morangos tão bonitos! **Prove, prove!** | 이 딸기 좀 보세요! 드셔 보세요, 드셔 보세요! | cheerful
 2 | A | Obrigad{o|a}. Hum… estão muito doces! | 고맙습니다. 음… 엄청 달아요! | surprised
-3 | B | São do Algarve. E prove também estas laranjas. | 알가르브에서 온 거예요. 이 오렌지도 드셔 보세요. | cheerful
-4 | A | Também são boas. Quanto custa o quilo dos morangos? | 이것도 맛있네요. 딸기는 1킬로에 얼마예요? | polite
-5 | B | Quatro euros. Mas prove primeiro esta pera. | 4유로요. 근데 먼저 이 배 좀 드셔 보세요. | cheerful
+3 | B | São da minha aldeia, no Algarve. E prove também estas laranjas. | 제 고향 마을, 알가르브에서 온 거예요. 이 오렌지도 드셔 보세요. | cheerful
+4 | A | Que sabor tão natural! Quanto custa o quilo dos morangos? | 맛이 정말 자연 그대로네요! 딸기 1킬로에 얼마예요? | polite
+5 | B | Quatro euros. Mas prove primeiro esta pera, é da árvore do meu quintal. | 4유로요. 근데 먼저 이 배 드셔 보세요, 우리 집 마당 나무에서 딴 거예요. | cheerful
 6 | A | **Já não posso mais!** Comi metade da sua banca. | 이제 더는 못 먹겠어요! 가게 반은 먹은 것 같아요. | amused
 7 | B | Ai, não faz mal. **É por conta da casa.** | 아유, 괜찮아요. 그건 그냥 드리는 거예요. | amused
 8 | A | Então levo meio quilo de morangos e um quilo de laranjas. | 그럼 딸기 반 킬로랑 오렌지 1킬로 살게요. | polite
 9 | B | E peras? Gostou tanto… | 배는요? 그렇게 맛있어 하시더니… | teasing
 10 | A | Pronto, duas peras também. **A senhora sabe vender!** | 알겠어요, 배도 두 개요. 장사 정말 잘하시네요! | amused
 11 | B | Quarenta anos neste mercado, querid{o|a}. | 이 시장에서 40년이에요, 우리 손님. | gentle
-12 | A | Nota-se! Quanto é tudo? | 그래 보여요! 전부 얼마예요? | cheerful
+12 | A | Nota-se, realmente! Quanto é tudo? | 정말 티가 나네요! 전부 얼마예요? | cheerful
 13 | B | Seis euros e meio. E leve este limão, é oferta. | 6유로 50센트요. 이 레몬도 가져가요, 덤이에요. | gentle
 14 | A | Obrigad{o|a}! Amanhã volto, mas venho com fome. | 고맙습니다! 내일 또 올게요, 배고플 때 올게요. | cheerful
 expr: Prove, prove! | O vendedor convida o cliente a experimentar. | 드셔 보세요!

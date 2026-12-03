@@ -2,7 +2,7 @@
 cast: A={name} · B=Ricardo, 남, 사귄 지 넉 달 된 애인
 scene: 저녁 채팅 — 한 시간 동안 답이 없던 A 에게 히까르두가 서운해함
 1 | B | Estavas online há uma hora e não respondeste. | 한 시간 전에 접속해 있었는데 답 안 했네. | annoyed
-2 | A | Desculpa! Estava nas compras com a minha irmã. | 미안! 여동생이랑 쇼핑하고 있었어. | flustered
+2 | A | Desculpa! Estava nas compras com a minha irmã e a filha dela. | 미안! 여동생이랑 조카랑 쇼핑하고 있었어. | flustered
 3 | B | Hum. **Podias ter dito.** | 흠. 말이라도 해 주지. | annoyed
 4 | A | Tens razão. **Não volta a acontecer.** | 네 말 맞아. 다신 안 그럴게. | gentle
 5 | B | Pronto. Desculpa também, **fiquei a pensar** coisas. | 알았어. 나도 미안, 괜한 생각 했어. | sad

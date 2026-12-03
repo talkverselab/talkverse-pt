@@ -6,12 +6,12 @@ scene: 동네 꽃집 — 친구 생일 꽃다발을 사는 손님과 주인(존�
 3 | B | Que bom! Já tem alguma ideia? | 좋네요! 생각해 두신 거 있어요? | cheerful
 4 | A | Tenho. Estes crisântemos brancos são lindos. | 네. 이 흰 국화가 예쁘네요. | cheerful
 5 | B | Crisântemos? Para os anos? Hum… **não é boa ideia.** | 국화요? 생일에요? 음… 좋은 생각은 아니에요. | worried
-6 | A | Porquê? São tão bonitos. | 왜요? 이렇게 예쁜데. | surprised
-7 | B | Aqui em Portugal são as flores do cemitério. | 여기 포르투갈에선 묘지에 가져가는 꽃이에요. | gentle
+6 | A | Porquê? São tão bonitos. Que beleza! | 왜요? 이렇게 예쁜데요. 너무 아름다워요! | surprised
+7 | B | Aqui em Portugal são as flores do cemitério, para os mortos. | 여기 포르투갈에선 묘지 꽃이에요, 돌아가신 분들께 드리는. | gentle
 8 | A | Do cemitério? **Ainda bem que me disse!** | 묘지요? 말씀해 주셔서 다행이에요! | surprised
 9 | B | A sua amiga ia ficar assustada. | 친구분이 깜짝 놀랐을 거예요. | amused
 10 | A | Ou zangada! Então o que me aconselha? | 아니면 화가 났겠죠! 그럼 뭘 추천하세요? | amused
-11 | B | Girassóis. São alegres e duram muito. | 해바라기요. 밝고 오래가요. | cheerful
+11 | B | Girassóis. Trazem alegria e duram muito. | 해바라기요. 기분이 밝아지고 오래가요. | cheerful
 12 | A | Perfeito. Ela adora amarelo. Quanto custa um ramo? | 완벽해요. 친구가 노란색을 엄청 좋아해요. 한 다발에 얼마예요? | excited
 13 | B | Doze euros. E ponho um laço sem pagar mais. | 12유로예요. 리본은 무료로 달아 드릴게요. | gentle
 14 | A | Obrigad{o|a}! **A senhora salvou a festa.** | 고맙습니다! 파티를 살려 주셨어요. | cheerful

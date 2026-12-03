@@ -2,15 +2,15 @@
 cast: A={name} · B=Inês, 여, 어젯밤 친구 생일 파티에서 처음 본 디자인과 학생
 scene: 파티 다음 날 아침 문자 — 사라진 재킷 이야기로 시작
 1 | B | Bom dia! Sou a Inês, da festa de ontem. **Lembras-te de mim?** | 좋은 아침! 나 이네쉬야, 어제 파티에서. 나 기억나? | cheerful
-2 | A | Claro que sim! Falámos bué na varanda. | 당연하지! 베란다에서 엄청 얘기했잖아. | cheerful
+2 | A | Claro que sim! Contaste-me a história do teu tio na varanda. | 당연하지! 베란다에서 너희 삼촌 얘기 해 줬잖아. | cheerful
 3 | B | Pois. Olha, acho que fiquei com o teu casaco. | 그치. 있잖아, 내가 네 재킷 가져온 것 같아. | flustered
-4 | A | Ah, então estava contigo! Procurei-o por todo o lado. | 아, 너한테 있었구나! 여기저기 다 찾았어. | surprised
+4 | A | Ah, então estava contigo! Procurei-o pelo mundo todo. | 아, 너한테 있었구나! 온 세상을 다 뒤졌어. | surprised
 5 | B | Desculpa. **Se calhar** posso devolvê-lo hoje à tarde? | 미안. 오늘 오후에 돌려줘도 될까? | polite
 6 | A | Pode ser. Onde é que nos encontramos? | 좋아. 어디서 만날까? | neutral
 7 | B | No café ao pé da faculdade, às cinco? | 학교 앞 카페에서, 다섯 시? | neutral
 8 | A | **Combinado.** Obrigad{o|a} por me escreveres. | 그래. 연락해 줘서 고마워. | gentle
 9 | B | **Para ser sincera**… não foi sem querer. | 솔직히 말하면… 실수로 가져간 거 아니야. | shy
-10 | A | **A sério?** Então até às cinco, Inês. | 진짜? 그럼 다섯 시에 봐, 이네쉬. | excited
+10 | A | **A sério?** Então até às cinco. Também tenho algo para te dizer. | 진짜? 그럼 다섯 시에 봐. 나도 할 말 있어. | excited
 expr: Lembras-te de mim? | Pergunta se a outra pessoa ainda se lembra de nós. | 나 기억나?
 expr: Se calhar | Quer dizer "talvez", de forma leve. | 아마, 혹시
 expr: Combinado. | Diz-se quando aceitamos um plano. | 그래, 그렇게 하자.

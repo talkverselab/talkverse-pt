@@ -2,15 +2,15 @@
 cast: A={name} · B=André, 남, 첫 데이트 중인 요리사
 scene: 작은 식당, 첫 데이트 계산 시간 — 앙드레가 주머니를 뒤짐
 1 | B | Pronto, hoje pago eu. Ai… **Não pode ser.** | 자, 오늘은 내가 낼게. 아… 말도 안 돼. | flustered
-2 | A | O que foi? | 왜 그래? | worried
+2 | A | O que foi? Roubaram-te? | 왜 그래? 뭐 도둑맞았어? | worried
 3 | B | Deixei a carteira em casa. **Que vergonha.** | 지갑을 집에 두고 왔어. 창피하다. | flustered
-4 | A | **Não faz mal.** Hoje pago eu. | 괜찮아. 오늘은 내가 낼게. | gentle
+4 | A | **Não faz mal.** Hoje pago eu, não sou ric{o|a} mas chega. | 괜찮아. 오늘은 내가 낼게, 부자는 아니어도 그 정도는 돼. | gentle
 5 | B | Não, fui eu que te convidei! | 아니야, 내가 너 불렀잖아! | sad
 6 | A | Então pagas no próximo jantar. | 그럼 다음 저녁 때 네가 내. | teasing
 7 | B | Próximo jantar? Então há outro? | 다음 저녁? 그럼 또 있는 거야? | surprised
 8 | A | Claro. **Ficas a dever-me um.** | 당연하지. 너 나한테 한 번 빚진 거야. | teasing
 9 | B | Para ser sincero… a carteira está no bolso. | 솔직히 말하면… 지갑 주머니에 있어. | shy
-10 | A | **Estás a gozar?** Mentiste? | 장난해? 거짓말한 거야? | surprised
+10 | A | **Estás a gozar?** Mentiste? Isso é crime! | 장난해? 거짓말한 거야? 그거 범죄야! | surprised
 11 | B | Só queria ter a certeza de que havia segundo encontro. | 두 번째 데이트가 있는지 확인하고 싶었어. | shy
 12 | A | Pronto, então pagas hoje e no próximo. | 좋아, 그럼 오늘도 내고 다음에도 내. | amused
 expr: Não pode ser. | Diz-se quando algo mau e inesperado acontece. | 말도 안 돼.

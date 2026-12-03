@@ -2,11 +2,11 @@
 cast: A={name} · B=Teresa, 여, 포르투에서 일주일 놀러 온 20대
 scene: 리스본 노란 트램 안 — 처음 보는 또래가 길을 물음
 1 | B | Desculpa, este elétrico vai para Belém? | 저기, 미안한데 이 트램 벨렝 가? | polite
-2 | A | Vai, sim. Eu também vou para lá. | 응, 가. 나도 거기 가. | polite
+2 | A | Vai, sim. Eu também vou para lá. Segue-me. | 응, 가. 나도 거기 가. 따라와. | polite
 3 | B | Ainda bem! **Estou um bocado perdida.** | 다행이다! 나 좀 길을 잃었거든. | cheerful
-4 | A | Não és de Lisboa? | 리스본 사람 아니야? | neutral
+4 | A | Não és de Lisboa? Julgava que sim. | 리스본 사람 아니야? 그런 줄 알았는데. | neutral
 5 | B | Sou do Porto. Vim cá por uma semana. | 포르투 사람이야. 일주일 놀러 왔어. | cheerful
-6 | A | Posso mostrar-te a melhor pastelaria de lá. | 거기서 제일 맛있는 빵집 알려 줄 수 있어. | shy
+6 | A | Posso mostrar-te a melhor pastelaria de lá, além dos monumentos. | 기념물 말고 거기서 제일 맛있는 빵집도 보여 줄 수 있어. | shy
 7 | B | A sério? **Era ótimo!** | 진짜? 그럼 너무 좋지! | excited
 8 | A | Então saímos na mesma paragem. | 그럼 같은 정거장에서 내리자. | cheerful
 9 | B | Espera, tens o meu número? Para não me perder outra vez. | 잠깐, 내 번호 있어? 또 길 안 잃게. | teasing

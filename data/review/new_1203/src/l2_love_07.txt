@@ -1,17 +1,17 @@
 === l2_love_07 | L2 | 사진 속 남자에 질투한 애인 — 알고 보니 내 사촌
 cast: A={name} · B=Miguel, 남, 사귄 지 두 달 된 애인
 scene: 밤 문자 — 어제 올린 사진을 보고 미겔이 연달아 메시지를 보냄
-1 | B | Quem é aquele rapaz na tua foto de ontem? | 어제 네 사진에 그 남자 누구야? | annoyed
+1 | B | Quem é aquele gajo na tua foto de ontem? | 어제 네 사진에 그 남자 누구야? | annoyed
 2 | A | Que foto? | 무슨 사진? | surprised
 3 | B | **Sabes muito bem.** A do jardim, com o gelado. | 잘 알잖아. 공원에서 아이스크림 든 거. | annoyed
 4 | A | Ah! **Estás com ciúmes?** | 아! 질투하는 거야? | teasing
 5 | B | Eu? **Nem pensar.** Só estou curioso. | 내가? 말도 안 돼. 그냥 궁금한 거야. | flustered
 6 | A | Curioso, pois. Mandaste três mensagens em dois minutos. | 궁금한 거, 그래. 2분 만에 메시지 세 개 보냈어. | amused
-7 | B | Pronto, está bem. Quem é? | 알았어, 됐어. 누군데? | annoyed
+7 | B | Pronto, está bem. Só quero entender. Quem é? | 알았어, 됐어. 그냥 알고 싶어. 누군데? | annoyed
 8 | A | É o meu primo Rui. Veio do Porto este fim de semana. | 내 사촌 후이야. 이번 주말에 포르투에서 왔어. | amused
 9 | B | O teu primo… **Que figura!** | 네 사촌… 나 완전 망신이네! | flustered
 10 | A | Ele quer conhecer-te. Jantamos os três amanhã? | 걔가 너 보고 싶대. 내일 셋이 저녁 먹을까? | cheerful
-11 | B | Combinado. E desculpa, fui um bocado parvo. | 좋아. 그리고 미안, 내가 좀 바보 같았어. | shy
+11 | B | Combinado. E desculpa, fiquei um bocado louco de ciúmes. | 좋아. 그리고 미안, 질투 때문에 좀 정신 나갔었어. | shy
 12 | A | Um bocado. Mas **até foi giro**. | 좀. 근데 은근 귀여웠어. | gentle
 expr: Sabes muito bem. | Quer dizer que a pessoa já sabe a resposta. | 잘 알잖아.
 expr: Estás com ciúmes? | Pergunta se a pessoa sente ciúmes. | 질투하는 거야?

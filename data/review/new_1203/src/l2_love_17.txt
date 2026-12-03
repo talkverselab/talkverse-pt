@@ -7,10 +7,10 @@ scene: 점심시간 채팅 — 곤살루의 갑작스러운 질문
 4 | A | Espera! **Já sei!** Faz um ano que nos conhecemos! | 잠깐! 알았다! 우리 만난 지 1년 됐어! | flustered
 5 | B | Hum, e o que é que me compraste? | 흠, 그래서 나한테 뭐 사 줬어? | teasing
 6 | A | É surpresa. Logo vês. | 서프라이즈야. 이따 봐. | flustered
-7 | B | Ou seja, não compraste nada. | 그러니까 아무것도 안 샀다는 거네. | annoyed
+7 | B | Já descobri: não compraste nada. | 다 알아냈어. 아무것도 안 샀지. | annoyed
 8 | A | **Dá-me só uma hora.** Por favor. | 딱 한 시간만 줘. 제발. | worried
 9 | B | Calma. Faz um ano amanhã, não hoje. | 진정해. 1년은 내일이야, 오늘 아니고. | amused
-10 | A | **Que susto!** Porque é que me fizeste isto? | 깜짝이야! 나한테 왜 그랬어? | annoyed
+10 | A | **Que susto!** Quase me mataste do coração! | 깜짝이야! 심장 멎는 줄 알았잖아! | annoyed
 11 | B | Para ver a tua cara. Agora tens um dia inteiro. | 네 반응 보려고. 이제 하루 통째로 있네. | teasing
 12 | A | **És mesmo terrível.** Mas gosto de ti. | 너 진짜 못됐다. 근데 좋아해. | gentle
 expr: Estás a brincar comigo. | Quer dizer que não acredito no que ouço. | 장난하는 거지.

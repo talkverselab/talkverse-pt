@@ -4,16 +4,16 @@ scene: 월세 집 보러 간 날 — 세입자 후보와 집주인(존댓말)
 1 | B | Boa tarde! **Faça favor de entrar.** | 안녕하세요! 들어오세요. | polite
 2 | A | Boa tarde. Então este é o apartamento do anúncio? | 안녕하세요. 여기가 광고에 나온 집이죠? | polite
 3 | B | É, sim. Dois quartos, cozinha nova e vista para o rio. | 네, 맞아요. 방 두 개, 새 주방, 그리고 강이 보여요. | cheerful
-4 | A | Que bom! Onde é a vista? Na sala? | 좋네요! 어디서 보여요? 거실에서요? | excited
+4 | A | Que bom! Onde é a vista? Na sala? Da janela? | 좋네요! 경치는 어디서 보여요? 거실에서요? 창문으로요? | excited
 5 | B | Não exatamente… na casa de banho. | 꼭 그렇진 않고요… 화장실에서요. | flustered
 6 | A | Na casa de banho? | 화장실에서요? | surprised
 7 | B | Sim. Sobe-se para cima da banheira e vê-se o rio entre os prédios. | 네. 욕조 위에 올라서면 건물 사이로 강이 보여요. | flustered
 8 | A | Hum… **estou a ver.** Um bocadinho azul, sim. | 음… 보이네요. 파란 게 쪼끔요. | amused
-9 | B | É pequenino, mas é rio! | 작지만, 강은 강이죠! | cheerful
+9 | B | É pequenino, mas é rio! E o chão é todo novo. | 조그맣지만 강은 강이에요! 그리고 바닥은 전부 새거예요. | cheerful
 10 | A | E a renda? Quanto é por mês? | 월세는요? 한 달에 얼마예요? | neutral
-11 | B | Novecentos euros, com a água incluída. | 900유로예요, 수도세 포함이요. | neutral
+11 | B | Novecentos euros, com a água incluída. E há muito espaço. | 900유로요, 수도세 포함이에요. 그리고 공간이 넓어요. | neutral
 12 | A | Novecentos? **É um bocado puxado.** | 900유로요? 좀 부담되네요. | worried
-13 | B | Para si posso fazer oitocentos e cinquenta. | 손님한테는 850유로에 해 드릴 수 있어요. | gentle
+13 | B | Para si posso fazer oitocentos e cinquenta. O prédio está em ótimo estado. | 손님한텐 850유로로 해 드릴 수 있어요. 건물 상태도 아주 좋아요. | gentle
 14 | A | E se eu não usar a vista da banheira, faz oitocentos? | 욕조 전망은 안 쓸 테니 800유로 해 주실래요? | teasing
 15 | B | **Que piada!** Está bem, vou pensar nisso. | 재밌으시네! 알겠어요, 생각해 볼게요. | amused
 expr: Faça favor de entrar. | Forma educada de convidar alguém a entrar. | 들어오세요.

@@ -6,11 +6,11 @@ scene: 함께 사는 집 부엌 — 사흘째 쌓인 설거지
 3 | B | **Ias sempre.** Há três dias que ias. | 맨날 하려던 참이지. 3일째 하려던 참이었어. | annoyed
 4 | A | Ontem cheguei tarde do trabalho. **Não é justo.** | 어제 회사에서 늦게 왔잖아. 그건 불공평해. | annoyed
 5 | B | E eu fiz o jantar todos os dias. | 그리고 나는 매일 저녁 했어. | annoyed
-6 | A | Pronto, **tens toda a razão**. Lavo eu. | 알았어, 네 말이 다 맞아. 내가 할게. | gentle
+6 | A | Pronto, **tens toda a razão**. Lavo eu, que tal? | 알았어, 네 말이 다 맞아. 내가 씻을게, 어때? | gentle
 7 | B | E eu seco. Assim é mais rápido. | 그럼 난 닦을게. 그게 더 빨라. | neutral
-8 | A | Vês? Juntos somos uma boa equipa. | 봐? 우린 같이 하면 좋은 팀이야. | cheerful
+8 | A | Vês? Juntos somos uma equipa contra a loiça. | 봐? 우린 같이 설거지랑 싸우는 팀이야. | cheerful
 9 | B | **Não mudes de assunto.** | 말 돌리지 마. | teasing
-10 | A | Não mudo. Amanhã faço eu o jantar. | 안 돌려. 내일은 내가 저녁 할게. | gentle
+10 | A | Ora, não mudo. Amanhã faço eu o jantar. | 아니거든, 안 돌려. 내일은 내가 저녁 할게. | gentle
 11 | B | Tu? Da última vez, os bombeiros quase vieram. | 너? 지난번엔 소방관 거의 올 뻔했잖아. | teasing
 12 | A | Foi só um bocadinho de fumo. **Exageras sempre!** | 연기 쪼끔이었거든. 넌 맨날 과장해! | flustered
 expr: Ias sempre. | Quer dizer que a pessoa diz sempre isso e não faz. | 맨날 하려던 참이지.

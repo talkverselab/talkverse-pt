@@ -8,14 +8,14 @@ scene: 토요일 벼룩시장 — 옛날 카메라를 흥정하는 손님과 상
 5 | A | Funciona mesmo? Posso experimentar? | 진짜 돼요? 해 봐도 돼요? | polite
 6 | B | Pode. Olhe, carregue aqui. | 그럼요. 보세요, 여기 누르세요. | neutral
 7 | A | Funciona! Está bem, vinte e cinco. | 되네요! 좋아요, 25유로. | cheerful
-8 | B | Quarenta. O meu avô ia ficar triste. | 40유로. 우리 할아버지가 서운해하실 거예요. | sad
+8 | B | Quarenta. É uma peça com história. O meu avô ia ficar triste. | 40유로요. 사연 있는 물건이에요. 우리 할아버지가 슬퍼하실 거예요. | sad
 9 | A | Trinta, e **não se fala mais nisso.** | 30유로, 더는 말 안 하기로 해요. | teasing
 10 | B | Trinta e cinco, e ofereço a capa. | 35유로, 케이스는 덤으로 드릴게요. | neutral
 11 | A | Combinado! **Negócio fechado.** | 좋아요! 거래 성사! | excited
-12 | B | Obrigado. Fez uma boa compra. | 고마워요. 잘 사신 거예요. | cheerful
+12 | B | Obrigado. Fez uma boa compra. Isto é uma obra de arte. | 고맙습니다. 잘 사셨어요. 이건 예술 작품이에요. | cheerful
 13 | A | Espere… o senhor tem outra igual ali na caixa? | 잠깐만요… 저 상자에 똑같은 거 또 있네요? | surprised
 14 | B | Ah, essa… também era do meu avô. | 아, 그건… 그것도 우리 할아버지 거였어요. | flustered
-15 | A | O seu avô tinha muitas máquinas, não? | 할아버지가 카메라가 정말 많으셨나 봐요? | teasing
+15 | A | O seu avô tinha muitas máquinas… ou o senhor está a mentir-me? | 할아버지가 카메라가 많으셨나 봐요… 아니면 저한테 거짓말하시는 거예요? | teasing
 16 | B | Tinha dez. Era um homem com muitos interesses! | 열 대 있었죠. 관심사가 많은 분이셨어요! | amused
 expr: É muito caro. | O preço é alto demais. | 너무 비싸요.
 expr: Está a brincar comigo! | Não pode estar a falar a sério. | 농담하시는 거죠!

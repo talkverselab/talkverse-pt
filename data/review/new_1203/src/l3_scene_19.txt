@@ -5,11 +5,11 @@ scene: 테라스가 있는 동네 카페 — 일자리를 묻는 사람과 사�
 2 | B | Precisamos, sim. Já trabalhou em cafés ou restaurantes? | 네, 구해요. 카페나 식당에서 일해 보셨어요? | neutral
 3 | A | Trabalhei dois anos num café. Sei tirar cafés e servir às mesas. | 카페에서 2년 일했어요. 커피 내리는 거랑 서빙할 줄 알아요. | polite
 4 | B | Muito bem. E línguas? Fala inglês? | 좋아요. 외국어는요? 영어 하세요? | neutral
-5 | A | Falo inglês, um pouco de espanhol, e estou a aprender português. | 영어 하고요, 스페인어 조금, 포르투갈어는 배우고 있어요. | polite
+5 | A | Falo inglês, francês, um pouco de espanhol, e estou a aprender português. | 영어, 프랑스어, 스페인어 조금 하고, 포르투갈어 배우는 중이에요. | polite
 6 | B | O seu português já está muito bom. | 포르투갈어 벌써 아주 잘하시는데요. | gentle
 7 | A | **É muita simpatia sua.** Ainda faço muitos erros. | 좋게 봐 주셔서 감사해요. 아직 실수 많이 해요. | shy
 8 | B | E pode começar quando? | 언제부터 일할 수 있어요? | neutral
-9 | A | Na próxima semana, se der jeito. | 다음 주부터요, 괜찮으시다면요. | polite
+9 | A | Na próxima semana, se der jeito. Deixo-lhe o meu contacto. | 괜찮으시면 다음 주부터요. 제 연락처 남겨 드릴게요. | polite
 10 | B | E agora? Hoje? | 지금은요? 오늘? | neutral
 11 | A | Agora? **Como assim?** | 지금이요? 무슨 말씀이세요? | surprised
 12 | B | Olhe para a esplanada. Está cheia, e o meu empregado faltou. | 테라스 좀 보세요. 꽉 찼는데 직원이 안 나왔어요. | worried

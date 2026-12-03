@@ -5,8 +5,8 @@ scene: 엔히크의 집 거실 — 엔히크가 작은 상자를 꺼냄
 2 | A | Outra surpresa? Ainda não é o meu aniversário. | 또 서프라이즈? 아직 내 생일 아닌데. | amused
 3 | B | **Faz o que te digo.** Pronto, abre. | 하라는 대로 해. 됐어, 떠. | teasing
 4 | A | Uma chave? De quê? | 열쇠? 무슨 열쇠야? | surprised
-5 | B | Da minha casa. Assim já não esperas à porta. | 우리 집 열쇠. 이제 문 앞에서 안 기다려도 돼. | gentle
-6 | A | Henrique… isto é sério. | 엔히크… 이거 진지한 거잖아. | surprised
+5 | B | Da minha casa. Assim tens a tua própria chave e não esperas à porta. | 우리 집 열쇠. 이제 네 열쇠가 있으니 문 앞에서 안 기다려도 돼. | gentle
+6 | A | Henrique… isto torna tudo sério. | 엔히크… 이거 진짜 진지해지는 거잖아. | surprised
 7 | B | Eu sei. Estás sempre cá em casa, **de qualquer maneira**. | 알아. 어차피 너 맨날 우리 집에 있잖아. | amused
 8 | A | **Isso é verdade.** Mas e o Zé? | 그건 맞아. 근데 제는? | worried
 9 | B | O Zé já sabe. Até ficou contente. | 제는 벌써 알아. 오히려 좋아하더라. | cheerful

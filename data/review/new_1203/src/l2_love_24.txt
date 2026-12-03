@@ -1,13 +1,13 @@
 === l2_love_24 | L2 | 비 오는 날 우산을 씌워 준 동료 — 사는 곳은 정반대
 cast: A={name} · B=Nuno, 남, 같은 사무실 옆자리 동료
 scene: 퇴근길 회사 앞 — 갑자기 쏟아지는 비
-1 | B | Está a chover bué! Não trouxeste guarda-chuva? | 비 엄청 온다! 우산 안 가져왔어? | surprised
-2 | A | Não. De manhã estava sol. | 아니. 아침엔 해가 쨍쨍했어. | sad
+1 | B | Está a cair uma chuva enorme! Não trouxeste guarda-chuva? | 비 엄청 온다! 우산 안 가져왔어? | surprised
+2 | A | Não. De manhã o sol apareceu e enganou-me. | 아니. 아침에 해가 떠서 속았어. | sad
 3 | B | **Anda cá**, cabemos os dois. | 이리 와, 둘이 들어갈 수 있어. | gentle
 4 | A | **Tens a certeza?** Vais ficar molhado. | 확실해? 너 젖을 거야. | worried
 5 | B | **Não faz mal.** Para onde vais? | 괜찮아. 어디 가? | gentle
 6 | A | Para a estação. Fica a dez minutos. | 역. 10분 거리야. | neutral
-7 | B | Que coincidência. Eu também. | 우연이네. 나도야. | amused
+7 | B | Que coincidência. Eu também. Afinal, as coincidências existem. | 우연이네. 나도야. 우연이란 게 있긴 하네. | amused
 8 | A | A sério? Tu não moras do outro lado? | 진짜? 너 반대편에 살지 않아? | surprised
 9 | B | Moro. **Apanhaste-me.** | 응. 들켰네. | flustered
 10 | A | Então porque é que vens comigo? | 그럼 왜 나랑 같이 가? | teasing

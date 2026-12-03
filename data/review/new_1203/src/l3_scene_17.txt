@@ -1,12 +1,12 @@
 === l3_scene_17 | L3 | 탕비실 케이크를 먹었는데 팀장님 깜짝 생일 케이크였음
 cast: A={name} · B=Rui, 남, 같은 팀 동료, 20대
 scene: 사무실 탕비실 — 또래 직장 동료 사이(반말)
-1 | A | Rui, há um bolo na cozinha. Posso comer uma fatia? | 후이, 탕비실에 케이크 있던데. 한 조각 먹어도 돼? | cheerful
+1 | A | Rui, há um bolo na cozinha do escritório. Posso comer uma fatia? | 후이, 사무실 탕비실에 케이크 있던데. 한 조각 먹어도 돼? | cheerful
 2 | B | Um bolo de chocolate, com velas? | 초콜릿 케이크, 초 꽂힌 거? | surprised
 3 | A | Esse. Aliás, **já comi.** Estava ótimo. | 그거. 사실 벌써 먹었어. 진짜 맛있더라. | cheerful
 4 | B | **Estás a brincar!** É para os anos da chefe! | 농담이지! 그거 팀장님 생일 케이크야! | surprised
-5 | A | Para os anos da chefe? Ninguém me disse nada! | 팀장님 생일? 아무도 말 안 해 줬는데! | flustered
-6 | B | Era surpresa. A festa é daqui a dez minutos. | 깜짝 파티였거든. 10분 뒤에 시작해. | worried
+5 | A | Para os anos da chefe? Ninguém me disse nada! Que cena! | 팀장님 생일? 아무도 말 안 해 줬어! 이게 무슨 일이야! | flustered
+6 | B | Era surpresa. A festa é daqui a dez minutos, no final da reunião. | 깜짝 파티였어. 10분 뒤에 회의 끝나고 해. | worried
 7 | A | Ai… comi uma fatia grande. **E agora?** | 아… 큰 조각으로 먹었는데. 이제 어떡해? | worried
 8 | B | Calma. Viramos o bolo para o outro lado. | 진정해. 케이크를 반대쪽으로 돌려 놓자. | gentle
 9 | A | E ela não vai reparar? | 팀장님이 눈치 못 챌까? | worried

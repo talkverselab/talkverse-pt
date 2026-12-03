@@ -1,7 +1,7 @@
 === l2_love_21 | L2 | 썸 상대가 보내 준 플레이리스트 — 세 번째 곡은 우리 첫 만남 노래
 cast: A={name} · B=Filipa, 여, 카페에서 처음 만난 음악 좋아하는 대학생
 scene: 저녁 채팅 — 필리빠가 만든 플레이리스트 링크가 도착
-1 | B | Fiz-te uma playlist. Já te mandei o link. | 너 위해서 플레이리스트 만들었어. 링크 보냈어. | shy
+1 | B | Criei uma playlist só para ti. Já te mandei o link. | 너 위해서 플레이리스트 만들었어. 링크 보냈어. | shy
 2 | A | Para mim? **Que querida!** | 나한테? 너무 다정하다! | excited
 3 | B | Ouve pela ordem, tá? Não saltes nenhuma. | 순서대로 들어, 알았지? 하나도 건너뛰지 마. | teasing
 4 | A | Está bem. Estou a ouvir a primeira. É bué calma. | 알았어. 첫 곡 듣는 중. 엄청 잔잔하다. | gentle
@@ -9,7 +9,7 @@ scene: 저녁 채팅 — 필리빠가 만든 플레이리스트 링크가 도착
 6 | A | Espera… é a música do nosso primeiro café! | 잠깐… 우리 첫 커피 때 나온 노래잖아! | surprised
 7 | B | **Lembras-te?** Achei que não te ias lembrar. | 기억해? 기억 못 할 줄 알았어. | surprised
 8 | A | Claro que me lembro. Cantaste o refrão baixinho. | 당연히 기억하지. 너 후렴 작게 따라 불렀잖아. | gentle
-9 | B | **Ai, não!** Ouviste? | 아, 안 돼! 들었어? | flustered
+9 | B | **Ai, não!** Ouviste? Não tem graça nenhuma! | 아, 안 돼! 들었어? 하나도 안 웃겨! | flustered
 10 | A | Ouvi. E a última música, qual é? | 들었지. 그럼 마지막 곡은 뭐야? | teasing
 11 | B | **É segredo.** Ouve até ao fim e depois liga-me. | 비밀이야. 끝까지 듣고 전화해. | shy
 12 | A | **Já estou a ligar.** | 벌써 전화 거는 중이야. | excited

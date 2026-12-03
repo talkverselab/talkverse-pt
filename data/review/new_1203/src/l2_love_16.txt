@@ -1,10 +1,10 @@
 === l2_love_16 | L2 | 동네 축제에서 서 있기만 하던 나를 끌고 나간 사람
 cast: A={name} · B=Matilde, 여, 친구의 친구, 춤 좋아하는 간호학과 학생
 scene: 6월 동네 축제 광장 — 음악이 나오는데 A 는 구석에 서 있음
-1 | B | Estás aí parad{o|a} há meia hora. Não danças? | 30분째 거기 서 있네. 춤 안 춰? | teasing
-2 | A | Eu? **Tenho dois pés esquerdos.** | 나? 나 완전 몸치야. | flustered
-3 | B | Toda a gente tem. Anda, é só uma música. | 다 그래. 와, 딱 한 곡이야. | cheerful
-4 | A | **Não sei não.** Vou passar vergonha. | 글쎄. 망신당할 거야. | worried
+1 | B | Estás aí parad{o|a} há meia hora. Não danças? Pareces um padre. | 30분째 거기 서 있네. 춤 안 춰? 무슨 신부님 같아. | teasing
+2 | A | Eu? **Tenho dois pés esquerdos.** Desde que nasci. | 나? 나 완전 몸치야. 태어날 때부터. | flustered
+3 | B | Toda a gente tem. Anda, pega na minha mão. | 다 그래. 와, 내 손 잡아. | cheerful
+4 | A | **Não sei não.** Vou passar vergonha. Não me obrigues! | 글쎄. 망신당할 거야. 억지로 시키지 마! | worried
 5 | B | Então passamos vergonha os dois. **Despacha-te!** | 그럼 둘이 같이 망신당하자. 빨리! | cheerful
 6 | A | Pronto… Ai, desculpa! Pisei-te o pé. | 알았어… 아, 미안! 네 발 밟았어. | flustered
 7 | B | **Não faz mal.** Olha para mim, não para os pés. | 괜찮아. 발 말고 나를 봐. | gentle

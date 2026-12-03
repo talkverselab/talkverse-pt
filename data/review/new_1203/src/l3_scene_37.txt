@@ -5,14 +5,14 @@ scene: 포르투갈어 어학원 접수처 — 등록하러 온 사람과 직원
 2 | B | Bom dia. Muito bem. **Há quanto tempo está em Lisboa?** | 안녕하세요. 좋아요. 리스본에 오신 지 얼마나 됐어요? | gentle
 3 | A | Há seis meses. Vim trabalhar para uma empresa daqui. | 6개월이요. 여기 회사에 일하러 왔어요. | polite
 4 | B | E o que faz nos tempos livres? | 쉴 때는 뭐 하세요? | neutral
-5 | A | Ando de bicicleta, vou ao mercado e às vezes vejo futebol no café. | 자전거 타고, 시장 가고, 가끔 카페에서 축구 봐요. | cheerful
+5 | A | Ando de bicicleta, vou ao mercado e às vezes vejo os jogos de futebol no café. | 자전거 타고, 시장 가고, 가끔 카페에서 축구 경기 봐요. | cheerful
 6 | B | Futebol no café! É uma boa escola. | 카페에서 축구라! 좋은 학교죠. | amused
 7 | A | É verdade. Aprendi muitas palavras… algumas não posso repetir aqui. | 맞아요. 단어 많이 배웠어요… 몇 개는 여기서 말 못 하지만요. | teasing
 8 | B | **Imagino bem.** E qual é o seu prato português preferido? | 짐작이 가네요. 그럼 제일 좋아하는 포르투갈 음식은요? | amused
 9 | A | Bacalhau com natas. Mas o arroz de pato também é muito bom. | 바칼라우 콩 나타스요. 근데 오리고기 밥도 정말 맛있어요. | cheerful
 10 | B | Pronto. **Já tenho a minha resposta.** | 됐어요. 이제 답이 나왔네요. | cheerful
 11 | A | Resposta? Mas ainda não me inscrevi. | 답이요? 아직 등록도 안 했는데요. | surprised
-12 | B | Esta conversa era o teste de nível. | 이 대화가 레벨 테스트였어요. | teasing
+12 | B | Estivemos a conversar: era o teste de nível. | 방금 나눈 대화가 레벨 테스트였어요. | teasing
 13 | A | O teste? **Ninguém me avisou!** | 테스트요? 아무도 말 안 해 줬는데요! | surprised
 14 | B | É melhor assim, sem nervos. E o curso de principiantes não é para si. | 이게 나아요, 긴장 안 하니까. 그리고 초급반은 안 맞으세요. | gentle
 15 | A | Não? Então qual é? | 아니에요? 그럼 어디요? | worried

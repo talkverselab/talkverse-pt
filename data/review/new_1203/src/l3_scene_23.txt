@@ -2,9 +2,9 @@
 cast: A={name} · B=Francisco, 남, 동네 주민, 60대
 scene: 알파마 골목 — 길을 묻는 여행자와 처음 보는 동네 어른(존댓말)
 1 | A | Desculpe, **pode ajudar-me?** Estou à procura do miradouro. | 실례합니다, 좀 도와주시겠어요? 전망대를 찾고 있어요. | polite
-2 | B | O miradouro? É fácil. Sobe esta rua até ao fim. | 전망대요? 쉬워요. 이 길을 끝까지 올라가세요. | gentle
+2 | B | O miradouro? É fácil. Segue esta rua sempre a subir até ao fim. | 전망대요? 쉬워요. 이 길 따라 끝까지 쭉 올라가세요. | gentle
 3 | A | Até ao fim. E depois? | 끝까지요. 그다음엔요? | polite
-4 | B | Depois vira à direita, passa a igreja e desce umas escadas. | 그다음 오른쪽으로 돌아서 성당 지나서 계단을 내려가세요. | neutral
+4 | B | Depois vira à direita, passa a igreja de Santo António e desce umas escadas. | 그다음 오른쪽으로 돌아서 산투 안토니우 성당을 지나 계단을 내려가요. | neutral
 5 | A | Subo, viro, passo a igreja, desço… E fica longe? | 올라가서, 돌고, 성당 지나서, 내려가고… 멀어요? | worried
 6 | B | Uns vinte minutos. Mas espere… deixe-me ver o seu mapa. | 한 20분이요. 근데 잠깐만요… 지도 좀 볼게요. | neutral
 7 | A | Aqui está. Quero ir a este ponto azul. | 여기요. 이 파란 점으로 가고 싶어요. | polite

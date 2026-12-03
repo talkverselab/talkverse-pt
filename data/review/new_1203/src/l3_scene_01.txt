@@ -4,16 +4,16 @@ scene: 리스본 동네 카페 카운터 — 아침 주문, 손님과 직원 사
 1 | B | Bom dia! **O que vai ser?** | 안녕하세요! 뭐로 드릴까요? | cheerful
 2 | A | Bom dia. Queria um galão e uma torrada, se faz favor. | 안녕하세요. 갈랑 하나랑 토스트 하나 주세요. | polite
 3 | B | Para comer aqui ou para levar? | 드시고 가세요, 가져가세요? | neutral
-4 | A | Para comer aqui. Posso sentar-me lá fora? | 여기서 먹을게요. 밖에 앉아도 돼요? | polite
+4 | A | Para comer aqui. Posso sentar-me lá fora, ao pé da janela? | 여기서 먹을게요. 밖에 창가 쪽에 앉아도 돼요? | polite
 5 | B | **Claro que sim.** Eu levo-lhe tudo à mesa. | 물론이죠. 제가 테이블로 다 갖다 드릴게요. | gentle
 6 | A | Obrigad{o|a}. Quanto é? | 고맙습니다. 얼마예요? | polite
 7 | B | Ah, já está pago. | 아, 이미 계산됐어요. | amused
 8 | A | Pago? Como assim? Ainda não paguei nada. | 계산됐다고요? 무슨 말이에요? 저 아직 아무것도 안 냈는데요. | surprised
-9 | B | O senhor da mesa do canto pagou. Disse que é seu vizinho. | 구석 테이블 아저씨가 내셨어요. 이웃이라고 하시던데요. | teasing
-10 | A | O senhor Manuel? **Não acredito!** Ele nunca fala comigo. | 마누엘 아저씨요? 말도 안 돼요! 저한테 말 한 번 안 거시는데. | surprised
-11 | B | Pois, mas hoje disse que a sua música à noite é muito boa. | 그러게요, 근데 오늘은 밤마다 들리는 음악이 아주 좋대요. | teasing
+9 | B | O senhor da mesa do canto, o do jornal, pagou. Disse que é seu vizinho. | 구석 테이블에서 신문 보시는 아저씨가 내셨어요. 이웃이라고 하시던데요. | teasing
+10 | A | O senhor Manuel? **Não acredito!** Ele costuma passar por mim sem dizer nada. | 마누엘 아저씨요? 말도 안 돼요! 평소엔 저한테 아무 말 없이 지나가시는데. | surprised
+11 | B | Pois, mas hoje disse que fuma um cigarro à janela e ouve a sua música todas as noites. | 그러게요, 근데 오늘은 밤마다 창가에서 담배 피우면서 손님 음악을 들으신대요. | teasing
 12 | A | Ai, ele ouve tudo? **Que vergonha!** | 아, 다 들리신대요? 창피해라! | flustered
-13 | B | Ouve, sim. Mas parece que gosta. | 네, 다 들리신대요. 근데 좋아하시는 것 같아요. | amused
+13 | B | Ouve, sim. Mas parece que gosta. Diz que é a melhor companhia. | 네, 다 들리신대요. 근데 좋아하시는 것 같아요. 제일 좋은 말동무래요. | amused
 14 | A | Então vou lá agradecer. E baixar o volume hoje à noite! | 그럼 가서 고맙다고 해야겠네요. 그리고 오늘 밤엔 소리 좀 줄여야지! | cheerful
 expr: O que vai ser? | Pergunta do empregado para saber o que o cliente quer. | 뭐로 드릴까요?
 expr: Claro que sim. | Quer dizer "sim, sem problema nenhum". | 물론이죠.

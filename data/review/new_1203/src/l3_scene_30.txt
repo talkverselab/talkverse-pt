@@ -7,7 +7,7 @@ scene: 동네 셀프 빨래방 — 처음 보는 할머니와(존댓말)
 4 | B | Ai! As camisas brancas ficaram cor-de-rosa! | 어머! 흰 셔츠가 분홍색이 됐네요! | surprised
 5 | A | Pois ficaram. Não sei porquê. | 그러니까요. 왜 그런지 모르겠어요. | sad
 6 | B | Deixe-me ver… **está aqui o culpado!** Uma meia vermelha. | 어디 봐요… 범인이 여기 있네요! 빨간 양말 하나. | amused
-7 | A | A minha meia da sorte! **Traiu-me.** | 제 행운의 양말이! 저를 배신했네요. | annoyed
+7 | A | A minha meia da sorte! **Traiu-me.** Nunca lhe vou perdoar. | 내 행운의 양말이! 날 배신했어요. 절대 용서 못 해. | annoyed
 8 | B | **Acontece a toda a gente**, até a mim. | 누구나 그래요, 나도 그랬어요. | gentle
 9 | A | E agora? As camisas estão perdidas? | 이제 어떡해요? 셔츠 다 버린 거예요? | worried
 10 | B | Não. Lave outra vez com água quente e um pouco de lixívia. | 아니요. 뜨거운 물에 표백제 조금 넣고 다시 빠세요. | gentle

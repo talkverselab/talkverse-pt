@@ -2,10 +2,10 @@
 cast: A={name} · B=Luís, 남, 은행 창구 직원, 40대
 scene: 동네 은행 상담 창구 — 계좌를 여는 손님과 직원(존댓말)
 1 | B | Bom dia. **Faça favor de se sentar.** | 안녕하세요. 앉으세요. | polite
-2 | A | Bom dia. Queria abrir uma conta. | 안녕하세요. 계좌를 열고 싶어요. | polite
+2 | A | Bom dia. Queria abrir uma conta neste banco. | 안녕하세요. 이 은행에서 계좌를 하나 만들고 싶어요. | polite
 3 | B | Com certeza. Trouxe o passaporte e o número de contribuinte? | 네. 여권이랑 납세자 번호 가져오셨어요? | neutral
 4 | A | Trouxe. Estão aqui os dois. | 네. 여기 둘 다 있어요. | polite
-5 | B | Ótimo. Agora preciso de um comprovativo de morada. | 좋아요. 이제 주소 증명 서류가 필요해요. | neutral
+5 | B | Ótimo. Agora é necessário um comprovativo de morada. | 좋아요. 이제 주소 증명 서류가 필요해요. | neutral
 6 | A | Trouxe isto: uma fotografia da porta da minha casa. | 이거 가져왔어요. 우리 집 현관문 사진이요. | cheerful
 7 | B | Uma fotografia da porta? | 현관문 사진이요? | surprised
 8 | A | Sim! Olhe, até se vê o número. | 네! 보세요, 번지수도 보여요. | cheerful

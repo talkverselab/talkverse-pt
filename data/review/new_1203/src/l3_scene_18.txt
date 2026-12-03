@@ -6,8 +6,8 @@ scene: 동네 카페 앞에서 우연히 만난 친구 사이(반말)
 3 | B | É. Vem às nove. | 응. 아홉 시에 와. | cheerful
 4 | A | Às nove da noite? Levo uma garrafa de vinho. | 밤 아홉 시? 와인 한 병 가져갈게. | cheerful
 5 | B | Não, às nove da manhã. E traz roupa velha. | 아니, 아침 아홉 시. 그리고 헌 옷 입고 와. | teasing
-6 | A | Roupa velha? Que tipo de festa é essa? | 헌 옷? 무슨 파티가 그래? | surprised
-7 | B | Bem… ainda tenho trinta caixas para levar para o terceiro andar. | 그게… 아직 상자 서른 개를 3층까지 옮겨야 하거든. | shy
+6 | A | Roupa velha? Que espécie de festa é essa? | 헌 옷? 그게 무슨 파티야? | surprised
+7 | B | Bem… ainda tenho trinta caixas para levar ao terceiro andar. Algumas pesam como pedras. | 음… 아직 3층으로 옮길 상자가 서른 개 있어. 몇 개는 돌처럼 무거워. | shy
 8 | A | **Já estou a perceber.** Não é uma festa, é uma mudança! | 이제 알겠다. 파티가 아니라 이사구나! | annoyed
 9 | B | É uma festa com caixas! No fim há pizza e cerveja. | 상자 있는 파티야! 끝나면 피자랑 맥주도 있어. | cheerful
 10 | A | E o prédio tem elevador? | 건물에 엘리베이터는 있어? | worried

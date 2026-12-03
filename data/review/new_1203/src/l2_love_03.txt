@@ -4,9 +4,9 @@ scene: 영화 시작 10분 전 문자 — 늘 늦는 A 와 기다리는(?) 마�
 1 | B | Onde é que estás? O filme começa daqui a dez minutos. | 어디야? 영화 10분 뒤에 시작해. | annoyed
 2 | A | **Estou quase a chegar!** Juro. | 거의 다 왔어! 진짜야. | flustered
 3 | B | Disseste o mesmo há vinte minutos. | 20분 전에도 똑같이 말했잖아. | annoyed
-4 | A | O metro parou. **Não foi culpa minha.** | 지하철이 멈췄어. 내 잘못 아니야. | worried
-5 | B | **Outra vez?** O metro gosta muito de ti. | 또? 지하철이 너 엄청 좋아하나 보다. | teasing
-6 | A | Vá lá, não fiques chateada. Compro as pipocas. | 에이, 화내지 마. 팝콘 내가 살게. | gentle
+4 | A | O metro parou por falta de luz. **Não foi culpa minha.** | 지하철이 정전으로 멈췄어. 내 잘못 아니야. | worried
+5 | B | **Outra vez?** O metro deve amar-te. | 또? 지하철이 널 사랑하나 보다. | teasing
+6 | A | Vá lá, fica calma. Compro as pipocas. | 에이, 진정해. 팝콘 내가 살게. | gentle
 7 | B | Hum… pipocas grandes? | 흠… 큰 걸로? | amused
 8 | A | **Fechado.** Já estou na rua do cinema. | 콜. 벌써 극장 앞 길이야. | cheerful
 9 | B | Espera. Que rua? Eu ainda estou em casa. | 잠깐. 무슨 길? 나 아직 집인데. | flustered

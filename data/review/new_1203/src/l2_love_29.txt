@@ -10,9 +10,9 @@ scene: 첫 데이트 다음 날 채팅 — 베라가 먼저 다음 약속을 잡
 7 | B | Surpresa. Só te digo isto: traz sapatilhas. | 비밀. 하나만 말해 줄게, 운동화 신고 와. | teasing
 8 | A | Sapatilhas? **Não me digas** que é para correr! | 운동화? 설마 달리기 하는 거 아니지! | worried
 9 | B | Quase. Vamos andar de bicicleta junto ao rio. | 비슷해. 강 따라 자전거 탈 거야. | cheerful
-10 | A | Eu não ando de bicicleta há dez anos! | 나 자전거 안 탄 지 10년 됐어! | worried
+10 | A | Eu não ando de bicicleta há dez anos! Na minha idade… | 나 자전거 안 탄 지 10년 됐어! 내 나이에… | worried
 11 | B | **Não há problema.** Vou ao teu lado o tempo todo. | 문제없어. 내가 내내 옆에서 같이 갈게. | gentle
-12 | A | Pronto, convenceste-me. | 알았어, 넘어갔어. | shy
+12 | A | Pronto, convenceste-me. Deseja-me sorte! | 알았어, 넘어갔어. 행운을 빌어 줘! | shy
 expr: Passou tão depressa. | Quer dizer que o tempo voou. | 시간 엄청 빨리 갔어.
 expr: Já tenho saudades. | Quer dizer que já sinto falta da pessoa. | 벌써 보고 싶어.
 expr: escolho eu | Quer dizer que agora a escolha é minha. | 내가 고를래

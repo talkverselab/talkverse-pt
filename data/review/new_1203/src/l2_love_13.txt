@@ -4,10 +4,10 @@ scene: 저녁 문자 — 열이 나서 약속을 취소하는 A
 1 | A | Marta, desculpa. Hoje não posso ir ao jantar. | 마르따, 미안. 오늘 저녁 못 가. | sad
 2 | B | O que é que aconteceu? | 무슨 일 있어? | worried
 3 | A | **Estou com febre** e dói-me tudo. | 열 나고 온몸이 아파. | sad
-4 | B | Coitadinh{o|a}! Já tomaste alguma coisa? | 아이고! 약은 먹었어? | worried
-5 | A | Só chá. Não te preocupes, **fica para a próxima**. | 차만. 걱정 마, 다음에 하자. | gentle
-6 | B | Está bem. **As melhoras!** | 알았어. 빨리 나아! | gentle
-7 | A | Obrigad{o|a}. Vou dormir um bocado. | 고마워. 좀 잘게. | sad
+4 | B | Coitadinh{o|a}! Já foste ao médico? | 아이고! 병원은 갔어? | worried
+5 | A | Não, só bebi chá. Não te preocupes, **fica para a próxima**. | 아니, 차만 마셨어. 걱정 마, 다음에 하자. | gentle
+6 | B | Está bem. Força! **As melhoras!** | 알았어. 힘내! 빨리 나아! | gentle
+7 | A | Obrigad{o|a}. Vou deitar-me um bocado. | 고마워. 좀 누워 있을게. | sad
 8 | B | Antes disso… abre a porta. | 그 전에… 문 열어. | teasing
 9 | A | **O quê?** Estás aqui? | 뭐? 여기 와 있어? | surprised
 10 | B | Trouxe a sopa da minha avó. **Cura tudo.** | 우리 할머니 수프 가져왔어. 이거면 다 나아. | gentle

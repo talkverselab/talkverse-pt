@@ -5,14 +5,14 @@ scene: 리스본 기차역 매표소 — 신트라행 표를 사는 손님과 �
 2 | B | Com certeza. O comboio sai daqui a três minutos. | 네. 기차는 3분 뒤에 출발해요. | neutral
 3 | A | Três minutos? **Ai, meu Deus!** A minha amiga ainda não chegou. | 3분이요? 어머나! 제 친구가 아직 안 왔는데요. | worried
 4 | B | O próximo é daqui a vinte minutos. Querem esse? | 다음 건 20분 뒤예요. 그걸로 하실래요? | gentle
-5 | A | Espere, ela está a ligar-me… | 잠깐만요, 친구한테서 전화가 와요… | flustered
+5 | A | Espere, ela está a telefonar-me… | 잠깐만요, 친구가 전화하네요… | flustered
 6 | B | **Esteja à vontade.** | 편하게 받으세요. | polite
 7 | A | Ela diz que já está dentro do comboio! | 친구가 벌써 기차 안이래요! | surprised
 8 | B | Então quem está atrasad{o|a} é {o senhor|a senhora}. | 그럼 늦은 건 손님이시네요. | amused
-9 | A | Pois é! E ela ainda não tem bilhete. | 그러게요! 게다가 친구는 아직 표도 없어요. | flustered
+9 | A | Pois é! E ela vai viajar sem bilhete. | 그러니까요! 근데 걔는 표도 없이 가고 있어요. | flustered
 10 | B | Aqui estão os dois. São oito euros e oitenta. | 여기 두 장이요. 8유로 80센트입니다. | neutral
 11 | A | Posso pagar com cartão? **Estou mesmo à rasca!** | 카드로 돼요? 지금 진짜 급해요! | worried
-12 | B | Pode. Pronto, já está. Linha dois, à esquerda. | 네. 자, 됐습니다. 2번 선, 왼쪽이에요. | neutral
+12 | B | Pode. Pronto, já está. Linha dois, à esquerda, depois do balcão de informações. | 네. 자, 됐습니다. 2번 선, 왼쪽이에요, 안내 데스크 지나서요. | neutral
 13 | A | Obrigad{o|a}! **Até à próxima!** | 고맙습니다! 다음에 또 봬요! | cheerful
 14 | B | Corra! E diga à sua amiga que da próxima vez compra ela. | 뛰세요! 그리고 친구분한테 다음엔 친구분이 사라고 하세요. | teasing
 expr: Ai, meu Deus! | Diz-se quando algo nos assusta ou preocupa. | 어머나!

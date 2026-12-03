@@ -4,17 +4,17 @@ scene: 오후의 동네 빵집 — 단골 아닌 손님과 주인 사이(존댓�
 1 | A | Boa tarde! Ainda há pão? | 안녕하세요! 아직 빵 있어요? | polite
 2 | B | Há, sim. **Diga, faz favor.** | 있어요. 말씀하세요. | polite
 3 | A | Queria seis papo-secos e um pão de forma. | 파푸세쿠 여섯 개랑 식빵 하나 주세요. | polite
-4 | B | Dezasseis? Vai fazer uma festa? | 열여섯 개요? 파티라도 하세요? | surprised
-5 | A | Não, não! Seis. Só seis. | 아니요, 아니요! 여섯 개요. 딱 여섯 개. | flustered
-6 | B | Ah, **peço desculpa.** Já tinha posto dez no saco. | 아, 죄송해요. 벌써 열 개나 봉지에 넣었네. | amused
+4 | B | Dezasseis? Vai preparar uma festa? | 열여섯 개요? 파티 준비하세요? | surprised
+5 | A | Não, não! Seis. Só seis. Sou uma pessoa simples. | 아니, 아니에요! 여섯 개요. 딱 여섯 개. 전 소박한 사람이에요. | flustered
+6 | B | Ah, **peço desculpa.** Já tinha colocado dez no saco. | 아, 죄송해요. 벌써 봉지에 열 개 넣어 버렸네요. | amused
 7 | A | Não faz mal. Vivo sozinh{o|a}, não consigo comer tanto pão. | 괜찮아요. 혼자 살아서 빵을 그렇게 많이 못 먹어요. | amused
-8 | B | Pois, mas o pão daqui desaparece depressa. | 그렇겠죠, 근데 우리 빵은 금방 없어져요. | teasing
+8 | B | Pois, mas seis nunca são suficientes. O pão daqui desaparece depressa. | 그래도 여섯 개로는 절대 모자라요. 여기 빵은 금방 없어지거든요. | teasing
 9 | A | Isso é verdade. Ontem comi três ao pequeno-almoço. | 그건 맞아요. 어제 아침에 세 개 먹었거든요. | amused
 10 | B | Então leve oito. **Fica para amanhã.** | 그럼 여덟 개 가져가세요. 남은 건 내일 드시면 되죠. | teasing
 11 | A | Está bem, oito. Quanto é tudo? | 알겠어요, 여덟 개요. 다 해서 얼마예요? | cheerful
 12 | B | São três euros e vinte. | 3유로 20센트예요. | neutral
 13 | A | Aqui tem. E o pão de forma é de hoje? | 여기 있어요. 그리고 식빵은 오늘 거예요? | polite
-14 | B | **Saiu agora mesmo do forno.** Ainda está quente. | 방금 오븐에서 나왔어요. 아직 따끈해요. | cheerful
+14 | B | **Saiu agora mesmo do forno.** Ainda está quente. Infelizmente para a sua dieta! | 방금 오븐에서 나왔어요. 아직 따뜻해요. 다이어트에는 안됐지만요! | cheerful
 expr: Diga, faz favor. | O empregado pede ao cliente para dizer o que quer. | 말씀하세요.
 expr: peço desculpa. | Forma educada de pedir perdão. | 죄송해요.
 expr: Fica para amanhã. | Guarda-se e usa-se no dia seguinte. | 내일 먹으면 되죠.

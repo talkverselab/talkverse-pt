@@ -4,11 +4,11 @@ scene: 쇼핑몰 세 번째 가게 앞 — 다리 아픈 A 와 신난 소피아
 1 | B | Só mais uma loja, prometo! | 가게 하나만 더, 약속해! | excited
 2 | A | Disseste isso há três lojas. **Já não posso mais.** | 세 가게 전에도 그 말 했어. 나 더는 못 하겠어. | annoyed
 3 | B | Vá lá, é só ver umas calças. | 에이, 바지 좀 보기만 하는 거야. | teasing
-4 | A | Sofia, **estou de rastos**. | 소피아, 나 완전 녹초야. | sad
+4 | A | Sofia, **estou de rastos**. Preciso de ar. | 소피아, 나 완전 녹초야. 바람 좀 쐬어야겠어. | sad
 5 | B | Coitadinh{o|a}. Senta-te ali, eu sou rápida. | 불쌍해라. 저기 앉아 있어, 나 금방 해. | gentle
 6 | A | Rápida como da última vez? Uma hora? | 저번처럼 금방? 한 시간? | teasing
-7 | B | **Isso foi diferente!** Eram sapatos. | 그건 달랐지! 신발이었잖아. | flustered
-8 | A | Pronto. Espero aqui com os teus sacos. | 알았어. 여기서 네 쇼핑백 들고 기다릴게. | neutral
+7 | B | **Isso foi diferente!** Eram sapatos para a minha prima, que vai casar. | 그건 달랐지! 결혼하는 사촌 언니 신발이었잖아. | flustered
+8 | A | Pronto. Espero aqui com os teus sacos enquanto vais. | 알았어. 너 갔다 올 동안 여기서 쇼핑백 들고 기다릴게. | neutral
 9 | B | Já está! E olha… isto é para ti. | 다 됐어! 그리고 봐… 이거 네 거야. | shy
 10 | A | Para mim? Uma camisola? | 나한테? 스웨터? | surprised
 11 | B | Andava à procura dela desde manhã. **Valeu a pena**, não valeu? | 아침부터 이거 찾고 있었어. 보람 있었지, 그치? | gentle

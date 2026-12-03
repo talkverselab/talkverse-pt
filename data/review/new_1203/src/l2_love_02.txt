@@ -4,12 +4,12 @@ scene: 단골 카페 계산대 앞 — A 가 용기 내어 데이트 신청
 1 | B | Olá outra vez! **O costume?** Um galão? | 또 왔네! 늘 먹던 걸로? 갈랑? | cheerful
 2 | A | Sim, o costume. E… posso fazer uma pergunta? | 응, 늘 먹던 걸로. 그리고… 하나 물어봐도 돼? | shy
 3 | B | Claro. Diz lá. | 그럼. 말해 봐. | neutral
-4 | A | A que horas é que sais hoje? | 오늘 몇 시에 끝나? | shy
-5 | B | Às seis. Porquê? | 여섯 시. 왜? | surprised
+4 | A | A que horas é que sais hoje? É importante. | 오늘 몇 시에 끝나? 중요한 거야. | shy
+5 | B | Às seis, quando o patrão regressar. Porquê? | 여섯 시, 사장님 돌아오면. 왜? | surprised
 6 | A | Queria convidar-te para beber qualquer coisa. **Sem pressão**, tá? | 뭐 한잔하자고 하고 싶어서. 부담 갖지 말고, 알았지? | flustered
 7 | B | **Estás a brincar?** Há duas semanas que quero perguntar o mesmo. | 장난해? 나 2주째 똑같은 거 물어보고 싶었는데. | surprised
 8 | A | A sério? Então porque é que não perguntaste? | 진짜? 그럼 왜 안 물어봤어? | amused
-9 | B | Fiquei com vergonha. Tu pedes sempre tão depressa! | 부끄러웠지. 넌 맨날 너무 빨리 주문하잖아! | shy
+9 | B | Fiquei com vergonha. E tu pedes e vais embora tão depressa! | 부끄러웠지. 그리고 넌 주문하고 너무 빨리 가 버리잖아! | shy
 10 | A | Pronto, às seis aqui à porta. | 알았어, 여섯 시에 여기 문 앞에서. | cheerful
 11 | B | **Fica combinado.** E o galão hoje é **por minha conta**. | 그렇게 하자. 그리고 오늘 갈랑은 내가 쏠게. | gentle
 expr: O costume? | Pergunta se a pessoa quer o mesmo de sempre. | 늘 먹던 걸로?

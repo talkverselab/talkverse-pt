@@ -4,9 +4,9 @@ scene: 새벽 채팅 — 첫 데이트 끝나고 둘 다 잠 못 듦
 1 | B | Estás acordad{o|a}? | 안 자? | shy
 2 | A | Estou. **Não consigo dormir.** E tu? | 응. 잠이 안 와. 너는? | neutral
 3 | B | Também não. Estava a pensar em hoje. | 나도. 오늘 생각하고 있었어. | shy
-4 | A | No museu? **Foi giro**, não foi? | 박물관? 재밌었지, 그치? | cheerful
+4 | A | No museu? **Foi giro**, não foi? Aquelas armas antigas! | 박물관? 재밌었지, 그치? 그 옛날 무기들! | cheerful
 5 | B | Foi. Mas não estava a pensar no museu. | 응. 근데 박물관 생각한 건 아니야. | shy
-6 | A | Então em quê? | 그럼 뭐? | surprised
+6 | A | Então em quê? Na guerra dos romanos? | 그럼 뭐? 로마 전쟁? | surprised
 7 | B | Em quando me deste a mão nas escadas. | 계단에서 네가 내 손 잡았을 때. | shy
 8 | A | Ah, isso foi para não caíres! | 아, 그건 너 안 넘어지게 하려고! | flustered
 9 | B | Hum, **tu é que sabes**. Mas depois não a largaste. | 흠, 네가 그렇다면야. 근데 그 뒤로 안 놓더라. | teasing

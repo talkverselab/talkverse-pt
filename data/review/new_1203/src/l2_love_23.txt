@@ -6,10 +6,10 @@ scene: 저녁 채팅 — 아나가 일요일 가족 점심에 A 를 초대함
 3 | B | Calma, ela é simpática. O meu pai é que fala pouco. | 진정해, 엄마는 착해. 말 없는 건 아빠야. | amused
 4 | A | Isso é pior! O que é que eu digo? | 그게 더 무섭잖아! 나 무슨 말 해? | worried
 5 | B | Fala de futebol. Ele **é doido por** futebol. | 축구 얘기 해. 아빠 축구에 미쳤어. | cheerful
-6 | A | Mas eu não percebo nada de futebol. | 근데 나 축구 하나도 몰라. | worried
+6 | A | Mas eu não percebo nada de futebol. Nem sei jogar. | 근데 나 축구 하나도 몰라. 할 줄도 몰라. | worried
 7 | B | Então come tudo e elogia a comida. | 그럼 다 먹고 음식 칭찬해. | amused
 8 | A | Isso consigo. **Deixa comigo.** | 그건 할 수 있어. 나한테 맡겨. | cheerful
-9 | B | Ah, e ela vai mostrar fotos minhas de bebé. | 아, 그리고 엄마가 내 아기 때 사진 보여 줄 거야. | flustered
+9 | B | Ah, e ela vai mostrar fotos de quando eu era menina. | 아, 그리고 엄마가 내 어릴 때 사진 보여 줄 거야. | flustered
 10 | A | **Agora sim**, quero mesmo ir! | 이제야 진짜 가고 싶어졌어! | excited
 11 | B | **Nem penses** em rir-te delas! | 그거 보고 웃을 생각도 하지 마! | annoyed
 12 | A | Prometo. Só um bocadinho. | 약속. 아주 쪼끔만 웃을게. | teasing

@@ -3,7 +3,7 @@ cast: A={name} · B=Bruno, 남, 헬스장 트레이너, 20대
 scene: 동네 헬스장 첫날 — 또래 트레이너와(반말)
 1 | B | Olá! És nov{o|a} aqui, não és? | 안녕! 여기 처음이지? | cheerful
 2 | A | Sou. Inscrevi-me ontem. Podes ajudar-me com as máquinas? | 응. 어제 등록했어. 기구 쓰는 거 좀 도와줄래? | polite
-3 | B | Claro. Fazes desporto normalmente? | 그럼. 평소에 운동해? | neutral
+3 | B | Claro. Jogas futebol ou fazes outro desporto? | 그럼. 축구 해, 아니면 다른 운동 해? | neutral
 4 | A | Faço. Corro todos os dias. | 하지. 매일 뛰어. | cheerful
 5 | B | **Boa!** Quantos quilómetros? | 오, 좋은데! 몇 킬로나? | excited
 6 | A | Hum… da minha casa até à paragem do autocarro. | 음… 우리 집에서 버스 정류장까지. | shy
@@ -11,9 +11,9 @@ scene: 동네 헬스장 첫날 — 또래 트레이너와(반말)
 8 | A | Conta! O autocarro nunca espera por mim. | 쳐줘야지! 버스가 절대 안 기다려 주거든. | amused
 9 | B | Pronto, então começamos devagar. Dez minutos na bicicleta. | 좋아, 그럼 천천히 시작하자. 자전거 10분. | gentle
 10 | A | Só dez? **Isso é canja.** | 겨우 10분? 그건 식은 죽 먹기지. | cheerful
-11 | B | Depois vinte agachamentos e um minuto de prancha. | 그다음 스쿼트 스무 개랑 플랭크 1분. | neutral
-12 | A | Um minuto inteiro? Acho que vou morrer. | 1분 내내? 나 죽을 것 같아. | worried
-13 | B | Ninguém morre. **Vá lá, coragem!** | 아무도 안 죽어. 자, 힘내! | cheerful
+11 | B | Depois vinte agachamentos e um minuto de prancha, para ganhar força. | 그다음 스쿼트 스무 개랑 플랭크 1분, 힘 기르게. | neutral
+12 | A | Um minuto inteiro? Na minha idade? Não aguento! | 1분 내내? 내 나이에? 못 버텨! | worried
+13 | B | Ninguém morre. Respira fundo. **Vá lá, coragem!** | 아무도 안 죽어. 숨 깊이 쉬고. 자, 힘내! | cheerful
 14 | A | Está bem… mas se amanhã não conseguir andar, a culpa é tua. | 알았어… 근데 내일 못 걸으면 네 탓이다. | teasing
 15 | B | Combinado. E amanhã vens a correr… até à paragem! | 좋아. 그리고 내일은 뛰어서 와… 정류장까지! | teasing
 expr: Boa! | Diz-se quando alguém conta uma coisa positiva. | 오, 좋은데!

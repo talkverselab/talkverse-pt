@@ -4,9 +4,9 @@ scene: SNS 첫 메시지 — 같은 헬스장 다니는 사람이 먼저 말을 
 1 | B | Olá! Acho que somos do mesmo ginásio. Sou a Beatriz. | 안녕! 우리 같은 헬스장 다니는 것 같아. 나 베아트리쉬야. | cheerful
 2 | A | Olá! Sim, a das aulas de terça? | 안녕! 응, 화요일 수업 듣는 사람? | surprised
 3 | B | Essa mesma. **Não faz mal** escrever-te assim? | 바로 그 사람. 이렇게 연락해도 괜찮지? | shy
-4 | A | Nada! Até fico contente. | 전혀! 오히려 기뻐. | shy
-5 | B | Ainda bem. Tu ris-te sempre nos exercícios difíceis. | 다행이다. 넌 어려운 운동 할 때 맨날 웃더라. | amused
-6 | A | É dos nervos! Quando custa muito, rio-me. | 긴장해서 그래! 힘들면 웃음이 나. | flustered
+4 | A | Nada! Até fico feliz. | 전혀! 오히려 기뻐. | shy
+5 | B | Ainda bem. Tu ris-te sempre durante os exercícios difíceis. | 다행이다. 넌 어려운 운동 하는 동안 맨날 웃더라. | amused
+6 | A | É dos nervos! Quando me dói o corpo todo, rio-me. | 긴장해서 그래! 온몸이 아프면 웃음이 나. | flustered
 7 | B | **Tem piada.** Também reparei noutra coisa… | 재밌네. 나 다른 것도 봤어… | teasing
 8 | A | **Ai é?** O quê? | 그래? 뭔데? | surprised
 9 | B | Olhas sempre para o espelho… mas para o meu lado. | 너 맨날 거울 보더라… 근데 내 쪽으로. | teasing

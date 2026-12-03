@@ -9,13 +9,13 @@ scene: 저녁 호텔 프런트 — 체크인하는 손님과 직원(존댓말)
 6 | A | Problema? | 문제요? | worried
 7 | B | A reserva é para doze de junho. Hoje é doze de maio. | 예약이 6월 12일로 돼 있어요. 오늘은 5월 12일이고요. | flustered
 8 | A | Junho? Não pode ser! Deixe-me ver… **Ai, é verdade!** | 6월이요? 그럴 리가요! 잠깐만요… 아, 진짜네요! | flustered
-9 | B | Acontece. Mas não se preocupe, ainda temos quartos livres para hoje. | 그럴 수 있죠. 걱정 마세요, 오늘 빈방 아직 있어요. | gentle
+9 | B | Acontece. Mas não se preocupe, nesta altura do ano ainda temos quartos livres. | 그럴 수 있죠. 걱정 마세요, 이맘때는 아직 빈방이 있어요. | gentle
 10 | A | A sério? E o preço é o mesmo? | 정말요? 가격은 같아요? | worried
-11 | B | Hoje é um pouco mais caro. Há um concerto na cidade. | 오늘은 조금 더 비싸요. 시내에 콘서트가 있어서요. | neutral
+11 | B | Hoje é um pouco mais caro. Há um concerto no parque da cidade. | 오늘은 조금 더 비싸요. 시내 공원에서 콘서트가 있거든요. | neutral
 12 | A | Mais quanto? | 얼마나 더요? | worried
 13 | B | Vinte euros por noite. Mas o quarto tem varanda. | 1박에 20유로요. 대신 방에 발코니가 있어요. | gentle
 14 | A | Com varanda? Então fico. E a reserva de junho? | 발코니요? 그럼 묵을게요. 6월 예약은요? | cheerful
-15 | B | **Fica para a próxima.** Assim volta a Lisboa! | 다음 기회로 두세요. 그럼 리스본에 또 오시는 거죠! | cheerful
+15 | B | **Fica para a próxima.** Assim regressa a Lisboa! | 다음으로 미루죠. 그럼 리스본에 또 오시는 거예요! | cheerful
 16 | A | Boa ideia. Duas viagens em vez de uma! | 좋은 생각이네요. 여행 한 번이 두 번이 됐네요! | amused
 expr: Tem reserva? | Pergunta da receção para saber se o cliente reservou. | 예약하셨어요?
 expr: Ainda bem. | Que bom, felizmente. | 다행이다.

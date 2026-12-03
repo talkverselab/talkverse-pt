@@ -4,14 +4,14 @@ scene: 언어교환 끝난 날 밤 채팅 — A 가 먼저 한 발 나아감
 1 | B | Obrigado pela conversa de hoje! Aprendi bué. | 오늘 대화 고마워! 엄청 많이 배웠어. | cheerful
 2 | A | Eu também. **Foste uma ajuda enorme.** | 나도. 진짜 큰 도움 됐어. | cheerful
 3 | B | Para a semana, à mesma hora? | 다음 주에, 같은 시간? | neutral
-4 | A | Pode ser. Ou… sábado à noite? | 좋아. 아니면… 토요일 밤? | shy
+4 | A | Pode ser. Ou… se te interessar, sábado à noite? | 좋아. 아니면… 괜찮으면, 토요일 밤? | shy
 5 | B | Sábado? Para praticar? | 토요일? 연습하려고? | surprised
 6 | A | Para jantar. Sem livros, sem exercícios. | 저녁 먹으려고. 책도 연습 문제도 없이. | shy
 7 | B | Espera, isso é… **um encontro**? | 잠깐, 그거… 데이트야? | flustered
 8 | A | **Se calhar é.** O que achas? | 그런가 봐. 어때? | teasing
 9 | B | Acho que **estou sem palavras**. Em português e em inglês. | 나 할 말을 잃었어. 포르투갈어로도 영어로도. | flustered
 10 | A | Basta uma palavra. Sim ou não? | 한 마디면 돼. 응이야 아니야? | teasing
-11 | B | **Sim, claro que sim!** | 응, 당연하지! | excited
+11 | B | **Sim, claro que sim!** Parece um sonho. | 응, 당연하지! 꿈만 같아. | excited
 expr: Foste uma ajuda enorme. | Quer dizer que a pessoa me ajudou muito. | 진짜 큰 도움 됐어.
 expr: um encontro | Quer dizer sair com alguém de quem gostamos. | 데이트
 expr: Se calhar é. | Resposta que diz "talvez sim", a brincar. | 그런가 봐.

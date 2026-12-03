@@ -1,13 +1,13 @@
 === l3_scene_34 | L3 | 서점 직원이 추천한 어린이 책의 작가가 바로 그 직원
 cast: A={name} · B=Ana, 여, 동네 서점 직원, 40대
 scene: 작은 동네 서점 — 책을 고르는 손님과 직원(존댓말)
-1 | A | Boa tarde. Estou a aprender português. **Pode recomendar-me um livro?** | 안녕하세요. 포르투갈어 배우고 있는데요. 책 하나 추천해 주실래요? | polite
+1 | A | Boa tarde. O meu professor de português mandou-me ler. **Pode recomendar-me um livro?** | 안녕하세요. 포르투갈어 선생님이 책을 읽으래요. 책 한 권 추천해 주실래요? | polite
 2 | B | Claro. Que nível tem? | 그럼요. 어느 정도 하세요? | gentle
 3 | A | Médio, acho. Percebo bastante, mas ler ainda é difícil. | 중간 정도요. 꽤 알아듣는데, 읽기는 아직 어려워요. | polite
-4 | B | Então experimente este. É curto e tem desenhos. | 그럼 이거 읽어 보세요. 짧고 그림도 있어요. | cheerful
+4 | B | Então experimente este. Não é longo e tem desenhos. | 그럼 이거 읽어 보세요. 길지 않고 그림도 있어요. | cheerful
 5 | A | Desenhos? Mas isto é um livro para crianças! | 그림이요? 근데 이건 어린이 책이잖아요! | surprised
 6 | B | É para crianças… e para adultos inteligentes. | 어린이 책이죠… 그리고 똑똑한 어른 책이기도 하고요. | teasing
-7 | A | Hum. E é bom? | 음. 재밌어요? | neutral
+7 | A | Hum. E é interessante? | 음. 재미있어요? | neutral
 8 | B | **Na minha opinião**, é ótimo. Leia em voz alta, é o melhor treino. | 제 생각엔 아주 좋아요. 소리 내서 읽어 보세요, 그게 최고의 연습이에요. | cheerful
 9 | A | A senhora fala com muita certeza. Já leu? | 아주 확신하시네요. 읽어 보셨어요? | teasing
 10 | B | Li… e escrevi. | 읽었죠… 그리고 썼어요. | shy

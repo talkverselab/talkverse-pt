@@ -11,9 +11,9 @@ scene: 동네 도서관 반납 데스크 — 이용자와 사서(존댓말)
 8 | B | Começa assim: "Querida Rita, há meses que…" | 이렇게 시작하네요. "히타에게, 몇 달 전부터…" | teasing
 9 | A | Ai, não leia! **Isso é privado!** | 아, 읽지 마세요! 그건 개인적인 거예요! | flustered
 10 | B | Desculpe, só li a primeira linha. Juro. | 죄송해요, 첫 줄만 읽었어요. 맹세해요. | amused
-11 | A | Ainda bem. É uma carta que nunca enviei. | 다행이네요. 한 번도 안 보낸 편지예요. | shy
+11 | A | Ainda bem. É uma carta que nunca enviei, cheia de sentimentos. | 다행이다. 한 번도 못 보낸 편지예요, 마음이 가득 담긴. | shy
 12 | B | Pois… e **se calhar** devia enviar. | 그러게요… 어쩌면 보내셔야 할지도 몰라요. | gentle
-13 | A | Acha que sim? | 그렇게 생각하세요? | shy
+13 | A | Acha que sim? Não sei se ainda há esperança. | 그렇게 생각하세요? 아직 희망이 있는지 모르겠어요. | shy
 14 | B | Acho. Quem escreve uma carta assim **merece uma resposta.** | 네. 이런 편지를 쓰는 사람은 답장 받을 자격이 있죠. | gentle
 15 | A | Então vou pensar nisso… e pagar os cinco euros. | 그럼 생각해 볼게요… 그리고 5유로 낼게요. | cheerful
 expr: está com dez dias de atraso. | Devia ter sido devolvido há dez dias. | 열흘 연체네요.

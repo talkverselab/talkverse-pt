@@ -5,11 +5,11 @@ scene: 금요일 저녁 소파 — 마르가리다가 주말 계획을 발표함
 2 | A | Já está? E eu não tenho voto? | 벌써? 난 투표권 없어? | amused
 3 | B | Tens. Podes escolher a hora do comboio. | 있지. 기차 시간은 네가 골라. | teasing
 4 | A | **Que generosa!** Então às onze. | 너그러우시네! 그럼 열한 시. | teasing
-5 | B | Às onze? Não, às oito. Há muita gente. | 열한 시? 아니, 여덟 시. 사람 많아. | annoyed
+5 | B | Às onze? Não, às oito. Há muita gente nessa altura. | 열한 시? 아니, 여덟 시. 그때쯤엔 사람 많아. | annoyed
 6 | A | Oito ao sábado? **Isso é que não.** | 토요일 여덟 시? 그건 절대 안 돼. | annoyed
 7 | B | Pronto, às nove. **Último preço.** | 알았어, 아홉 시. 더는 안 깎아 줘. | amused
 8 | A | Feito. E dormimos lá? | 콜. 그럼 거기서 자고 와? | shy
-9 | B | Já reservei um quarto. Com vista para a serra. | 벌써 방 예약했어. 산 보이는 방으로. | shy
+9 | B | Já reservei um quarto perto do palácio. Vamos dormir como reis. | 벌써 궁전 근처에 방 예약했어. 왕처럼 자는 거야. | shy
 10 | A | Já reservaste? Quando? | 벌써 예약했어? 언제? | surprised
 11 | B | Há um mês. Estava só à espera do momento certo. | 한 달 전에. 딱 좋은 때만 기다리고 있었어. | gentle
 12 | A | **Estás sempre um passo à frente.** | 넌 항상 한발 앞서 있네. | gentle

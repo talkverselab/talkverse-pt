@@ -15,7 +15,7 @@ scene: 동네 정육점 — 저녁 장을 보는 손님과 주인(존댓말)
 12 | A | Pois… onde é que compro bons legumes? | 그렇죠… 채소는 어디서 좋은 걸 사요? | worried
 13 | B | Na loja ao lado. A dona é a minha mulher. **Diga que vem da minha parte.** | 바로 옆 가게요. 주인이 제 아내예요. 저 통해서 왔다고 하세요. | cheerful
 14 | A | Assim fica tudo em família! | 그러면 다 한 가족 안에서 해결되네요! | amused
-15 | B | Pois fica. E ela faz desconto aos meus clientes. | 그렇죠. 그리고 제 손님들한텐 할인도 해 줘요. | cheerful
+15 | B | Pois fica. Casámos há vinte anos e ela faz desconto aos meus clientes. | 그렇죠. 결혼한 지 20년인데, 제 손님들은 할인해 줘요. | cheerful
 expr: Diga lá | Pode falar, diga o que quer. | 말씀하세요
 expr: Então estamos mal! | Isso é um problema. | 그럼 곤란한데요!
 expr: Pois é. | Pois, tem razão. | 그러게요.
