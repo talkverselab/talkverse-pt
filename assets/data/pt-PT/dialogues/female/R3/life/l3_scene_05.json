@@ -1,0 +1,180 @@
+{
+ "id": "l3_scene_05",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "트램을 반대 방향으로 탔는데 할아버지가 그냥 가라고 함",
+ "emoji": "☕",
+ "scene": "언덕을 오르는 리스본 트램 안 — 처음 보는 할아버지와(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Fernando"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Apanhei o elétrico errado!",
+  "Tem tempo de sobra.",
+  "Não custa nada.",
+  "Vamos a isso!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Com licença, este elétrico vai para a Baixa?",
+   "ko": "실례합니다, 이 트램 바이샤로 가나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "꽁 리쎈싸, 에쉬뜨 엘레트리꾸 바이 빠라 아 바이샤?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Para a Baixa? Não, este segue para o castelo, no sentido contrário.",
+   "ko": "바이샤요? 아니요, 이건 반대 방향, 성 쪽으로 가요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "빠라 아 바이샤? 나웅, 에쉬뜨 쎄그 빠라 우 까쉬뗄루, 누 쎈띠두 꼰트라리우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não acredito! Apanhei o elétrico errado!",
+   "ko": "정말요? 트램을 잘못 탔네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "나웅 아크르디뚜! 아빵예이 우 엘레트리꾸 에하두!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É normal, acontece a todos. Está com pressa?",
+   "ko": "누구나 그래요. 급하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "에 누르말, 아꼰떼쓰 아 또두쉬. 이쉬따 꽁 프레싸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, um bocadinho. Tenho de ir a um jantar às oito.",
+   "ko": "조금요. 여덟 시에 저녁 약속이 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "씽, 웅 부까딩유. 뗑유 드 이르 아 웅 잔따르 아즈 오이뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ainda são seis e meia. Tem tempo de sobra.",
+   "ko": "아직 여섯 시 반이에요. 시간 넉넉해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "아인다 싸웅 쎄이즈 이 메이아. 땡 뗌뿌 드 쏘브라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então o que é que eu faço? Saio na paragem seguinte?",
+   "ko": "그럼 어떡하죠? 다음 정류장에서 내릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 7,
+   "rd": "엔따웅 우 끄 에 끄 에우 파쑤? 싸이우 나 빠라젱 쓰긴뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu ficava. A vista do pôr do sol lá em cima é linda, o céu fica cor de laranja.",
+   "ko": "저라면 그냥 타고 가요. 위에서 보는 해 질 녘이 예쁘거든요, 하늘이 주황색이 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "에우 피까바. 아 비쉬따 두 뽀르 두 쏠 라 앵 씨마 에 린다, 우 쎄우 피까 꼬르 드 라란자."
+  },
+  {
+   "speaker": "A",
+   "tl": "E depois desço a pé? Tenho de atravessar muitas ruas?",
+   "ko": "그다음엔 걸어서 내려가요? 길을 많이 건너야 하나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 9,
+   "rd": "이 드뽀이쉬 데쉬쑤 아 뻬? 뗑유 드 아트라브싸르 무이따쉬 후아쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São quinze minutos só a descer até ao centro. Não custa nada.",
+   "ko": "시내까지 쭉 내리막으로 15분이에요. 하나도 안 힘들어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "싸웅 낀즈 미누뚜쉬 쏘 아 드쉬쎄르 아떼 아우 쎈트루. 나웅 꾸쉬따 나다."
+  },
+  {
+   "speaker": "A",
+   "tl": "O senhor conhece a zona muito bem.",
+   "ko": "이 동네 잘 아시네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 11,
+   "rd": "우 쎙요르 꽁예쓰 아 조나 무이뚜 벵."
+  },
+  {
+   "speaker": "B",
+   "tl": "Vivo aqui há cinquenta anos. Apanho este elétrico desde que era jovem.",
+   "ko": "여기 50년 살았어요. 젊었을 때부터 이 트램을 탔죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "비부 아끼 아 씽껜따 아누쉬. 아빵유 에쉬뜨 엘레트리꾸 데쥬드 끄 에라 조벵."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então vou acreditar em si. Vamos a isso!",
+   "ko": "그럼 믿고 갈게요. 가 보죠!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "엔따웅 보우 아크르디따르 앵 씨. 바무즈 아 이쑤!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso! E no jantar diga que se atrasou por causa da vista.",
+   "ko": "좋아요! 저녁 자리에선 경치 때문에 늦었다고 하세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "이쑤! 이 누 잔따르 디가 끄 쓰 아트라조우 뽀르 까우자 다 비쉬따."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_24",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "맡아 준 화분이 죽었다 — 물을 너무 줘서",
+ "emoji": "💬",
+ "scene": "메신저 — 여행에서 돌아온 친구가 화분 안부를 물음",
+ "speakers": {
+  "A": "{name}",
+  "B": "Helena"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "como é que hei de dizer?",
+  "Não me digas",
+  "Deixa estar.",
+  "Eu ofereço."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Então, a minha planta está boa?",
+   "ko": "그래서, 내 화분 잘 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "엔따웅, 아 밍야 쁠란따 이쉬따 보아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está… como é que hei de dizer?",
+   "ko": "그게… 뭐라고 해야 하나?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "이쉬따… 꼬무 에 끄 에이 드 디제르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "{name}! Não me digas que já era!",
+   "ko": "{name}! 설마 죽었다는 건 아니지!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "{name}! 나웅 므 디가쉬 끄 자 에라!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Dei água todos os dias. Juro!",
+   "ko": "매일 물 줬어. 진짜야!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "데이 아과 또두즈 우쉬 디아쉬. 주루!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Todos os dias? Era um cato, pá!",
+   "ko": "매일? 그거 선인장이었어!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 5,
+   "rd": "또두즈 우쉬 디아쉬? 에라 웅 까뚜, 빠!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ups. Eu não fazia ideia.",
+   "ko": "앗. 몰랐어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "우프쉬. 에우 나웅 파지아 이데이아."
+  },
+  {
+   "speaker": "B",
+   "tl": "Deixa estar. Compro outro no sábado.",
+   "ko": "됐어. 토요일에 새로 살게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "데이샤 이쉬따르. 꽁프루 오우트루 누 싸바두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu ofereço-te um. Mas tu é que tratas dele!",
+   "ko": "내가 사 줄게. 근데 돌보는 건 너야!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "에우 오프레쑤 뜨 웅. 마쉬 뚜 에 끄 트라따쉬 델르!"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "l3_scene_12",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "미용실에서 원하는 머리 사진 대신 고양이 사진을 보여 줌",
+ "emoji": "☕",
+ "scene": "동네 미용실 의자 — 손님과 미용사(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Patrícia"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "O que vamos fazer hoje?",
+  "enganei-me na fotografia!",
+  "Confio em si.",
+  "Que bom!",
+  "Não se preocupe."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá! Pode sentar-se aqui. O que vamos fazer hoje?",
+   "ko": "안녕하세요! 여기 앉으세요. 오늘 어떻게 해 드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라! 뽀드 쎈따르 쓰 아끼. 우 끄 바무쉬 파제르 오즈?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Só quero cortar as pontas. Sobretudo, que não fique muito curto.",
+   "ko": "끝만 다듬고 싶어요. 무엇보다, 너무 짧지 않게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "쏘 께루 꾸르따르 아쉬 뽄따쉬. 쑤브르뚜두, 끄 나웅 피끄 무이뚜 꾸르뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Só as pontas. Tem alguma imagem do estilo que quer fazer?",
+   "ko": "끝만요. 원하시는 스타일 사진 같은 거 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "쏘 아쉬 뽄따쉬. 땡 알구마 이마젱 두 이쉬띨루 끄 께르 파제르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tenho uma fotografia. Espere aí... já está.",
+   "ko": "사진이 있어요. 잠깐만요… 여기요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "뗑유 우마 푸뚜그라피아. 이쉬뻬르 아이... 자 이쉬따."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum... mas isto é um gato.",
+   "ko": "음… 이건 고양이인데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "웅... 마즈 이쉬뚜 에 웅 가뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "O quê? Ai, enganei-me na fotografia! É o meu gato.",
+   "ko": "네? 아, 사진 잘못 보여 드렸네요! 우리 고양이예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "우 께? 아이, 엥가네이 므 나 푸뚜그라피아! 에 우 메우 가뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "É muito giro. Mas fazer aquele corte é difícil.",
+   "ko": "엄청 귀엽네요. 근데 이 친구 스타일은 좀 어려워요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "에 무이뚜 지루. 마쉬 파제르 아껠르 꼬르뜨 에 디피씰."
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade, ele tem pelos por todo o lado. Pronto, aqui está a certa.",
+   "ko": "그렇죠, 털이 사방에 있으니까. 자, 이게 맞는 사진이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "에 브르다드, 엘르 땡 뻴루쉬 뽀르 또두 우 라두. 프론뚜, 아끼 이쉬따 아 쎄르따."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ah, isto é que é. Mais curto à frente e comprido atrás? Fica bem com o seu rosto.",
+   "ko": "아, 이거요. 앞은 짧게, 뒤는 길게요? 얼굴형에 잘 어울리겠네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 9,
+   "rd": "아, 이쉬뚜 에 끄 에. 마이쉬 꾸르뚜 아 프렌뜨 이 꽁프리두 아트라쉬? 피까 벵 꽁 우 쎄우 호쉬뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Isso mesmo. Confio em si.",
+   "ko": "네. 믿고 맡길게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 10,
+   "rd": "이쑤 메쥬무. 꼰피우 앵 씨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Vamos lavar primeiro. A água está boa?",
+   "ko": "먼저 감을게요. 물 온도 괜찮으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 11,
+   "rd": "바무쉬 라바르 프리메이루. 아 아과 이쉬따 보아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está ótima. Que bom! Estou quase a adormecer.",
+   "ko": "딱 좋아요. 아, 좋다! 거의 잠들 것 같아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "이쉬따 오띠마. 끄 봉! 이쉬또우 꽈즈 아 아두르므쎄르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Sinta-se à vontade para dormir. Eu acordo-o quando terminar.",
+   "ko": "편하게 주무세요. 끝나면 깨워 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "씬따 쓰 아 본따드 빠라 두르미르. 에우 아꼬르두 우 꽌두 뜨르미나르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Só peço que não me corte o cabelo como o gato!",
+   "ko": "고양이처럼만 자르지 말아 주세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "쏘 뻬쑤 끄 나웅 므 꼬르뜨 우 까벨루 꼬무 우 가뚜!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não se preocupe. Os bigodes não fazem parte do serviço.",
+   "ko": "걱정 마세요. 수염은 포함 안 돼 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 15,
+   "rd": "나웅 쓰 프레오꾸쁘. 우쉬 비고드쉬 나웅 파젱 빠르뜨 두 쓰르비쑤."
+  }
+ ]
+}

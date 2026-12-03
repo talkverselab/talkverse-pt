@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_28",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "도망간 강아지가 우리 집 문 앞에",
+ "emoji": "💬",
+ "scene": "메신저 — 산책하다 강아지를 놓친 친구가 다급하게 연락함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Laura"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Socorro!",
+  "Já procurei por todo o lado.",
+  "Calma.",
+  "és um anjo",
+  "Esse mesmo."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Socorro! O meu cão fugiu-se!",
+   "ko": "도와줘! 우리 강아지가 도망갔어!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 1,
+   "rd": "쑤꼬후! 우 메우 까웅 푸지우 쓰!"
+  },
+  {
+   "speaker": "A",
+   "tl": "O Bolinhas? Há quanto tempo?",
+   "ko": "볼리냐스가? 언제부터?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "우 불링야쉬? 아 꽌뚜 뗌뿌?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Há uma hora. Já procurei por todo o lado.",
+   "ko": "한 시간 전에. 벌써 안 찾아본 데가 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "아 우마 오라. 자 프루꾸레이 뽀르 또두 우 라두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tem calma. Eu ajudo-te a procurá-lo.",
+   "ko": "진정해. 내가 같이 찾아 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "땡 깔마. 에우 아주두 뜨 아 프루꾸라 로."
+  },
+  {
+   "speaker": "B",
+   "tl": "Obrigada, és um anjo.",
+   "ko": "고마워, 너 천사야.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "오브리가다, 에즈 웅 안주."
+  },
+  {
+   "speaker": "A",
+   "tl": "Espera aí… tenho um cão à porta.",
+   "ko": "잠깐… 우리 집 문 앞에 강아지가 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "이쉬뻬라 아이… 뗑유 웅 까웅 아 뽀르따."
+  },
+  {
+   "speaker": "B",
+   "tl": "É pequeno, branco e tem uma orelha preta?",
+   "ko": "작고, 하얗고, 한쪽 귀가 까매?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 7,
+   "rd": "에 쁘께누, 브랑꾸 이 땡 우마 오렐랴 프레따?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Esse mesmo. Está a comer-me o pequeno-almoço!",
+   "ko": "바로 걔야. 내 아침밥 먹고 있어!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "에쓰 메쥬무. 이쉬따 아 꾸메르 므 우 쁘께누 알모쑤!"
+  }
+ ]
+}

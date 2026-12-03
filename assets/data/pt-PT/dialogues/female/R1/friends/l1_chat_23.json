@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_23",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "둘 중 뭐 입을까 물었는데 둘 다 별로",
+ "emoji": "💬",
+ "scene": "메신저 — 저녁 모임에 뭘 입을지 셔츠 사진 두 장을 보냄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ricardo"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "posso ser sincer{o|a}?",
+  "Para isso é que servem os amigos.",
+  "Estavam em promoção.",
+  "Pelo menos"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Qual é que levo hoje? A camisa amarela ou a laranja?",
+   "ko": "오늘 뭐 입을까? 노란 셔츠, 아니면 주황?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 1,
+   "rd": "꽐 에 끄 레부 오즈? 아 까미자 아마렐라 오우 아 라란자?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum… posso ser sincera?",
+   "ko": "음… 솔직하게 말해도 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "웅… 뽀쑤 쎄르 씽쎄라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Com certeza. Para isso é que servem os amigos.",
+   "ko": "당연하지. 친구 좋다는 게 뭐야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "꽁 쓰르떼자. 빠라 이쑤 에 끄 쎄르벵 우즈 아미구쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "São as duas horríveis.",
+   "ko": "둘 다 별로야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 4,
+   "rd": "싸웅 아쉬 두아즈 오히베이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Como assim? Comprei as duas ontem!",
+   "ko": "뭐? 어제 둘 다 샀는데!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "꼬무 아씽? 꽁프레이 아쉬 두아즈 온뗑!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ainda as podes trocar, não podes?",
+   "ko": "아직 바꿀 수 있잖아, 그치?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "아인다 아쉬 뽀드쉬 트루까르, 나웅 뽀드쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não posso. Estavam em promoção.",
+   "ko": "안 돼. 세일 상품이었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 7,
+   "rd": "나웅 뽀쑤. 이쉬따바웅 앵 프루무싸웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então leva a amarela. Pelo menos é alegre.",
+   "ko": "그럼 노란 거 입어. 적어도 밝잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "엔따웅 레바 아 아마렐라. 뻴루 메누즈 에 알레그르."
+  }
+ ]
+}

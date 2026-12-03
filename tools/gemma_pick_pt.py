@@ -38,7 +38,7 @@ def main():
         allcast |= {n.lower() for n in re.findall(r'B=([^\W\d_]+)', open(q, encoding='utf-8').read())}
     texts = [m[3].replace('**', '') for q in glob.glob(f'{D}/src/*.txt') for m in (LINE.match(x.strip()) for x in open(q, encoding='utf-8')) if m]
     texts += [x['tl'] for st in json.load(open(ROOT / 'assets/data/sentences/l0_sentences_pt.json', encoding='utf-8'))['sets'] for x in st['sentences']]
-    old = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8')); old = old if isinstance(old, list) else old.get('dialogues') or old.get('episodes')
+    old = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8')); old = [x for x in (old if isinstance(old, list) else old.get('dialogues') or old.get('episodes')) if x.get('kind') != 'new']
     kept = json.load(open(ROOT / 'data/review/cliff_classify_pt.json', encoding='utf-8'))
     texts += [t['tl'] for x in old if kept.get(x['id']) in ('L1', 'L2', 'L3') for t in x['turns']]
     CNT = Counter(w for t in texts for w in set(lem(t, allcast)))

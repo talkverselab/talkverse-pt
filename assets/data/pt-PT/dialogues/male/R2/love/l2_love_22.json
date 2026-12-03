@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_22",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "저녁 내내 폰만 보는 애인 — 알고 보니 내가 가고 싶던 콘서트 표",
+ "emoji": "💘",
+ "scene": "동네 식당 저녁 — 브루누가 계속 휴대폰만 봄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bruno"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sou todo ouvidos.",
+  "já chega de",
+  "Não acredito.",
+  "que querido",
+  "Sou todo teu."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bruno, estás a ouvir?",
+   "ko": "브루누, 듣고 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "브루누, 이쉬따즈 아 오우비르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim, sim. Sou todo ouvidos.",
+   "ko": "응, 응. 다 듣고 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "씽, 씽. 쏘우 또두 오우비두쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "O que é que eu disse agora?",
+   "ko": "내가 방금 뭐라고 했는데?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "우 끄 에 끄 에우 디쓰 아고라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum... que o jantar estava ótimo?",
+   "ko": "음… 저녁 맛있었다고?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "웅... 끄 우 잔따르 이쉬따바 오띠무?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Disse que já chega de telemóvel à mesa.",
+   "ko": "밥 먹을 때 폰은 이제 그만하라고 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 5,
+   "rd": "디쓰 끄 자 셰가 드 뜰르모벨 아 메자."
+  },
+  {
+   "speaker": "B",
+   "tl": "É verdade. Desculpa, era um caso do trabalho.",
+   "ko": "네 말이 맞아. 미안, 일 문제였어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 6,
+   "rd": "에 브르다드. 드쉬꿀빠, 에라 웅 까주 두 트라발류."
+  },
+  {
+   "speaker": "A",
+   "tl": "Às dez da noite? Que raio de trabalho é esse?",
+   "ko": "밤 열 시에? 무슨 놈의 일이 그래?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "아쉬 데쉬 다 노이뜨? 끄 하이우 드 트라발류 에 에쓰?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto, não era. Estava a procurar uma coisa para ti.",
+   "ko": "알았어, 아니었어. 너 줄 거 보고 있었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "프론뚜, 나웅 에라. 이쉬따바 아 프루꾸라르 우마 꼬이자 빠라 띠."
+  },
+  {
+   "speaker": "A",
+   "tl": "Para mim? Não acredito mesmo.",
+   "ko": "나 줄 거? 못 믿겠는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "빠라 밍? 나웅 아크르디뚜 메쥬무."
+  },
+  {
+   "speaker": "B",
+   "tl": "Vê lá. Bilhetes para aquele concerto que querias.",
+   "ko": "봐. 너 가고 싶어 했던 콘서트 표.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 10,
+   "rd": "베 라. 빌례뜨쉬 빠라 아껠르 꽁쎄르뚜 끄 께리아쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala.",
+   "ko": "아, 너무 다정해! 그래도 폰은 가방에 넣어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "아이, 끄 끄리두! 마쉬 메쥬무 아씽, 메뜨 우 뜰르모벨 나 말라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já está. Agora sou todo teu.",
+   "ko": "넣었어. 이제 온전히 네 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "자 이쉬따. 아고라 쏘우 또두 떼우."
+  }
+ ]
+}

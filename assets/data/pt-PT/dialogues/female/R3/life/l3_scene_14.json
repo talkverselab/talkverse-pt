@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_14",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "진료실에서 심장이 이상한 줄 알았는데 커피 일곱 잔",
+ "emoji": "☕",
+ "scene": "동네 병원 진료실 — 환자와 의사(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Helena"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Então, o que se passa?",
+  "Já está explicado.",
+  "Tem de ter cuidado.",
+  "Vai ser difícil, mas vou tentar."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Bom dia. Pode sentar-se. Então, o que se passa?",
+   "ko": "안녕하세요. 앉으세요. 자, 어디가 불편하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 뽀드 쎈따르 쓰. 엔따웅, 우 끄 쓰 빠싸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Bom dia, doutora. Não tenho dormido bem há uma semana.",
+   "ko": "안녕하세요, 선생님. 일주일째 잠을 잘 못 자요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "봉 디아, 도우또라. 나웅 뗑유 두르미두 벵 아 우마 쓰마나."
+  },
+  {
+   "speaker": "B",
+   "tl": "Sente mais alguma coisa além disso?",
+   "ko": "다른 증상도 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "쎈뜨 마이즈 알구마 꼬이자 알렝 디쑤?"
+  },
+  {
+   "speaker": "A",
+   "tl": "O coração bate muito rápido. Estou preocupada. Será que é alguma doença?",
+   "ko": "심장이 엄청 빨리 뛰어요. 걱정돼요. 무슨 병일까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "우 꾸라싸웅 바뜨 무이뚜 하삐두. 이쉬또우 프레오꾸빠다. 쓰라 끄 에 알구마 도엔싸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Compreendo. É uma situação comum. Tem trabalhado muito?",
+   "ko": "그렇군요. 흔한 경우예요. 일을 많이 하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "꽁프레엔두. 에 우마 씨뚜아싸웅 꾸뭉. 땡 트라발랴두 무이뚜?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, bastante. E ainda tenho exames no final do mês.",
+   "ko": "꽤요. 게다가 이번 달 말에 시험이 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "씽, 바쉬딴뜨. 이 아인다 뗑유 에샤므쉬 누 피날 두 메쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "E quantos cafés é que bebe por dia?",
+   "ko": "하루에 커피 몇 잔 드세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "이 꽌뚜쉬 까페즈 에 끄 베브 뽀르 디아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não tenho a certeza… seis? Sete?",
+   "ko": "잘 모르겠어요… 여섯? 일곱?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "나웅 뗑유 아 쓰르떼자… 쎄이쉬? 쎄뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sete cafés! Então já está explicado.",
+   "ko": "커피 일곱 잔이라니! 이유가 나왔네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "쎄뜨 까페쉬! 엔따웅 자 이쉬따 에쉬쁠리까두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mas os cafés em Portugal são tão pequenos!",
+   "ko": "근데 포르투갈 커피는 엄청 작잖아요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "마즈 우쉬 까페즈 앵 뿌르뚜갈 싸웅 따웅 쁘께누쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É pequeno, mas é forte. Tem de ter cuidado.",
+   "ko": "작지만 진해요. 조심하셔야 해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "에 쁘께누, 마즈 에 포르뜨. 땡 드 떼르 꾸이다두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então não posso tomar café? Nem sequer um único?",
+   "ko": "그럼 커피 못 마셔요? 한 잔도요?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 12,
+   "rd": "엔따웅 나웅 뽀쑤 뚜마르 까페? 넹 쓰께르 웅 우니꾸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pode, mas apenas dois por dia. E nada a partir das quatro da tarde.",
+   "ko": "드셔도 돼요, 근데 하루 두 잔만요. 오후 네 시 이후엔 안 되고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "뽀드, 마즈 아뻬나쉬 도이쉬 뽀르 디아. 이 나다 아 빠르띠르 다쉬 꽈트루 다 따르드."
+  },
+  {
+   "speaker": "A",
+   "tl": "Apenas dois… Vai ser difícil, mas vou tentar.",
+   "ko": "두 잔이라… 힘들겠지만 해 볼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 14,
+   "rd": "아뻬나쉬 도이쉬… 바이 쎄르 디피씰, 마쉬 보우 뗀따르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Venha voltar daqui a duas semanas. Até lá, tente dormir bem e cuide de si.",
+   "ko": "2주 뒤에 다시 오세요. 그때까지 잘 주무시고 몸 챙기세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "벵야 불따르 다끼 아 두아쉬 쓰마나쉬. 아떼 라, 뗀뜨 두르미르 벵 이 꾸이드 드 씨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem. Agora vou… tomar um chá.",
+   "ko": "알겠어요. 그럼 이제… 차 마시러 갈게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 16,
+   "rd": "이쉬따 벵. 아고라 보우… 뚜마르 웅 샤."
+  }
+ ]
+}

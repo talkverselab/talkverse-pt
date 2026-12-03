@@ -1,0 +1,201 @@
+{
+ "id": "l3_scene_37",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "어학원 초급반 등록하러 갔는데 수다가 레벨 테스트였음",
+ "emoji": "☕",
+ "scene": "포르투갈어 어학원 접수처 — 등록하러 온 사람과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Graça"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Há quanto tempo está em Lisboa?",
+  "Imagino bem.",
+  "Já tenho a minha resposta.",
+  "Ninguém me avisou!",
+  "Parabéns!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Queria inscrever-me no curso de português para principiantes.",
+   "ko": "안녕하세요. 포르투갈어 초급반에 등록하고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 께리아 인쉬크르베르 므 누 꾸르쑤 드 뿌르뚜게쉬 빠라 프링씨삐안뜨쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Bom dia. Muito bem. Há quanto tempo está em Lisboa?",
+   "ko": "안녕하세요. 좋아요. 리스본에 오신 지 얼마나 됐어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 2,
+   "rd": "봉 디아. 무이뚜 벵. 아 꽌뚜 뗌뿌 이쉬따 앵 리쉬보아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Há seis meses. Vim trabalhar para uma empresa daqui.",
+   "ko": "6개월이요. 여기 회사에 일하러 왔어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 3,
+   "rd": "아 쎄이쉬 메즈쉬. 빙 트라발랴르 빠라 우마 엠프레자 다끼."
+  },
+  {
+   "speaker": "B",
+   "tl": "E o que faz nos tempos livres?",
+   "ko": "쉴 때는 뭐 하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "이 우 끄 파쉬 누쉬 뗌뿌쉬 리브르쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ando de bicicleta, vou ao mercado e às vezes vejo os jogos de futebol no café.",
+   "ko": "자전거 타고, 시장 가고, 가끔 카페에서 축구 경기 봐요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "안두 드 비씨끌레따, 보우 아우 므르까두 이 아쉬 베즈쉬 베주 우쉬 조구쉬 드 푸뜨볼 누 까페."
+  },
+  {
+   "speaker": "B",
+   "tl": "Futebol no café! É uma boa escola.",
+   "ko": "카페에서 축구라! 좋은 학교죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "푸뜨볼 누 까페! 에 우마 보아 이쉬꼴라."
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade. Aprendi muitas palavras… algumas não posso repetir aqui.",
+   "ko": "맞아요. 단어 많이 배웠어요… 몇 개는 여기서 말 못 하지만요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "에 브르다드. 아프렌디 무이따쉬 빨라브라쉬… 알구마쉬 나웅 뽀쑤 흐쁘띠르 아끼."
+  },
+  {
+   "speaker": "B",
+   "tl": "Imagino bem. E qual é o seu prato português preferido?",
+   "ko": "짐작이 가네요. 그럼 제일 좋아하는 포르투갈 음식은요?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "이마지누 벵. 이 꽐 에 우 쎄우 프라뚜 뿌르뚜게쉬 프르프리두?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Bacalhau com natas. Mas o arroz de pato também é muito bom.",
+   "ko": "바칼라우 콩 나타스요. 근데 오리고기 밥도 정말 맛있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 9,
+   "rd": "바깔랴우 꽁 나따쉬. 마즈 우 아호쉬 드 빠뚜 땀벵 에 무이뚜 봉."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto. Já tenho a minha resposta.",
+   "ko": "됐어요. 이제 답이 나왔네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "프론뚜. 자 뗑유 아 밍야 흐쉬뽀쉬따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Resposta? Mas ainda não me inscrevi.",
+   "ko": "답이요? 아직 등록도 안 했는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 11,
+   "rd": "흐쉬뽀쉬따? 마즈 아인다 나웅 므 인쉬크르비."
+  },
+  {
+   "speaker": "B",
+   "tl": "Estivemos a conversar: era o teste de nível.",
+   "ko": "방금 나눈 대화가 레벨 테스트였어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "이쉬띠베무즈 아 꼰브르싸르: 에라 우 떼쉬뜨 드 니벨."
+  },
+  {
+   "speaker": "A",
+   "tl": "O teste? Ninguém me avisou!",
+   "ko": "테스트요? 아무도 말 안 해 줬는데요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 13,
+   "rd": "우 떼쉬뜨? 닝겡 므 아비조우!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É melhor assim, sem nervos. E o curso de principiantes não é para si.",
+   "ko": "이게 나아요, 긴장 안 하니까. 그리고 초급반은 안 맞으세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 14,
+   "rd": "에 믈료르 아씽, 쎙 네르부쉬. 이 우 꾸르쑤 드 프링씨삐안뜨쉬 나웅 에 빠라 씨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não? Então qual é?",
+   "ko": "아니에요? 그럼 어디요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 15,
+   "rd": "나웅? 엔따웅 꽐 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "O intermédio. Parabéns! As aulas começam segunda-feira.",
+   "ko": "중급반이요. 축하해요! 수업은 월요일에 시작해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "우 인뜨르메디우. 빠라벵쉬! 아즈 아울라쉬 꾸메싸웅 쓰군다 페이라."
+  }
+ ]
+}

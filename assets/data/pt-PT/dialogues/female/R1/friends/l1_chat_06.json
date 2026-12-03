@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_06",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "고양이가 대신 보낸 하트",
+ "emoji": "💬",
+ "scene": "언어교류 앱 — 아까 온 알 수 없는 글자와 하트 메시지에 대해 사과함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sofia"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "de há bocado",
+  "Não acredito!",
+  "Melhor do que eu.",
+  "mais ou menos"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Desculpa lá a mensagem estranha de há bocado!",
+   "ko": "아까 이상한 메시지 미안!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 1,
+   "rd": "드쉬꿀빠 라 아 멘싸젱 이쉬트랑야 드 아 부까두!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Qual? Só vi letras sem sentido nenhum.",
+   "ko": "뭐? 말 안 되는 글자만 보이던데.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 2,
+   "rd": "꽐? 쏘 비 레트라쉬 쎙 쎈띠두 넹융."
+  },
+  {
+   "speaker": "B",
+   "tl": "Foi o meu gato. Sentou-se em cima do computador.",
+   "ko": "우리 고양이야. 컴퓨터 위에 앉았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "포이 우 메우 가뚜. 쎈또우 쓰 앵 씨마 두 꽁뿌따도르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não acredito! O gato escreve bem, então?",
+   "ko": "말도 안 돼! 고양이가 글 잘 써?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 4,
+   "rd": "나웅 아크르디뚜! 우 가뚜 이쉬크레브 벵, 엔따웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Escreve melhor do que eu. Mandou-te um coração.",
+   "ko": "나보다 낫다니까. 너한테 하트도 보냈어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "이쉬크레브 믈료르 두 끄 에우. 만도우 뜨 웅 꾸라싸웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, então quem mandou o coração foi ele?",
+   "ko": "아, 그럼 그 하트는 고양이가 보낸 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "아, 엔따웅 껭 만도우 우 꾸라싸웅 포이 엘르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois... mais ou menos.",
+   "ko": "음… 반쯤은.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "뽀이쉬... 마이즈 오우 메누쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então diz ao teu gato que gostei muito.",
+   "ko": "그럼 고양이한테 엄청 좋았다고 전해 줘.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "엔따웅 디즈 아우 떼우 가뚜 끄 구쉬떼이 무이뚜."
+  }
+ ]
+}

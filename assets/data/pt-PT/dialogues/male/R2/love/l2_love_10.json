@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_10",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "첫 데이트 전망대 — 상대가 먼저 \"더 가까이 와도 돼\"",
+ "emoji": "💘",
+ "scene": "밤 전망대(미라도루) — 첫 데이트, 리스본 야경 앞",
+ "speakers": {
+  "A": "{name}",
+  "B": "Leonor"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Que vista!",
+  "Juro por tudo.",
+  "vou fingir que acredito",
+  "Estava a ver que não.",
+  "Demoraste bué."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Que vista! Nunca tinha visto Lisboa assim tão bela à noite.",
+   "ko": "경치 봐! 밤의 리스본이 이렇게 예쁜 줄 몰랐어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 1,
+   "rd": "끄 비쉬따! 눙까 띵야 비쉬뚜 리쉬보아 아씽 따웅 벨라 아 노이뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "É o meu sítio preferido de todo o país.",
+   "ko": "온 나라에서 내가 제일 좋아하는 곳이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 2,
+   "rd": "에 우 메우 씨띠우 프르프리두 드 또두 우 빠이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Trazes todas as raparigas aqui quando sais com elas?",
+   "ko": "만나는 여자마다 여기 데려와?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "트라즈쉬 또다즈 아쉬 하빠리가즈 아끼 꽌두 싸이쉬 꽁 엘라쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Nada disso! És a primeira. Juro por tudo.",
+   "ko": "아니! 네가 처음이야. 진짜 맹세해.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "나다 디쑤! 에즈 아 프리메이라. 주루 뽀르 뚜두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum, vou fingir que acredito em ti.",
+   "ko": "흠, 믿는 척해 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "웅, 보우 핑지르 끄 아크르디뚜 앵 띠."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está aqui um bocado de frio. Queres o meu casaco?",
+   "ko": "좀 춥다. 내 재킷 입을래?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "이쉬따 아끼 웅 부까두 드 프리우. 께르즈 우 메우 까자꾸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não, obrigada. Mas podes chegar-te mais perto.",
+   "ko": "아니, 괜찮아. 근데 좀 더 가까이 와도 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "나웅, 오브리가다. 마쉬 뽀드쉬 쉬가르 뜨 마이쉬 뻬르뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Assim?",
+   "ko": "이렇게?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "아씽?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Assim está ótimo. Já estava a ver que não.",
+   "ko": "이 정도면 됐어. 안 오는 줄 알았네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "아씽 이쉬따 오띠무. 자 이쉬따바 아 베르 끄 나웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estiveste a desejar isto a noite toda?",
+   "ko": "밤새 이거 기다렸어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 10,
+   "rd": "이쉬띠베쉬뜨 아 드즈자르 이쉬뚜 아 노이뜨 또다?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Desde o primeiro café. Demoraste bué.",
+   "ko": "첫 커피 때부터. 너 엄청 오래 걸렸어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "데쥬드 우 프리메이루 까페. 드무라쉬뜨 부에."
+  }
+ ]
+}

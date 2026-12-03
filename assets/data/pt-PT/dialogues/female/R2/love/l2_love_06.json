@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_06",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "쇼핑 지친 나, 알고 보니 애인은 내 선물 찾느라 돌아다닌 것",
+ "emoji": "💘",
+ "scene": "쇼핑몰 세 번째 가게 앞 — 다리 아픈 A 와 신난 소피아",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sofia"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Já não posso mais.",
+  "estou de rastos",
+  "Isso foi diferente!",
+  "Valeu a pena",
+  "Retiro tudo o que disse."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Só mais uma, prometo!",
+   "ko": "가게 하나만 더, 약속해!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 1,
+   "rd": "쏘 마이즈 우마, 프루메뚜!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já disseste isso há três lojas. Já não posso mais.",
+   "ko": "세 가게 전에도 그 말 했어. 나 더는 못 하겠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 2,
+   "rd": "자 디쎄쉬뜨 이쑤 아 트레쉬 로자쉬. 자 나웅 뽀쑤 마이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Vá lá, é só ver umas calças.",
+   "ko": "에이, 바지 좀 보기만 하는 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "바 라, 에 쏘 베르 우마쉬 깔싸쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Sofia, estou de rastos. Preciso de ar.",
+   "ko": "소피아, 나 완전 녹초야. 바람 좀 쐬어야겠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 4,
+   "rd": "쏘피아, 이쉬또우 드 하쉬뚜쉬. 프르씨주 드 아르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Coitadinha. Senta-te ali, eu sou rápida.",
+   "ko": "불쌍해라. 저기 앉아 있어, 나 금방 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "꼬이따딩야. 쎈따 뜨 알리, 에우 쏘우 하삐다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Rápida como daquela vez? Uma hora?",
+   "ko": "저번처럼 금방? 한 시간?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "하삐다 꼬무 다껠라 베쉬? 우마 오라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso foi diferente! Eram uns sapatos para a minha prima, que se vai casar.",
+   "ko": "그건 달랐지! 결혼하는 사촌 언니 신발이었잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "이쑤 포이 디프렌뜨! 에라웅 웅쉬 싸빠뚜쉬 빠라 아 밍야 프리마, 끄 쓰 바이 까자르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem. Fico aqui com os teus sacos enquanto vais.",
+   "ko": "알았어. 너 갔다 올 동안 여기서 쇼핑백 들고 기다릴게.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 8,
+   "rd": "이쉬따 벵. 피꾸 아끼 꽁 우쉬 떼우쉬 싸꾸즈 엥꽌뚜 바이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já voltei! E olha… trouxe isto para ti.",
+   "ko": "다 됐어! 그리고 봐… 이거 네 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "자 불떼이! 이 올랴… 트로쓰 이쉬뚜 빠라 띠."
+  },
+  {
+   "speaker": "A",
+   "tl": "Para mim? É uma camisola?",
+   "ko": "나한테? 스웨터?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 10,
+   "rd": "빠라 밍? 에 우마 까미졸라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Estava à procura dela desde que acordei. Valeu a pena, não?",
+   "ko": "아침부터 이거 찾고 있었어. 보람 있었지, 그치?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "이쉬따바 아 프루꾸라 델라 데쥬드 끄 아꾸르데이. 발레우 아 뻬나, 나웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Retiro tudo o que disse.",
+   "ko": "내가 한 말 다 취소할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "흐띠루 뚜두 우 끄 디쓰."
+  }
+ ]
+}

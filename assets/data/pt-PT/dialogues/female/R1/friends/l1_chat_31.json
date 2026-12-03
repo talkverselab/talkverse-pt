@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_31",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "동네 축제에서 춤을 가르쳐 주겠다는 친구, 어제 배웠다고",
+ "emoji": "💬",
+ "scene": "메신저 — 6월 산투 안토니우 축제 날 저녁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daniel"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Claro que sim!",
+  "Não há crise.",
+  "Desde quando?",
+  "fazer figuras tristes"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Vais ao arraial logo à noite?",
+   "ko": "오늘 밤 동네 축제 올래?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "바이즈 아우 아하이알 로구 아 노이뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "O de Alfama? Claro que sim!",
+   "ko": "알파마 거? 당연하지!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 2,
+   "rd": "우 드 알파마? 끌라루 끄 씽!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Vai estar a haver sardinhas e música até tarde.",
+   "ko": "정어리 구이랑 음악이 늦게까지 있대.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 3,
+   "rd": "바이 이쉬따르 아 아베르 싸르딩야즈 이 무지까 아떼 따르드."
+  },
+  {
+   "speaker": "A",
+   "tl": "Adoro sardinhas! Mas não sei dançar.",
+   "ko": "정어리 완전 좋아! 근데 나 춤 못 춰.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "아도루 싸르딩야쉬! 마쉬 나웅 쎄이 단싸르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não há crise. Eu ensino-te.",
+   "ko": "걱정 마. 내가 가르쳐 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "나웅 아 크리즈. 에우 엔씨누 뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Sabes dançar? Desde quando é que sabes?",
+   "ko": "너 춤출 줄 알아? 언제부터?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "싸브쉬 단싸르? 데쥬드 꽌두 에 끄 싸브쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Desde ontem. Estive a ver uns vídeos.",
+   "ko": "어제부터. 영상 몇 개 봤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "데쥬드 온뗑. 이쉬띠브 아 베르 웅쉬 비데우쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então vamos os dois fazer figuras tristes!",
+   "ko": "그럼 둘이 같이 망신당하자!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "엔따웅 바무즈 우쉬 도이쉬 파제르 피구라쉬 트리쉬뜨쉬!"
+  }
+ ]
+}

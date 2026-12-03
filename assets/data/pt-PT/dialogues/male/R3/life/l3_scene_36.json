@@ -1,0 +1,182 @@
+{
+ "id": "l3_scene_36",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "젤라토 가게에서 「레몬」이 「멜론」으로 들림",
+ "emoji": "☕",
+ "scene": "더운 오후의 젤라토 가게 — 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Beatriz"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Já escolheu?",
+  "É para já!",
+  "Ai, que confusão!",
+  "Foi um bom engano.",
+  "Que maravilha!",
+  "Isso eu sei fazer!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá, boa tarde! Já escolheu?",
+   "ko": "안녕하세요! 고르셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라, 보아 따르드! 자 이쉬꿀례우?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já. Um cone com duas bolas: chocolate e limão.",
+   "ko": "네. 콘에 두 스쿱이요. 초콜릿이랑 레몬.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "자. 웅 꼬느 꽁 두아쉬 볼라쉬: 슈꿀라뜨 이 리마웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "Chocolate e melão. É para já!",
+   "ko": "초콜릿이랑 멜론이요. 바로 드릴게요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "슈꿀라뜨 이 믈라웅. 에 빠라 자!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigado. Hum… isto é limão?",
+   "ko": "고맙습니다. 음… 이거 레몬 맞아요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "오브리가두. 웅… 이쉬뚜 에 리마웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não, é melão. Pediu melão, não pediu?",
+   "ko": "아니요, 멜론이에요. 멜론 시키셨잖아요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "나웅, 에 믈라웅. 쁘디우 믈라웅, 나웅 쁘디우?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, eu disse limão. Li-mão.",
+   "ko": "아니요, 레몬이라고 했어요. 리-망.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 6,
+   "rd": "나웅, 에우 디쓰 리마웅. 리 마웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ai, que confusão! Melão, limão… parecem iguais.",
+   "ko": "아, 헷갈렸네요! 멜랑, 리망… 똑같이 들려요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "아이, 끄 꼰푸자웅! 믈라웅, 리마웅… 빠레쎙 이과이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pois parecem. Mas… o melão até é bom.",
+   "ko": "그러네요. 근데… 멜론도 은근 맛있네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "뽀이쉬 빠레쎙. 마쉬… 우 믈라웅 아떼 에 봉."
+  },
+  {
+   "speaker": "B",
+   "tl": "Quer trocar? É num instante.",
+   "ko": "바꿔 드릴까요? 금방이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 9,
+   "rd": "께르 트루까르? 에 눙 인쉬딴뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, fico com este. Foi um bom engano.",
+   "ko": "아니요, 이걸로 할게요. 잘된 실수네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "나웅, 피꾸 꽁 에쉬뜨. 포이 웅 봉 엥가누."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então ofereço-lhe uma bola de limão também. É por conta da casa.",
+   "ko": "그럼 레몬도 한 스쿱 드릴게요. 서비스예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "엔따웅 오프레쑤 리 우마 볼라 드 리마웅 땀벵. 에 뽀르 꼰따 다 까자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Três bolas? Que maravilha!",
+   "ko": "세 스쿱이요? 최고예요!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 12,
+   "rd": "트레쉬 볼라쉬? 끄 마라빌랴!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Mas coma depressa. Está muito calor hoje.",
+   "ko": "근데 빨리 드세요. 오늘 엄청 더워요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 13,
+   "rd": "마쉬 꼬마 드프레싸. 이쉬따 무이뚜 깔로르 오즈."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não se preocupe. Isso eu sei fazer!",
+   "ko": "걱정 마세요. 그건 자신 있어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 14,
+   "rd": "나웅 쓰 프레오꾸쁘. 이쑤 에우 쎄이 파제르!"
+  }
+ ]
+}

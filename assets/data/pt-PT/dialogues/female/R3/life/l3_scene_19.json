@@ -1,0 +1,201 @@
+{
+ "id": "l3_scene_19",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "카페 구인 공고를 보고 물어봤더니 면접이 바로 실전",
+ "emoji": "☕",
+ "scene": "테라스가 있는 동네 카페 — 일자리를 묻는 사람과 사장(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ricardo"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ainda precisam de alguém?",
+  "É muita simpatia sua.",
+  "Como assim?",
+  "Está bem, vamos lá!",
+  "mãos à obra!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Vi o anúncio ali na montra. Ainda precisam de alguém?",
+   "ko": "안녕하세요. 쇼윈도에 붙은 구인 공고 봤어요. 아직 사람 구하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 비 우 아눙씨우 알리 나 몬트라. 아인다 프르씨자웅 드 알겡?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Precisamos, sim. Já tem experiência em cafés ou restaurantes?",
+   "ko": "네, 구해요. 카페나 식당에서 일해 보셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "프르씨자무쉬, 씽. 자 땡 에쉬쁘리엥씨아 앵 까페즈 오우 흐쉬따우란뜨쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estive dois anos num café. Sei tirar cafés e servir às mesas.",
+   "ko": "카페에서 2년 일했어요. 커피 내리는 거랑 서빙할 줄 알아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 3,
+   "rd": "이쉬띠브 도이즈 아누쉬 눙 까페. 쎄이 띠라르 까페즈 이 쓰르비르 아쉬 메자쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Muito bem. E quanto às línguas? Fala inglês?",
+   "ko": "좋아요. 외국어는요? 영어 하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "무이뚜 벵. 이 꽌뚜 아쉬 링과쉬? 팔라 잉글레쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Falo inglês, francês, um pouco de espanhol e estou a estudar português.",
+   "ko": "영어, 프랑스어, 스페인어 조금 하고, 포르투갈어 배우는 중이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "팔루 잉글레쉬, 프랑쎄쉬, 웅 뽀우꾸 드 이쉬빵욜 이 이쉬또우 아 이쉬뚜다르 뿌르뚜게쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já fala português muito bem.",
+   "ko": "포르투갈어 벌써 아주 잘하시는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "자 팔라 뿌르뚜게쉬 무이뚜 벵."
+  },
+  {
+   "speaker": "A",
+   "tl": "É muita simpatia sua, mas ainda erro imenso.",
+   "ko": "좋게 봐 주셔서 감사해요. 아직 실수 많이 해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "에 무이따 씸빠띠아 쑤아, 마즈 아인다 에후 이멘쑤."
+  },
+  {
+   "speaker": "B",
+   "tl": "E quando é que pode começar?",
+   "ko": "언제부터 일할 수 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 8,
+   "rd": "이 꽌두 에 끄 뽀드 꾸므싸르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Na próxima semana, se der. Vou deixar-lhe o meu contacto.",
+   "ko": "괜찮으시면 다음 주부터요. 제 연락처 남겨 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 9,
+   "rd": "나 쁘로씨마 쓰마나, 쓰 데르. 보우 데이샤르 리 우 메우 꼰따크뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "E agora? Podia começar hoje?",
+   "ko": "지금은요? 오늘?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 10,
+   "rd": "이 아고라? 뽀디아 꾸므싸르 오즈?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Agora? Como assim?",
+   "ko": "지금이요? 무슨 말씀이세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 11,
+   "rd": "아고라? 꼬무 아씽?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Olhe para a esplanada. Está cheia e o meu empregado faltou ao trabalho.",
+   "ko": "테라스 좀 보세요. 꽉 찼는데 직원이 안 나왔어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "올르 빠라 아 이쉬쁠라나다. 이쉬따 셰이아 이 우 메우 엠프르가두 팔또우 아우 트라발류."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mas eu não tenho sequer avental!",
+   "ko": "근데 저 앞치마도 없는데요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 13,
+   "rd": "마즈 에우 나웅 뗑유 쓰께르 아벤딸!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tome, use este. A mesa cinco quer dois cafés.",
+   "ko": "자, 여기 하나 있어요. 5번 테이블에 커피 두 잔이요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "또므, 우즈 에쉬뜨. 아 메자 씽꾸 께르 도이쉬 까페쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem, vamos lá! Que entrevista mais rápida!",
+   "ko": "알겠어요, 해 보죠! 무슨 면접이 이렇게 빨라요!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 15,
+   "rd": "이쉬따 벵, 바무쉬 라! 끄 엔트르비쉬따 마이쉬 하삐다!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não há entrevista melhor: mãos à obra!",
+   "ko": "이게 최고의 면접이에요. 자, 일 시작!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "나웅 아 엔트르비쉬따 믈료르: 마웅즈 아 오브라!"
+  }
+ ]
+}

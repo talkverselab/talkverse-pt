@@ -1,0 +1,180 @@
+{
+ "id": "l3_scene_30",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "빨래방에서 흰 셔츠가 빨간 양말 때문에 분홍색이 됨",
+ "emoji": "☕",
+ "scene": "동네 셀프 빨래방 — 처음 보는 할머니와(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Matilde"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "está aqui o culpado!",
+  "Traiu-me.",
+  "Acontece a toda a gente",
+  "Fique com ela."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Desculpe, a senhora sabe como funciona esta máquina?",
+   "ko": "실례합니다, 이 기계 어떻게 쓰는지 아세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "드쉬꿀쁘, 아 쎙요라 싸브 꼬무 풍씨오나 에쉬따 마끼나?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sei, sim. Põe as moedas aqui e escolhe o programa.",
+   "ko": "알죠. 여기 동전 넣고 코스를 고르면 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 2,
+   "rd": "쎄이, 씽. 뽀잉 아쉬 모에다즈 아끼 이 이쉬꼴르 우 프루그라마."
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigado. Já lavei uma vez, mas olhe o resultado.",
+   "ko": "고맙습니다. 한 번 빨았는데, 결과 좀 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "오브리가두. 자 라베이 우마 베쉬, 마즈 올르 우 흐줄따두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ai! As camisas brancas ficaram cor-de-rosa!",
+   "ko": "어머! 흰 셔츠가 분홍색이 됐네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "아이! 아쉬 까미자쉬 브랑까쉬 피까라웅 꼬르 드 호자!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pois ficaram. Não sei porquê.",
+   "ko": "그러니까요. 왜 그런지 모르겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "뽀이쉬 피까라웅. 나웅 쎄이 뽀르께."
+  },
+  {
+   "speaker": "B",
+   "tl": "Deixe-me ver… está aqui o culpado! Uma meia vermelha.",
+   "ko": "어디 봐요… 범인이 여기 있네요! 빨간 양말 하나.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "데이쉬 므 베르… 이쉬따 아끼 우 꿀빠두! 우마 메이아 브르멜랴."
+  },
+  {
+   "speaker": "A",
+   "tl": "A minha meia da sorte! Traiu-me. Nunca lhe vou perdoar.",
+   "ko": "내 행운의 양말이! 날 배신했어요. 절대 용서 못 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "아 밍야 메이아 다 쏘르뜨! 트라이우 므. 눙까 리 보우 쁘르도아르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Acontece a toda a gente, até a mim.",
+   "ko": "누구나 그래요, 나도 그랬어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "아꼰떼쓰 아 또다 아 젠뜨, 아떼 아 밍."
+  },
+  {
+   "speaker": "A",
+   "tl": "E agora? As camisas estão perdidas?",
+   "ko": "이제 어떡해요? 셔츠 다 버린 거예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 9,
+   "rd": "이 아고라? 아쉬 까미자즈 이쉬따웅 쁘르디다쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não. Lave outra vez com água quente e um pouco de lixívia.",
+   "ko": "아니요. 뜨거운 물에 표백제 조금 넣고 다시 빠세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 10,
+   "rd": "나웅. 라브 오우트라 베쉬 꽁 아과 껜뜨 이 웅 뽀우꾸 드 리시비아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Lixívia? Não tenho.",
+   "ko": "표백제요? 없어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 11,
+   "rd": "리시비아? 나웅 뗑유."
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu tenho aqui. Fique com ela.",
+   "ko": "나한테 있어요. 가져가요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "에우 뗑유 아끼. 피끄 꽁 엘라."
+  },
+  {
+   "speaker": "A",
+   "tl": "A senhora é muito querida. Obrigado!",
+   "ko": "정말 다정하시네요. 고맙습니다!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "아 쎙요라 에 무이뚜 끄리다. 오브리가두!"
+  },
+  {
+   "speaker": "B",
+   "tl": "De nada. E a meia vermelha… lave-a sozinha!",
+   "ko": "천만에요. 그리고 빨간 양말은… 따로 빠세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "드 나다. 이 아 메이아 브르멜랴… 라브 아 쏘지냐!"
+  }
+ ]
+}

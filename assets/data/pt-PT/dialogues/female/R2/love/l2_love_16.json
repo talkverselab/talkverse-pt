@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_16",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "동네 축제에서 서 있기만 하던 나를 끌고 나간 사람",
+ "emoji": "💘",
+ "scene": "6월 동네 축제 광장 — 음악이 나오는데 A 는 구석에 서 있음",
+ "speakers": {
+  "A": "{name}",
+  "B": "Matilde"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tenho dois pés esquerdos.",
+  "Não sei não.",
+  "Despacha-te!",
+  "Não faz mal.",
+  "Era essa a ideia."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Estás aí parada há meia hora. Não danças? Pareces um padre.",
+   "ko": "30분째 거기 서 있네. 춤 안 춰? 무슨 신부님 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 1,
+   "rd": "이쉬따즈 아이 빠라다 아 메이아 오라. 나웅 단싸쉬? 빠레쓰즈 웅 빠드르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu? Tenho dois pés esquerdos. Desde que nasci.",
+   "ko": "나? 나 완전 몸치야. 태어날 때부터.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "에우? 뗑유 도이쉬 뻬즈 이쉬께르두쉬. 데쥬드 끄 나쉬씨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Toda a gente tem. Anda, pega na minha mão.",
+   "ko": "다 그래. 와, 내 손 잡아.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "또다 아 젠뜨 땡. 안다, 뻬가 나 밍야 마웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não sei não. Vou passar vergonha. Deixa-me estar!",
+   "ko": "글쎄. 망신당할 거야. 억지로 시키지 마!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "나웅 쎄이 나웅. 보우 빠싸르 브르공야. 데이샤 므 이쉬따르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Então passamos vergonha juntos. Despacha-te!",
+   "ko": "그럼 둘이 같이 망신당하자. 빨리!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "엔따웅 빠싸무쉬 브르공야 준뚜쉬. 드쉬빠샤 뜨!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto... Ai, desculpa! Pisei-te o pé.",
+   "ko": "알았어… 아, 미안! 네 발 밟았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "프론뚜... 아이, 드쉬꿀빠! 삐제이 뜨 우 뻬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não faz mal. Olha para mim e não para os pés.",
+   "ko": "괜찮아. 발 말고 나를 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "나웅 파쉬 말. 올랴 빠라 밍 이 나웅 빠라 우쉬 뻬쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Assim é melhor. Ou talvez pior.",
+   "ko": "이게 더 쉽네. 아니면 더 어렵거나.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "아씽 에 믈료르. 오우 딸베쉬 삐오르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Como assim, mais difícil?",
+   "ko": "왜 더 어려워?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "꼬무 아씽, 마이쉬 디피씰?"
+  },
+  {
+   "speaker": "A",
+   "tl": "É que fico nervosa quando olho para ti.",
+   "ko": "너 보고 있으면 떨려서.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 10,
+   "rd": "에 끄 피꾸 느르보자 꽌두 올류 빠라 띠."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ainda bem. Era essa a ideia.",
+   "ko": "다행이다. 그게 내 계획이었거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "아인다 벵. 에라 에싸 아 이데이아."
+  }
+ ]
+}

@@ -132,11 +132,11 @@ void main() {
     expect(find.textContaining('100'), findsOneWidget);
   });
 
-  test('포르투갈어 실제 회화 65편 — 문제 4지선다·보기 중복 없음', () {
+  test('포르투갈어 실제 회화 165편 — 문제 4지선다·보기 중복 없음', () {
     for (final g in ['male', 'female']) {
       final list = jsonDecode(File('assets/data/pt-PT/dialogues/$g.json').readAsStringSync()) as List;
       final ds = [for (final e in list) Dialogue.fromJson(e as Map<String, dynamic>)];
-      expect(ds.length, 65);
+      expect(ds.length, 165);
       for (final d in ds) {
         final qs = buildQuestions(d, limit: 10, pool: ds.where((o) => o.region == d.region && o.id != d.id).toList());
         expect(qs, isNotEmpty, reason: d.id);

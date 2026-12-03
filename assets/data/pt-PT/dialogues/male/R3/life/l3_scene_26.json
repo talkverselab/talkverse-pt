@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_26",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "은행 계좌 개설에 주소 증명으로 현관문 사진을 냄",
+ "emoji": "☕",
+ "scene": "동네 은행 상담 창구 — 계좌를 여는 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Luís"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Faça favor de se sentar.",
+  "não serve.",
+  "Pode ser?",
+  "Foi a melhor coisa do meu dia."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Bom dia. Faça favor de se sentar.",
+   "ko": "안녕하세요. 앉으세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 파싸 파보르 드 쓰 쎈따르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Gostaria de abrir uma conta neste banco.",
+   "ko": "안녕하세요. 이 은행에서 계좌를 하나 만들고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "봉 디아. 구쉬따리아 드 아브리르 우마 꼰따 네쉬뜨 방꾸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Com certeza. Tem consigo o passaporte e o número de contribuinte?",
+   "ko": "네. 여권이랑 납세자 번호 가져오셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "꽁 쓰르떼자. 땡 꼰씨구 우 빠싸뽀르뜨 이 우 누메루 드 꼰트리부인뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, trouxe. Aqui estão os dois.",
+   "ko": "네. 여기 둘 다 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 4,
+   "rd": "씽, 트로쓰. 아끼 이쉬따웅 우쉬 도이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Perfeito. Agora faz-se necessário um comprovativo de morada.",
+   "ko": "좋아요. 이제 주소 증명 서류가 필요해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "쁘르페이뚜. 아고라 파쉬 쓰 느쓰싸리우 웅 꽁프루바띠부 드 무라다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Trouxe isto: tirei uma fotografia à porta da minha casa.",
+   "ko": "이거 가져왔어요. 우리 집 현관문 사진이요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 6,
+   "rd": "트로쓰 이쉬뚜: 띠레이 우마 푸뚜그라피아 아 뽀르따 다 밍야 까자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Uma fotografia da porta, a sério?",
+   "ko": "현관문 사진이요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "우마 푸뚜그라피아 다 뽀르따, 아 쎄리우?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim! Veja, até dá para ver o número.",
+   "ko": "네! 보세요, 번지수도 보여요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "씽! 베자, 아떼 다 빠라 베르 우 누메루."
+  },
+  {
+   "speaker": "B",
+   "tl": "É uma porta bem bonita, mas não serve para isto.",
+   "ko": "아주 예쁜 문이긴 한데, 이건 안 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "에 우마 뽀르따 벵 부니따, 마쉬 나웅 쎄르브 빠라 이쉬뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não serve? E o que é que é preciso então?",
+   "ko": "안 돼요? 그럼 뭐가 필요해요?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "나웅 쎄르브? 이 우 끄 에 끄 에 프르씨주 엔따웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Uma conta da luz ou da água, ou o contrato da casa.",
+   "ko": "전기나 수도 요금 고지서, 아니면 집 계약서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "우마 꼰따 다 루즈 오우 다 아과, 오우 우 꼰트라뚜 다 까자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, o contrato está no e-mail! Pode ser assim?",
+   "ko": "아, 계약서 메일에 있어요! 그걸로 될까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 12,
+   "rd": "아, 우 꼰트라뚜 이쉬따 누 이 마일! 뽀드 쎄르 아씽?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pode ser. Envie para este endereço que eu imprimo.",
+   "ko": "돼요. 이 주소로 보내 주시면 제가 출력할게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "뽀드 쎄르. 엔비으 빠라 에쉬뜨 엔드레쑤 끄 에우 임프리무."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já enviei! E desculpe lá a fotografia…",
+   "ko": "보냈어요! 그리고 사진은 죄송해요…",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 14,
+   "rd": "자 엔비에이! 이 드쉬꿀쁘 라 아 푸뚜그라피아…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não faz mal. Foi a melhor coisa do meu dia.",
+   "ko": "괜찮아요. 오늘 제일 재밌는 일이었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 15,
+   "rd": "나웅 파쉬 말. 포이 아 믈료르 꼬이자 두 메우 디아."
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_31",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "꽃집에서 생일 선물로 국화를 고름",
+ "emoji": "☕",
+ "scene": "동네 꽃집 — 친구 생일 꽃다발을 사는 손님과 주인(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Leonor"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Está à procura de alguma coisa especial?",
+  "não é boa ideia.",
+  "Ainda bem que me disse!",
+  "A senhora salvou a festa."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Bom dia! Está à procura de alguma coisa especial?",
+   "ko": "안녕하세요! 특별히 찾으시는 거 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "봉 디아! 이쉬따 아 프루꾸라 드 알구마 꼬이자 이쉬쁘씨알?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou. A minha amiga faz anos hoje. Queria um ramo.",
+   "ko": "네. 친구가 오늘 생일이라서요. 꽃다발 하나 사고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "이쉬또우. 아 밍야 아미가 파즈 아누즈 오즈. 께리아 웅 하무."
+  },
+  {
+   "speaker": "B",
+   "tl": "Que bom! Já tem alguma ideia?",
+   "ko": "좋네요! 생각해 두신 거 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "끄 봉! 자 땡 알구마 이데이아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tenho. Estes crisântemos brancos são lindos.",
+   "ko": "네. 이 흰 국화가 예쁘네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "뗑유. 이쉬뜨쉬 크리잔떼무쉬 브랑꾸쉬 싸웅 린두쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Crisântemos? Para os anos? Hum… não é boa ideia.",
+   "ko": "국화요? 생일에요? 음… 좋은 생각은 아니에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "크리잔떼무쉬? 빠라 우즈 아누쉬? 웅… 나웅 에 보아 이데이아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Porquê? São tão bonitos. Que beleza!",
+   "ko": "왜요? 이렇게 예쁜데요. 너무 아름다워요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "뽀르께? 싸웅 따웅 부니뚜쉬. 끄 블레자!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Aqui em Portugal são as flores do cemitério, para os mortos.",
+   "ko": "여기 포르투갈에선 묘지 꽃이에요, 돌아가신 분들께 드리는.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "아끼 앵 뿌르뚜갈 싸웅 아쉬 플로르쉬 두 쓰미떼리우, 빠라 우쉬 모르뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Do cemitério? Ainda bem que me disse!",
+   "ko": "묘지요? 말씀해 주셔서 다행이에요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "두 쓰미떼리우? 아인다 벵 끄 므 디쓰!"
+  },
+  {
+   "speaker": "B",
+   "tl": "A sua amiga ia ficar assustada.",
+   "ko": "친구분이 깜짝 놀랐을 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "아 쑤아 아미가 이아 피까르 아쑤쉬따다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ou zangada! Então o que me aconselha?",
+   "ko": "아니면 화가 났겠죠! 그럼 뭘 추천하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "오우 장가다! 엔따웅 우 끄 므 아꼰쎌랴?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Girassóis. Trazem alegria e duram muito.",
+   "ko": "해바라기요. 기분이 밝아지고 오래가요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 11,
+   "rd": "지라쏘이쉬. 트라젱 알레그리아 이 두라웅 무이뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Perfeito. Ela adora amarelo. Quanto custa um ramo?",
+   "ko": "완벽해요. 친구가 노란색을 엄청 좋아해요. 한 다발에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 12,
+   "rd": "쁘르페이뚜. 엘라 아도라 아마렐루. 꽌뚜 꾸쉬따 웅 하무?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Doze euros. E ponho um laço sem pagar mais.",
+   "ko": "12유로예요. 리본은 무료로 달아 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "도즈 에우루쉬. 이 뽕유 웅 라쑤 쎙 빠가르 마이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigado! A senhora salvou a festa.",
+   "ko": "고맙습니다! 파티를 살려 주셨어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "오브리가두! 아 쎙요라 쌀보우 아 페쉬따."
+  },
+  {
+   "speaker": "B",
+   "tl": "E salvei a vossa amizade também!",
+   "ko": "두 분 우정도 지켜 드렸죠!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 15,
+   "rd": "이 쌀베이 아 보싸 아미자드 땀벵!"
+  }
+ ]
+}

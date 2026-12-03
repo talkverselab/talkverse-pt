@@ -1,0 +1,180 @@
+{
+ "id": "l3_scene_06",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "기차역에서 늦은 친구를 걱정했는데 늦은 건 나였음",
+ "emoji": "☕",
+ "scene": "리스본 기차역 매표소 — 신트라행 표를 사는 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nuno"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ai, meu Deus!",
+  "Esteja à vontade.",
+  "Estou mesmo à rasca!",
+  "Até à próxima!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Queria dois bilhetes para Sintra, ida e volta, por favor.",
+   "ko": "안녕하세요. 신트라 왕복표 두 장 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 께리아 도이쉬 빌례뜨쉬 빠라 씬트라, 이다 이 볼따, 뽀르 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Com certeza. O comboio parte daqui a três minutos.",
+   "ko": "네. 기차는 3분 뒤에 출발해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "꽁 쓰르떼자. 우 꽁보이우 빠르뜨 다끼 아 트레쉬 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Três minutos? Ai, meu Deus! A minha amiga ainda não chegou.",
+   "ko": "3분이요? 어머나! 제 친구가 아직 안 왔는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "트레쉬 미누뚜쉬? 아이, 메우 데우쉬! 아 밍야 아미가 아인다 나웅 쉬고우."
+  },
+  {
+   "speaker": "B",
+   "tl": "O próximo sai daqui a vinte minutos. Preferem esse?",
+   "ko": "다음 건 20분 뒤예요. 그걸로 하실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "우 쁘로씨무 싸이 다끼 아 빈뜨 미누뚜쉬. 프르페렝 에쓰?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Aguarde um momento, ela está a telefonar-me…",
+   "ko": "잠깐만요, 친구가 전화하네요…",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "아과르드 웅 무멘뚜, 엘라 이쉬따 아 뜰르푸나르 므…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Esteja à vontade.",
+   "ko": "편하게 받으세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 6,
+   "rd": "이쉬떼자 아 본따드."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ela diz que já entrou no comboio!",
+   "ko": "친구가 벌써 기차 안이래요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "엘라 디쉬 끄 자 엔트로우 누 꽁보이우!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Então quem está atrasado é o senhor.",
+   "ko": "그럼 늦은 건 손님이시네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "엔따웅 껭 이쉬따 아트라자두 에 우 쎙요르."
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade! E ela vai viajar sem bilhete.",
+   "ko": "그러니까요! 근데 걔는 표도 없이 가고 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "에 브르다드! 이 엘라 바이 비아자르 쎙 빌례뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Aqui tem os dois. Fica em oito euros e oitenta.",
+   "ko": "여기 두 장이요. 8유로 80센트입니다.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 10,
+   "rd": "아끼 땡 우쉬 도이쉬. 피까 앵 오이뚜 에우루즈 이 오이뗀따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Posso pagar com cartão? Estou mesmo à rasca!",
+   "ko": "카드로 돼요? 지금 진짜 급해요!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 11,
+   "rd": "뽀쑤 빠가르 꽁 까르따웅? 이쉬또우 메쥬무 아 하쉬까!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pode sim. Pronto, aqui tem. Linha dois, à esquerda, a seguir ao balcão de informações.",
+   "ko": "네. 자, 됐습니다. 2번 선, 왼쪽이에요, 안내 데스크 지나서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 12,
+   "rd": "뽀드 씽. 프론뚜, 아끼 땡. 링야 도이쉬, 아 이쉬께르다, 아 쓰기르 아우 발까웅 드 인푸르마쏘잉쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Muito obrigado! Até à próxima!",
+   "ko": "고맙습니다! 다음에 또 봬요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "무이뚜 오브리가두! 아떼 아 쁘로씨마!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Corra! E diga à sua amiga que da próxima compra ela o bilhete.",
+   "ko": "뛰세요! 그리고 친구분한테 다음엔 친구분이 사라고 하세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "꼬하! 이 디가 아 쑤아 아미가 끄 다 쁘로씨마 꽁프라 엘라 우 빌례뜨."
+  }
+ ]
+}

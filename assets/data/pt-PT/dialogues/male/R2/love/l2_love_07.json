@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_07",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "사진 속 남자에 질투한 애인 — 알고 보니 내 사촌",
+ "emoji": "💘",
+ "scene": "밤 문자 — 어제 올린 사진을 보고 미겔이 연달아 메시지를 보냄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Miguel"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Sabes muito bem.",
+  "Estás com ciúmes?",
+  "Nem pensar.",
+  "Que figura!",
+  "até foi giro"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Quem é aquele gajo na tua foto de ontem?",
+   "ko": "어제 네 사진에 그 남자 누구야?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "껭 에 아껠르 가주 나 뚜아 포뚜 드 온뗑?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Qual foto?",
+   "ko": "무슨 사진?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "꽐 포뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sabes muito bem. A do jardim, com o gelado.",
+   "ko": "잘 알잖아. 공원에서 아이스크림 든 거.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "싸브쉬 무이뚜 벵. 아 두 자르딩, 꽁 우 즐라두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah! Estás com ciúmes, não estás?",
+   "ko": "아! 질투하는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 4,
+   "rd": "아! 이쉬따쉬 꽁 씨우므쉬, 나웅 이쉬따쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu? Nem pensar. Só estou curioso.",
+   "ko": "내가? 말도 안 돼. 그냥 궁금한 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "에우? 넹 뻰싸르. 쏘 이쉬또우 꾸리오주."
+  },
+  {
+   "speaker": "A",
+   "tl": "Curioso, claro. Mandaste três mensagens em dois minutos.",
+   "ko": "궁금한 거, 그래. 2분 만에 메시지 세 개 보냈어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "꾸리오주, 끌라루. 만다쉬뜨 트레쉬 멘싸젱즈 앵 도이쉬 미누뚜쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto, está bem. Só quero entender. Quem é o rapaz?",
+   "ko": "알았어, 됐어. 그냥 알고 싶어. 누군데?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "프론뚜, 이쉬따 벵. 쏘 께루 엔뗀데르. 껭 에 우 하빠쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "É o Rui, meu primo. Veio do Porto este fim de semana.",
+   "ko": "내 사촌 후이야. 이번 주말에 포르투에서 왔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "에 우 후이, 메우 프리무. 베이우 두 뽀르뚜 에쉬뜨 핑 드 쓰마나."
+  },
+  {
+   "speaker": "B",
+   "tl": "O teu primo… Que figura!",
+   "ko": "네 사촌… 나 완전 망신이네!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "우 떼우 프리무… 끄 피구라!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ele quer conhecer-te. Vamos jantar os três amanhã?",
+   "ko": "걔가 너 보고 싶대. 내일 셋이 저녁 먹을까?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "엘르 께르 꽁느쎄르 뜨. 바무쉬 잔따르 우쉬 트레즈 아망양?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Combinado. Desculpa lá, dei em louco com ciúmes.",
+   "ko": "좋아. 그리고 미안, 질투 때문에 좀 정신 나갔었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 11,
+   "rd": "꽁비나두. 드쉬꿀빠 라, 데이 앵 로우꾸 꽁 씨우므쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Só um bocado. Mas até foi giro.",
+   "ko": "좀. 근데 은근 귀여웠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "쏘 웅 부까두. 마즈 아떼 포이 지루."
+  }
+ ]
+}

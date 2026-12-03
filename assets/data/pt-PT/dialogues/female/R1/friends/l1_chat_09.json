@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_09",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "거의 다 왔다더니 음성 메시지에 샤워 소리",
+ "emoji": "💬",
+ "scene": "약속 장소에서 기다리며 주고받는 문자와 음성 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rui"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou à tua espera.",
+  "Estou a chegar!",
+  "fui apanhado",
+  "És impossível.",
+  "pago eu"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Rui, onde estás? Estou à tua espera.",
+   "ko": "후이, 어디야? 나 너 기다리고 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "후이, 옹드 이쉬따쉬? 이쉬또우 아 뚜아 이쉬뻬라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já estou a chegar! Cinco minutos.",
+   "ko": "거의 다 왔어! 오 분.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "자 이쉬또우 아 쉬가르! 씽꾸 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou a ouvir um chuveiro no teu áudio.",
+   "ko": "네 음성 메시지에 샤워 소리가 들리는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 3,
+   "rd": "이쉬또우 아 오우비르 웅 슈베이루 누 떼우 아우디우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Chuveiro? Não, é... a chuva que está.",
+   "ko": "샤워? 아니, 그건… 비 소리야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "슈베이루? 나웅, 에... 아 슈바 끄 이쉬따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está sol aqui, Rui.",
+   "ko": "여기 해 쨍쨍한데, 후이.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "이쉬따 쏠 아끼, 후이."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto, fui apanhado. Acabei de acordar.",
+   "ko": "그래, 걸렸다. 방금 일어났어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "프론뚜, 푸이 아빵야두. 아까베이 드 아꾸르다르."
+  },
+  {
+   "speaker": "A",
+   "tl": "És impossível. Tens vinte minutos para chegar.",
+   "ko": "너 진짜 못 말린다. 이십 분 준다.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "에즈 임뿌씨벨. 뗑쉬 빈뜨 미누뚜쉬 빠라 쉬가르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Quinze! E o almoço pago eu.",
+   "ko": "십오 분! 그리고 점심은 내가 살게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "낀즈! 이 우 알모쑤 빠구 에우."
+  }
+ ]
+}

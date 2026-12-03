@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_28",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "지갑 놓고 왔다는 데이트 상대 — 사실은 두 번째 데이트 작전",
+ "emoji": "💘",
+ "scene": "작은 식당, 첫 데이트 계산 시간 — 앙드레가 주머니를 뒤짐",
+ "speakers": {
+  "A": "{name}",
+  "B": "André"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não pode ser.",
+  "Que vergonha.",
+  "Não faz mal.",
+  "Ficas a dever-me um.",
+  "Estás a gozar?"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Pronto, eu pago hoje. Ai… Não pode ser.",
+   "ko": "자, 오늘은 내가 낼게. 아… 말도 안 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 1,
+   "rd": "프론뚜, 에우 빠구 오즈. 아이… 나웅 뽀드 쎄르."
+  },
+  {
+   "speaker": "A",
+   "tl": "O que se passa? Roubaram-te?",
+   "ko": "왜 그래? 뭐 도둑맞았어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "우 끄 쓰 빠싸? 호우바라웅 뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Deixei a carteira em casa. Que vergonha, a sério.",
+   "ko": "지갑을 집에 두고 왔어. 창피하다.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "데이셰이 아 까르떼이라 앵 까자. 끄 브르공야, 아 쎄리우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não faz mal. Hoje pago eu, não sou rica mas chega.",
+   "ko": "괜찮아. 오늘은 내가 낼게, 부자는 아니어도 그 정도는 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "나웅 파쉬 말. 오즈 빠구 에우, 나웅 쏘우 히까 마쉬 셰가."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não, eu é que te convidei!",
+   "ko": "아니야, 내가 너 불렀잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "나웅, 에우 에 끄 뜨 꼰비데이!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Então pagas no próximo jantar, então.",
+   "ko": "그럼 다음 저녁 때 네가 내.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "엔따웅 빠가쉬 누 쁘로씨무 잔따르, 엔따웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "Próximo jantar? Então vai haver outro?",
+   "ko": "다음 저녁? 그럼 또 있는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "쁘로씨무 잔따르? 엔따웅 바이 아베르 오우트루?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Claro. Ficas a dever-me um jantar.",
+   "ko": "당연하지. 너 나한테 한 번 빚진 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "끌라루. 피까즈 아 드베르 므 웅 잔따르."
+  },
+  {
+   "speaker": "B",
+   "tl": "A verdade é que... a carteira está no bolso.",
+   "ko": "솔직히 말하면… 지갑 주머니에 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "아 브르다드 에 끄... 아 까르떼이라 이쉬따 누 볼쑤."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estás a gozar comigo? Mentiste? Que crime!",
+   "ko": "장난해? 거짓말한 거야? 그거 범죄야!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 10,
+   "rd": "이쉬따즈 아 구자르 꾸미구? 멘띠쉬뜨? 끄 크리므!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Só queria ter a certeza que havia outro encontro.",
+   "ko": "두 번째 데이트가 있는지 확인하고 싶었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 11,
+   "rd": "쏘 께리아 떼르 아 쓰르떼자 끄 아비아 오우트루 엥꼰트루."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, então pagas hoje e no próximo também.",
+   "ko": "좋아, 그럼 오늘도 내고 다음에도 내.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "프론뚜, 엔따웅 빠가즈 오즈 이 누 쁘로씨무 땀벵."
+  }
+ ]
+}

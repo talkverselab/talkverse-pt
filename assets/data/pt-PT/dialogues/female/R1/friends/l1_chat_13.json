@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_13",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "할머니 레시피를 알려 달랬더니",
+ "emoji": "💬",
+ "scene": "메신저 — 포르투갈 요리를 배워 보고 싶어서 친구에게 물어봄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gonçalo"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "É fácil",
+  "Por favorzinho!",
+  "Vá lá!",
+  "É sempre assim."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Gonçalo, sabes fazer bacalhau com natas?",
+   "ko": "곤살루, 바칼랴우 크림 요리 만들 줄 알아?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 1,
+   "rd": "곤쌀루, 싸브쉬 파제르 바깔랴우 꽁 나따쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Com certeza! É fácil, é a receita da minha avó.",
+   "ko": "당연하지! 쉬워, 우리 할머니 레시피야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "꽁 쓰르떼자! 에 파씰, 에 아 흐쎄이따 다 밍야 아보."
+  },
+  {
+   "speaker": "A",
+   "tl": "Passas-me a receita? Por favorzinho!",
+   "ko": "레시피 알려 줄래? 제발~!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "빠싸쉬 므 아 흐쎄이따? 뽀르 파부르징유!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum… essa receita é um segredo de família.",
+   "ko": "음… 그 레시피는 집안 비밀이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 4,
+   "rd": "웅… 에싸 흐쎄이따 에 웅 쓰그레두 드 파밀리아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vá lá! A sério que não digo a ninguém.",
+   "ko": "에이, 좀! 아무한테도 말 안 할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "바 라! 아 쎄리우 끄 나웅 디구 아 닝겡."
+  },
+  {
+   "speaker": "B",
+   "tl": "Está bem. Primeiro, tens de ligar à minha avó.",
+   "ko": "알았어. 먼저 우리 할머니한테 전화해.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "이쉬따 벵. 프리메이루, 뗑쉬 드 리가르 아 밍야 아보."
+  },
+  {
+   "speaker": "A",
+   "tl": "À tua avó? E o que faço depois?",
+   "ko": "너희 할머니한테? 그다음엔?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "아 뚜아 아보? 이 우 끄 파쑤 드뽀이쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ela convida-te para vir jantar. É sempre assim.",
+   "ko": "할머니가 저녁 먹으러 오라고 하셔. 항상 그래.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "엘라 꼰비다 뜨 빠라 비르 잔따르. 에 쎔프르 아씽."
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_08",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "싸운 다음 날, 에그타르트 하나로 화해",
+ "emoji": "💘",
+ "scene": "어제 다툰 뒤 공원 벤치 — A 가 먼저 만나자고 함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Catarina"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "passei das marcas",
+  "descarreguei em ti",
+  "Não é grande coisa",
+  "Tu sabes mesmo",
+  "Se calhar"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Olá. Obrigado por teres aparecido.",
+   "ko": "안녕. 와 줘서 고마워.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 1,
+   "rd": "올라. 오브리가두 뽀르 떼르즈 아빠르씨두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum. Tenho apenas dez minutos.",
+   "ko": "흠. 10분밖에 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 2,
+   "rd": "웅. 뗑유 아뻬나쉬 데쉬 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ontem passei das marcas. Desculpa.",
+   "ko": "어제 내가 선 넘었어. 미안해.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "온뗑 빠쎄이 다쉬 마르까쉬. 드쉬꿀빠."
+  },
+  {
+   "speaker": "B",
+   "tl": "Disseste que eu não te ouço nunca. Aquilo doeu.",
+   "ko": "내가 네 말 절대 안 듣는다고 했잖아. 그거 아팠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 4,
+   "rd": "디쎄쉬뜨 끄 에우 나웅 뜨 오우쑤 눙까. 아낄루 도에우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu sei. Estava cansado e descarreguei em ti.",
+   "ko": "알아. 피곤해서 너한테 화풀이했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "에우 쎄이. 이쉬따바 깐싸두 이 드쉬까흐게이 앵 띠."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois, foi isso. Continua.",
+   "ko": "그래, 그랬지. 계속해.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "뽀이쉬, 포이 이쑤. 꼰띠누아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Trouxe-te isto para fazermos as pazes. Não é grande coisa, mas…",
+   "ko": "화해하자고 뭐 가져왔어. 별건 아닌데…",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "트로쓰 뜨 이쉬뚜 빠라 파제르무즈 아쉬 빠즈쉬. 나웅 에 그란드 꼬이자, 마쉬…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Um pastel de nata? Ainda está quente?",
+   "ko": "에그타르트? 아직 따뜻해?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "웅 빠쉬뗄 드 나따? 아인다 이쉬따 껜뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Acordei cedo e fui à pastelaria às oito só por causa disto.",
+   "ko": "일찍 일어나서 이거 하나 사려고 여덟 시에 빵집 갔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 9,
+   "rd": "아꾸르데이 쎄두 이 푸이 아 빠쉬뜰라리아 아즈 오이뚜 쏘 뽀르 까우자 디쉬뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Tu sabes mesmo como me ganhar.",
+   "ko": "넌 진짜 날 어떻게 풀어 주는지 안다니까.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "뚜 싸브쉬 메쥬무 꼬무 므 강야르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então… ainda só tens dez minutos?",
+   "ko": "그럼… 아직도 10분밖에 없어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "엔따웅… 아인다 쏘 뗑쉬 데쉬 미누뚜쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Se calhar agora tenho a tarde toda.",
+   "ko": "어쩌면 오후 내내 있을지도.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "쓰 깔랴르 아고라 뗑유 아 따르드 또다."
+  }
+ ]
+}

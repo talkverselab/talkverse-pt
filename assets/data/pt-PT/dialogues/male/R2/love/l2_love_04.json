@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_04",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "저녁 메뉴 못 정하는 커플 — 알고 보니 테스트였음",
+ "emoji": "💘",
+ "scene": "퇴근 후 길거리 — 어디서 저녁 먹을지 정하는 중",
+ "speakers": {
+  "A": "{name}",
+  "B": "João"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tanto faz.",
+  "Decide-te lá!",
+  "Era mesmo o que eu queria dizer.",
+  "Passaste no teste.",
+  "Que malandro!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Então, onde vamos comer?",
+   "ko": "그래서, 저녁 어디서 먹을까?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 1,
+   "rd": "엔따웅, 옹드 바무쉬 꾸메르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tanto faz. Escolhe tu.",
+   "ko": "아무 데나. 네가 골라.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "딴뚜 파쉬. 이쉬꼴르 뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Uma pizza?",
+   "ko": "피자?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "우마 삐쉬자?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum... ontem já comi pizza com a minha tia.",
+   "ko": "음… 어제 이모랑 피자 먹었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "웅... 온뗑 자 꾸미 삐쉬자 꽁 아 밍야 띠아."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então, sushi?",
+   "ko": "그럼 스시?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "엔따웅, 쑤쉬이?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está muito frio para sushi, não achas?",
+   "ko": "스시 먹기엔 너무 춥지 않아?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "이쉬따 무이뚜 프리우 빠라 쑤쉬이, 나웅 아샤쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Disseste \"tanto faz\"! Decide-te lá!",
+   "ko": "\"아무 데나\"라며! 좀 정해!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "디쎄쉬뜨 \"딴뚜 파쉬\"! 드씨드 뜨 라!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, pronto. Aquela tasca perto da tua casa?",
+   "ko": "알았어, 알았어. 너희 집 근처 그 작은 식당?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "프론뚜, 프론뚜. 아껠라 따쉬까 뻬르뚜 다 뚜아 까자?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Era mesmo o que eu queria dizer.",
+   "ko": "딱 내가 말하려던 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "에라 메쥬무 우 끄 에우 께리아 디제르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então para que é que perguntaste? Explica lá.",
+   "ko": "그럼 왜 물어봤어? 설명해 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 10,
+   "rd": "엔따웅 빠라 끄 에 끄 쁘르군따쉬뜨? 에쉬쁠리까 라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Era só um jogo, para ver se me conheces. Passaste no teste.",
+   "ko": "게임이었어, 네가 날 아는지 보려고. 테스트 통과야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "에라 쏘 웅 조구, 빠라 베르 쓰 므 꽁예쓰쉬. 빠싸쉬뜨 누 떼쉬뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que malandro! Vá, a minha barriga já não se cala.",
+   "ko": "이 능구렁이! 가자, 배에서 꼬르륵 소리가 안 멈춰.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "끄 말란드루! 바, 아 밍야 바히가 자 나웅 쓰 깔라."
+  }
+ ]
+}

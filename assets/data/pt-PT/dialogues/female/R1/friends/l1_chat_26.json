@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_26",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "포르투 여행, 기차는 새벽 여섯 시",
+ "emoji": "💬",
+ "scene": "메신저 — 주말 포르투 여행 계획을 친구가 다 짰다고 연락함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Filipa"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Que fixe!",
+  "Estás a brincar comigo!",
+  "Sem problema.",
+  "Nem te atrevas!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "O plano para o Porto já está feito!",
+   "ko": "포르투 여행 계획 다 짰어!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 1,
+   "rd": "우 쁠라누 빠라 우 뽀르뚜 자 이쉬따 페이뚜!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Que fixe! A que horas sai o comboio?",
+   "ko": "좋다! 기차 몇 시야?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "끄 피쉬! 아 끄 오라쉬 싸이 우 꽁보이우?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São seis da manhã.",
+   "ko": "아침 여섯 시.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "싸웅 쎄이쉬 다 망양."
+  },
+  {
+   "speaker": "A",
+   "tl": "Às seis? Estás a brincar comigo!",
+   "ko": "여섯 시? 장난하지 마!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "아쉬 쎄이쉬? 이쉬따즈 아 브링까르 꾸미구!"
+  },
+  {
+   "speaker": "B",
+   "tl": "O bilhete estava muito mais barato.",
+   "ko": "표가 훨씬 쌌단 말이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "우 빌례뜨 이쉬따바 무이뚜 마이쉬 바라뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto. Mas eu durmo no comboio todo.",
+   "ko": "알았어. 근데 나 기차에서 내내 잘 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 6,
+   "rd": "프론뚜. 마즈 에우 두르무 누 꽁보이우 또두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Sem problema. Eu tiro-te fotos a dormir.",
+   "ko": "문제없어. 너 자는 사진 찍어 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "쎙 프루블레마. 에우 띠루 뜨 포뚜즈 아 두르미르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Nem te atrevas a fazer isso!",
+   "ko": "그러기만 해 봐!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "넹 뜨 아트레바즈 아 파제르 이쑤!"
+  }
+ ]
+}

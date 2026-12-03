@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_13",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "헬스장에서 「매일 뛴다」고 했는데 버스 정류장까지만",
+ "emoji": "☕",
+ "scene": "동네 헬스장 첫날 — 또래 트레이너와(반말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bruno"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Boa!",
+  "Estás a gozar comigo.",
+  "Isso é canja.",
+  "Vá lá, coragem!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá! És nova por aqui, certo?",
+   "ko": "안녕! 여기 처음이지?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라! 에쉬 노바 뽀르 아끼, 쎄르뚜?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim. Inscrevi-me ontem. Podes dar-me uma ajuda com as máquinas?",
+   "ko": "응. 어제 등록했어. 기구 쓰는 거 좀 도와줄래?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "씽. 인쉬크르비 므 온뗑. 뽀드쉬 다르 므 우마 아주다 꽁 아쉬 마끼나쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Com certeza. Jogas futebol ou fazes mais alguma coisa?",
+   "ko": "그럼. 축구 해, 아니면 다른 운동 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "꽁 쓰르떼자. 조가쉬 푸뜨볼 오우 파즈쉬 마이즈 알구마 꼬이자?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim. Vou correr todos os dias.",
+   "ko": "하지. 매일 뛰어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "씽. 보우 꾸헤르 또두즈 우쉬 디아쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Boa! Quantos quilómetros fazes?",
+   "ko": "오, 좋은데! 몇 킬로나?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 5,
+   "rd": "보아! 꽌뚜쉬 낄로메트루쉬 파즈쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum… vou de casa até à paragem do autocarro.",
+   "ko": "음… 우리 집에서 버스 정류장까지.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "웅… 보우 드 까자 아떼 아 빠라젱 두 아우뚜까후."
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso conta? Estás a gozar comigo.",
+   "ko": "그것도 쳐줘? 나 놀리는 거지.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "이쑤 꼰따? 이쉬따즈 아 구자르 꾸미구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Conta, sim! O autocarro nunca me espera.",
+   "ko": "쳐줘야지! 버스가 절대 안 기다려 주거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "꼰따, 씽! 우 아우뚜까후 눙까 므 이쉬뻬라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto, então vamos começar devagar. Dez minutos de bicicleta.",
+   "ko": "좋아, 그럼 천천히 시작하자. 자전거 10분.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 9,
+   "rd": "프론뚜, 엔따웅 바무쉬 꾸므싸르 드바가르. 데쉬 미누뚜쉬 드 비씨끌레따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Só dez? Isso é canja.",
+   "ko": "겨우 10분? 그건 식은 죽 먹기지.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "쏘 데쉬? 이쑤 에 깐자."
+  },
+  {
+   "speaker": "B",
+   "tl": "A seguir, vinte agachamentos e um minuto de prancha, para ganhares força.",
+   "ko": "그다음 스쿼트 스무 개랑 플랭크 1분, 힘 기르게.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "아 쓰기르, 빈뜨 아가샤멘뚜즈 이 웅 미누뚜 드 프랑샤, 빠라 강야르쉬 포르싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Um minuto inteiro? Na minha idade? Não aguento isso!",
+   "ko": "1분 내내? 내 나이에? 못 버텨!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "웅 미누뚜 인떼이루? 나 밍야 이다드? 나웅 아겐뚜 이쑤!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ninguém morre por isso. Respira fundo. Vá lá, coragem!",
+   "ko": "아무도 안 죽어. 숨 깊이 쉬고. 자, 힘내!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "닝겡 모흐 뽀르 이쑤. 흐쉬삐라 푼두. 바 라, 꾸라젱!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem… mas se amanhã não conseguir andar, a culpa é tua.",
+   "ko": "알았어… 근데 내일 못 걸으면 네 탓이다.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "이쉬따 벵… 마쉬 쓰 아망양 나웅 꼰쓰기르 안다르, 아 꿀빠 에 뚜아."
+  },
+  {
+   "speaker": "B",
+   "tl": "Combinado. E amanhã vens a correr... até à paragem!",
+   "ko": "좋아. 그리고 내일은 뛰어서 와… 정류장까지!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 15,
+   "rd": "꽁비나두. 이 아망양 벵즈 아 꾸헤르... 아떼 아 빠라젱!"
+  }
+ ]
+}

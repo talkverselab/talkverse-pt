@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_21",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "실수로 보낸 노래 음성 메시지",
+ "emoji": "💬",
+ "scene": "메신저 — 친구가 모르고 보낸 삼 분짜리 음성 메시지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nuno"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estavas a cantar?",
+  "Ai, não!",
+  "mesmo bem",
+  "desafinaste um bocadinho",
+  "nunca mais"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Nuno, recebi um áudio teu. Estavas a cantar?",
+   "ko": "누누, 너한테 음성 메시지 왔어. 노래 불렀어?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 1,
+   "rd": "누누, 흐쓰비 웅 아우디우 떼우. 이쉬따바즈 아 깐따르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Como assim? Não mandei nada!",
+   "ko": "뭐? 나 아무것도 안 보냈는데!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "꼬무 아씽? 나웅 만데이 나다!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Mandaste sim. São três minutos a cantar na cozinha.",
+   "ko": "보냈어. 부엌에서 삼 분 동안 노래하던데.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "만다쉬뜨 씽. 싸웅 트레쉬 미누뚜즈 아 깐따르 나 꾸징야."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ai, não! Apaga isso, faz favor!",
+   "ko": "아, 안 돼! 그거 지워 줘, 제발!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "아이, 나웅! 아빠가 이쑤, 파쉬 파보르!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não vou apagar nada. Cantas mesmo bem!",
+   "ko": "절대 안 지워. 너 노래 진짜 잘하더라!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "나웅 보우 아빠가르 나다. 깐따쉬 메쥬무 벵!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É verdade? Não estás a gozar comigo?",
+   "ko": "진짜? 놀리는 거 아니지?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "에 브르다드? 나웅 이쉬따즈 아 구자르 꾸미구?"
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade. Só que desafinaste um bocadinho no fim.",
+   "ko": "진짜. 근데 마지막에 음이 살짝 나갔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "에 브르다드. 쏘 끄 드자피나쉬뜨 웅 부까딩유 누 핑."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto, nunca mais canto na cozinha.",
+   "ko": "알았어, 다시는 부엌에서 노래 안 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "프론뚜, 눙까 마이쉬 깐뚜 나 꾸징야."
+  }
+ ]
+}

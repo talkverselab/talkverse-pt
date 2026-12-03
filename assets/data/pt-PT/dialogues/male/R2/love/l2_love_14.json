@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_14",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "설거지 싸움 — \"내일은 내가 저녁 할게\"에 소방관 소환",
+ "emoji": "💘",
+ "scene": "함께 사는 집 부엌 — 사흘째 쌓인 설거지",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pedro"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ias sempre.",
+  "Não é justo.",
+  "tens toda a razão",
+  "Não mudes de assunto.",
+  "Exageras sempre!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "A loiça continua por lavar?",
+   "ko": "또 설거지 안 했어?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "아 로이싸 꼰띠누아 뽀르 라바르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estava mesmo a ir lavar!",
+   "ko": "지금 막 하려던 참이야!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "이쉬따바 메쥬무 아 이르 라바르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ias sempre. Há três dias que ias.",
+   "ko": "맨날 하려던 참이지. 3일째 하려던 참이었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "이아쉬 쎔프르. 아 트레쉬 디아쉬 끄 이아쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Cheguei tarde do trabalho ontem. Não é justo.",
+   "ko": "어제 회사에서 늦게 왔잖아. 그건 불공평해.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 4,
+   "rd": "쉬게이 따르드 두 트라발류 온뗑. 나웅 에 주쉬뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "E fui eu que fiz o jantar todos os dias.",
+   "ko": "그리고 나는 매일 저녁 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 5,
+   "rd": "이 푸이 에우 끄 피즈 우 잔따르 또두즈 우쉬 디아쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ok, tens toda a razão. Deixa que eu lavo, que tal?",
+   "ko": "알았어, 네 말이 다 맞아. 내가 씻을게, 어때?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "오께이, 뗑쉬 또다 아 하자웅. 데이샤 끄 에우 라부, 끄 딸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "E eu seco. Assim é mais rápido.",
+   "ko": "그럼 난 닦을게. 그게 더 빨라.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "이 에우 쎄꾸. 아씽 에 마이쉬 하삐두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vês? Juntos somos uma equipa contra a loiça.",
+   "ko": "봐? 우린 같이 설거지랑 싸우는 팀이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "베쉬? 준뚜쉬 쏘무즈 우마 에끼빠 꼰트라 아 로이싸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não mudes de assunto.",
+   "ko": "말 돌리지 마.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "나웅 무드쉬 드 아쑨뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ora, não mudo. Amanhã faço eu o jantar.",
+   "ko": "아니거든, 안 돌려. 내일은 내가 저녁 할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 10,
+   "rd": "오라, 나웅 무두. 아망양 파쑤 에우 우 잔따르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Tu? Da última vez quase que chamámos os bombeiros.",
+   "ko": "너? 지난번엔 소방관 거의 올 뻔했잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "뚜? 다 울띠마 베쉬 꽈즈 끄 샤마무즈 우쉬 봉베이루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Só saiu um bocadinho de fumo. Exageras sempre!",
+   "ko": "연기 쪼끔이었거든. 넌 맨날 과장해!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 12,
+   "rd": "쏘 싸이우 웅 부까딩유 드 푸무. 에샤제라쉬 쎔프르!"
+  }
+ ]
+}

@@ -37,11 +37,12 @@ for src in sys.argv[1:]:
         lo, hi = TURNS[reg]
         if not lo <= len(ep['turns']) <= hi:
             errs.append(f"{i}: 턴 {len(ep['turns'])}개(기준 {lo}~{hi})")
-        if ep.get('twist_type') not in TWIST or not 1 <= ep.get('twist', 0) <= len(ep['turns']):
+        new = ep.get('kind') == 'new'   # 12-03 새 회화(절벽구간 L1~L3) — 반전 표시 없음, 낱말 수 하한 없음
+        if not new and (ep.get('twist_type') not in TWIST or not 1 <= ep.get('twist', 0) <= len(ep['turns'])):
             errs.append(f'{i}: 반전 표시')
         if not ep.get('cast') or any(k != 'A' and k not in ep['cast'] for k in ep['speakers']):
             errs.append(f'{i}: cast(화자 → 목소리) 없음')
-        if 'twist' not in ep['turns'][ep['twist'] - 1].get('tags', []):
+        if not new and 'twist' not in ep['turns'][ep['twist'] - 1].get('tags', []):
             errs.append(f"{i}: {ep['twist']}턴에 twist 태그 없음")
         for g in ('male', 'female'):
             out = {k: v for k, v in ep.items() if k != 'turns'}
@@ -50,9 +51,9 @@ for src in sys.argv[1:]:
                 tl = pick(t['tl'], g)
                 w = len(words(tl))
                 a, b = WORDS[reg]
-                if w > b or (w < a and ep['kind'] != 'chat' and not (reg == 'R0' and w >= 1 and n > 1)):
+                if not new and (w > b or w < a and ep['kind'] != 'chat' and not (reg == 'R0' and w >= 1 and n > 1)):
                     errs.append(f'{i} {n}턴: {w}단어 「{tl}」')
-                if re.search(r'(?<![,.!?…:]\s)(?<!^)(?<![{|]o\|a\} )(?<!\{O\|A\} )\{name\}', t['tl']):
+                if not new and re.search(r'(?<![,.!?…:]\s)(?<!^)(?<![{|]o\|a\} )(?<!\{O\|A\} )\{name\}', t['tl']):
                     errs.append(f'{i} {n}턴: {{name}} 앞에 성별 관사 {{o|a}} 필요(호격이 아니면)')
                 if not (t.get('emotion') or t.get('segs')):
                     errs.append(f'{i} {n}턴: 감정 없음(emotion 또는 segs)')

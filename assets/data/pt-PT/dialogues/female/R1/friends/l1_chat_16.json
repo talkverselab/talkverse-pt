@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_16",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구가 내 우산을 들고 가 버렸다",
+ "emoji": "💬",
+ "scene": "문자 — 수업 끝나고 나왔더니 비가 오는데 우산이 없음",
+ "speakers": {
+  "A": "{name}",
+  "B": "Leonor"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Pensei que era o meu!",
+  "Estou mesmo encharcad{o|a}!",
+  "Vou já ter contigo.",
+  "Fica por minha conta!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Leonor, ficaste com o meu guarda-chuva?",
+   "ko": "레오노르, 너 내 우산 가져갔어?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 1,
+   "rd": "레오노르, 피까쉬뜨 꽁 우 메우 과르다 슈바?"
+  },
+  {
+   "speaker": "B",
+   "tl": "O azul? Pensei que era o meu!",
+   "ko": "파란 거? 내 건 줄 알았어!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "우 아줄? 뻰쎄이 끄 에라 우 메우!"
+  },
+  {
+   "speaker": "A",
+   "tl": "O teu é que é verde, Leonor.",
+   "ko": "네 건 초록색이잖아, 레오노르.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "우 떼우 에 끄 에 베르드, 레오노르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ai, que vergonha! Estás a levar com a chuva?",
+   "ko": "아, 창피해! 너 비 맞고 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "아이, 끄 브르공야! 이쉬따즈 아 르바르 꽁 아 슈바?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou mesmo encharcada!",
+   "ko": "나 완전 홀딱 젖었어!",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "이쉬또우 메쥬무 엥샤르까다!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Desculpa! Vou já ter contigo.",
+   "ko": "미안! 지금 바로 너한테 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "드쉬꿀빠! 보우 자 떼르 꼰띠구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Traz um café quente também, por favor.",
+   "ko": "따뜻한 커피도 가져와 줘.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "트라즈 웅 까페 껜뜨 땀벵, 뽀르 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Café e guarda-chuva. Fica por minha conta!",
+   "ko": "커피랑 우산. 내가 쏜다!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "까페 이 과르다 슈바. 피까 뽀르 밍야 꼰따!"
+  }
+ ]
+}

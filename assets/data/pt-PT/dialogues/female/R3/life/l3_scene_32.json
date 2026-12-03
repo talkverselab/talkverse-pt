@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_32",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "포르투갈어 더빙 영화를 보려다 어린이 애니메이션 표를 삼",
+ "emoji": "☕",
+ "scene": "동네 영화관 매표소 — 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pedro"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Qual é o filme?",
+  "Tanto faz.",
+  "Faz parte.",
+  "quero, claro!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa tarde. Qual é o filme?",
+   "ko": "안녕하세요. 어떤 영화 보세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 꽐 에 우 필므?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Queria ver um filme em português. Há algum?",
+   "ko": "안녕하세요. 포르투갈어로 된 영화 보고 싶어요. 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "보아 따르드. 께리아 베르 웅 필므 앵 뿌르뚜게쉬. 아 알궁?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Os filmes estrangeiros aqui têm legendas. Ouve-se a língua original.",
+   "ko": "여기 외국 영화는 자막이 나와요. 소리는 원래 언어 그대로고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "우쉬 필므즈 이쉬트랑제이루즈 아끼 땡잉 르젠다쉬. 오우브 쓰 아 링과 오리지날."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah. E não há nenhum dobrado em português, como na televisão?",
+   "ko": "아. 텔레비전처럼 포르투갈어 더빙된 건 하나도 없어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 4,
+   "rd": "아. 이 나웅 아 넹융 두브라두 앵 뿌르뚜게쉬, 꼬무 나 뜰르비자웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Há um. Mas é um filme de animação… para crianças.",
+   "ko": "하나 있어요. 근데 애니메이션이에요… 어린이용.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "아 웅. 마즈 에 웅 필므 드 아니마싸웅… 빠라 크리안싸쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Para crianças? Tanto faz. Quero treinar o ouvido.",
+   "ko": "어린이용이요? 상관없어요. 듣기 연습하고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 6,
+   "rd": "빠라 크리안싸쉬? 딴뚜 파쉬. 께루 트레이나르 우 오우비두."
+  },
+  {
+   "speaker": "B",
+   "tl": "É a sessão das quatro. O público é todo de miúdos.",
+   "ko": "네 시 상영이에요. 관객이 전부 꼬마들이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "에 아 쓰싸웅 다쉬 꽈트루. 우 뿌블리꾸 에 또두 드 미우두쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Melhor ainda. Os miúdos falam devagar.",
+   "ko": "더 좋네요. 애들은 천천히 말하잖아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "믈료르 아인다. 우쉬 미우두쉬 팔라웅 드바가르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Estes não. Gritam o filme todo!",
+   "ko": "이 애들은 아니에요. 영화 내내 소리 질러요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "이쉬뜨쉬 나웅. 그리따웅 우 필므 또두!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Faz parte. Um bilhete, por favor.",
+   "ko": "그것도 경험이죠. 한 장 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "파쉬 빠르뜨. 웅 빌례뜨, 뽀르 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Com pipocas? Na sessão das crianças vêm com um brinquedo.",
+   "ko": "팝콘도요? 어린이 상영 땐 장난감도 같이 나와요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "꽁 삐뽀까쉬? 나 쓰싸웅 다쉬 크리안싸쉬 벵잉 꽁 웅 브링께두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Um brinquedo? Então quero, claro!",
+   "ko": "장난감이요? 그럼 당연히 주세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 12,
+   "rd": "웅 브링께두? 엔따웅 께루, 끌라루!"
+  },
+  {
+   "speaker": "B",
+   "tl": "São nove euros com tudo. Sala três, fila cinco.",
+   "ko": "다 해서 9유로예요. 3관, 다섯째 줄이요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 13,
+   "rd": "싸웅 노브 에우루쉬 꽁 뚜두. 쌀라 트레쉬, 필라 씽꾸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigada. Amanhã volto e conto-lhe o fim.",
+   "ko": "고맙습니다. 내일 와서 결말 말씀드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "오브리가다. 아망양 볼뚜 이 꼰뚜 리 우 핑."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não é preciso. Já o vi sete vezes, com os meus sobrinhos!",
+   "ko": "안 그러셔도 돼요. 조카들이랑 일곱 번 봤어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 15,
+   "rd": "나웅 에 프르씨주. 자 우 비 쎄뜨 베즈쉬, 꽁 우쉬 메우쉬 쑤브링유쉬!"
+  }
+ ]
+}

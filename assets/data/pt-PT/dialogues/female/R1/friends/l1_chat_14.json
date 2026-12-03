@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_14",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "아침 일곱 시 달리기, 아침밥에 넘어감",
+ "emoji": "💬",
+ "scene": "메신저 — 토요일 밤, 친구가 일요일 아침 달리기를 제안함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ana"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Nem pensar!",
+  "é bom para a saúde",
+  "Eu pago.",
+  "convenceste-me"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Queres ir correr amanhã às sete?",
+   "ko": "내일 일곱 시에 달리기할래?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "께르즈 이르 꾸헤르 아망양 아쉬 쎄뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Às sete da manhã? Nem pensar!",
+   "ko": "아침 일곱 시? 절대 안 돼!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "아쉬 쎄뜨 다 망양? 넹 뻰싸르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Anda lá, é bom para a saúde!",
+   "ko": "에이, 건강에 좋잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "안다 라, 에 봉 빠라 아 싸우드!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Aos domingos eu durmo até ao meio-dia.",
+   "ko": "일요일엔 나 열두 시까지 자.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 4,
+   "rd": "아우쉬 두밍구즈 에우 두르무 아떼 아우 메이우 디아."
+  },
+  {
+   "speaker": "B",
+   "tl": "Depois da corrida vamos tomar o pequeno-almoço. Eu pago.",
+   "ko": "다 뛰고 아침 먹자. 내가 살게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "드뽀이쉬 다 꾸히다 바무쉬 뚜마르 우 쁘께누 알모쑤. 에우 빠구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Com torradas e um galão?",
+   "ko": "토스트랑 갈랑도?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 6,
+   "rd": "꽁 뚜하다즈 이 웅 갈라웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Torradas, galão e pastéis de nata. Tudo isso.",
+   "ko": "토스트, 갈랑, 에그타르트. 전부 다.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "뚜하다쉬, 갈라웅 이 빠쉬떼이쉬 드 나따. 뚜두 이쑤."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, convenceste-me. Mas só corro dez minutos.",
+   "ko": "알았어, 넘어갔다. 근데 십 분만 뛸 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "프론뚜, 꼰벵쎄쉬뜨 므. 마쉬 쏘 꼬후 데쉬 미누뚜쉬."
+  }
+ ]
+}

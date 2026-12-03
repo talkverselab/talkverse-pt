@@ -1,0 +1,201 @@
+{
+ "id": "l3_scene_33",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "온수가 안 나와 배관공을 불렀는데 가스통이 비어 있었음",
+ "emoji": "☕",
+ "scene": "집 부엌 — 출장 온 배관공과 세입자(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Miguel"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "O que é que se passa?",
+  "Foi horrível.",
+  "Não tem nem uma gota.",
+  "Desculpe o incómodo.",
+  "pronto, aprendi a lição."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Bom dia. Sou o canalizador. O que é que se passa?",
+   "ko": "안녕하세요. 배관공이에요. 무슨 일이에요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 쏘우 우 까날리자도르. 우 끄 에 끄 쓰 빠싸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Bom dia, entre. Não tenho água quente desde ontem.",
+   "ko": "안녕하세요, 들어오세요. 어제부터 온수가 안 나와요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "봉 디아, 엔트르. 나웅 뗑유 아과 껜뜨 데쥬드 온뗑."
+  },
+  {
+   "speaker": "B",
+   "tl": "Desde ontem? E água fria há?",
+   "ko": "어제부터요? 찬물은 나와요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "데쥬드 온뗑? 이 아과 프리아 아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Fria há. Tomei banho frio hoje de manhã. Foi horrível.",
+   "ko": "찬물은 나와요. 오늘 아침에 찬물로 샤워했어요. 끔찍했어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 4,
+   "rd": "프리아 아. 뚜메이 방유 프리우 오즈 드 망양. 포이 오히벨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Imagino. Onde está o esquentador?",
+   "ko": "그랬겠네요. 온수기가 어디 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "이마지누. 옹드 이쉬따 우 이쉬껜따도르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está na cozinha, ao lado do frigorífico.",
+   "ko": "부엌에요, 냉장고 옆에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 6,
+   "rd": "이쉬따 나 꾸징야, 아우 라두 두 프리구리피꾸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum… e a garrafa de gás?",
+   "ko": "음… 가스통은요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "웅… 이 아 가하파 드 가쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Que garrafa?",
+   "ko": "무슨 통이요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "끄 가하파?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Esta, aqui em baixo. Está vazia. Não tem nem uma gota.",
+   "ko": "이거요, 여기 아래. 비었어요. 한 방울도 없네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "에쉬따, 아끼 앵 바이슈. 이쉬따 바지아. 나웅 땡 넹 우마 고따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vazia? Então descobriu o problema num minuto?",
+   "ko": "비었다고요? 그럼 1분 만에 문제를 찾아내신 거예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "바지아? 엔따웅 드쉬꾸브리우 우 프루블레마 눙 미누뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois. Compra-se uma nova na loja da esquina e fica resolvido.",
+   "ko": "네. 모퉁이 가게에서 새 걸 사면 해결돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "뽀이쉬. 꽁프라 쓰 우마 노바 나 로자 다 이쉬끼나 이 피까 흐줄비두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Desculpe o incómodo. O senhor veio cá por nada.",
+   "ko": "번거롭게 해서 죄송해요. 괜히 오시게 했네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 12,
+   "rd": "드쉬꿀쁘 우 잉꼬모두. 우 쎙요르 베이우 까 뽀르 나다."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não faz mal. Mas a visita custa vinte euros.",
+   "ko": "괜찮아요. 근데 출장비가 20유로예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 13,
+   "rd": "나웅 파쉬 말. 마즈 아 비지따 꾸쉬따 빈뜨 에우루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vinte euros… pronto, aprendi a lição.",
+   "ko": "20유로라… 그래요, 교훈 얻었네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 14,
+   "rd": "빈뜨 에우루쉬… 프론뚜, 아프렌디 아 리싸웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "Faço-lhe um desconto: dez euros e um café.",
+   "ko": "할인해 드릴게요. 10유로에 커피 한 잔이요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 15,
+   "rd": "파쑤 리 웅 드쉬꼰뚜: 데즈 에우루즈 이 웅 까페."
+  },
+  {
+   "speaker": "A",
+   "tl": "Combinado! Mas o café vai ter de esperar pelo gás novo.",
+   "ko": "좋아요! 근데 커피는 새 가스통 올 때까지 기다리셔야 해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 16,
+   "rd": "꽁비나두! 마즈 우 까페 바이 떼르 드 이쉬쁘라르 뻴루 가쉬 노부."
+  }
+ ]
+}

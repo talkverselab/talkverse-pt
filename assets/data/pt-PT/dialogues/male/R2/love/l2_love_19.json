@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_19",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "두 달째 만나는 사람이 묻는다 — \"우리 무슨 사이야?\"",
+ "emoji": "💘",
+ "scene": "밤 채팅 — 하켈이 진지한 질문을 꺼냄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raquel"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Assustaste-me.",
+  "boa pergunta",
+  "Não me devolvas a pergunta.",
+  "queres ser minha namorada",
+  "Mais vale tarde do que nunca."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Posso perguntar-te algo sério? É sobre o nosso futuro.",
+   "ko": "진지한 거 하나 물어봐도 돼? 우리 미래에 관한 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 1,
+   "rd": "뽀쑤 쁘르군따르 뜨 알구 쎄리우? 에 쏘브르 우 노쑤 푸뚜루."
+  },
+  {
+   "speaker": "A",
+   "tl": "Claro. Assustaste-me. O que é que aconteceu?",
+   "ko": "당연하지. 놀랐잖아. 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "끌라루. 아쑤쉬따쉬뜨 므. 우 끄 에 끄 아꼰뜨쎄우?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Andamos a sair há dois meses. O que é que nós somos?",
+   "ko": "우리 두 달째 만나잖아. 우리 무슨 사이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 3,
+   "rd": "안다무즈 아 싸이르 아 도이쉬 메즈쉬. 우 끄 에 끄 노쉬 쏘무쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum... boa pergunta. E tu, o que achas?",
+   "ko": "음… 좋은 질문이네. 넌 어떻게 생각해?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "웅... 보아 쁘르군따. 이 뚜, 우 끄 아샤쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não. Não me devolvas a pergunta.",
+   "ko": "아니. 질문 나한테 넘기지 마.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 5,
+   "rd": "나웅. 나웅 므 드볼바즈 아 쁘르군따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto. Eu... só saio contigo. Não saio com mais ninguém.",
+   "ko": "알았어. 나… 너만 만나. 다른 사람 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "프론뚜. 에우... 쏘 싸이우 꼰띠구. 나웅 싸이우 꽁 마이쉬 닝겡."
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu também. E então?",
+   "ko": "나도. 그래서?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "에우 땀벵. 이 엔따웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Então… queres ser minha namorada?",
+   "ko": "그럼… 내 여자 친구 할래?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "엔따웅… 께르쉬 쎄르 밍야 나무라다?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Demoraste dois meses para isto! Para seres meu marido, vais levar vinte anos?",
+   "ko": "그 말 하는 데 두 달 걸렸네! 남편 되려면 20년 걸리겠다?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "드무라쉬뜨 도이쉬 메즈쉬 빠라 이쉬뚜! 빠라 쎄르쉬 메우 마리두, 바이쉬 르바르 빈뜨 아누쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Mais vale tarde do que nunca, não é?",
+   "ko": "늦어도 안 하는 것보단 낫잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "마이쉬 발르 따르드 두 끄 눙까, 나웅 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim. A resposta é sim, do fundo da alma.",
+   "ko": "응. 대답은 응이야, 진심으로.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 11,
+   "rd": "씽. 아 흐쉬뽀쉬따 에 씽, 두 푼두 다 알마."
+  }
+ ]
+}

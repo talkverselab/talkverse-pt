@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_22",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "호텔에 도착했는데 예약이 다음 달로 돼 있음",
+ "emoji": "☕",
+ "scene": "저녁 호텔 프런트 — 체크인하는 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Catarina"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tem reserva?",
+  "Ainda bem.",
+  "Ai, é verdade!",
+  "Fica para a próxima."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa noite, bem-vindo. Tem reserva?",
+   "ko": "안녕하세요, 어서 오세요. 예약하셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 노이뜨, 벵 빈두. 땡 흐제르바?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa noite. Tenho, sim. Está em nome de {name}.",
+   "ko": "안녕하세요. 네, 했어요. {name} 이름으로요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "보아 노이뜨. 뗑유, 씽. 이쉬따 앵 노므 드 {name}."
+  },
+  {
+   "speaker": "B",
+   "tl": "Só um momento… Sim, já encontrei. Quarto duplo por três noites.",
+   "ko": "잠시만요… 네, 여기 있네요. 더블룸, 3박이요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "쏘 웅 무멘뚜… 씽, 자 엥꼰트레이. 꽈르뚜 두쁠루 뽀르 트레쉬 노이뜨쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Isso mesmo. Ainda bem. Estou muito cansado.",
+   "ko": "맞아요. 다행이다. 너무 피곤해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "이쑤 메쥬무. 아인다 벵. 이쉬또우 무이뚜 깐싸두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Só que há aqui um pequeno problema.",
+   "ko": "근데 작은 문제가 하나 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "쏘 끄 아 아끼 웅 쁘께누 프루블레마."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que problema?",
+   "ko": "문제요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "끄 프루블레마?"
+  },
+  {
+   "speaker": "B",
+   "tl": "A reserva é para o dia doze de junho, mas hoje é doze de maio.",
+   "ko": "예약이 6월 12일로 돼 있어요. 오늘은 5월 12일이고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "아 흐제르바 에 빠라 우 디아 도즈 드 중유, 마즈 오즈 에 도즈 드 마이우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Junho? Não é possível! Deixe-me ver… Ai, é verdade!",
+   "ko": "6월이요? 그럴 리가요! 잠깐만요… 아, 진짜네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "중유? 나웅 에 뿌씨벨! 데이쉬 므 베르… 아이, 에 브르다드!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É normal acontecer. Mas não se preocupe, nesta altura do ano ainda há quartos livres.",
+   "ko": "그럴 수 있죠. 걱정 마세요, 이맘때는 아직 빈방이 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 9,
+   "rd": "에 누르말 아꼰뜨쎄르. 마쉬 나웅 쓰 프레오꾸쁘, 네쉬따 알뚜라 두 아누 아인다 아 꽈르뚜쉬 리브르쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? E mantém-se o preço?",
+   "ko": "정말요? 가격은 같아요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 10,
+   "rd": "아 쎄리우? 이 만뗑 쓰 우 프레쑤?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hoje está um pouco mais caro. Está a haver um concerto no parque da cidade.",
+   "ko": "오늘은 조금 더 비싸요. 시내 공원에서 콘서트가 있거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "오즈 이쉬따 웅 뽀우꾸 마이쉬 까루. 이쉬따 아 아베르 웅 꽁쎄르뚜 누 빠르끄 다 씨다드."
+  },
+  {
+   "speaker": "A",
+   "tl": "Quanto é a mais?",
+   "ko": "얼마나 더요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "꽌뚜 에 아 마이쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Mais vinte euros por noite. Mas o quarto tem varanda.",
+   "ko": "1박에 20유로요. 대신 방에 발코니가 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "마이쉬 빈뜨 에우루쉬 뽀르 노이뜨. 마즈 우 꽈르뚜 땡 바란다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tem varanda? Então aceito. E quanto à reserva de junho?",
+   "ko": "발코니요? 그럼 묵을게요. 6월 예약은요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "땡 바란다? 엔따웅 아쎄이뚜. 이 꽌뚜 아 흐제르바 드 중유?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Fica para a próxima. Assim tem de regressar a Lisboa!",
+   "ko": "다음으로 미루죠. 그럼 리스본에 또 오시는 거예요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "피까 빠라 아 쁘로씨마. 아씽 땡 드 흐그르싸르 아 리쉬보아!"
+  },
+  {
+   "speaker": "A",
+   "tl": "É boa ideia. Duas viagens em vez de só uma!",
+   "ko": "좋은 생각이네요. 여행 한 번이 두 번이 됐네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 16,
+   "rd": "에 보아 이데이아. 두아쉬 비아젱즈 앵 베쉬 드 쏘 우마!"
+  }
+ ]
+}

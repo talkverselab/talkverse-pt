@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_10",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "휴대폰이 고장 난 줄 알았는데 충전구에 모래가 가득",
+ "emoji": "☕",
+ "scene": "동네 전자제품 가게 카운터 — 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tiago"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Precisa de ajuda?",
+  "Salvou-me a vida!",
+  "não é nada.",
+  "Por acaso"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa tarde. Precisa de ajuda?",
+   "ko": "안녕하세요. 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 프르씨자 드 아주다?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, por favor. O meu telemóvel não está a carregar desde ontem.",
+   "ko": "네. 제 휴대폰이 어제부터 충전이 안 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "씽, 뽀르 파보르. 우 메우 뜰르모벨 나웅 이쉬따 아 까흐가르 데쥬드 온뗑."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já tentou usar outro carregador?",
+   "ko": "다른 충전기로 해 보셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "자 뗀또우 우자르 오우트루 까흐가도르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já. Tentei com três. Acho que vou ter de comprar um telefone novo.",
+   "ko": "해 봤죠. 세 개나요. 새 전화기를 사야 할 것 같아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 4,
+   "rd": "자. 뗀떼이 꽁 트레쉬. 아슈 끄 보우 떼르 드 꽁프라르 웅 뜰르포느 노부."
+  },
+  {
+   "speaker": "B",
+   "tl": "Calma. Deixe-me dar uma vista de olhos primeiro.",
+   "ko": "잠깐만요. 먼저 좀 볼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "깔마. 데이쉬 므 다르 우마 비쉬따 드 올류쉬 프리메이루."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ele esteve na praia comigo no fim de semana…",
+   "ko": "주말에 저랑 해변에 갔었거든요…",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "엘르 이쉬떼브 나 프라이아 꾸미구 누 핑 드 쓰마나…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois, isto aqui dentro está cheio de areia.",
+   "ko": "그렇네요, 안에 모래가 가득해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "뽀이쉬, 이쉬뚜 아끼 덴트루 이쉬따 셰이우 드 아레이아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Areia? Isso tem arranjo? Estão lá todas as minhas memórias!",
+   "ko": "모래요? 그거 고칠 수 있어요? 거기 제 추억이 다 있는데요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "아레이아? 이쑤 땡 아한주? 이쉬따웅 라 또다즈 아쉬 밍야쉬 므모리아쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim. Espere um minuto… pronto, está limpo. Experimente agora.",
+   "ko": "있죠. 1분만요… 자, 깨끗해졌어요. 이제 해 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 9,
+   "rd": "씽. 이쉬뻬르 웅 미누뚜… 프론뚜, 이쉬따 림뿌. 에쉬쁘리멘뜨 아고라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já está a carregar! Salvou-me a vida!",
+   "ko": "충전돼요! 생명의 은인이세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 10,
+   "rd": "자 이쉬따 아 까흐가르! 쌀보우 므 아 비다!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não exagere. Era só areia.",
+   "ko": "과장하지 마세요. 모래였을 뿐이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "나웅 에샤제르. 에라 쏘 아레이아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Quanto é que lhe devo?",
+   "ko": "얼마 드리면 돼요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 12,
+   "rd": "꽌뚜 에 끄 리 데부?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Nada, não é nada. Mas da próxima vez deixe-o em casa.",
+   "ko": "안 주셔도 돼요, 별거 아니에요. 근데 다음엔 집에 두고 가세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 13,
+   "rd": "나다, 나웅 에 나다. 마쉬 다 쁘로씨마 베쉬 데이쉬 우 앵 까자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Em casa? Eu não sei viver sem telemóvel!",
+   "ko": "집에요? 휴대폰 없으면 저 못 살아요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 14,
+   "rd": "앵 까자? 에우 나웅 쎄이 비베르 쎙 뜰르모벨!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Então compre uma capa para o proteger. Temos aqui várias, por acaso.",
+   "ko": "그럼 보호용 케이스를 하나 사세요. 마침 여기 여러 개 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 15,
+   "rd": "엔따웅 꽁프르 우마 까빠 빠라 우 프루뜨제르. 떼무즈 아끼 바리아쉬, 뽀르 아까주."
+  }
+ ]
+}

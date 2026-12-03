@@ -79,6 +79,7 @@ rank = {w: i + 1 for i, w in enumerate(words)}
 nlp = spacy.load('pt_core_news_md', disable=['parser', 'ner'])
 d = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8'))
 eps = d if isinstance(d, list) else d.get('dialogues') or d.get('episodes')
+eps = [x for x in eps if x.get('kind') != 'new']   # 옛 회화만(새 회화 100편은 data/review/new_1203 에서 따로 셈)
 cast = {n.lower() for e in eps for v in e.get('speakers', {}).values() for n in re.findall(r'[^\W\d_]+', v.replace('{name}', ''))}
 lines = []
 for e in eps:

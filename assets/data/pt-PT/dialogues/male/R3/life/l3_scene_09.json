@@ -1,0 +1,181 @@
+{
+ "id": "l3_scene_09",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "옷 가게에 재킷을 바꾸러 갔다가 설득당해서 그냥 나옴",
+ "emoji": "☕",
+ "scene": "시내 옷 가게 계산대 — 교환하러 온 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mariana"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Qual é o problema?",
+  "até fica bem.",
+  "A decisão é sua.",
+  "pronto, convenceu-me.",
+  "tem bom gosto."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Gostava de trocar este casaco, se for possível.",
+   "ko": "안녕하세요. 이 재킷 교환하고 싶은데, 가능할까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 구쉬따바 드 트루까르 에쉬뜨 까자꾸, 쓰 포르 뿌씨벨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Bom dia. Com certeza. Qual é o problema?",
+   "ko": "안녕하세요. 그럼요. 무슨 문제가 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "봉 디아. 꽁 쓰르떼자. 꽐 에 우 프루블레마?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ganhei isto, mas é demasiado grande. A minha mãe acha que ainda vou crescer.",
+   "ko": "선물받은 건데 너무 커요. 엄마는 제가 아직 크는 중인 줄 아세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "강예이 이쉬뚜, 마즈 에 드마지아두 그란드. 아 밍야 마잉 아샤 끄 아인다 보우 크르쉬쎄르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Traz o talão?",
+   "ko": "영수증 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "트라즈 우 딸라웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tenho, aqui está. Têm um tamanho menor? Ou talvez outra cor?",
+   "ko": "있어요, 여기요. 더 작은 사이즈 있어요? 아니면 다른 색이라도요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "뗑유, 아끼 이쉬따. 땡잉 웅 따망유 므노르? 오우 딸베즈 오우트라 꼬르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Temos. Mas posso dizer-lhe algo? Este modelo é para ficar largo.",
+   "ko": "있어요. 근데 한 가지 말씀드려도 될까요? 이건 원래 넉넉하게 입는 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "떼무쉬. 마쉬 뽀쑤 디제르 리 알구? 에쉬뜨 무델루 에 빠라 피까르 라르구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Largo? Mas as mangas chegam-me aos dedos!",
+   "ko": "넉넉하게요? 근데 소매가 손가락까지 오는데요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "라르구? 마즈 아쉬 망가쉬 셰가웅 므 아우쉬 데두쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Vista-o só um pouco. Dobre as mangas assim.",
+   "ko": "잠깐 입어 보세요. 소매를 이렇게 접으시고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "비쉬따 우 쏘 웅 뽀우꾸. 도브르 아쉬 망가즈 아씽."
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum… até fica bem.",
+   "ko": "음… 은근 괜찮네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "웅… 아떼 피까 벵."
+  },
+  {
+   "speaker": "B",
+   "tl": "Fica ótimo. Agora usa-se assim, tanto com saia como com calças.",
+   "ko": "아주 잘 어울려요. 올해 유행이에요, 치마에도 바지에도요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "피까 오띠무. 아고라 우자 쓰 아씽, 딴뚜 꽁 싸이아 꼬무 꽁 깔싸쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então, afinal, não vou trocar?",
+   "ko": "그럼, 결국 교환 안 하는 거예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "엔따웅, 아피날, 나웅 보우 트루까르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "A decisão é sua. Mas se decidir trocar, eu fico triste.",
+   "ko": "결정은 손님 몫이에요. 근데 바꾸시면 저 서운할 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "아 드씨자웅 에 쑤아. 마쉬 쓰 드씨디르 트루까르, 에우 피꾸 트리쉬뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tinha vindo trocar e… pronto, convenceu-me.",
+   "ko": "바꾸러 왔는데… 알겠어요, 설득당했어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 13,
+   "rd": "띵야 빈두 트루까르 이… 프론뚜, 꼰벵쎄우 므."
+  },
+  {
+   "speaker": "B",
+   "tl": "Perfeito! E diga à pessoa que lhe deu o presente que tem bom gosto.",
+   "ko": "좋아요! 선물 주신 분한테 안목이 좋다고 전해 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "쁘르페이뚜! 이 디가 아 뻬쏘아 끄 리 데우 우 프르젠뜨 끄 땡 봉 고쉬뚜."
+  }
+ ]
+}

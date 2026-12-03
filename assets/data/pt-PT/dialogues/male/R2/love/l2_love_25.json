@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_25",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "온라인인데 답장 안 한 나 — 서운한 애인에게 파란 선물 예고",
+ "emoji": "💘",
+ "scene": "저녁 채팅 — 한 시간 동안 답이 없던 A 에게 히까르두가 서운해함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ricardo"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Podias ter dito.",
+  "Não volta a acontecer.",
+  "fiquei a pensar",
+  "Que disparate!",
+  "Bem feito."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Há uma hora que estás online e não respondeste.",
+   "ko": "한 시간 전에 접속해 있었는데 답 안 했네.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "아 우마 오라 끄 이쉬따즈 온리느 이 나웅 흐쉬뽕데쉬뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Desculpa! Estava a fazer compras com a minha irmã e a filha dela.",
+   "ko": "미안! 여동생이랑 조카랑 쇼핑하고 있었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "드쉬꿀빠! 이쉬따바 아 파제르 꽁프라쉬 꽁 아 밍야 이르망 이 아 필랴 델라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum. Podias ter dito.",
+   "ko": "흠. 말이라도 해 주지.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "웅. 뽀디아쉬 떼르 디뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tens razão. Não volta a acontecer.",
+   "ko": "네 말 맞아. 다신 안 그럴게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "뗑쉬 하자웅. 나웅 볼따 아 아꼰뜨쎄르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto. Desculpa também, fiquei a pensar coisas.",
+   "ko": "알았어. 나도 미안, 괜한 생각 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "프론뚜. 드쉬꿀빠 땀벵, 피께이 아 뻰싸르 꼬이자쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que coisas, pois?",
+   "ko": "무슨 생각?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "끄 꼬이자쉬, 뽀이쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Que já estavas farto de mim.",
+   "ko": "네가 나한테 질렸나 하고.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 7,
+   "rd": "끄 자 이쉬따바쉬 파르뚜 드 밍."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que disparate! Comprei uma coisa para ti hoje.",
+   "ko": "말도 안 돼! 오늘 너 줄 거 샀어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "끄 디쉬빠라뜨! 꽁프레이 우마 꼬이자 빠라 띠 오즈."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? O que é?",
+   "ko": "진짜? 뭔데?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "아 쎄리우? 우 끄 에?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não vou dizer. Mas é azul, como tu gostas.",
+   "ko": "말 안 할래. 근데 파란색이야, 너 좋아하는.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 10,
+   "rd": "나웅 보우 디제르. 마즈 에 아줄, 꼬무 뚜 고쉬따쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Agora vou passar a noite toda a pensar nisso!",
+   "ko": "이제 밤새 그 생각만 하겠다!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 11,
+   "rd": "아고라 보우 빠싸르 아 노이뜨 또다 아 뻰싸르 니쑤!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Bem feito. Agora pensas em mim.",
+   "ko": "쌤통이다. 그러면 내 생각 하잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "벵 페이뚜. 아고라 뻰싸즈 앵 밍."
+  }
+ ]
+}

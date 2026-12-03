@@ -1,0 +1,201 @@
+{
+ "id": "l3_scene_28",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "공항 가는 택시에서 여권을 호텔 금고에 두고 온 걸 깨달음",
+ "emoji": "☕",
+ "scene": "호텔 앞에서 탄 택시 안 — 여행자와 베테랑 기사(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gonçalo"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Para onde vamos?",
+  "Passou a correr.",
+  "Não encontro o passaporte!",
+  "Não há problema.",
+  "Conheço os atalhos todos."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa tarde. Para onde vamos?",
+   "ko": "안녕하세요. 어디로 모실까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 빠라 옹드 바무쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Para o aeroporto, por favor. O meu avião sai às sete.",
+   "ko": "공항으로 가 주세요. 비행기가 일곱 시에 떠요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "빠라 우 아에루뽀르뚜, 뽀르 파보르. 우 메우 아비아웅 싸이 아쉬 쎄뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Temos tempo. Ainda são cinco e um quarto.",
+   "ko": "시간 충분해요. 아직 다섯 시 15분이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 3,
+   "rd": "떼무쉬 뗌뿌. 아인다 싸웅 씽꾸 이 웅 꽈르뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ótimo. Gostei muito de Lisboa. Passou a correr.",
+   "ko": "좋네요. 리스본 정말 좋았어요. 시간이 금방 갔어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "오띠무. 구쉬떼이 무이뚜 드 리쉬보아. 빠쏘우 아 꾸헤르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Volte sempre! Tem tudo? Passaporte, bilhete?",
+   "ko": "또 오세요! 다 챙기셨어요? 여권, 티켓?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "볼뜨 쎔프르! 땡 뚜두? 빠싸뽀르뜨, 빌례뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tenho tudo aqui na mala… espere.",
+   "ko": "다 가방에 있… 잠깐만요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "뗑유 뚜두 아끼 나 말라… 이쉬뻬르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Está tudo bem?",
+   "ko": "괜찮으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 7,
+   "rd": "이쉬따 뚜두 벵?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não encontro o passaporte!",
+   "ko": "여권이 안 보여요!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 8,
+   "rd": "나웅 엥꼰트루 우 빠싸뽀르뜨!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Procure com calma. Nos bolsos?",
+   "ko": "천천히 찾아보세요. 주머니는요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 9,
+   "rd": "프루꾸르 꽁 깔마. 누쉬 볼쑤쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não está. Ficou no cofre do quarto do hotel!",
+   "ko": "없어요. 호텔 방 금고에 두고 왔어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 10,
+   "rd": "나웅 이쉬따. 피꼬우 누 꼬프르 두 꽈르뚜 두 오뗄!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não há problema. Voltamos ao hotel, são dez minutos.",
+   "ko": "문제없어요. 호텔로 돌아가요, 10분이면 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "나웅 아 프루블레마. 불따무즈 아우 오뗄, 싸웅 데쉬 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "E vamos chegar a tempo? Ainda tenho de passar pela segurança.",
+   "ko": "제시간에 도착할까요? 보안 검색도 받아야 하는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "이 바무쉬 쉬가르 아 뗌뿌? 아인다 뗑유 드 빠싸르 뻴라 쓰구란싸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Vamos. Conheço os atalhos todos.",
+   "ko": "그럼요. 지름길은 제가 다 알아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "바무쉬. 꽁예쑤 우즈 아딸류쉬 또두쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "O senhor é um anjo.",
+   "ko": "기사님은 천사세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 14,
+   "rd": "우 쎙요르 에 웅 안주."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não sou anjo, conduzo este táxi há trinta anos. Já vi isto mil vezes!",
+   "ko": "천사는 아니고, 이 택시 30년 몰았어요. 이런 거 천 번은 봤죠!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 15,
+   "rd": "나웅 쏘우 안주, 꽁두주 에쉬뜨 딱씨 아 트린따 아누쉬. 자 비 이쉬뚜 밀 베즈쉬!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Mil vezes? Então não sou a única!",
+   "ko": "천 번이요? 그럼 저만 그런 게 아니네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 16,
+   "rd": "밀 베즈쉬? 엔따웅 나웅 쏘우 아 우니까!"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_13",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "아파서 데이트 취소했더니 수프 들고 문 앞에 와 있음",
+ "emoji": "💘",
+ "scene": "저녁 문자 — 열이 나서 약속을 취소하는 A",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou com febre",
+  "fica para a próxima",
+  "As melhoras!",
+  "O quê?",
+  "Cura tudo."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Marta, desculpa. Não consigo ir ao jantar hoje.",
+   "ko": "마르따, 미안. 오늘 저녁 못 가.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 1,
+   "rd": "마르따, 드쉬꿀빠. 나웅 꼰씨구 이르 아우 잔따르 오즈."
+  },
+  {
+   "speaker": "B",
+   "tl": "O que é que se passa?",
+   "ko": "무슨 일 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "우 끄 에 끄 쓰 빠싸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou com febre e dói-me tudo.",
+   "ko": "열 나고 온몸이 아파.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "이쉬또우 꽁 페브르 이 도이 므 뚜두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Coitadinha! Já foste ao médico?",
+   "ko": "아이고! 병원은 갔어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "꼬이따딩야! 자 포쉬뜨 아우 메디꾸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, bebi só um chá. Não te preocupes, fica para a próxima.",
+   "ko": "아니, 차만 마셨어. 걱정 마, 다음에 하자.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "나웅, 브비 쏘 웅 샤. 나웅 뜨 프레오꾸쁘쉬, 피까 빠라 아 쁘로씨마."
+  },
+  {
+   "speaker": "B",
+   "tl": "Está bem. Força! As melhoras!",
+   "ko": "알았어. 힘내! 빨리 나아!",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "이쉬따 벵. 포르싸! 아쉬 믈료라쉬!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigada. Vou deitar-me um bocado.",
+   "ko": "고마워. 좀 누워 있을게.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 7,
+   "rd": "오브리가다. 보우 데이따르 므 웅 부까두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Mas antes… abre aí a porta.",
+   "ko": "그 전에… 문 열어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "마즈 안뜨쉬… 아브르 아이 아 뽀르따."
+  },
+  {
+   "speaker": "A",
+   "tl": "O quê? Estás à porta?",
+   "ko": "뭐? 여기 와 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "우 께? 이쉬따즈 아 뽀르따?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Trouxe-te a sopa da minha avó. Cura tudo.",
+   "ko": "우리 할머니 수프 가져왔어. 이거면 다 나아.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 10,
+   "rd": "트로쓰 뜨 아 쏘빠 다 밍야 아보. 꾸라 뚜두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mas vais acabar por ficar doente!",
+   "ko": "근데 너 열 옮을 거야!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 11,
+   "rd": "마쉬 바이즈 아까바르 뽀르 피까르 도엔뜨!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Então ficamos os dois doentes. Abre lá isso!",
+   "ko": "그럼 둘이 같이 아프면 되지. 얼른 열어!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "엔따웅 피까무즈 우쉬 도이쉬 도엔뜨쉬. 아브르 라 이쑤!"
+  }
+ ]
+}

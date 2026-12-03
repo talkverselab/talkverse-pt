@@ -1,0 +1,202 @@
+{
+ "id": "l3_scene_24",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "버스 기사가 공짜로 태워 주는 대신 길 안내를 부탁함",
+ "emoji": "☕",
+ "scene": "시내버스 앞문 — 승객과 기사(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vasco"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tem troco para cinquenta?",
+  "Não há hipótese.",
+  "É muito amável.",
+  "Estamos bem arranjados!",
+  "Pode parar, se faz favor.",
+  "Missão cumprida!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Um bilhete, se faz favor. Tem troco para cinquenta?",
+   "ko": "안녕하세요. 표 한 장이요. 50유로 거스름돈 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 웅 빌례뜨, 쓰 파쉬 파보르. 땡 트로꾸 빠라 씽껜따?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Cinquenta euros? Não tenho, não. Não há hipótese.",
+   "ko": "50유로요? 없어요. 그건 안 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 2,
+   "rd": "씽껜따 에우루쉬? 나웅 뗑유, 나웅. 나웅 아 이뽀떼즈."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não tenho mais dinheiro. Vou sair, então?",
+   "ko": "다른 건 없는데요. 그럼 내릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "나웅 뗑유 마이쉬 딩예이루. 보우 싸이르, 엔따웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Espere aí. Qual é o seu destino?",
+   "ko": "잠깐만요. 어디까지 가세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "이쉬뻬르 아이. 꽐 에 우 쎄우 드쉬띠누?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Vou para a Graça. Acho que é a quarta paragem.",
+   "ko": "그라사요. 네 번째 정류장인 것 같아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "보우 빠라 아 그라싸. 아슈 끄 에 아 꽈르따 빠라젱."
+  },
+  {
+   "speaker": "B",
+   "tl": "Está bem, sente-se. Depois paga na próxima.",
+   "ko": "됐어요, 앉으세요. 다음에 내세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "이쉬따 벵, 쎈뜨 쓰. 드뽀이쉬 빠가 나 쁘로씨마."
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? É muito amável.",
+   "ko": "정말요? 정말 친절하시네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "아 쎄리우? 에 무이뚜 아마벨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Mas faça-me um favor: avise-me quando for a paragem da Graça.",
+   "ko": "근데 부탁 하나만요. 그라사 정류장이 어딘지 알려 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 8,
+   "rd": "마쉬 파싸 므 웅 파보르: 아비즈 므 꽌두 포르 아 빠라젱 다 그라싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu? Mas o senhor é que é o motorista!",
+   "ko": "제가요? 기사님이시잖아요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "에우? 마즈 우 쎙요르 에 끄 에 우 무뚜리쉬따!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sou, sim. Mas é a minha primeira vez nesta linha.",
+   "ko": "그렇죠. 근데 이 노선은 오늘이 처음이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "쏘우, 씽. 마즈 에 아 밍야 프리메이라 베쉬 네쉬따 링야."
+  },
+  {
+   "speaker": "A",
+   "tl": "Agora é que estamos bem arranjados!",
+   "ko": "우리 큰일 났네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "아고라 에 끄 이쉬따무쉬 벵 아한자두쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tenho o mapa aqui, mas não dá para ler e conduzir ao mesmo tempo.",
+   "ko": "지도는 있는데, 읽으면서 운전은 못 하겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "뗑유 우 마빠 아끼, 마쉬 나웅 다 빠라 레르 이 꽁두지르 아우 메쥬무 뗌뿌."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tudo bem. Hoje eu sou o seu mapa. Atenção à estrada!",
+   "ko": "알겠어요. 오늘은 제가 기사님 지도예요. 길만 보세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "뚜두 벵. 오즈 에우 쏘우 우 쎄우 마빠. 아뗀싸웅 아 이쉬트라다!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Combinado. Se nos perdermos, a culpa é nossa.",
+   "ko": "좋아요. 길 잃으면 둘 다 책임이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "꽁비나두. 쓰 누쉬 쁘르데르무쉬, 아 꿀빠 에 노싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Olhe, a próxima é a Graça! Pode parar, se faz favor.",
+   "ko": "저기요, 다음이 그라사예요! 세워 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 15,
+   "rd": "올르, 아 쁘로씨마 에 아 그라싸! 뽀드 빠라르, 쓰 파쉬 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Missão cumprida! E amanhã não se esqueça das moedas.",
+   "ko": "임무 완수! 내일은 동전 가져오세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "미싸웅 꿈프리다! 이 아망양 나웅 쓰 이쉬께싸 다쉬 모에다쉬."
+  }
+ ]
+}

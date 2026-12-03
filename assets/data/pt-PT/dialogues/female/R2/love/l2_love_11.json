@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_11",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "실수로 보낸 음성 메시지 — 고백이 다 들려 버림",
+ "emoji": "💘",
+ "scene": "밤 채팅 — 조아나가 언니에게 보내려던 음성 메시지를 A 에게 잘못 보냄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joana"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tarde demais.",
+  "Não faço ideia",
+  "Não tem nada a ver contigo.",
+  "Pronto, já disse.",
+  "Que vergonha!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Ai, não! Mandei-te um áudio sem querer.",
+   "ko": "아, 안 돼! 실수로 음성 메시지 보냈어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 1,
+   "rd": "아이, 나웅! 만데이 뜨 웅 아우디우 쎙 끄레르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já ouvi. Agora é tarde demais.",
+   "ko": "벌써 들었어. 너무 늦었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 2,
+   "rd": "자 오우비. 아고라 에 따르드 드마이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não! Ouviste tudo? Diz alguma coisa!",
+   "ko": "안 돼! 다 들었어? 대답해!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "나웅! 오우비쉬뜨 뚜두? 디즈 알구마 꼬이자!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tudo. Estavas a falar com a tua irmã de alguém…",
+   "ko": "다. 언니한테 누구 얘기하고 있더라…",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 4,
+   "rd": "뚜두. 이쉬따바즈 아 팔라르 꽁 아 뚜아 이르망 드 알겡…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não faço ideia do que estás a falar.",
+   "ko": "무슨 말인지 하나도 모르겠는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "나웅 파쑤 이데이아 두 끄 이쉬따즈 아 팔라르."
+  },
+  {
+   "speaker": "A",
+   "tl": "\"Tem uns olhos lindos e ri-se bué.\" Quem é?",
+   "ko": "\"눈이 예쁘고 엄청 잘 웃어.\" 누구야?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "\"땡 웅즈 올류쉬 린두즈 이 히 쓰 부에.\" 껭 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É um colega. Não tem nada a ver contigo.",
+   "ko": "그냥 동기야. 너랑은 아무 상관 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "에 웅 꿀레가. 나웅 땡 나다 아 베르 꼰띠구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pena. Eu também me rio bué.",
+   "ko": "아쉽다. 나도 엄청 잘 웃는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "뻬나. 에우 땀벵 므 히우 부에."
+  },
+  {
+   "speaker": "B",
+   "tl": "…Está bem, eras tu. Pronto, já disse.",
+   "ko": "…그래, 너였어. 됐지, 말했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "…이쉬따 벵, 에라쉬 뚜. 프론뚜, 자 디쓰."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu sei. No fim, ouvi o meu nome.",
+   "ko": "알아. 마지막에 내 이름 들었거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 10,
+   "rd": "에우 쎄이. 누 핑, 오우비 우 메우 노므."
+  },
+  {
+   "speaker": "B",
+   "tl": "Que vergonha! Quero desaparecer da face da terra.",
+   "ko": "창피해! 지구상에서 사라지고 싶어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 11,
+   "rd": "끄 브르공야! 께루 드자빠르쎄르 다 파쓰 다 떼하."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não vale. Amanhã quero ouvir isso da tua boca.",
+   "ko": "그건 반칙이야. 내일 네 입으로 직접 듣고 싶어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "나웅 발르. 아망양 께루 오우비르 이쑤 다 뚜아 보까."
+  }
+ ]
+}

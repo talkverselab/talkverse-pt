@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_02",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "단골 카페 바리스타에게 데이트 신청했더니 상대도 2주째 망설이던 중",
+ "emoji": "💘",
+ "scene": "단골 카페 계산대 앞 — A 가 용기 내어 데이트 신청",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tiago"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "O costume?",
+  "Sem pressão",
+  "Estás a brincar?",
+  "Fica combinado.",
+  "por minha conta"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá outra vez! O costume? Queres o galão?",
+   "ko": "또 왔네! 늘 먹던 걸로? 갈랑?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라 오우트라 베쉬! 우 꾸쉬뚜므? 께르즈 우 갈라웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, o de sempre. E... posso perguntar-te uma coisa?",
+   "ko": "응, 늘 먹던 걸로. 그리고… 하나 물어봐도 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 2,
+   "rd": "씽, 우 드 쎔프르. 이... 뽀쑤 쁘르군따르 뜨 우마 꼬이자?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Claro. Força, diz.",
+   "ko": "그럼. 말해 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "끌라루. 포르싸, 디쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "A que horas é que sais daqui hoje? É importante.",
+   "ko": "오늘 몇 시에 끝나? 중요한 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 4,
+   "rd": "아 끄 오라즈 에 끄 싸이쉬 다끼 오즈? 에 임뿌르딴뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Às seis, quando o patrão regressar. Porquê?",
+   "ko": "여섯 시, 사장님 돌아오면. 왜?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "아쉬 쎄이쉬, 꽌두 우 빠트라웅 흐그르싸르. 뽀르께?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Queria perguntar se queres ir beber qualquer coisa. Sem pressão, ok?",
+   "ko": "뭐 마시러 가자고 하고 싶어서. 부담 갖지 말고, 알았지?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "께리아 쁘르군따르 쓰 께르즈 이르 브베르 꽐께르 꼬이자. 쎙 프르싸웅, 오께이?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Estás a brincar? Há duas semanas que quero perguntar o mesmo.",
+   "ko": "장난해? 나 2주째 똑같은 거 물어보고 싶었는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "이쉬따즈 아 브링까르? 아 두아쉬 쓰마나쉬 끄 께루 쁘르군따르 우 메쥬무."
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? Então porque é que não disseste nada?",
+   "ko": "진짜? 그럼 왜 안 물어봤어?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "아 쎄리우? 엔따웅 뿌르끄 에 끄 나웅 디쎄쉬뜨 나다?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tive vergonha. E tu pedes e vais embora tão depressa!",
+   "ko": "부끄러웠지. 그리고 넌 주문하고 너무 빨리 가 버리잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "띠브 브르공야. 이 뚜 뻬드즈 이 바이즈 엠보라 따웅 드프레싸!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ok, então às seis aqui à porta.",
+   "ko": "알았어, 여섯 시에 여기 문 앞에서.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "오께이, 엔따웅 아쉬 쎄이즈 아끼 아 뽀르따."
+  },
+  {
+   "speaker": "B",
+   "tl": "Fica combinado. E o galão hoje é por minha conta.",
+   "ko": "그렇게 하자. 그리고 오늘 갈랑은 내가 쏠게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "피까 꽁비나두. 이 우 갈라웅 오즈 에 뽀르 밍야 꼰따."
+  }
+ ]
+}

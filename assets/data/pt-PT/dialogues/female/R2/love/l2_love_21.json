@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_21",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "썸 상대가 보내 준 플레이리스트 — 세 번째 곡은 우리 첫 만남 노래",
+ "emoji": "💘",
+ "scene": "저녁 채팅 — 필리빠가 만든 플레이리스트 링크가 도착",
+ "speakers": {
+  "A": "{name}",
+  "B": "Filipa"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Que querida!",
+  "Lembras-te?",
+  "Ai, não!",
+  "É segredo.",
+  "Já estou a ligar."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Criei uma playlist só para ti. Já te mandei o link.",
+   "ko": "너 위해서 플레이리스트 만들었어. 링크 보냈어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 1,
+   "rd": "크리에이 우마 쁠랄리쉬트 쏘 빠라 띠. 자 뜨 만데이 우 링크."
+  },
+  {
+   "speaker": "A",
+   "tl": "Para mim? Que querida!",
+   "ko": "나한테? 너무 다정하다!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 2,
+   "rd": "빠라 밍? 끄 끄리다!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ouve por ordem, ok? Não saltes nenhuma.",
+   "ko": "순서대로 들어, 알았지? 하나도 건너뛰지 마.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "오우브 뽀르 오르뎅, 오께이? 나웅 쌀뜨쉬 넹유마."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem. Estou a ouvir a primeira. É mesmo calma.",
+   "ko": "알았어. 첫 곡 듣는 중. 엄청 잔잔하다.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "이쉬따 벵. 이쉬또우 아 오우비르 아 프리메이라. 에 메쥬무 깔마."
+  },
+  {
+   "speaker": "B",
+   "tl": "E a número três?",
+   "ko": "세 번째는?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 5,
+   "rd": "이 아 누메루 트레쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Espera aí… é a música do nosso primeiro café!",
+   "ko": "잠깐… 우리 첫 커피 때 나온 노래잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "이쉬뻬라 아이… 에 아 무지까 두 노쑤 프리메이루 까페!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Lembras-te? Achei que já não te lembras.",
+   "ko": "기억해? 기억 못 할 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "렘브라쉬 뜨? 아셰이 끄 자 나웅 뜨 렘브라쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Claro que me lembro. Cantaste o refrão bem baixinho.",
+   "ko": "당연히 기억하지. 너 후렴 작게 따라 불렀잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "끌라루 끄 므 렘브루. 깐따쉬뜨 우 흐프라웅 벵 바이싱유."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ai, não! Ouviste? Não tem graça nenhuma!",
+   "ko": "아, 안 돼! 들었어? 하나도 안 웃겨!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "아이, 나웅! 오우비쉬뜨? 나웅 땡 그라싸 넹유마!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ouvi, sim. E a última música, qual é?",
+   "ko": "들었지. 그럼 마지막 곡은 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 10,
+   "rd": "오우비, 씽. 이 아 울띠마 무지까, 꽐 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É segredo. Ouve tudo e depois liga-me.",
+   "ko": "비밀이야. 끝까지 듣고 전화해.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 11,
+   "rd": "에 쓰그레두. 오우브 뚜두 이 드뽀이쉬 리가 므."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já estou a ligar.",
+   "ko": "벌써 전화 거는 중이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 12,
+   "rd": "자 이쉬또우 아 리가르."
+  }
+ ]
+}

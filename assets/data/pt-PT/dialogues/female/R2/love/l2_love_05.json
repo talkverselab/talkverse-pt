@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_05",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "헬스장에서 본 사람이 먼저 DM — 내가 몰래 본 걸 다 알고 있었음",
+ "emoji": "💘",
+ "scene": "SNS 첫 메시지 — 같은 헬스장 다니는 사람이 먼저 말을 검",
+ "speakers": {
+  "A": "{name}",
+  "B": "Beatriz"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não faz mal",
+  "Tem piada.",
+  "Ai é?",
+  "Que vergonha!",
+  "Contigo, sempre."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá! Acho que andamos no mesmo ginásio. Sou a Beatriz.",
+   "ko": "안녕! 우리 같은 헬스장 다니는 것 같아. 나 베아트리쉬야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라! 아슈 끄 안다무쉬 누 메쥬무 지나지우. 쏘우 아 베아트리쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Olá! Sim, és a rapariga das aulas de terça?",
+   "ko": "안녕! 응, 화요일 수업 듣는 사람?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "올라! 씽, 에즈 아 하빠리가 다즈 아울라쉬 드 떼르싸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Essa mesma. Não faz mal escrever-te por aqui?",
+   "ko": "바로 그 사람. 이렇게 연락해도 괜찮지?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 3,
+   "rd": "에싸 메쥬마. 나웅 파쉬 말 이쉬크르베르 뜨 뽀르 아끼?"
+  },
+  {
+   "speaker": "A",
+   "tl": "De nada! Fico até feliz por isso.",
+   "ko": "전혀! 오히려 기뻐.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 4,
+   "rd": "드 나다! 피꾸 아떼 플리쉬 뽀르 이쑤."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ainda bem. Tu ris-te sempre durante os exercícios difíceis.",
+   "ko": "다행이다. 넌 어려운 운동 하는 동안 맨날 웃더라.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "아인다 벵. 뚜 히쉬 뜨 쎔프르 두란뜨 우즈 에쉬르씨씨우쉬 디피쎄이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "É dos nervos! Quando me dói o corpo todo, rio-me.",
+   "ko": "긴장해서 그래! 온몸이 아프면 웃음이 나.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "에 두쉬 네르부쉬! 꽌두 므 도이 우 꼬르뿌 또두, 히우 므."
+  },
+  {
+   "speaker": "B",
+   "tl": "Tem piada. Também reparei noutra coisa…",
+   "ko": "재밌네. 나 다른 것도 봤어…",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "땡 삐아다. 땀벵 흐빠레이 노우트라 꼬이자…"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ai é? O quê?",
+   "ko": "그래? 뭔데?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "아이 에? 우 께?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Olhas sempre para o espelho… mas para onde eu estou.",
+   "ko": "너 맨날 거울 보더라… 근데 내 쪽으로.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "올랴쉬 쎔프르 빠라 우 이쉬뻴류… 마쉬 빠라 옹드 에우 이쉬또우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que vergonha! Não sabia que se notava tanto.",
+   "ko": "창피해라! 그렇게 티 나는 줄 몰랐어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "끄 브르공야! 나웅 싸비아 끄 쓰 누따바 딴뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Notava-se bué. Queres ir beber um sumo na terça, depois da aula?",
+   "ko": "엄청 티 났어. 화요일 수업 끝나고 주스 한잔?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 11,
+   "rd": "누따바 쓰 부에. 께르즈 이르 브베르 웅 쑤무 나 떼르싸, 드뽀이쉬 다 아울라?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Contigo, sempre.",
+   "ko": "너랑이면 언제든.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 12,
+   "rd": "꼰띠구, 쎔프르."
+  }
+ ]
+}

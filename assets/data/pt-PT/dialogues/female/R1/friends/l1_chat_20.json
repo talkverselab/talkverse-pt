@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_20",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "머리 자른 걸 못 알아챘다",
+ "emoji": "💬",
+ "scene": "메신저 — 친구가 새 사진을 보내고 뭔가 달라진 걸 맞혀 보라고 함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Catarina"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não reparaste em nada?",
+  "Já sei!",
+  "Fica-te muito bem.",
+  "só para me agradar"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Então? Não reparaste em nada?",
+   "ko": "어때? 뭐 달라진 거 못 느꼈어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 1,
+   "rd": "엔따웅? 나웅 흐빠라쉬뜨 앵 나다?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum… mudaste de telemóvel?",
+   "ko": "음… 핸드폰 바꿨어?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "웅… 무다쉬뜨 드 뜰르모벨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não! Olha bem para a foto.",
+   "ko": "아니! 사진 잘 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "나웅! 올랴 벵 빠라 아 포뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já sei! Cortaste o cabelo!",
+   "ko": "알았다! 머리 잘랐구나!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 4,
+   "rd": "자 쎄이! 꾸르따쉬뜨 우 까벨루!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Finalmente! Tirei quinze centímetros.",
+   "ko": "드디어! 십오 센티나 잘랐어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "피날멘뜨! 띠레이 낀즈 쎈띠메트루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Fica-te muito bem. A sério.",
+   "ko": "너한테 진짜 잘 어울려. 진심으로.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "피까 뜨 무이뚜 벵. 아 쎄리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum… estás a dizer isso só para me agradar?",
+   "ko": "흠… 나 기분 좋으라고 하는 말이지?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "웅… 이쉬따즈 아 디제르 이쑤 쏘 빠라 므 아그라다르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não! Agora estás ainda mais bonita.",
+   "ko": "아니야! 지금 더 예뻐졌어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "나웅! 아고라 이쉬따즈 아인다 마이쉬 부니따."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_15",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "버스를 놓쳤는데 친구가 바로 옆에 있었다",
+ "emoji": "💬",
+ "scene": "문자 — 아침에 버스를 놓치고 친구에게 하소연함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diogo"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "perdi o autocarro",
+  "Que azar.",
+  "Vou buscar-te.",
+  "Salvaste-me o dia!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Diogo, perdi o autocarro!",
+   "ko": "디오구, 나 버스 놓쳤어!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 1,
+   "rd": "디오구, 쁘르디 우 아우뚜까후!"
+  },
+  {
+   "speaker": "B",
+   "tl": "De novo? O próximo só passa daqui a meia hora.",
+   "ko": "또? 다음 버스 삼십 분 뒤야.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 2,
+   "rd": "드 노부? 우 쁘로씨무 쏘 빠싸 다끼 아 메이아 오라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu sei. Que azar. Vou chegar tarde.",
+   "ko": "알아. 운도 없지. 늦겠다.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "에우 쎄이. 끄 아자르. 보우 쉬가르 따르드."
+  },
+  {
+   "speaker": "B",
+   "tl": "Espera aí… onde é que estás agora?",
+   "ko": "잠깐… 지금 어디야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "이쉬뻬라 아이… 옹드 에 끄 이쉬따즈 아고라?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou na paragem ao lado da escola.",
+   "ko": "학교 근처 정류장.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "이쉬또우 나 빠라젱 아우 라두 다 이쉬꼴라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Estou aqui ao lado com o carro. Vou buscar-te.",
+   "ko": "나 차 타고 바로 옆에 있어. 데리러 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "이쉬또우 아끼 아우 라두 꽁 우 까후. 보우 부쉬까르 뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mesmo? Salvaste-me o dia!",
+   "ko": "진짜? 네가 오늘 날 살렸다!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 7,
+   "rd": "메쥬무? 쌀바쉬뜨 므 우 디아!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Mas pagas tu o café, tá?",
+   "ko": "대신 커피는 네가 사는 거다?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "마쉬 빠가쉬 뚜 우 까페, 따?"
+  }
+ ]
+}

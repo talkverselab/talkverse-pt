@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_11",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "벼룩시장에서 「할아버지 카메라」를 깎았는데 같은 게 또 있음",
+ "emoji": "☕",
+ "scene": "토요일 벼룩시장 — 옛날 카메라를 흥정하는 손님과 상인(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carlos"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "É muito caro.",
+  "Está a brincar comigo!",
+  "não se fala mais nisso.",
+  "Negócio fechado."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bom dia. A quanto é que vende esta máquina fotográfica antiga?",
+   "ko": "안녕하세요. 이 옛날 카메라 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 아 꽌뚜 에 끄 벤드 에쉬따 마끼나 푸뚜그라피까 안띠가?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Essa? São cinquenta euros. Era do meu avô.",
+   "ko": "그거요? 50유로요. 우리 할아버지 거였어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "에싸? 싸웅 씽껜따 에우루쉬. 에라 두 메우 아보."
+  },
+  {
+   "speaker": "A",
+   "tl": "Cinquenta? É muito caro. Ofereço-lhe vinte.",
+   "ko": "50유로요? 너무 비싸요. 20유로 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "씽껜따? 에 무이뚜 까루. 오프레쑤 리 빈뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Vinte? Está a brincar comigo! Ainda está a funcionar.",
+   "ko": "20유로요? 농담하시는 거죠! 아직 작동도 되는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 4,
+   "rd": "빈뜨? 이쉬따 아 브링까르 꾸미구! 아인다 이쉬따 아 풍씨오나르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Funciona mesmo? Posso experimentar?",
+   "ko": "진짜 돼요? 해 봐도 돼요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "풍씨오나 메쥬무? 뽀쑤 에쉬쁘리멘따르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Claro. Veja, é só carregar aqui.",
+   "ko": "그럼요. 보세요, 여기 누르세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "끌라루. 베자, 에 쏘 까흐가르 아끼."
+  },
+  {
+   "speaker": "A",
+   "tl": "Funciona mesmo! Pronto, vinte e cinco.",
+   "ko": "되네요! 좋아요, 25유로.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 7,
+   "rd": "풍씨오나 메쥬무! 프론뚜, 빈뜨 이 씽꾸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Quarenta. É uma peça com muita história. O meu avô ficava triste.",
+   "ko": "40유로요. 사연 있는 물건이에요. 우리 할아버지가 슬퍼하실 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 8,
+   "rd": "꽈렌따. 에 우마 뻬싸 꽁 무이따 이쉬또리아. 우 메우 아보 피까바 트리쉬뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Trinta, e não se fala mais nisso.",
+   "ko": "30유로, 더는 말 안 하기로 해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "트린따, 이 나웅 쓰 팔라 마이쉬 니쑤."
+  },
+  {
+   "speaker": "B",
+   "tl": "Trinta e cinco, e ofereço a capa.",
+   "ko": "35유로, 케이스는 덤으로 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 10,
+   "rd": "트린따 이 씽꾸, 이 오프레쑤 아 까빠."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está combinado! Negócio fechado.",
+   "ko": "좋아요! 거래 성사!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 11,
+   "rd": "이쉬따 꽁비나두! 느고씨우 프샤두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Obrigada. Fez um ótimo negócio. Isto é quase uma obra de arte.",
+   "ko": "고맙습니다. 잘 사셨어요. 이건 예술 작품이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "오브리가다. 페즈 웅 오띠무 느고씨우. 이쉬뚜 에 꽈즈 우마 오브라 드 아르뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Espere aí… o senhor tem outra igual ali na caixa?",
+   "ko": "잠깐만요… 저 상자에 똑같은 거 또 있네요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 13,
+   "rd": "이쉬뻬르 아이… 우 쎙요르 땡 오우트라 이괄 알리 나 까이샤?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ah, aquela… também pertencia ao meu avô.",
+   "ko": "아, 그건… 그것도 우리 할아버지 거였어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 14,
+   "rd": "아, 아껠라… 땀벵 쁘르뗑씨아 아우 메우 아보."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tinha muitas máquinas o seu avô… ou o senhor está a mentir-me?",
+   "ko": "할아버지가 카메라가 많으셨나 봐요… 아니면 저한테 거짓말하시는 거예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 15,
+   "rd": "띵야 무이따쉬 마끼나즈 우 쎄우 아보… 오우 우 쎙요르 이쉬따 아 멘띠르 므?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tinha dez. Era um homem de muitos gostos!",
+   "ko": "열 대 있었죠. 관심사가 많은 분이셨어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 16,
+   "rd": "띵야 데쉬. 에라 웅 오멩 드 무이뚜쉬 고쉬뚜쉬!"
+  }
+ ]
+}

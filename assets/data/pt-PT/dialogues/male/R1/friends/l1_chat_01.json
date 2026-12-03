@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_01",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "언어교류 앱에서 처음 말 건 사람이 알고 보니 같은 동네 빵집 직원",
+ "emoji": "💬",
+ "scene": "언어교류 앱 첫 채팅 — 서로 어디 사는지 묻다가 같은 동네인 걸 알게 됨",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rita"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tudo bem?",
+  "Tudo ótimo.",
+  "A sério?",
+  "Fui apanhado!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá! Vi o teu perfil. Está tudo bem?",
+   "ko": "안녕! 네 프로필 봤어. 잘 지내?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라! 비 우 떼우 쁘르필. 이쉬따 뚜두 벵?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Olá, Rita! Tudo bem, e contigo?",
+   "ko": "안녕, 히타! 잘 지내, 너는?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "올라, 히따! 뚜두 벵, 이 꼰띠구?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tudo ótimo. Onde moras?",
+   "ko": "완전 좋아. 너 어디 살아?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "뚜두 오띠무. 옹드 모라쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Moro em Campo de Ourique, ali perto do mercado.",
+   "ko": "캄푸 드 오리크 살아, 시장 근처.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "모루 앵 깜뿌 드 오우리끄, 알리 뻬르뚜 두 므르까두."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? Eu trabalho na padaria ali ao lado!",
+   "ko": "진짜? 나 바로 옆 빵집에서 일해!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "아 쎄리우? 에우 트라발류 나 빠다리아 알리 아우 라두!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Espera… aquela padaria do pão quente às sete?",
+   "ko": "잠깐… 일곱 시에 따끈한 빵 나오는 그 빵집?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "이쉬뻬라… 아껠라 빠다리아 두 빠웅 껜뜨 아쉬 쎄뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Essa mesma! És o que pede sempre dois croissants?",
+   "ko": "바로 거기! 너 맨날 크루아상 두 개 시키는 사람이지?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "에싸 메쥬마! 에즈 우 끄 뻬드 쎔프르 도이쉬 크로이싼트쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Fui apanhado! Então, até amanhã.",
+   "ko": "딱 걸렸네! 그럼 내일 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "푸이 아빵야두! 엔따웅, 아떼 아망양."
+  }
+ ]
+}

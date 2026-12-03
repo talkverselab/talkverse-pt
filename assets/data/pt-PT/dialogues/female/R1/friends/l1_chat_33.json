@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_33",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "최애 음식이 같아서 생긴 토요일 약속",
+ "emoji": "💬",
+ "scene": "언어교류 앱 — 첫인사 뒤 좋아하는 음식 얘기를 하다가 만나기로 함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Martim"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "sem dúvida",
+  "Eu também!",
+  "Isso é o que todos dizem.",
+  "Talvez.",
+  "Está combinado!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá! O que é que mais gostas de comer em Lisboa?",
+   "ko": "안녕! 리스본에서 제일 좋아하는 음식 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라! 우 끄 에 끄 마이쉬 고쉬따쉬 드 꾸메르 앵 리쉬보아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pastéis de nata, sem dúvida nenhuma!",
+   "ko": "에그타르트, 두말할 것도 없지!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 2,
+   "rd": "빠쉬떼이쉬 드 나따, 쎙 두비다 넹유마!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu também! Conheço a melhor padaria de Lisboa.",
+   "ko": "나도! 이 도시 최고의 빵집 알아.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 3,
+   "rd": "에우 땀벵! 꽁예쑤 아 믈료르 빠다리아 드 리쉬보아."
+  },
+  {
+   "speaker": "A",
+   "tl": "A melhor? Isso é o que todos dizem.",
+   "ko": "최고? 다들 그렇게 말하던데.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 4,
+   "rd": "아 믈료르? 이쑤 에 우 끄 또두쉬 디젱."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então prova e depois dizes-me.",
+   "ko": "그럼 먹어 보고 나중에 말해 줘.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "엔따웅 프로바 이 드뽀이쉬 디즈쉬 므."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estás a convidar-me?",
+   "ko": "지금 나 초대하는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "이쉬따즈 아 꼰비다르 므?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Talvez. Sábado de manhã pode ser?",
+   "ko": "어쩌면. 토요일 아침 어때?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "딸베쉬. 싸바두 드 망양 뽀드 쎄르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está combinado! Mas pagas tu os pastéis.",
+   "ko": "좋아, 그러자! 근데 에그타르트는 네가 사.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "이쉬따 꽁비나두! 마쉬 빠가쉬 뚜 우쉬 빠쉬떼이쉬."
+  }
+ ]
+}

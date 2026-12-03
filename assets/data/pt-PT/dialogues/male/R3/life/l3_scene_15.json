@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_15",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "「강이 보이는 집」인데 강은 화장실 욕조 위에서만 보임",
+ "emoji": "☕",
+ "scene": "월세 집 보러 간 날 — 세입자 후보와 집주인(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Isabel"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Faça favor de entrar.",
+  "estou a ver.",
+  "É um bocado puxado.",
+  "Que piada!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa tarde! Faça favor de entrar.",
+   "ko": "안녕하세요! 들어오세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드! 파싸 파보르 드 엔트라르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Então é este o apartamento do anúncio?",
+   "ko": "안녕하세요. 여기가 광고에 나온 집이죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "보아 따르드. 엔따웅 에 에쉬뜨 우 아빠르따멘뚜 두 아눙씨우?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim, é este. Tem dois quartos, cozinha nova e vista para o rio.",
+   "ko": "네, 맞아요. 방 두 개, 새 주방, 그리고 강이 보여요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "씽, 에 에쉬뜨. 땡 도이쉬 꽈르뚜쉬, 꾸징야 노바 이 비쉬따 빠라 우 히우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que ótimo! De onde se vê? Da sala? Da janela?",
+   "ko": "좋네요! 경치는 어디서 보여요? 거실에서요? 창문으로요?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 4,
+   "rd": "끄 오띠무! 드 옹드 쓰 베? 다 쌀라? 다 자넬라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não bem... é na casa de banho.",
+   "ko": "꼭 그렇진 않고요… 화장실에서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "나웅 벵... 에 나 까자 드 방유."
+  },
+  {
+   "speaker": "A",
+   "tl": "Como é que é? Na casa de banho?",
+   "ko": "화장실에서요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "꼬무 에 끄 에? 나 까자 드 방유?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim. Se subir para cima da banheira, consegue ver o rio entre os prédios.",
+   "ko": "네. 욕조 위에 올라서면 건물 사이로 강이 보여요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "씽. 쓰 쑤비르 빠라 씨마 다 방예이라, 꼰쎄그 베르 우 히우 엔트르 우쉬 프레디우쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum... ya, estou a ver. Dá para ver um bocadinho de azul.",
+   "ko": "음… 보이네요. 파란 게 쪼끔요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "웅... 야, 이쉬또우 아 베르. 다 빠라 베르 웅 부까딩유 드 아줄."
+  },
+  {
+   "speaker": "B",
+   "tl": "É pequeno, mas é rio! E o chão é todo novo.",
+   "ko": "조그맣지만 강은 강이에요! 그리고 바닥은 전부 새거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 9,
+   "rd": "에 쁘께누, 마즈 에 히우! 이 우 샤웅 에 또두 노부."
+  },
+  {
+   "speaker": "A",
+   "tl": "E a renda, quanto é por mês?",
+   "ko": "월세는요? 한 달에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 10,
+   "rd": "이 아 헨다, 꽌뚜 에 뽀르 메쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São novecentos euros, com a água já incluída. E tem imenso espaço.",
+   "ko": "900유로요, 수도세 포함이에요. 그리고 공간이 넓어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "싸웅 누브쎈뚜즈 에우루쉬, 꽁 아 아과 자 잉끌루이다. 이 땡 이멘쑤 이쉬빠쑤."
+  },
+  {
+   "speaker": "A",
+   "tl": "Novecentos? É um bocado puxado.",
+   "ko": "900유로요? 좀 부담되네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "누브쎈뚜쉬? 에 웅 부까두 뿌샤두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Posso fazer oitocentos e cinquenta para si. O prédio está num estado ótimo.",
+   "ko": "손님한텐 850유로로 해 드릴 수 있어요. 건물 상태도 아주 좋아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "뽀쑤 파제르 오이뚜쎈뚜즈 이 씽껜따 빠라 씨. 우 프레디우 이쉬따 눙 이쉬따두 오띠무."
+  },
+  {
+   "speaker": "A",
+   "tl": "E se eu não contar com a vista da banheira, consegue fazer oitocentos?",
+   "ko": "욕조 전망은 안 쓸 테니 800유로 해 주실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "이 쓰 에우 나웅 꼰따르 꽁 아 비쉬따 다 방예이라, 꼰쎄그 파제르 오이뚜쎈뚜쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Que piada! Ok, vou pensar no assunto.",
+   "ko": "재밌으시네! 알겠어요, 생각해 볼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 15,
+   "rd": "끄 삐아다! 오께이, 보우 뻰싸르 누 아쑨뚜."
+  }
+ ]
+}

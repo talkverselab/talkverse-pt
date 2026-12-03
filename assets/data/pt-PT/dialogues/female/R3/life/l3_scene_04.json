@@ -1,0 +1,180 @@
+{
+ "id": "l3_scene_04",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "약국에서 햇볕 화상 크림을 사는데 선크림은 얼굴에만 바름",
+ "emoji": "☕",
+ "scene": "약국 카운터 — 손님과 약사 사이(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teresa"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Em que posso ajudar?",
+  "Foi sem querer.",
+  "Nem pensar!",
+  "Fica prometido."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa tarde. Em que posso ajudar?",
+   "ko": "안녕하세요. 뭘 도와드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 앵 끄 뽀쑤 아주다르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Tem alguma coisa para a pele queimada do sol?",
+   "ko": "안녕하세요. 햇볕에 탄 피부에 바르는 거 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "보아 따르드. 땡 알구마 꼬이자 빠라 아 뻴르 께이마다 두 쏠?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tenho, sim. Deixe-me ver… Uau, está mesmo vermelha!",
+   "ko": "있어요. 어디 봐요… 아이고, 정말 빨갛네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 3,
+   "rd": "뗑유, 씽. 데이쉬 므 베르… 우아우, 이쉬따 메쥬무 브르멜랴!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim. É que ontem adormeci na praia.",
+   "ko": "네. 어제 해변에서 잠들어 버렸어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "씽. 에 끄 온뗑 아두르므씨 나 프라이아."
+  },
+  {
+   "speaker": "B",
+   "tl": "Quanto tempo é que ficou ao sol?",
+   "ko": "햇볕에 얼마나 계셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "꽌뚜 뗌뿌 에 끄 피꼬우 아우 쏠?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Mais ou menos três horas. Foi sem querer.",
+   "ko": "세 시간쯤이요. 일부러 그런 건 아니에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "마이즈 오우 메누쉬 트레즈 오라쉬. 포이 쎙 끄레르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Três horas! É perigoso. E pôs protetor?",
+   "ko": "세 시간이요! 그거 위험해요. 선크림은 바르셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "트레즈 오라쉬! 에 쁘리고주. 이 뽀쉬 프루뜨또르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pus… mas apenas na cara.",
+   "ko": "발랐죠… 근데 얼굴에만요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "뿌쉬… 마즈 아뻬나쉬 나 까라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então a cara está bem e o resto não.",
+   "ko": "그럼 얼굴은 멀쩡하고 나머지가 문제네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "엔따웅 아 까라 이쉬따 벵 이 우 헤쉬뚜 나웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Exatamente. Sinto muita dor nas costas e nas pernas. É grave?",
+   "ko": "맞아요. 등이랑 다리가 너무 아파요. 심각한가요?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 10,
+   "rd": "이자따멘뜨. 씬뚜 무이따 도르 나쉬 꼬쉬따즈 이 나쉬 뻬르나쉬. 에 그라브?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não tem de ir ao hospital. Use este creme três vezes por dia e beba muita água.",
+   "ko": "병원 갈 정도는 아니에요. 이 크림 하루 세 번 바르시고 물 많이 드세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "나웅 땡 드 이르 아우 오쉬삐딸. 우즈 에쉬뜨 크레므 트레쉬 베즈쉬 뽀르 디아 이 베바 무이따 아과."
+  },
+  {
+   "speaker": "A",
+   "tl": "E amanhã já posso ir à praia?",
+   "ko": "내일 해변 가도 돼요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 12,
+   "rd": "이 아망양 자 뽀쑤 이르 아 프라이아?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Nem pensar! Pelo menos dois dias à sombra, a descansar.",
+   "ko": "절대 안 돼요! 최소 이틀은 그늘에서 쉬셔야 해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 13,
+   "rd": "넹 뻰싸르! 뻴루 메누쉬 도이쉬 디아즈 아 쏭브라, 아 드쉬깐싸르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tudo bem, senhora doutora. Fica prometido.",
+   "ko": "알겠어요, 약사님. 약속할게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 14,
+   "rd": "뚜두 벵, 쎙요라 도우또라. 피까 프루므띠두."
+  }
+ ]
+}

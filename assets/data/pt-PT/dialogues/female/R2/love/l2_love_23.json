@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_23",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "애인 부모님과 첫 점심 — 내 걱정을 단번에 날린 한 마디",
+ "emoji": "💘",
+ "scene": "저녁 채팅 — 아나가 일요일 가족 점심에 A 를 초대함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ana"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou a tremer só de pensar.",
+  "é doido por",
+  "Deixa comigo.",
+  "Agora sim",
+  "Nem penses"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "A minha mãe quer ver-te. Almoço no domingo, que dizes?",
+   "ko": "우리 엄마가 너 보고 싶대. 일요일 점심 어때?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "아 밍야 마잉 께르 베르 뜨. 알모쑤 누 두밍구, 끄 디즈쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já? Estou a tremer só de pensar.",
+   "ko": "벌써? 생각만 해도 떨려.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "자? 이쉬또우 아 트르메르 쏘 드 뻰싸르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Calma, ela é simpática. O meu pai é que não fala muito.",
+   "ko": "진정해, 엄마는 착해. 말 없는 건 아빠야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 3,
+   "rd": "깔마, 엘라 에 씸빠띠까. 우 메우 빠이 에 끄 나웅 팔라 무이뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ainda pior! O que é que eu vou dizer?",
+   "ko": "그게 더 무섭잖아! 나 무슨 말 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "아인다 삐오르! 우 끄 에 끄 에우 보우 디제르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tenta falar de futebol. Ele é doido por futebol.",
+   "ko": "축구 얘기 해. 아빠 축구에 미쳤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "뗀따 팔라르 드 푸뜨볼. 엘르 에 도이두 뽀르 푸뜨볼."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mas eu não percebo nada daquilo. Nem sei jogar nada.",
+   "ko": "근데 나 축구 하나도 몰라. 할 줄도 몰라.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "마즈 에우 나웅 쁘르쎄부 나다 다낄루. 넹 쎄이 주가르 나다."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então come tudo e elogia a comida.",
+   "ko": "그럼 다 먹고 음식 칭찬해.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "엔따웅 꼬므 뚜두 이 엘로지아 아 꾸미다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Isso consigo. Deixa comigo.",
+   "ko": "그건 할 수 있어. 나한테 맡겨.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "이쑤 꼰씨구. 데이샤 꾸미구."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ah, e ela vai mostrar-te fotos de quando eu era menina.",
+   "ko": "아, 그리고 엄마가 내 어릴 때 사진 보여 줄 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "아, 이 엘라 바이 무쉬트라르 뜨 포뚜쉬 드 꽌두 에우 에라 므니나."
+  },
+  {
+   "speaker": "A",
+   "tl": "Agora sim, estou mesmo com vontade de ir!",
+   "ko": "이제야 진짜 가고 싶어졌어!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 10,
+   "rd": "아고라 씽, 이쉬또우 메쥬무 꽁 본따드 드 이르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Nem penses em rir-te delas!",
+   "ko": "그거 보고 웃을 생각도 하지 마!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 11,
+   "rd": "넹 뻰쓰즈 앵 히르 뜨 델라쉬!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Prometo. Só um bocadinho.",
+   "ko": "약속. 아주 쪼끔만 웃을게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "프루메뚜. 쏘 웅 부까딩유."
+  }
+ ]
+}

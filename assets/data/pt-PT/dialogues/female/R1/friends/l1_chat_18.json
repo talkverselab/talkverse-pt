@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_18",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "사진 속 옆 사람이 궁금했던 진짜 이유",
+ "emoji": "💬",
+ "scene": "SNS 메시지 — 주말에 올린 바닷가 사진을 보고 친구가 연락함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mariana"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Que bonita!",
+  "Porque queres saber?",
+  "Por nada.",
+  "Ainda bem!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Vi a foto que puseste da praia. Que bonita!",
+   "ko": "바닷가 사진 봤어. 예쁘다!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "비 아 포뚜 끄 뿌제쉬뜨 다 프라이아. 끄 부니따!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigada! Foi no último fim de semana.",
+   "ko": "고마워! 주말에 찍었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "오브리가다! 포이 누 울띠무 핑 드 쓰마나."
+  },
+  {
+   "speaker": "B",
+   "tl": "E quem é aquele rapaz ao teu lado?",
+   "ko": "근데 네 옆에 남자 누구야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "이 껭 에 아껠르 하빠즈 아우 떼우 라두?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, aquele? Porque queres saber?",
+   "ko": "아, 그 사람? 왜 알고 싶은데?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 4,
+   "rd": "아, 아껠르? 뿌르끄 께르쉬 싸베르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Por nada. É só curiosidade.",
+   "ko": "그냥. 궁금해서.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "뽀르 나다. 에 쏘 꾸리오지다드."
+  },
+  {
+   "speaker": "A",
+   "tl": "É apenas o meu irmão, Mariana.",
+   "ko": "내 동생이야, 마리아나.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "에 아뻬나즈 우 메우 이르마웅, 마리아나."
+  },
+  {
+   "speaker": "B",
+   "tl": "O teu irmão? Ainda bem! Ele é solteiro?",
+   "ko": "동생? 다행이다! 걔 싱글이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 7,
+   "rd": "우 떼우 이르마웅? 아인다 벵! 엘르 에 쑬떼이루?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, então a curiosidade era por causa dele!",
+   "ko": "아, 그러니까 궁금했던 게 걔였구나!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "아, 엔따웅 아 꾸리오지다드 에라 뽀르 까우자 델르!"
+  }
+ ]
+}

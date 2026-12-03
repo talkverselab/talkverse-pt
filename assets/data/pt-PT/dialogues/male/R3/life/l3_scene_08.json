@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_08",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "식당 계산서에 안 시킨 빵·치즈 값이 붙어 있음",
+ "emoji": "☕",
+ "scene": "식사를 마친 식당 테이블 — 계산하는 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sofia"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Pode trazer a conta, por favor?",
+  "É verdade, não tenho desculpa.",
+  "fica a saber",
+  "Fique com o troco"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Com licença! Pode trazer a conta, por favor?",
+   "ko": "저기요! 계산서 좀 갖다주실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "꽁 리쎈싸! 뽀드 트라제르 아 꼰따, 뽀르 파보르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Com certeza. A comida estava boa?",
+   "ko": "네. 음식은 괜찮으셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "꽁 쓰르떼자. 아 꾸미다 이쉬따바 보아?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Gostei imenso. O bacalhau estava excelente.",
+   "ko": "아주 좋았어요. 바칼라우가 정말 맛있었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "구쉬떼이 이멘쑤. 우 바깔랴우 이쉬따바 에쉬쓸렌뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Fico feliz. Aqui está: são vinte e dois euros.",
+   "ko": "다행이네요. 여기 있습니다, 22유로예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "피꾸 플리쉬. 아끼 이쉬따: 싸웅 빈뜨 이 도이즈 에우루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vinte e dois? Estava à espera de dezoito. Pode explicar-me?",
+   "ko": "22유로요? 18유로인 줄 알았는데요. 설명 좀 해 주실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "빈뜨 이 도이쉬? 이쉬따바 아 이쉬뻬라 드 드조이뚜. 뽀드 에쉬쁠리까르 므?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São mais quatro euros do pão, das azeitonas e do queijo.",
+   "ko": "빵이랑 올리브, 치즈 값 4유로가 더해졌어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "싸웅 마이쉬 꽈트루 에우루쉬 두 빠웅, 다즈 아제이또나즈 이 두 께이주."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mas eu não pedi nada disso. Já estava na mesa quando cheguei.",
+   "ko": "근데 저 그거 안 시켰어요. 왔을 때 테이블에 있었는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "마즈 에우 나웅 쁘디 나다 디쑤. 자 이쉬따바 나 메자 꽌두 쉬게이."
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim, em Portugal o sistema é simples: se comer, tem de pagar.",
+   "ko": "네, 포르투갈은 방식이 간단해요. 드시면 내시는 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "씽, 앵 뿌르뚜갈 우 씨쉬떼마 에 씸쁠르쉬: 쓰 꾸메르, 땡 드 빠가르."
+  },
+  {
+   "speaker": "A",
+   "tl": "E se eu não comer?",
+   "ko": "안 먹으면요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "이 쓰 에우 나웅 꾸메르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não paga. Mas, de facto, comeu o queijo todo.",
+   "ko": "안 내시죠. 근데 사실 치즈를 다 드셨잖아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "나웅 빠가. 마쉬, 드 파크뚜, 꾸메우 우 께이주 또두."
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade, não tenho desculpa. Estava ótimo.",
+   "ko": "맞아요, 할 말 없네요. 너무 맛있었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "에 브르다드, 나웅 뗑유 드쉬꿀빠. 이쉬따바 오띠무."
+  },
+  {
+   "speaker": "B",
+   "tl": "Agora fica a saber para a próxima.",
+   "ko": "이제 다음번엔 아시겠죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "아고라 피까 아 싸베르 빠라 아 쁘로씨마."
+  },
+  {
+   "speaker": "A",
+   "tl": "Compreendido. Posso pagar com cartão?",
+   "ko": "알았어요. 카드로 돼요?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 13,
+   "rd": "꽁프레엔디두. 뽀쑤 빠가르 꽁 까르따웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pode, claro. Quer NIF na fatura?",
+   "ko": "물론이죠. 영수증에 납세자 번호 넣으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 14,
+   "rd": "뽀드, 끌라루. 께르 니프 나 파뚜라?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não precisa, obrigado. Fique com o troco... ah, é com cartão.",
+   "ko": "괜찮아요, 고맙습니다. 잔돈은 넣어 두… 아, 카드구나.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 15,
+   "rd": "나웅 프르씨자, 오브리가두. 피끄 꽁 우 트로꾸... 아, 에 꽁 까르따웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não faça mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro.",
+   "ko": "괜찮아요! 봉사료는 포함 안 돼 있고, 팁은 현금으로도 받아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 16,
+   "rd": "나웅 파싸 말! 우 쓰르비쑤 나웅 이쉬따 잉끌루이두, 이 아쎄이따무쉬 구르제따즈 앵 딩예이루."
+  }
+ ]
+}

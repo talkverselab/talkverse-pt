@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_30",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "약속 장소를 말하려는 순간 배터리가 꺼짐",
+ "emoji": "💬",
+ "scene": "메신저 — 저녁 약속 장소를 정하는 중",
+ "speakers": {
+  "A": "{name}",
+  "B": "Clara"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "tenho pouca bateria",
+  "Depressa!",
+  "Estás aí?",
+  "Estou a carregar",
+  "Ufa!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Encontramo-nos na praça às oito?",
+   "ko": "여덟 시에 광장에서 만날까?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "엥꼰트라무 누쉬 나 프라싸 아즈 오이뚜?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim! Em que praça? Há muitas.",
+   "ko": "응! 어느 광장? 많잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "씽! 앵 끄 프라싸? 아 무이따쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "A do… tenho pouca bateria!",
+   "ko": "그… 나 배터리 얼마 없어!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "아 두… 뗑유 뽀우까 바떼리아!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Depressa! Diz só o nome!",
+   "ko": "빨리! 이름만 말해!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "드프레싸! 디쉬 쏘 우 노므!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Praça do Com...",
+   "ko": "코메… 광장…",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "프라싸 두 꽁..."
+  },
+  {
+   "speaker": "A",
+   "tl": "Clara? Clara! Ainda estás aí?",
+   "ko": "클라라? 클라라! 거기 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "끌라라? 끌라라! 아인다 이쉬따즈 아이?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Já voltei! Estou a carregar o telemóvel. Praça do Comércio!",
+   "ko": "돌아왔어! 핸드폰 충전 중이야. 코메르시우 광장!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 7,
+   "rd": "자 불떼이! 이쉬또우 아 까흐가르 우 뜰르모벨. 프라싸 두 꾸메르씨우!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ufa! Vemo-nos às oito, então.",
+   "ko": "휴! 그럼 여덟 시에 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "우파! 베무 누즈 아즈 오이뚜, 엔따웅."
+  }
+ ]
+}

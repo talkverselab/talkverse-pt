@@ -1,0 +1,180 @@
+{
+ "id": "l3_scene_02",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "빵집에서 「여섯 개」가 「열여섯 개」로 들림",
+ "emoji": "☕",
+ "scene": "오후의 동네 빵집 — 단골 아닌 손님과 주인 사이(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joana"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Diga, faz favor.",
+  "peço desculpa.",
+  "Fica para amanhã.",
+  "Saiu agora mesmo do forno."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Boa tarde! Ainda têm pão?",
+   "ko": "안녕하세요! 아직 빵 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드! 아인다 땡잉 빠웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim, há. Diga, faz favor.",
+   "ko": "있어요. 말씀하세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "씽, 아. 디가, 파쉬 파보르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Queria seis papo-secos e um de forma.",
+   "ko": "파푸세쿠 여섯 개랑 식빵 하나 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 3,
+   "rd": "께리아 쎄이쉬 빠뿌 쎄꾸즈 이 웅 드 포르마."
+  },
+  {
+   "speaker": "B",
+   "tl": "Dezasseis? Está a preparar uma festa?",
+   "ko": "열여섯 개요? 파티 준비하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "드자쎄이쉬? 이쉬따 아 프르빠라르 우마 페쉬따?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, não! Seis. Apenas seis. Sou simples.",
+   "ko": "아니, 아니에요! 여섯 개요. 딱 여섯 개. 전 소박한 사람이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "나웅, 나웅! 쎄이쉬. 아뻬나쉬 쎄이쉬. 쏘우 씸쁠르쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Oh, peço desculpa. Já tinha colocado dez.",
+   "ko": "아, 죄송해요. 벌써 봉지에 열 개 넣어 버렸네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "오, 뻬쑤 드쉬꿀빠. 자 띵야 꿀루까두 데쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não faça mal. Vivo sozinha, não aguento comer tanto pão.",
+   "ko": "괜찮아요. 혼자 살아서 빵을 그렇게 많이 못 먹어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "나웅 파싸 말. 비부 쏘지냐, 나웅 아겐뚜 꾸메르 딴뚜 빠웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "É verdade, mas seis nunca são suficientes. O pão daqui desaparece depressa.",
+   "ko": "그래도 여섯 개로는 절대 모자라요. 여기 빵은 금방 없어지거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "에 브르다드, 마쉬 쎄이쉬 눙까 싸웅 쑤피씨엔뜨쉬. 우 빠웅 다끼 드자빠레쓰 드프레싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade. Ontem comi três ao pequeno-almoço.",
+   "ko": "그건 맞아요. 어제 아침에 세 개 먹었거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "에 브르다드. 온뗑 꾸미 트레즈 아우 쁘께누 알모쑤."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então leve oito. Fica para amanhã.",
+   "ko": "그럼 여덟 개 가져가세요. 남은 건 내일 드시면 되죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 10,
+   "rd": "엔따웅 레브 오이뚜. 피까 빠라 아망양."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem, oito. Quanto é que fica?",
+   "ko": "알겠어요, 여덟 개요. 다 해서 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 11,
+   "rd": "이쉬따 벵, 오이뚜. 꽌뚜 에 끄 피까?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Fica em três euros e vinte.",
+   "ko": "3유로 20센트예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 12,
+   "rd": "피까 앵 트레즈 에우루즈 이 빈뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Aqui está. E o pão de forma é de hoje?",
+   "ko": "여기 있어요. 그리고 식빵은 오늘 거예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 13,
+   "rd": "아끼 이쉬따. 이 우 빠웅 드 포르마 에 드 오즈?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Saiu agora mesmo do forno. Ainda está quente. Infelizmente para a sua dieta!",
+   "ko": "방금 오븐에서 나왔어요. 아직 따뜻해요. 다이어트에는 안됐지만요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "싸이우 아고라 메쥬무 두 포르누. 아인다 이쉬따 껜뜨. 인플리쥬멘뜨 빠라 아 쑤아 디에따!"
+  }
+ ]
+}

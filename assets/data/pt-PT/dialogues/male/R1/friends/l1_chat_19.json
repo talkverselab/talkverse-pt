@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_19",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "이사 도와 달라는 부탁, 피자에 넘어감",
+ "emoji": "💬",
+ "scene": "메신저 — 친구가 갑자기 이사를 도와 달라고 함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bruno"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Dás-me uma mão?",
+  "tenho muito que fazer",
+  "Estás a gozar?",
+  "Já sabia"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Amanhã mudo-me. Dás-me uma mão?",
+   "ko": "나 내일 이사해. 좀 도와줄래?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "아망양 무두 므. 다쉬 므 우마 마웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Amanhã? Hum… tenho muito que fazer.",
+   "ko": "내일? 음… 할 일이 많은데.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "아망양? 웅… 뗑유 무이뚜 끄 파제르."
+  },
+  {
+   "speaker": "B",
+   "tl": "É só levar um sofá e umas caixas.",
+   "ko": "소파 하나야. 상자 몇 개랑.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "에 쏘 르바르 웅 쑤파 이 우마쉬 까이샤쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "O sofá grande? Estás a gozar, não estás?",
+   "ko": "그 큰 소파? 장난해?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 4,
+   "rd": "우 쑤파 그란드? 이쉬따즈 아 구자르, 나웅 이쉬따쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Depois há pizza e gelados para todos.",
+   "ko": "끝나면 다 같이 피자랑 아이스크림 먹어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "드뽀이즈 아 삐쉬자 이 즐라두쉬 빠라 또두쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pizza? A que horas é que começamos?",
+   "ko": "피자? 몇 시에 시작해?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 6,
+   "rd": "삐쉬자? 아 끄 오라즈 에 끄 꾸므싸무쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Às oito. Já sabia que vinhas.",
+   "ko": "여덟 시. 올 줄 알았지.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "아즈 오이뚜. 자 싸비아 끄 빙야쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Atenção que eu só vou para comer a pizza!",
+   "ko": "난 피자 때문에 가는 거다, 알았지!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "아뗀싸웅 끄 에우 쏘 보우 빠라 꾸메르 아 삐쉬자!"
+  }
+ ]
+}

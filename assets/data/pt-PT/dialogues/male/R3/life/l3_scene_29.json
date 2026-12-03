@@ -1,0 +1,181 @@
+{
+ "id": "l3_scene_29",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "자전거로 성까지 간다고 했다가 「일곱 언덕」 얘기를 들음",
+ "emoji": "☕",
+ "scene": "강변 자전거 대여점 — 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Filipe"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Lamento",
+  "Estou em forma.",
+  "Boa sorte com isso.",
+  "Assim já me convence.",
+  "Essa é a melhor ideia do dia!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Queria alugar uma bicicleta elétrica para o dia todo.",
+   "ko": "안녕하세요. 전기 자전거를 하루 종일 빌리고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 께리아 알루가르 우마 비씨끌레따 엘레트리까 빠라 우 디아 또두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Bom dia. Lamento, as elétricas já acabaram. Só temos normais.",
+   "ko": "안녕하세요. 죄송하지만 전기 자전거는 다 나갔어요. 일반 자전거만 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "봉 디아. 라멘뚜, 아즈 엘레트리까쉬 자 아까바라웅. 쏘 떼무쉬 누르마이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não faz mal. Quero ir até ao castelo e depois a Alfama.",
+   "ko": "괜찮아요. 성까지 갔다가 알파마로 가고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "나웅 파쉬 말. 께루 이르 아떼 아우 까쉬뗄루 이 드뽀이즈 아 알파마."
+  },
+  {
+   "speaker": "B",
+   "tl": "De bicicleta normal? Ao castelo?",
+   "ko": "일반 자전거로요? 성까지요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "드 비씨끌레따 누르말? 아우 까쉬뗄루?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim. Estou em forma. Sou capaz de tudo!",
+   "ko": "네. 저 몸 좋아요. 뭐든 할 수 있어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "씽. 이쉬또우 앵 포르마. 쏘우 까빠쉬 드 뚜두!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Lisboa é a cidade das sete colinas. Boa sorte com isso.",
+   "ko": "리스본은 일곱 언덕의 도시예요. 행운을 빌게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "리쉬보아 에 아 씨다드 다쉬 쎄뜨 꿀리나쉬. 보아 쏘르뜨 꽁 이쑤."
+  },
+  {
+   "speaker": "A",
+   "tl": "Sete? Pensava que eram só uma ou duas.",
+   "ko": "일곱 개요? 한두 개인 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "쎄뜨? 뻰싸바 끄 에라웅 쏘 우마 오우 두아쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano.",
+   "ko": "하나 제안해도 될까요? 강변 따라 벨렝까지 가세요. 다 평지예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "뽀쑤 다르 우마 쑤즈쉬따웅? 바 뻴라 베이라 히우 아떼 블렝. 에 뚜두 쁠라누."
+  },
+  {
+   "speaker": "A",
+   "tl": "E é bonito? Não há muito vento?",
+   "ko": "예뻐요? 바람이 많이 불지는 않아요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 9,
+   "rd": "이 에 부니뚜? 나웅 아 무이뚜 벤뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Muito. Rio, sol, barcos, e pastéis de nata no fim.",
+   "ko": "아주요. 강, 햇살, 배, 그리고 마지막엔 에그타르트.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "무이뚜. 히우, 쏠, 바르꾸쉬, 이 빠쉬떼이쉬 드 나따 누 핑."
+  },
+  {
+   "speaker": "A",
+   "tl": "Assim já me convence. Quanto custa?",
+   "ko": "그렇게 말씀하시니 끌리네요. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 11,
+   "rd": "아씽 자 므 꼰벵쓰. 꽌뚜 꾸쉬따?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Quinze euros por dia, com capacete e cadeado.",
+   "ko": "하루 15유로예요, 헬멧이랑 자물쇠 포함이요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 12,
+   "rd": "낀즈 에우루쉬 뽀르 디아, 꽁 까빠쎄뜨 이 까데아두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Perfeito. E o castelo fica para amanhã… de elétrico.",
+   "ko": "완벽해요. 성은 내일로… 트램 타고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 13,
+   "rd": "쁘르페이뚜. 이 우 까쉬뗄루 피까 빠라 아망양… 드 엘레트리꾸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Essa é a melhor ideia do dia!",
+   "ko": "오늘 들은 것 중 최고의 생각이네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "에싸 에 아 믈료르 이데이아 두 디아!"
+  }
+ ]
+}

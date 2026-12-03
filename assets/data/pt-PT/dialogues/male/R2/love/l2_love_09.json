@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_09",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "내 친구들 만나기 전날 떠는 애인 — 탄 케이크의 비밀",
+ "emoji": "💘",
+ "scene": "밤 문자 — 내일 A 의 친구들과 처음 저녁 먹는 두아르뜨가 걱정함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Duarte"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estás nervoso?",
+  "Não te preocupes.",
+  "boa disposição",
+  "Tens razão.",
+  "Foi aí que me apaixonei."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Amanhã tens o jantar com os teus amigos, não é?",
+   "ko": "내일 네 친구들이랑 저녁이지, 맞지?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 1,
+   "rd": "아망양 뗑즈 우 잔따르 꽁 우쉬 떼우즈 아미구쉬, 나웅 에?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, às oito. Estás nervoso?",
+   "ko": "응, 여덟 시. 긴장돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 2,
+   "rd": "씽, 아즈 오이뚜. 이쉬따쉬 느르보주?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Um pouco. Tenho medo que não gostem de mim.",
+   "ko": "좀. 걔네가 나 안 좋아할 것 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "웅 뽀우꾸. 뗑유 메두 끄 나웅 고쉬뗑 드 밍."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não te preocupes. Eles são mesmo simpáticos.",
+   "ko": "걱정 마. 애들 엄청 착해.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "나웅 뜨 프레오꾸쁘쉬. 엘르쉬 싸웅 메쥬무 씸빠띠꾸쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "O que é que eu levo? Flores? Sobremesa? Não sou capaz de decidir.",
+   "ko": "뭐 가져가? 꽃? 디저트? 못 정하겠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "우 끄 에 끄 에우 레부? 플로르쉬? 쑤브르메자? 나웅 쏘우 까빠쉬 드 드씨디르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Leva só boa disposição. O resto não importa.",
+   "ko": "기분 좋은 얼굴만 가져와. 나머지는 상관없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 6,
+   "rd": "레바 쏘 보아 디쉬뿌지싸웅. 우 헤쉬뚜 나웅 임뽀르따."
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso não se vende em lado nenhum.",
+   "ko": "그건 가게에서 안 팔잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "이쑤 나웅 쓰 벤드 앵 라두 넹융."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tens razão. Então leva aquele bolo de chocolate que tu fazes.",
+   "ko": "맞네. 그럼 너 만드는 그 초코 케이크 가져와.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "뗑쉬 하자웅. 엔따웅 레바 아껠르 볼루 드 슈꿀라뜨 끄 뚜 파즈쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "O bolo? Da última vez ficou todo queimado!",
+   "ko": "케이크? 지난번에 탔잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "우 볼루? 다 울띠마 베쉬 피꼬우 또두 께이마두!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pois, e eu comi aquilo tudo. Foi aí que me apaixonei por ti.",
+   "ko": "응, 그리고 내가 다 먹었지. 그때 반했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 10,
+   "rd": "뽀이쉬, 이 에우 꾸미 아낄루 뚜두. 포이 아이 끄 므 아빠이슈네이 뽀르 띠."
+  },
+  {
+   "speaker": "B",
+   "tl": "...Pronto, vou fazer outro logo à noite.",
+   "ko": "…알았어, 오늘 밤에 하나 더 구울게.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 11,
+   "rd": "...프론뚜, 보우 파제르 오우트루 로구 아 노이뜨."
+  }
+ ]
+}

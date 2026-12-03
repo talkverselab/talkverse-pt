@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_25",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구의 취업 소식, 여자친구는 덤?",
+ "emoji": "💬",
+ "scene": "메신저 — 친구가 들뜬 목소리로 소식이 있다고 연락함",
+ "speakers": {
+  "A": "{name}",
+  "B": "André"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Adivinha!",
+  "ias conseguir",
+  "Estou nervoso.",
+  "Vai correr bem"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "{name}, tenho uma notícia para te contar! Adivinha!",
+   "ko": "{name}, 나 소식 있어! 맞혀 봐!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 1,
+   "rd": "{name}, 뗑유 우마 누띠씨아 빠라 뜨 꼰따르! 아디빙야!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum... arranjaste namorada?",
+   "ko": "음… 여자친구 생겼어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 2,
+   "rd": "웅... 아한자쉬뜨 나무라다?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não! Fiquei com o trabalho no hotel!",
+   "ko": "아니! 호텔에 붙었어!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 3,
+   "rd": "나웅! 피께이 꽁 우 트라발류 누 오뗄!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Muitos parabéns! Eu sabia que ias conseguir!",
+   "ko": "축하해! 될 줄 알았어!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 4,
+   "rd": "무이뚜쉬 빠라벵쉬! 에우 싸비아 끄 이아쉬 꼰쓰기르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Começo na segunda. Estou nervoso.",
+   "ko": "월요일부터 출근이야. 떨려.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "꾸메쑤 나 쓰군다. 이쉬또우 느르보주."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vai correr bem, vais ver que sim.",
+   "ko": "잘될 거야, 두고 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "바이 꾸헤르 벵, 바이쉬 베르 끄 씽."
+  },
+  {
+   "speaker": "B",
+   "tl": "E a namorada... se calhar arranjo uma lá também.",
+   "ko": "그리고 여자친구도… 거기서 생길지도.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "이 아 나무라다... 쓰 깔랴르 아한주 우마 라 땀벵."
+  },
+  {
+   "speaker": "A",
+   "tl": "Primeiro tens de tratar do trabalho, André!",
+   "ko": "일이 먼저야, 안드레!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "프리메이루 뗑쉬 드 트라따르 두 트라발류, 안드레!"
+  }
+ ]
+}

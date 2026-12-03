@@ -59,6 +59,7 @@ def toks(text, cast=()):
 
 d = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8'))
 eps = d if isinstance(d, list) else d.get('dialogues') or d.get('episodes')
+eps = [x for x in eps if x.get('kind') != 'new']   # 옛 회화만(새 회화 100편은 data/review/new_1203 에서 따로 셈)
 cast = {n.lower() for x in eps for v in x.get('speakers', {}).values() for n in re.findall(r'[^\W\d_]+', v.replace('{name}', ''))}
 # 옛 회화 분류(vi 기준): 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하, 그 레벨 구간 낱말을 L2 는 3종류·L3 는 4종류 이상 쓰는 편만 L1~L3 에 남기고 나머지는 L4.
 NEED = {'L1': 1, 'L2': 3, 'L3': 4}
@@ -227,12 +228,12 @@ _trn = len(set(re.findall(r"\btrf?\('([^']+)'", ''.join(open(q, encoding='utf-8'
 _st = json.load(open(ROOT / 'data/review/app_status_pt.json', encoding='utf-8'))
 app_sec = f"""<section><h2>앱 현황</h2>
 <div class="tw"><table><thead><tr><th>항목</th><th style="text-align:left">지금</th></tr></thead><tbody>
-<tr><th>회화 — 앱에 든 것</th><td class="tx">옛 회화 {len(_mb)}편 {fmt(len(_turns))}턴(남·여판), L1~L4 로 나눔 · L0 문장 {len(l0s)}개(17묶음)</td></tr>
-<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 {len(_g.glob(f'{_N}/src/*.txt'))}편 · 본문 확정 {len(_g.glob(f'{_N}/final/*.json'))}편 {fmt(len(_fin))}줄(모델 문장 그대로 {_fc['gemma']} · Claude 가 고침 {_fc['gemma_edit']} · 밑글 {_fc['draft']}) · 바꿔쓰기는 89편에서 그만두고(사용자 12-03 밤) 남은 L3 11편은 밑글을 본문으로 확정 · 사용자 검토 전 · 앱에 아직 안 넣음</td></tr>
+<tr><th>회화 — 앱에 든 것</th><td class="tx">회화 {len(_mb)}편 {fmt(len(_turns))}턴(남·여판 — 옛 {sum(1 for x in _mb if x.get('kind') != 'new')} · 새 {sum(1 for x in _mb if x.get('kind') == 'new')}), L1~L4 로 나눔 · L0 문장 {len(l0s)}개(17묶음)</td></tr>
+<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 {len(_g.glob(f'{_N}/src/*.txt'))}편 · 본문 확정 {len(_g.glob(f'{_N}/final/*.json'))}편 {fmt(len(_fin))}줄(모델 문장 그대로 {_fc['gemma']} · Claude 가 고침 {_fc['gemma_edit']} · 밑글 {_fc['draft']}) · 바꿔쓰기는 89편에서 그만두고(사용자 12-03 밤) 남은 L3 11편은 밑글을 본문으로 확정 · 앱·서버에 넣음(12-03 밤)</td></tr>
 <tr><th>무료 범위</th><td class="tx">L0 전부 · L1 절반 · L2~L4 다섯 편씩 · 언어감각 S5 까지 — 잠금은 편을 여는 화면에서</td></tr>
 <tr><th>화면 목록</th><td class="tx">{len(_uc)}개(무료 {_uf} · 이용권 {len(_uc) - _uf}) · 시험 화면은 과정 안 레벨 시험으로 따로 세지 않음</td></tr>
 <tr><th>화면 언어</th><td class="tx">지금 한국어 1개 · 화면 문구 약 {fmt(_trn)}개 · {_st['ui']}</td></tr>
-<tr><th>음성</th><td class="tx">녹음 있는 줄: 회화 {fmt(_rec)}턴 · L0 {_l0rec}문장(남·여) / 기기 음성: 회화 {fmt(len(_turns) - _rec)}턴(학습자 이름 자리) · 낱말·여행 표현·언어감각 / 녹음 대기: 확정 줄 0 — 새 회화 {fmt(len(_fin))}줄은 앱에 넣은 뒤</td></tr>
+<tr><th>음성</th><td class="tx">녹음 있는 줄: 회화 {fmt(_rec)}턴 · L0 {_l0rec}문장(남·여) / 기기 음성: 회화 {fmt(len(_turns) - _rec)}턴(학습자 이름 자리) · 낱말·여행 표현·언어감각 / 녹음 대기: 새 회화 {fmt(len(_fin))}줄(음성 작업은 멈춤 중 — 그동안 기기 음성)</td></tr>
 <tr><th>마지막 빌드</th><td class="tx">{_st['build']}</td></tr>
 </tbody></table></div>
 <h2 style="margin-top:22px">낱말 그림 — 절벽 단어 L0~L4</h2>

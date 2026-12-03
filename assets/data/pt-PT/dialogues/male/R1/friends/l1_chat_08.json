@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_08",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "콘서트 표가 두 장 있다는 친구의 설레는 초대",
+ "emoji": "💬",
+ "scene": "메신저 — 토요일 콘서트 표 이야기를 하다가 같이 가게 됨",
+ "speakers": {
+  "A": "{name}",
+  "B": "Beatriz"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Que sorte!",
+  "Estás livre?",
+  "Claro que",
+  "Somos a dupla perfeita",
+  "Mal posso esperar"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Consegui dois bilhetes para o concerto de sábado.",
+   "ko": "토요일 콘서트 표 두 장 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 1,
+   "rd": "꼰쓰기 도이쉬 빌례뜨쉬 빠라 우 꽁쎄르뚜 드 싸바두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que sorte! Com quem é que vais?",
+   "ko": "운 좋다! 누구랑 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "끄 쏘르뜨! 꽁 껭 에 끄 바이쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ainda não sei. Estás livre no sábado?",
+   "ko": "아직 몰라. 너 그날 시간 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 3,
+   "rd": "아인다 나웅 쎄이. 이쉬따쉬 리브르 누 싸바두?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu? A sério? Claro que sim!",
+   "ko": "나? 진짜? 당연히 되지!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 4,
+   "rd": "에우? 아 쎄리우? 끌라루 끄 씽!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Fixe! Mas atenção, eu canto bué alto.",
+   "ko": "좋아! 근데 조심해, 나 노래 엄청 크게 불러.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "피쉬! 마즈 아뗀싸웅, 에우 깐뚜 부에 알뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tudo bem. Eu é que danço muito mal.",
+   "ko": "괜찮아. 난 춤 엄청 못 춰.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "뚜두 벵. 에우 에 끄 단쑤 무이뚜 말."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então somos a dupla perfeita.",
+   "ko": "그럼 우리 완벽한 짝이네.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "엔따웅 쏘무즈 아 두쁠라 쁘르페이따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mal posso esperar que chegue sábado!",
+   "ko": "토요일이 너무 기다려진다.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "말 뽀쑤 이쉬쁘라르 끄 셰그 싸바두!"
+  }
+ ]
+}

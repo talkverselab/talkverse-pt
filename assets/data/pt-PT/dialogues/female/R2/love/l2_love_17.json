@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_17",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "\"오늘 무슨 날인지 알아?\" — 기념일 잊은 줄 알고 식은땀",
+ "emoji": "💘",
+ "scene": "점심시간 채팅 — 곤살루의 갑작스러운 질문",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gonçalo"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estás a brincar comigo.",
+  "Já sei!",
+  "Dá-me só uma hora.",
+  "Que susto!",
+  "És mesmo terrível."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Então, sabes que dia é hoje, não sabes?",
+   "ko": "그래서, 오늘 무슨 날인지 알아?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 1,
+   "rd": "엔따웅, 싸브쉬 끄 디아 에 오즈, 나웅 싸브쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hoje? Deixa-me ver... quinta-feira?",
+   "ko": "오늘? 음… 목요일?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "오즈? 데이샤 므 베르... 낀따 페이라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Estás a brincar comigo.",
+   "ko": "장난하는 거지.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "이쉬따즈 아 브링까르 꾸미구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Espera! Já sei! Faz um ano que nos conhecemos!",
+   "ko": "잠깐! 알았다! 우리 만난 지 1년 됐어!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "이쉬뻬라! 자 쎄이! 파즈 웅 아누 끄 누쉬 꽁느쎄무쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum, e o que é que me trouxeste?",
+   "ko": "흠, 그래서 나한테 뭐 사 줬어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "웅, 이 우 끄 에 끄 므 트로쎄쉬뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "É surpresa. Logo vês.",
+   "ko": "서프라이즈야. 이따 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "에 쑤르프레자. 로구 베쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já descobri: não compraste nada.",
+   "ko": "다 알아냈어. 아무것도 안 샀지.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 7,
+   "rd": "자 드쉬꾸브리: 나웅 꽁프라쉬뜨 나다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Dá-me só uma hora, por favor.",
+   "ko": "딱 한 시간만 줘. 제발.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 8,
+   "rd": "다 므 쏘 우마 오라, 뽀르 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Calma. Faz um ano amanhã, não é hoje.",
+   "ko": "진정해. 1년은 내일이야, 오늘 아니고.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "깔마. 파즈 웅 아누 아망양, 나웅 에 오즈."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que susto! Quase me matou o coração!",
+   "ko": "깜짝이야! 심장 멎는 줄 알았잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 10,
+   "rd": "끄 쑤쉬뚜! 꽈즈 므 마또우 우 꾸라싸웅!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Só para ver a tua cara. Agora tens um dia inteiro.",
+   "ko": "네 반응 보려고. 이제 하루 통째로 있네.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "쏘 빠라 베르 아 뚜아 까라. 아고라 뗑즈 웅 디아 인떼이루."
+  },
+  {
+   "speaker": "A",
+   "tl": "És mesmo terrível. Mas gosto de ti.",
+   "ko": "너 진짜 못됐다. 근데 좋아해.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "에쉬 메쥬무 뜨히벨. 마쉬 고쉬뚜 드 띠."
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_34",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "서점 직원이 추천한 어린이 책의 작가가 바로 그 직원",
+ "emoji": "☕",
+ "scene": "작은 동네 서점 — 책을 고르는 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ana"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Pode recomendar-me um livro?",
+  "Na minha opinião",
+  "Está a dizer que é a autora?",
+  "Com todo o gosto."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. O meu professor de português mandou-me ler. Pode recomendar-me um livro?",
+   "ko": "안녕하세요. 포르투갈어 선생님이 책을 읽으래요. 책 한 권 추천해 주실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 우 메우 프루프쏘르 드 뿌르뚜게쉬 만도우 므 레르. 뽀드 흐꾸멘다르 므 웅 리브루?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Claro. Que nível tem?",
+   "ko": "그럼요. 어느 정도 하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 2,
+   "rd": "끌라루. 끄 니벨 땡?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Médio, acho. Percebo bastante, mas ler ainda é difícil.",
+   "ko": "중간 정도요. 꽤 알아듣는데, 읽기는 아직 어려워요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 3,
+   "rd": "메디우, 아슈. 쁘르쎄부 바쉬딴뜨, 마쉬 레르 아인다 에 디피씰."
+  },
+  {
+   "speaker": "B",
+   "tl": "Então experimente este. Não é longo e tem desenhos.",
+   "ko": "그럼 이거 읽어 보세요. 길지 않고 그림도 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "엔따웅 에쉬쁘리멘뜨 에쉬뜨. 나웅 에 롱구 이 땡 드젱유쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Desenhos? Mas isto é um livro para crianças!",
+   "ko": "그림이요? 근데 이건 어린이 책이잖아요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "드젱유쉬? 마즈 이쉬뚜 에 웅 리브루 빠라 크리안싸쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É para crianças… e para adultos inteligentes.",
+   "ko": "어린이 책이죠… 그리고 똑똑한 어른 책이기도 하고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "에 빠라 크리안싸쉬… 이 빠라 아둘뚜즈 인뜰리젠뜨쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum. E é interessante?",
+   "ko": "음. 재미있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "웅. 이 에 인뜨르싼뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Na minha opinião, é ótimo. Leia em voz alta, é o melhor treino.",
+   "ko": "제 생각엔 아주 좋아요. 소리 내서 읽어 보세요, 그게 최고의 연습이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "나 밍야 오삐니아웅, 에 오띠무. 레이아 앵 보즈 알따, 에 우 믈료르 트레이누."
+  },
+  {
+   "speaker": "A",
+   "tl": "A senhora fala com muita certeza. Já leu?",
+   "ko": "아주 확신하시네요. 읽어 보셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "아 쎙요라 팔라 꽁 무이따 쓰르떼자. 자 레우?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Li… e escrevi.",
+   "ko": "읽었죠… 그리고 썼어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 10,
+   "rd": "리… 이 이쉬크르비."
+  },
+  {
+   "speaker": "A",
+   "tl": "Escreveu? Está a dizer que é a autora?",
+   "ko": "쓰셨다고요? 작가시라는 말씀이세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 11,
+   "rd": "이쉬크르베우? 이쉬따 아 디제르 끄 에 아 아우또라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sou. Olhe a fotografia atrás.",
+   "ko": "네. 뒤에 사진 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 12,
+   "rd": "쏘우. 올르 아 푸뚜그라피아 아트라쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "É mesmo a senhora! Então compro, mas com uma condição.",
+   "ko": "진짜 맞네요! 그럼 살게요, 근데 조건이 하나 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 13,
+   "rd": "에 메쥬무 아 쎙요라! 엔따웅 꽁프루, 마쉬 꽁 우마 꽁디싸웅."
+  },
+  {
+   "speaker": "B",
+   "tl": "Qual?",
+   "ko": "뭔데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 14,
+   "rd": "꽐?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Assina-me o livro?",
+   "ko": "사인해 주실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 15,
+   "rd": "아씨나 므 우 리브루?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Com todo o gosto. Como se escreve o seu nome?",
+   "ko": "기꺼이요. 이름을 어떻게 써요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "꽁 또두 우 고쉬뚜. 꼬무 쓰 이쉬크레브 우 쎄우 노므?"
+  }
+ ]
+}

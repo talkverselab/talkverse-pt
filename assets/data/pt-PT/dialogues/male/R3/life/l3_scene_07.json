@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_07",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "식당에서 「폴부」를 닭고기인 줄 알고 주문함",
+ "emoji": "☕",
+ "scene": "저녁 시간 작은 포르투갈 식당 — 손님과 웨이터(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Diogo"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Excelente escolha.",
+  "já percebi!",
+  "Quem não arrisca não petisca.",
+  "a culpa é sua!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Boa noite. Já decidiu?",
+   "ko": "안녕하세요. 고르셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 노이뜨. 자 드씨디우?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa noite. Penso que sim. Vou querer o polvo à lagareiro.",
+   "ko": "안녕하세요. 네. '폴부 아 라가레이루' 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "보아 노이뜨. 뻰쑤 끄 씽. 보우 끄레르 우 뽈부 아 라가레이루."
+  },
+  {
+   "speaker": "B",
+   "tl": "Excelente escolha. É o prato da casa.",
+   "ko": "탁월한 선택이세요. 저희 대표 요리예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "에쉬쓸렌뜨 이쉬꼴랴. 에 우 프라뚜 다 까자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa. Eu adoro frango.",
+   "ko": "좋네요. 저 닭고기 엄청 좋아해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "보아. 에우 아도루 프랑구."
+  },
+  {
+   "speaker": "B",
+   "tl": "Frango? Com licença, mas o polvo não é frango.",
+   "ko": "닭고기요? 죄송한데, 폴부는 닭이 아니에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "프랑구? 꽁 리쎈싸, 마즈 우 뽈부 나웅 에 프랑구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não? Então o que é que é?",
+   "ko": "아니에요? 그럼 뭔데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "나웅? 엔따웅 우 끄 에 끄 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É um animal do mar com oito braços. Não conta como carne nem peixe.",
+   "ko": "다리가 여덟 개인 바다 동물이에요. 고기도 생선도 아니에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "에 웅 아니말 두 마르 꽁 오이뚜 브라쑤쉬. 나웅 꼰따 꼬무 까르느 넹 뻬이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, já percebi! Confundi os termos. Que estúpido!",
+   "ko": "아, 이제 알겠어요! 단어를 헷갈렸네요. 바보같이!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "아, 자 쁘르쓰비! 꼰푼디 우쉬 떼르무쉬. 끄 이쉬뚜삐두!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Acontece muito. Prefere mudar para frango grelhado?",
+   "ko": "자주 그래요. 닭구이로 바꾸시겠어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 9,
+   "rd": "아꼰떼쓰 무이뚜. 프르페르 무다르 빠라 프랑구 그를랴두?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, quero provar o polvo. Quem não arrisca não petisca.",
+   "ko": "아니요, 문어 먹어 볼래요. 모험을 해야 맛있는 것도 먹죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "나웅, 께루 프루바르 우 뽈부. 껭 나웅 아히쉬까 나웅 쁘띠쉬까."
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso! E para beber, o que deseja?",
+   "ko": "좋아요! 음료는요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 11,
+   "rd": "이쑤! 이 빠라 브베르, 우 끄 드제자?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Queria um sumo de laranja natural e uma garrafa de água, por favor.",
+   "ko": "생오렌지 주스 하나랑 물 한 병 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 12,
+   "rd": "께리아 웅 쑤무 드 라란자 나뚜랄 이 우마 가하파 드 아과, 뽀르 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Com gás ou natural?",
+   "ko": "탄산수로 드릴까요, 일반 물로 드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 13,
+   "rd": "꽁 가즈 오우 나뚜랄?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sem gás. E se eu não gostar do polvo, a culpa é sua!",
+   "ko": "일반 물이요. 그리고 문어가 맛없으면 웨이터님 책임이에요!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "쎙 가쉬. 이 쓰 에우 나웅 구쉬따르 두 뽈부, 아 꿀빠 에 쑤아!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Está combinado. Mas vai adorar, garanto-lhe. Eu corro esse risco.",
+   "ko": "좋아요. 그래도 맛있으실 거예요, 장담해요. 그 위험은 제가 질게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 15,
+   "rd": "이쉬따 꽁비나두. 마쉬 바이 아두라르, 가란뚜 리. 에우 꼬후 에쓰 히쉬꾸."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_04",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "비 온다는데 바다 가자는 친구",
+ "emoji": "💬",
+ "scene": "메신저 — 내일 바다 가기로 한 약속, 일기예보는 비",
+ "speakers": {
+  "A": "{name}",
+  "B": "Duarte"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Tanto faz.",
+  "Estás maluco?",
+  "tens razão",
+  "Combinado!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Então, vamos à praia amanhã às dez?",
+   "ko": "그럼 내일 열 시에 바다?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "엔따웅, 바무즈 아 프라이아 아망양 아쉬 데쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já viste o tempo? Vai chover bué.",
+   "ko": "날씨 봤어? 비 엄청 온대.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "자 비쉬뜨 우 뗌뿌? 바이 슈베르 부에."
+  },
+  {
+   "speaker": "B",
+   "tl": "Tanto faz. Eu levo o guarda-chuva.",
+   "ko": "상관없어. 우산 챙길게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "딴뚜 파쉬. 에우 레부 우 과르다 슈바."
+  },
+  {
+   "speaker": "A",
+   "tl": "Um guarda-chuva na praia? Estás maluco?",
+   "ko": "바닷가에서 우산? 너 미쳤어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "웅 과르다 슈바 나 프라이아? 이쉬따쉬 말루꾸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Só um bocadinho. Mas a praia vazia é fixe.",
+   "ko": "조금. 근데 텅 빈 바다 멋있잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "쏘 웅 부까딩유. 마즈 아 프라이아 바지아 에 피쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "E o frio? Tu odeias o frio.",
+   "ko": "추운 건? 너 추운 거 싫어하잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "이 우 프리우? 뚜 오데이아즈 우 프리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "É verdade... tens razão. Café em casa, então?",
+   "ko": "하긴… 네 말이 맞다. 그럼 집에서 커피?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "에 브르다드... 뗑쉬 하자웅. 까페 앵 까자, 엔따웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Combinado! Eu levo os bolos.",
+   "ko": "좋아! 빵은 내가 가져갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "꽁비나두! 에우 레부 우쉬 볼루쉬."
+  }
+ ]
+}

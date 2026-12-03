@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_17",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "수줍은 커피 초대",
+ "emoji": "💬",
+ "scene": "언어교류 앱 — 늘 공부 얘기만 하던 상대가 처음으로 다른 질문을 함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Francisco"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Posso perguntar uma coisa?",
+  "à vontade",
+  "O que achas?",
+  "Acho que sim."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá, {name}. Posso perguntar uma coisa?",
+   "ko": "안녕, {name}. 하나 물어봐도 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 1,
+   "rd": "올라, {name}. 뽀쑤 쁘르군따르 우마 꼬이자?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim, à vontade, diz lá.",
+   "ko": "당연하지, 편하게 물어봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "씽, 아 본따드, 디쉬 라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Gostas de café?",
+   "ko": "너 커피 좋아해?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 3,
+   "rd": "고쉬따쉬 드 까페?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Gosto muito. Porque é que perguntas?",
+   "ko": "엄청 좋아해. 왜?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "고쉬뚜 무이뚜. 뿌르끄 에 끄 쁘르군따쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sei de um café giro ali junto ao rio.",
+   "ko": "강 근처에 예쁜 카페 하나 알아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 5,
+   "rd": "쎄이 드 웅 까페 지루 알리 준뚜 아우 히우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum... isso foi um convite?",
+   "ko": "음… 그거 데이트 신청이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "웅... 이쑤 포이 웅 꼰비뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Se calhar sim. O que achas?",
+   "ko": "그럴지도. 어때?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "쓰 깔랴르 씽. 우 끄 아샤쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Acho que sim. Amanhã às cinco pode ser?",
+   "ko": "좋은 것 같아. 내일 다섯 시?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "아슈 끄 씽. 아망양 아쉬 씽꾸 뽀드 쎄르?"
+  }
+ ]
+}

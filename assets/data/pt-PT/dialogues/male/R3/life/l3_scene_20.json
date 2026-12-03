@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_20",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "우체국에서 소포에 내 주소를 두 번 씀",
+ "emoji": "☕",
+ "scene": "동네 우체국 창구 — 생일 선물을 부치는 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Próximo!",
+  "Que distração!",
+  "Com calma.",
+  "Ainda bem que reparou!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Próximo! Boa tarde, pois diga.",
+   "ko": "다음 분! 안녕하세요, 말씀하세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 1,
+   "rd": "쁘로씨무! 보아 따르드, 뽀이쉬 디가."
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Queria mandar esta encomenda para o Porto.",
+   "ko": "안녕하세요. 이 소포 포르투로 보내고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "보아 따르드. 께리아 만다르 에쉬따 엥꾸멘다 빠라 우 뽀르뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Quer normal ou registada?",
+   "ko": "일반으로요, 등기로요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "께르 누르말 오우 흐지쉬따다?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Registada, por favor. É um presente de anos.",
+   "ko": "등기로요. 생일 선물이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "흐지쉬따다, 뽀르 파보르. 에 웅 프르젠뜨 드 아누쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Certo. Deixe-me dar uma vista de olhos na morada…",
+   "ko": "알겠어요. 주소 좀 볼게요…",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "쎄르뚜. 데이쉬 므 다르 우마 비쉬따 드 올류쉬 나 무라다…"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está tudo bem escrito? A minha letra é um bocado má.",
+   "ko": "다 제대로 썼나요? 제 글씨가 좀 엉망이라서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 6,
+   "rd": "이쉬따 뚜두 벵 이쉬크리뚜? 아 밍야 레트라 에 웅 부까두 마."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum… a morada de cima é igual à de baixo.",
+   "ko": "음… 위 주소랑 아래 주소가 똑같은데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "웅… 아 무라다 드 씨마 에 이괄 아 드 바이슈."
+  },
+  {
+   "speaker": "A",
+   "tl": "Iguais? Não é possível!",
+   "ko": "똑같다고요? 그럴 리가요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "이과이쉬? 나웅 에 뿌씨벨!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Veja: Rua das Flores, número dez, nas duas vezes.",
+   "ko": "보세요. 플로르스 거리 10번지, 둘 다요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "베자: 후아 다쉬 플로르쉬, 누메루 데쉬, 나쉬 두아쉬 베즈쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que distração! Escrevi a minha morada duas vezes.",
+   "ko": "이런 정신 좀 봐! 제 주소를 두 번 썼네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "끄 디쉬트라싸웅! 이쉬크르비 아 밍야 무라다 두아쉬 베즈쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Senão o presente acabava por voltar para si.",
+   "ko": "이러면 선물이 손님한테 다시 돌아갔을 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "쓰나웅 우 프르젠뜨 아까바바 뽀르 불따르 빠라 씨."
+  },
+  {
+   "speaker": "A",
+   "tl": "E eu ia achar que alguém se tinha lembrado dos meus anos!",
+   "ko": "그럼 저는 누가 제 생일 기억해 준 줄 알았겠네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "이 에우 이아 아샤르 끄 알겡 쓰 띵야 렘브라두 두쉬 메우즈 아누쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Aqui tem uma etiqueta nova. Faça com calma.",
+   "ko": "자, 새 라벨이에요. 천천히 쓰세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "아끼 땡 우마 에띠께따 노바. 파싸 꽁 깔마."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, agora sim. Quanto é que fica?",
+   "ko": "자, 이제 맞아요. 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "프론뚜, 아고라 씽. 꽌뚜 에 끄 피까?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São quatro euros e cinquenta. É entregue amanhã ou depois.",
+   "ko": "4유로 50센트요. 내일이나 모레 배달돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 15,
+   "rd": "싸웅 꽈트루 에우루즈 이 씽껜따. 에 엔트레그 아망양 오우 드뽀이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Perfeito. Ainda bem que reparou!",
+   "ko": "좋아요. 알아봐 주셔서 다행이에요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "쁘르페이뚜. 아인다 벵 끄 흐빠로우!"
+  }
+ ]
+}

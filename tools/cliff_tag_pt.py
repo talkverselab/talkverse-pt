@@ -11,6 +11,6 @@ free = set(json.load(open(R / 'data/review/free_episodes_pt.json', encoding='utf
 for g in ('male', 'female'):
     p = R / f'assets/data/pt-PT/dialogues/{g}.json'; d = json.load(open(p, encoding='utf-8'))
     for x in d:
-        x['cliff'] = cls.get(x['id'], 'L4'); x['free'] = x['id'] in free
+        x['cliff'] = x.get('level_new') or cls.get(x['id'], 'L4'); x['free'] = x['id'] in free   # 새 회화는 쓸 때 정한 레벨
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # 원래 꼴(한 줄)
 print({l: sum(1 for v in cls.values() if v == l) for l in ('L1', 'L2', 'L3', 'L4')}, '무료', len(free))

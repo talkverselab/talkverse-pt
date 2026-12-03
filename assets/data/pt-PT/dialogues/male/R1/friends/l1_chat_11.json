@@ -1,0 +1,120 @@
+{
+ "id": "l1_chat_11",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "포르투갈어 잘한다는 칭찬에 털어놓은 비밀",
+ "emoji": "💬",
+ "scene": "언어교류 앱 — 메시지 몇 번 주고받은 뒤 상대가 칭찬함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Miguel"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou impressionado.",
+  "tenho de te dizer uma coisa",
+  "Diz lá",
+  "Juro!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "O teu português está ótimo!",
+   "ko": "너 포르투갈어 진짜 잘한다!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 1,
+   "rd": "우 떼우 뿌르뚜게즈 이쉬따 오띠무!"
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? Obrigado, ainda estou a aprender.",
+   "ko": "진짜? 고마워, 배우는 중이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 2,
+   "rd": "아 쎄리우? 오브리가두, 아인다 이쉬또우 아 아프렌데르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Usas palavras bem difíceis. Estou impressionado.",
+   "ko": "어려운 단어 많이 쓰네. 감탄했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 3,
+   "rd": "우자쉬 빨라브라쉬 벵 디피쎄이쉬. 이쉬또우 임프르씨오나두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pois… tenho de te dizer uma coisa.",
+   "ko": "음… 너한테 할 말이 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "뽀이쉬… 뗑유 드 뜨 디제르 우마 꼬이자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Diz lá, o que é que se passa?",
+   "ko": "말해 봐, 뭔데?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "디쉬 라, 우 끄 에 끄 쓰 빠싸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Uso o tradutor de vez em quando.",
+   "ko": "가끔 번역기 써.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "우주 우 트라두또르 드 베즈 앵 꽌두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ah! Então estou a falar com o tradutor?",
+   "ko": "아! 그럼 나 번역기랑 얘기한 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "아! 엔따웅 이쉬또우 아 팔라르 꽁 우 트라두또르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não! Esta foi escrita por mim sozinho. Juro!",
+   "ko": "아니! 이건 나 혼자 썼어. 맹세해!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "나웅! 에쉬따 포이 이쉬크리따 뽀르 밍 쏘지뉴. 주루!"
+  }
+ ]
+}

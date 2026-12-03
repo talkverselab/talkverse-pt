@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_18",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "트램에서 길 묻던 사람이 번호를 달라고 — \"핑계 아니야, 전략이야\"",
+ "emoji": "💘",
+ "scene": "리스본 노란 트램 안 — 처음 보는 또래가 길을 물음",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teresa"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou um bocado perdida.",
+  "Era ótimo!",
+  "Boa desculpa.",
+  "Não é desculpa nenhuma.",
+  "Dá cá"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Desculpa, este elétrico vai para Belém?",
+   "ko": "저기, 미안한데 이 트램 벨렝 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "드쉬꿀빠, 에쉬뜨 엘레트리꾸 바이 빠라 블렝?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Vai, sim. Eu também vou para lá. Segue-me.",
+   "ko": "응, 가. 나도 거기 가. 따라와.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "바이, 씽. 에우 땀벵 보우 빠라 라. 쎄그 므."
+  },
+  {
+   "speaker": "B",
+   "tl": "Que bom! Estou um bocado perdida.",
+   "ko": "다행이다! 나 좀 길을 잃었거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "끄 봉! 이쉬또우 웅 부까두 쁘르디다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não és de Lisboa? Julgava que sim.",
+   "ko": "리스본 사람 아니야? 그런 줄 알았는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "나웅 에쉬 드 리쉬보아? 줄가바 끄 씽."
+  },
+  {
+   "speaker": "B",
+   "tl": "Sou do Porto. Estou cá por uma semana.",
+   "ko": "포르투 사람이야. 일주일 놀러 왔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "쏘우 두 뽀르뚜. 이쉬또우 까 뽀르 우마 쓰마나."
+  },
+  {
+   "speaker": "A",
+   "tl": "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos.",
+   "ko": "기념물 말고 거기서 제일 맛있는 빵집도 보여 줄 수 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "뽀쑤 무쉬트라르 뜨 아 믈료르 빠쉬뜰라리아 드 라, 알렝 두쉬 무누멘뚜쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? Era ótimo!",
+   "ko": "진짜? 그럼 너무 좋지!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 7,
+   "rd": "아 쎄리우? 에라 오띠무!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Então saímos na mesma paragem.",
+   "ko": "그럼 같은 정거장에서 내리자.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "엔따웅 싸이무쉬 나 메쥬마 빠라젱."
+  },
+  {
+   "speaker": "B",
+   "tl": "Espera, tens o meu número? Para eu não me perder outra vez.",
+   "ko": "잠깐, 내 번호 있어? 또 길 안 잃게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "이쉬뻬라, 뗑즈 우 메우 누메루? 빠라 에우 나웅 므 쁘르데르 오우트라 베쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa desculpa.",
+   "ko": "좋은 핑계네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "보아 드쉬꿀빠."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não é desculpa nenhuma. É estratégia.",
+   "ko": "핑계 아니야. 전략이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "나웅 에 드쉬꿀빠 넹유마. 에 이쉬트라떼지아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, gosto da estratégia. Dá cá o telemóvel.",
+   "ko": "좋아, 그 전략 마음에 들어. 폰 줘 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 12,
+   "rd": "프론뚜, 고쉬뚜 다 이쉬트라떼지아. 다 까 우 뜰르모벨."
+  }
+ ]
+}

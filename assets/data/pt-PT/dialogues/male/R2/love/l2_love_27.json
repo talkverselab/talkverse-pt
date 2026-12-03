@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_27",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "새벽 한 시 \"안 자?\" — 계단에서 잡은 손 이야기",
+ "emoji": "💘",
+ "scene": "새벽 채팅 — 첫 데이트 끝나고 둘 다 잠 못 듦",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hugo"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não consigo dormir.",
+  "Foi giro",
+  "tu é que sabes",
+  "Não me apeteceu largar.",
+  "Boa noite"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Não estás a dormir?",
+   "ko": "안 자?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 1,
+   "rd": "나웅 이쉬따즈 아 두르미르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou. Não consigo dormir. E tu?",
+   "ko": "응. 잠이 안 와. 너는?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "이쉬또우. 나웅 꼰씨구 두르미르. 이 뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu também não. Estava aqui a pensar no dia de hoje.",
+   "ko": "나도. 오늘 생각하고 있었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 3,
+   "rd": "에우 땀벵 나웅. 이쉬따바 아끼 아 뻰싸르 누 디아 드 오즈."
+  },
+  {
+   "speaker": "A",
+   "tl": "No museu? Foi giro, não foi? Aquelas armas antigas!",
+   "ko": "박물관? 재밌었지, 그치? 그 옛날 무기들!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "누 무제우? 포이 지루, 나웅 포이? 아껠라즈 아르마즈 안띠가쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Foi. Mas não era no museu que estava a pensar.",
+   "ko": "응. 근데 박물관 생각한 건 아니야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 5,
+   "rd": "포이. 마쉬 나웅 에라 누 무제우 끄 이쉬따바 아 뻰싸르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então em quê? Naquela guerra dos romanos?",
+   "ko": "그럼 뭐? 로마 전쟁?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "엔따웅 앵 께? 나껠라 게하 두쉬 후마누쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "No momento em que me deste a mão nas escadas.",
+   "ko": "계단에서 네가 내 손 잡았을 때.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "누 무멘뚜 앵 끄 므 데쉬뜨 아 마웅 나즈 이쉬까다쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, foi só para tu não caíres!",
+   "ko": "아, 그건 너 안 넘어지게 하려고!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "아, 포이 쏘 빠라 뚜 나웅 까이르쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum, tu é que sabes. Mas depois não a largaste logo.",
+   "ko": "흠, 네가 그렇다면야. 근데 그 뒤로 안 놓더라.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "웅, 뚜 에 끄 싸브쉬. 마쉬 드뽀이쉬 나웅 아 라르가쉬뜨 로구."
+  },
+  {
+   "speaker": "A",
+   "tl": "…Pois não. Não me apeteceu largar.",
+   "ko": "…안 놨지. 놓기 싫었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 10,
+   "rd": "…뽀이쉬 나웅. 나웅 므 아쁘뜨쎄우 라르가르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ainda bem. Amanhã vamos encontrar mais escadas?",
+   "ko": "다행이다. 내일도 계단 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "아인다 벵. 아망양 바무즈 엥꼰트라르 마이즈 이쉬까다쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu procuro umas. Boa noite, Hugo.",
+   "ko": "찾아볼게. 잘 자, 우구.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "에우 프루꾸루 우마쉬. 보아 노이뜨, 우구."
+  }
+ ]
+}

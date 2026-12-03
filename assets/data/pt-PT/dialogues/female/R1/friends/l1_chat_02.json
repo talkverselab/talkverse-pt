@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_02",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "엄마한테 보낼 문자를 잘못 받았는데, 상대가 이름을 물어봄",
+ "emoji": "💬",
+ "scene": "모르는 번호에서 온 문자 — 엄마한테 보낼 걸 잘못 보낸 사람과 이야기가 이어짐",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tiago"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "te enganaste no número",
+  "Que vergonha.",
+  "Não faz mal.",
+  "Acontece a toda a gente.",
+  "Já agora"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Mãe, chego a casa às nove. Beijos!",
+   "ko": "엄마, 아홉 시에 집에 가. 뽀뽀!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "마잉, 셰구 아 까자 아쉬 노브. 베이주쉬!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Olá! Acho que te enganaste no número.",
+   "ko": "안녕! 번호 잘못 보낸 것 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 2,
+   "rd": "올라! 아슈 끄 뜨 엥가나쉬뜨 누 누메루."
+  },
+  {
+   "speaker": "B",
+   "tl": "Oh, a sério? Que vergonha. Desculpa lá!",
+   "ko": "아, 안 돼! 창피해라. 미안!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "오, 아 쎄리우? 끄 브르공야. 드쉬꿀빠 라!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não faz mal. Isso acontece a toda a gente.",
+   "ko": "괜찮아. 누구나 그럴 수 있지.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "나웅 파쉬 말. 이쑤 아꼰떼쓰 아 또다 아 젠뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já agora... qual é o teu nome?",
+   "ko": "근데 말이야… 너 이름이 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 5,
+   "rd": "자 아고라... 꽐 에 우 떼우 노므?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Manda primeiro a mensagem à tua mãe!",
+   "ko": "먼저 엄마한테 문자부터 보내!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "만다 프리메이루 아 멘싸젱 아 뚜아 마잉!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Já mandei. Ela disse para te dar olá.",
+   "ko": "벌써 보냈어. 엄마가 너한테 안녕이래.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "자 만데이. 엘라 디쓰 빠라 뜨 다르 올라."
+  },
+  {
+   "speaker": "A",
+   "tl": "És mesmo rápido! Chamo-me {name}.",
+   "ko": "진짜 빠르다! 난 {name}.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "에쉬 메쥬무 하삐두! 샤무 므 {name}."
+  }
+ ]
+}

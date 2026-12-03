@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_03",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "맨날 늦는 나, 오늘도 늦었는데 알고 보니 애인은 아직 집",
+ "emoji": "💘",
+ "scene": "영화 시작 10분 전 문자 — 늘 늦는 A 와 기다리는(?) 마리아나",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mariana"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou quase a chegar!",
+  "Não foi culpa minha.",
+  "Outra vez?",
+  "Fechado.",
+  "Estás a gozar comigo?"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Onde estás? O filme começa dentro de dez minutos.",
+   "ko": "어디야? 영화 10분 뒤에 시작해.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "옹드 이쉬따쉬? 우 필므 꾸메싸 덴트루 드 데쉬 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já estou quase a chegar! A sério.",
+   "ko": "거의 다 왔어! 진짜야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "자 이쉬또우 꽈즈 아 쉬가르! 아 쎄리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Disseste a mesma coisa há vinte minutos.",
+   "ko": "20분 전에도 똑같이 말했잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "디쎄쉬뜨 아 메쥬마 꼬이자 아 빈뜨 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "O metro parou por falta de luz. Não foi culpa minha.",
+   "ko": "지하철이 정전으로 멈췄어. 내 잘못 아니야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "우 메트루 빠로우 뽀르 팔따 드 루쉬. 나웅 포이 꿀빠 밍야."
+  },
+  {
+   "speaker": "B",
+   "tl": "Outra vez? O metro deve amar-te.",
+   "ko": "또? 지하철이 널 사랑하나 보다.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "오우트라 베쉬? 우 메트루 데브 아마르 뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Vá, fica calma. Eu pago as pipocas.",
+   "ko": "에이, 진정해. 팝콘 내가 살게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "바, 피까 깔마. 에우 빠구 아쉬 삐뽀까쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Hum… mas são pipocas grandes?",
+   "ko": "흠… 큰 걸로?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "웅… 마쉬 싸웅 삐뽀까쉬 그란드쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Fechado. Já estou na rua do cinema.",
+   "ko": "콜. 벌써 극장 앞 길이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "프샤두. 자 이쉬또우 나 후아 두 씨네마."
+  },
+  {
+   "speaker": "B",
+   "tl": "Espera aí. Que rua? Eu ainda nem saí de casa.",
+   "ko": "잠깐. 무슨 길? 나 아직 집인데.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "이쉬뻬라 아이. 끄 후아? 에우 아인다 넹 싸이 드 까자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estás a gozar comigo?",
+   "ko": "지금 나 놀리는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 10,
+   "rd": "이쉬따즈 아 구자르 꾸미구?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Desculpa! Vou já sair. Eu pago as pipocas.",
+   "ko": "미안! 바로 나갈게. 팝콘은 내가 낼게.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 11,
+   "rd": "드쉬꿀빠! 보우 자 싸이르. 에우 빠구 아쉬 삐뽀까쉬."
+  }
+ ]
+}

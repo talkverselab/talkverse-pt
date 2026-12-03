@@ -1,0 +1,151 @@
+{
+ "id": "l2_love_20",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "같이 요리하다 밥을 태움 — 냄비 대신 나만 보고 있었던 애인",
+ "emoji": "💘",
+ "scene": "아폰수의 작은 부엌 — 처음으로 같이 저녁 요리",
+ "speakers": {
+  "A": "{name}",
+  "B": "Afonso"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Combinado.",
+  "Não te armes em engraçado.",
+  "não resisti",
+  "Esqueci-me completamente!",
+  "É o mínimo."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Tu ficas com a cebola, eu faço o arroz.",
+   "ko": "넌 양파 썰어, 난 밥 할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "뚜 피까쉬 꽁 아 쓰볼라, 에우 파쑤 우 아호쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está combinado. Mas eu fico sempre a chorar com a cebola.",
+   "ko": "좋아. 근데 양파 썰면 눈물 나.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "이쉬따 꽁비나두. 마즈 에우 피꾸 쎔프르 아 슈라르 꽁 아 쓰볼라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Chorar? Por mim, tudo bem.",
+   "ko": "울어? 나 때문이면 좋겠는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "슈라르? 뽀르 밍, 뚜두 벵."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não te armes em engraçado.",
+   "ko": "웃긴 척하지 마.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 4,
+   "rd": "나웅 뜨 아르므즈 앵 엥그라싸두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Foi mal, não resisti.",
+   "ko": "미안, 참을 수가 없었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "포이 말, 나웅 흐지쉬띠."
+  },
+  {
+   "speaker": "A",
+   "tl": "Afonso… que cheiro é aquilo?",
+   "ko": "아폰수… 저거 무슨 냄새야?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "아폰쑤… 끄 셰이루 에 아낄루?"
+  },
+  {
+   "speaker": "B",
+   "tl": "O arroz! Esqueci-me completamente! Pobre do arroz.",
+   "ko": "밥! 완전 잊어버렸어! 불쌍한 밥.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "우 아호쉬! 이쉬끄씨 므 꽁쁠르따멘뜨! 뽀브르 두 아호쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estavas a olhar para mim e esqueceste-te do tacho.",
+   "ko": "냄비 대신 나만 보고 있었잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "이쉬따바즈 아 올랴르 빠라 밍 이 이쉬끄쎄쉬뜨 뜨 두 따슈."
+  },
+  {
+   "speaker": "B",
+   "tl": "A culpa é tua. És demasiado lindo.",
+   "ko": "네 잘못이야. 네가 너무 멋져서 그래.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "아 꿀빠 에 뚜아. 에쉬 드마지아두 린두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, adeus arroz. Hoje jantamos pizza.",
+   "ko": "그래, 잘 가 밥아. 오늘 저녁은 피자다.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "프론뚜, 아데우즈 아호쉬. 오즈 잔따무쉬 삐쉬자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu pago. É o mínimo.",
+   "ko": "내가 낼게. 그 정도는 해야지.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "에우 빠구. 에 우 미니무."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_05",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "열쇠를 잃어버렸는데 친구 집 소파에 있었다",
+ "emoji": "💬",
+ "scene": "메신저 — 저녁에 집 앞에서 열쇠가 없다는 걸 알게 됨",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "estou feit{o|a}",
+  "Outra vez?",
+  "Espera aí.",
+  "Que alívio!",
+  "É o preço."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Marta, estou feita. Perdi as chaves!",
+   "ko": "마르타, 나 큰일 났어. 열쇠 잃어버렸어!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 1,
+   "rd": "마르따, 이쉬또우 페이따. 쁘르디 아쉬 샤브쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Outra vez? Por onde é que passaste hoje?",
+   "ko": "또? 오늘 어디어디 갔었는데?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 2,
+   "rd": "오우트라 베쉬? 뽀르 옹드 에 끄 빠싸쉬뜨 오즈?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Estive no café, no autocarro e na tua casa.",
+   "ko": "카페, 버스, 그리고 너희 집.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "이쉬띠브 누 까페, 누 아우뚜까후 이 나 뚜아 까자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Espera aí. Vou ver aqui uma coisa.",
+   "ko": "잠깐만. 뭐 좀 볼게.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "이쉬뻬라 아이. 보우 베르 아끼 우마 꼬이자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Diz-me que as tens aí, por favor!",
+   "ko": "거기 있다고 말해 줘, 제발!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "디쉬 므 끄 아쉬 뗑즈 아이, 뽀르 파보르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Estão aqui no sofá. Junto com o teu gorro.",
+   "ko": "내 소파에 있네. 네 털모자랑 같이.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "이쉬따웅 아끼 누 쑤파. 준뚜 꽁 우 떼우 고후."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que alívio! Vou já buscá-las.",
+   "ko": "아 다행이다! 지금 바로 가지러 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 7,
+   "rd": "끄 알리비우! 보우 자 부쉬까 라쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Traz pão para o jantar. É o preço.",
+   "ko": "저녁에 먹을 빵 사 와. 그게 값이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "트라쉬 빠웅 빠라 우 잔따르. 에 우 프레쑤."
+  }
+ ]
+}

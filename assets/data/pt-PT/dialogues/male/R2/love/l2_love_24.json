@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_24",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "비 오는 날 우산을 씌워 준 동료 — 사는 곳은 정반대",
+ "emoji": "💘",
+ "scene": "퇴근길 회사 앞 — 갑자기 쏟아지는 비",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nuno"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Anda cá",
+  "Tens a certeza?",
+  "Não faz mal.",
+  "Apanhaste-me.",
+  "Que lamechas!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?",
+   "ko": "비 엄청 온다! 우산 안 가져왔어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 1,
+   "rd": "이쉬따 아 까이르 우마 슈바 에노르므! 나웅 트로쎄쉬뜨 과르다 슈바?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não. De manhã o sol apareceu e enganou-me.",
+   "ko": "아니. 아침에 해가 떠서 속았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 2,
+   "rd": "나웅. 드 망양 우 쏠 아빠르쎄우 이 엥가노우 므."
+  },
+  {
+   "speaker": "B",
+   "tl": "Anda cá, cabemos os dois.",
+   "ko": "이리 와, 둘이 들어갈 수 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 3,
+   "rd": "안다 까, 까베무즈 우쉬 도이쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tens a certeza? Vais ficar todo molhado.",
+   "ko": "확실해? 너 젖을 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "뗑즈 아 쓰르떼자? 바이쉬 피까르 또두 물랴두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não faz mal nenhum. Para onde vais?",
+   "ko": "괜찮아. 어디 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "나웅 파쉬 말 넹융. 빠라 옹드 바이쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Vou para a estação. São dez minutos a pé.",
+   "ko": "역. 10분 거리야.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "보우 빠라 아 이쉬따싸웅. 싸웅 데쉬 미누뚜즈 아 뻬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Olha que coincidência, eu também. Afinal, as coincidências existem mesmo.",
+   "ko": "우연이네. 나도야. 우연이란 게 있긴 하네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "올랴 끄 꼬잉씨뎅씨아, 에우 땀벵. 아피날, 아쉬 꼬잉씨뎅씨아즈 에시쉬뗑 메쥬무."
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? Não moras do outro lado da cidade?",
+   "ko": "진짜? 너 반대편에 살지 않아?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "아 쎄리우? 나웅 모라쉬 두 오우트루 라두 다 씨다드?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Moro. Apanhaste-me bem.",
+   "ko": "응. 들켰네.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "모루. 아빵야쉬뜨 므 벵."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então porque é que estás a vir comigo?",
+   "ko": "그럼 왜 나랑 같이 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 10,
+   "rd": "엔따웅 뿌르끄 에 끄 이쉬따즈 아 비르 꾸미구?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Dez minutos ao teu lado valem a chuva toda.",
+   "ko": "너랑 10분이면 비 좀 맞아도 괜찮아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 11,
+   "rd": "데쉬 미누뚜즈 아우 떼우 라두 발렝 아 슈바 또다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que lamechas! Mas pronto, chega-te mais para cá.",
+   "ko": "느끼하긴! 근데 뭐, 더 붙어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "끄 라메샤쉬! 마쉬 프론뚜, 셰가 뜨 마이쉬 빠라 까."
+  }
+ ]
+}

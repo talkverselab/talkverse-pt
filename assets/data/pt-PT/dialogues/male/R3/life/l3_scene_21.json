@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_21",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "분실물 센터에서 잃어버린 우산을 직원이 쓰고 있었음",
+ "emoji": "☕",
+ "scene": "지하철역 분실물 센터 창구 — 손님과 직원(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "André"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Boa sorte.",
+  "Lamento imenso.",
+  "Não me diga!",
+  "Que alívio!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Esqueci-me de um guarda-chuva ontem no metro. O guarda mandou-me vir aqui.",
+   "ko": "안녕하세요. 어제 지하철에서 우산을 잃어버렸어요. 역 직원이 여기 가 보라고 해서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "봉 디아. 이쉬끄씨 므 드 웅 과르다 슈바 온뗑 누 메트루. 우 과르다 만도우 므 비르 아끼."
+  },
+  {
+   "speaker": "B",
+   "tl": "Um guarda-chuva? Boa sorte com isso. Temos aqui mais de cem.",
+   "ko": "우산이요? 행운을 빌어요. 백 개도 넘게 있거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 2,
+   "rd": "웅 과르다 슈바? 보아 쏘르뜨 꽁 이쑤. 떼무즈 아끼 마이쉬 드 쎙."
+  },
+  {
+   "speaker": "A",
+   "tl": "Cem? O meu é azul e tem bolinhas brancas.",
+   "ko": "백 개요? 제 건 파란색에 하얀 물방울무늬예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "쎙? 우 메우 에 아줄 이 땡 불링야쉬 브랑까쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Azul com bolinhas… deixe-me dar uma vista de olhos nesta caixa.",
+   "ko": "파란색에 물방울무늬라… 이 상자 좀 볼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "아줄 꽁 불링야쉬… 데이쉬 므 다르 우마 비쉬따 드 올류쉬 네쉬따 까이샤."
+  },
+  {
+   "speaker": "A",
+   "tl": "E tem um nome escrito por dentro: {name}.",
+   "ko": "그리고 안쪽에 이름이 쓰여 있어요. {name}.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "이 땡 웅 노므 이쉬크리뚜 뽀르 덴트루: {name}."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não… não está por aqui. Lamento imenso.",
+   "ko": "아니요… 여기엔 없네요. 정말 유감이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 6,
+   "rd": "나웅… 나웅 이쉬따 뽀르 아끼. 라멘뚜 이멘쑤."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que pena. Era um presente da minha mãe.",
+   "ko": "아쉽다. 엄마가 준 선물이었는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 7,
+   "rd": "끄 뻬나. 에라 웅 프르젠뜨 다 밍야 마잉."
+  },
+  {
+   "speaker": "B",
+   "tl": "Espere aí… disse que era azul com bolinhas brancas?",
+   "ko": "잠깐만요… 파란색에 하얀 물방울무늬라고 하셨죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 8,
+   "rd": "이쉬뻬르 아이… 디쓰 끄 에라 아줄 꽁 불링야쉬 브랑까쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim. Porquê?",
+   "ko": "네. 왜요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "씽. 뽀르께?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hoje de manhã choveu e eu… peguei num da caixa para vir para o trabalho.",
+   "ko": "오늘 아침에 비가 와서 제가… 출근하려고 상자에서 하나 썼거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "오즈 드 망양 슈베우 이 에우… 쁘게이 눙 다 까이샤 빠라 비르 빠라 우 트라발류."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não me diga! E onde é que ele está?",
+   "ko": "설마요! 그럼 어디 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 11,
+   "rd": "나웅 므 디가! 이 옹드 에 끄 엘르 이쉬따?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Está aqui, atrás da cadeira. Veja, tem o seu nome.",
+   "ko": "여기요, 제 의자 뒤에요. 이름 있네요, 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 12,
+   "rd": "이쉬따 아끼, 아트라쉬 다 까데이라. 베자, 땡 우 쎄우 노므."
+  },
+  {
+   "speaker": "A",
+   "tl": "É mesmo o meu! Que alívio!",
+   "ko": "진짜 제 거예요! 휴, 다행이다!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 13,
+   "rd": "에 메쥬무 우 메우! 끄 알리비우!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Peço imensa desculpa. Sabia que hoje à tarde volta a chover?",
+   "ko": "죄송해요. 그런데 오늘 오후에 또 비 온대요, 아세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "뻬쑤 이멘싸 드쉬꿀빠. 싸비아 끄 오즈 아 따르드 볼따 아 슈베르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Então pode ficar com ele hoje. Eu venho buscá-lo amanhã.",
+   "ko": "그럼 오늘은 쓰세요. 내일 가지러 올게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 15,
+   "rd": "엔따웅 뽀드 피까르 꽁 엘르 오즈. 에우 벵유 부쉬까 로 아망양."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? É mesmo muito simpático. Obrigado!",
+   "ko": "정말요? 정말 친절하시네요. 고마워요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "아 쎄리우? 에 메쥬무 무이뚜 씸빠띠꾸. 오브리가두!"
+  }
+ ]
+}

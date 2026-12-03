@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_22",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "아픈 친구에게 수프를 가져다주기로",
+ "emoji": "💬",
+ "scene": "문자 — 아침에 친구가 아파서 수업에 못 온다고 연락함",
+ "speakers": {
+  "A": "{name}",
+  "B": "Teresa"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estou doente.",
+  "Estou de rastos.",
+  "Não é preciso.",
+  "És um amor.",
+  "Melhoras!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Não vou à aula hoje. Estou doente.",
+   "ko": "오늘 수업 안 가. 아파.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 1,
+   "rd": "나웅 보우 아 아울라 오즈. 이쉬또우 도엔뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Oh, coitada! O que é que tens?",
+   "ko": "아, 어떡해! 어디 아파?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "오, 꼬이따다! 우 끄 에 끄 뗑쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Febre e dor de cabeça. Estou de rastos.",
+   "ko": "열 나고 머리 아파. 완전 녹초야.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 3,
+   "rd": "페브르 이 도르 드 까베싸. 이쉬또우 드 하쉬뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Queres que te leve uma sopa?",
+   "ko": "수프 가져다줄게, 괜찮지?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 4,
+   "rd": "께르쉬 끄 뜨 레브 우마 쏘빠?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não é preciso. Não quero dar-te trabalho.",
+   "ko": "안 그래도 돼. 귀찮게 하기 싫어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "나웅 에 프르씨주. 나웅 께루 다르 뜨 트라발류."
+  },
+  {
+   "speaker": "A",
+   "tl": "Não é nada. Pode ser daqui a uma hora?",
+   "ko": "하나도 안 귀찮아. 한 시간 뒤 어때?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 6,
+   "rd": "나웅 에 나다. 뽀드 쎄르 다끼 아 우마 오라?"
+  },
+  {
+   "speaker": "B",
+   "tl": "És um amor. Obrigada, {name}.",
+   "ko": "너 진짜 다정하다. 고마워, {name}.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "에즈 웅 아모르. 오브리가다, {name}."
+  },
+  {
+   "speaker": "A",
+   "tl": "Melhoras! E fica na cama, tá?",
+   "ko": "빨리 나아! 그리고 누워 있어, 알았지?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "믈료라쉬! 이 피까 나 까마, 따?"
+  }
+ ]
+}

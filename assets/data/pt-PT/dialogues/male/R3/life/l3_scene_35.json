@@ -1,0 +1,190 @@
+{
+ "id": "l3_scene_35",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "정육점에서 닭을 사다가 친구 둘이 채식주의자인 게 생각남",
+ "emoji": "☕",
+ "scene": "동네 정육점 — 저녁 장을 보는 손님과 주인(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joaquim"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Diga lá",
+  "Então estamos mal!",
+  "Pois é.",
+  "Diga que vem da minha parte."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Bom dia! Diga lá, o que vai querer?",
+   "ko": "안녕하세요! 말씀하세요, 뭐 드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "봉 디아! 디가 라, 우 끄 바이 끄레르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Vou fazer um jantar para quatro amigos.",
+   "ko": "안녕하세요. 친구 네 명 저녁을 차리려고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "봉 디아. 보우 파제르 웅 잔따르 빠라 꽈트루 아미구쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Que bom! Frango, porco, vaca?",
+   "ko": "좋네요! 닭, 돼지, 소?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "끄 봉! 프랑구, 뽀르꾸, 바까?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pensei em frango assado. Um frango grande chega?",
+   "ko": "통닭구이 생각했어요. 큰 닭 한 마리면 충분할까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 4,
+   "rd": "뻰쎄이 앵 프랑구 아싸두. 웅 프랑구 그란드 셰가?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Para quatro? Leve dois. Os portugueses comem bem!",
+   "ko": "네 명이요? 두 마리 가져가세요. 포르투갈 사람들 잘 먹어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "빠라 꽈트루? 레브 도이쉬. 우쉬 뿌르뚜게즈쉬 꼬멩 벵!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Dois, então. E… espere um momento.",
+   "ko": "그럼 두 마리요. 그리고… 잠깐만요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "도이쉬, 엔따웅. 이… 이쉬뻬르 웅 무멘뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "Esqueceu-se de alguma coisa?",
+   "ko": "뭐 잊으셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "이쉬끄쎄우 쓰 드 알구마 꼬이자?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Acabei de me lembrar: dois dos meus amigos são vegetarianos!",
+   "ko": "방금 생각났어요. 친구 둘이 채식주의자예요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 8,
+   "rd": "아까베이 드 므 렘브라르: 도이쉬 두쉬 메우즈 아미구쉬 싸웅 브즈따리아누쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Vegetarianos? Então estamos mal!",
+   "ko": "채식주의자요? 그럼 곤란한데요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 9,
+   "rd": "브즈따리아누쉬? 엔따웅 이쉬따무쉬 말!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Pois é. Então só um frango, para os outros dois.",
+   "ko": "그러게요. 그럼 닭은 한 마리만요, 나머지 두 명 거.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 10,
+   "rd": "뽀이즈 에. 엔따웅 쏘 웅 프랑구, 빠라 우즈 오우트루쉬 도이쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "E para os vegetarianos? Aqui só tenho carne, como vê.",
+   "ko": "채식하시는 분들은요? 보시다시피 여긴 고기밖에 없어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "이 빠라 우쉬 브즈따리아누쉬? 아끼 쏘 뗑유 까르느, 꼬무 베."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pois… onde é que compro bons legumes?",
+   "ko": "그렇죠… 채소는 어디서 좋은 걸 사요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "뽀이쉬… 옹드 에 끄 꽁프루 봉쉬 르구므쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Na loja ao lado. A dona é a minha mulher. Diga que vem da minha parte.",
+   "ko": "바로 옆 가게요. 주인이 제 아내예요. 저 통해서 왔다고 하세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "나 로자 아우 라두. 아 도나 에 아 밍야 물례르. 디가 끄 벵 다 밍야 빠르뜨."
+  },
+  {
+   "speaker": "A",
+   "tl": "Assim fica tudo em família!",
+   "ko": "그러면 다 한 가족 안에서 해결되네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 14,
+   "rd": "아씽 피까 뚜두 앵 파밀리아!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois fica. Casámos há vinte anos e ela faz desconto aos meus clientes.",
+   "ko": "그렇죠. 결혼한 지 20년인데, 제 손님들은 할인해 줘요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "뽀이쉬 피까. 까자무즈 아 빈뜨 아누즈 이 엘라 파쉬 드쉬꼰뚜 아우쉬 메우쉬 끌리엔뜨쉬."
+  }
+ ]
+}

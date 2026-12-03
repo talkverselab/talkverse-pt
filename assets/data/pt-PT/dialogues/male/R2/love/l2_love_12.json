@@ -1,0 +1,160 @@
+{
+ "id": "l2_love_12",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "공포 영화 싫다는데 코미디는 매진 — 계획된 것 같은 데이트",
+ "emoji": "💘",
+ "scene": "영화관 매표소 앞 — 무슨 영화 볼지 고르는 중",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rui"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não gosto nada",
+  "Medricas!",
+  "Que pena.",
+  "Está bem, convenceste-me."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Comédia ou terror? Tu escolhes.",
+   "ko": "코미디 아니면 공포? 네가 골라.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "꾸메디아 오우 뜨호르? 뚜 이쉬꼴르쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Comédia. Não gosto nada de terror, tenho um medo de morte.",
+   "ko": "코미디. 나 공포 진짜 싫어, 죽을 만큼 무서워.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "꾸메디아. 나웅 고쉬뚜 나다 드 뜨호르, 뗑유 웅 메두 드 모르뜨."
+  },
+  {
+   "speaker": "B",
+   "tl": "Que medricas!",
+   "ko": "겁쟁이!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "끄 므드리까쉬!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não sou medricas. É que depois não consigo dormir.",
+   "ko": "겁쟁이 아니야. 그냥 보고 나면 잠을 못 자.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 4,
+   "rd": "나웅 쏘우 므드리까쉬. 에 끄 드뽀이쉬 나웅 꼰씨구 두르미르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso é ser medricas. Mas não faz mal, não te quero ver a sofrer.",
+   "ko": "그게 겁쟁이인 거야. 근데 알았어, 너 고생하는 건 보기 싫어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 5,
+   "rd": "이쑤 에 쎄르 므드리까쉬. 마쉬 나웅 파쉬 말, 나웅 뜨 께루 베르 아 쑤프레르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Espera… a sessão da comédia já esgotou.",
+   "ko": "잠깐… 코미디는 벌써 매진이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "이쉬뻬라… 아 쓰싸웅 다 꾸메디아 자 이쥬구또우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Que pena. Então só sobrou o terror: zombies e mortos.",
+   "ko": "아쉽다. 그럼 공포만 남았네. 좀비랑 시체.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "끄 뻬나. 엔따웅 쏘 쑤브로우 우 뜨호르: 종비으즈 이 모르뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "És um diabo. Planeaste isto tudo, não foi?",
+   "ko": "너 악마야. 이거 계획했지, 그치?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 8,
+   "rd": "에즈 웅 디아부. 쁠라네아쉬뜨 이쉬뚜 뚜두, 나웅 포이?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Talvez. Mas olha que há uma vantagem.",
+   "ko": "어쩌면. 근데 좋은 점도 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "딸베쉬. 마즈 올랴 끄 아 우마 반따젱."
+  },
+  {
+   "speaker": "A",
+   "tl": "Qual é?",
+   "ko": "뭔데?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 10,
+   "rd": "꽐 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Se tiveres medo, podes dar-me a mão.",
+   "ko": "무서우면, 내 손 여기 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "쓰 띠베르쉬 메두, 뽀드쉬 다르 므 아 마웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem, convenceste-me. Dois bilhetes, por favor.",
+   "ko": "좋아, 넘어갔어. 표 두 장.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 12,
+   "rd": "이쉬따 벵, 꼰벵쎄쉬뜨 므. 도이쉬 빌례뜨쉬, 뽀르 파보르."
+  }
+ ]
+}

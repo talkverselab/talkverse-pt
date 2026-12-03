@@ -1,0 +1,200 @@
+{
+ "id": "l3_scene_23",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "전망대 가는 길을 물었는데 바로 등 뒤가 전망대",
+ "emoji": "☕",
+ "scene": "알파마 골목 — 길을 묻는 여행자와 처음 보는 동네 어른(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Francisco"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "pode ajudar-me?",
+  "Que figura!",
+  "foi uma grande ajuda!",
+  "Não tem de quê."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Desculpe, pode ajudar-me? Procuro o miradouro.",
+   "ko": "실례합니다, 좀 도와주시겠어요? 전망대를 찾고 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "드쉬꿀쁘, 뽀드 아주다르 므? 프루꾸루 우 미라도우루."
+  },
+  {
+   "speaker": "B",
+   "tl": "O miradouro? É simples. Siga por esta rua sempre a subir até ao fim.",
+   "ko": "전망대요? 쉬워요. 이 길 따라 끝까지 쭉 올라가세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 2,
+   "rd": "우 미라도우루? 에 씸쁠르쉬. 씨가 뽀르 에쉬따 후아 쎔프르 아 쑤비르 아떼 아우 핑."
+  },
+  {
+   "speaker": "A",
+   "tl": "Até ao fim. E depois do quê?",
+   "ko": "끝까지요. 그다음엔요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 3,
+   "rd": "아떼 아우 핑. 이 드뽀이쉬 두 께?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Depois vire à direita, passe a igreja de Santo António e desça umas escadas.",
+   "ko": "그다음 오른쪽으로 돌아서 산투 안토니우 성당을 지나 계단을 내려가요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "드뽀이쉬 비르 아 디레이따, 빠쓰 아 이그레자 드 싼뚜 안또니우 이 데쉬싸 우마즈 이쉬까다쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Subo, viro, passo a igreja, desço… Fica muito longe?",
+   "ko": "올라가서, 돌고, 성당 지나서, 내려가고… 멀어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "쑤부, 비루, 빠쑤 아 이그레자, 데쉬쑤… 피까 무이뚜 롱즈?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Mais ou menos vinte minutos. Mas espere aí… deixe-me ver o seu mapa.",
+   "ko": "한 20분이요. 근데 잠깐만요… 지도 좀 볼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "마이즈 오우 메누쉬 빈뜨 미누뚜쉬. 마즈 이쉬뻬르 아이… 데이쉬 므 베르 우 쎄우 마빠."
+  },
+  {
+   "speaker": "A",
+   "tl": "Aqui tem. Quero chegar a este ponto azul.",
+   "ko": "여기요. 이 파란 점으로 가고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 7,
+   "rd": "아끼 땡. 께루 쉬가르 아 에쉬뜨 뽄뚜 아줄."
+  },
+  {
+   "speaker": "B",
+   "tl": "Este ponto? Mas… olhe para trás.",
+   "ko": "이 점이요? 근데… 뒤를 돌아보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "에쉬뜨 뽄뚜? 마쉬… 올르 빠라 트라쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Para trás? Ora pois!",
+   "ko": "뒤요? 아!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "빠라 트라쉬? 오라 뽀이쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É mesmo aqui. Está mesmo diante de si agora.",
+   "ko": "바로 여기예요. 지금 바로 앞에 있잖아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "에 메쥬무 아끼. 이쉬따 메쥬무 디안뜨 드 씨 아고라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que figura! Estava de costas para a vista!",
+   "ko": "이런 망신이! 전망을 등지고 서 있었네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 11,
+   "rd": "끄 피구라! 이쉬따바 드 꼬쉬따쉬 빠라 아 비쉬따!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É normal. As pessoas ficam no telemóvel e esquecem-se de olhar para cima.",
+   "ko": "그럴 수 있어요. 다들 휴대폰 보느라 고개를 안 들어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "에 누르말. 아쉬 뻬쏘아쉬 피까웅 누 뜰르모벨 이 이쉬께쎙 쓰 드 올랴르 빠라 씨마."
+  },
+  {
+   "speaker": "A",
+   "tl": "E o que me disse há bocado? Subir, virar, a igreja…",
+   "ko": "그럼 아까 그 길 안내는요? 올라가고, 돌고, 성당…",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 13,
+   "rd": "이 우 끄 므 디쓰 아 부까두? 쑤비르, 비라르, 아 이그레자…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Era o caminho mais bonito… para acabar no mesmo sítio.",
+   "ko": "그건 제일 예쁜 길이었죠… 같은 곳으로 오는.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "에라 우 까밍유 마이쉬 부니뚜… 빠라 아까바르 누 메쥬무 씨띠우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então amanhã faço esse caminho. Obrigado, foi uma grande ajuda!",
+   "ko": "그럼 내일 그 길로 와 볼게요. 고맙습니다, 큰 도움이 됐어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "엔따웅 아망양 파쑤 에쓰 까밍유. 오브리가두, 포이 우마 그란드 아주다!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não tem de quê. E aproveite bem a vista!",
+   "ko": "천만에요. 경치 즐기세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 16,
+   "rd": "나웅 땡 드 께. 이 아프루베이뜨 벵 아 비쉬따!"
+  }
+ ]
+}

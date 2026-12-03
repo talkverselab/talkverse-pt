@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_07",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "시험이 모레라는 친구, 알고 보니 잘못 본 것",
+ "emoji": "💬",
+ "scene": "메신저 — 시험 날짜를 두고 둘이 한바탕 놀람",
+ "speakers": {
+  "A": "{name}",
+  "B": "Pedro"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não é para a semana?",
+  "Estou tramad{o|a}.",
+  "vá lá",
+  "Enganei-me.",
+  "Quase morri de susto."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Andas a estudar para o exame de sexta?",
+   "ko": "금요일 시험 공부하고 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 1,
+   "rd": "안다즈 아 이쉬뚜다르 빠라 우 이자므 드 쌔이쉬따?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sexta? Não é só para a semana?",
+   "ko": "금요일? 다음 주 아니야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "쌔이쉬따? 나웅 에 쏘 빠라 아 쓰마나?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não, é esta sexta mesmo. Daqui a dois dias.",
+   "ko": "아니, 이번 금요일. 이틀 뒤야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 3,
+   "rd": "나웅, 에 에쉬따 쌔이쉬따 메쥬무. 다끼 아 도이쉬 디아쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Estou tramada. Não estudei nadinha!",
+   "ko": "나 망했다. 하나도 공부 안 했어!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "이쉬또우 트라마다. 나웅 이쉬뚜데이 나딩야!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Calma, calma. Deixa-me ver isso outra vez.",
+   "ko": "진정, 진정. 다시 한번 볼게.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "깔마, 깔마. 데이샤 므 베르 이쑤 오우트라 베쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Diz-me que te enganaste, vá lá!",
+   "ko": "네가 잘못 본 거라고 해 줘, 제발!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "디쉬 므 끄 뜨 엥가나쉬뜨, 바 라!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Enganei-me. É só na sexta da próxima semana.",
+   "ko": "내가 잘못 봤어. 다음 주 금요일이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 7,
+   "rd": "엥가네이 므. 에 쏘 나 쌔이쉬따 다 쁘로씨마 쓰마나."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pedro! Ai, quase morri de susto!",
+   "ko": "페드루! 놀라서 죽는 줄 알았잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 8,
+   "rd": "뻬드루! 아이, 꽈즈 무히 드 쑤쉬뚜!"
+  }
+ ]
+}

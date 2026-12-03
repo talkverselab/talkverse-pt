@@ -1,0 +1,181 @@
+{
+ "id": "l3_scene_17",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "탕비실 케이크를 먹었는데 팀장님 깜짝 생일 케이크였음",
+ "emoji": "☕",
+ "scene": "사무실 탕비실 — 또래 직장 동료 사이(반말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Rui"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "já comi.",
+  "Estás a brincar!",
+  "E agora?",
+  "És um génio.",
+  "Fazes bem."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Rui, há um bolo na cozinha do escritório. Importas-te que eu coma uma fatia?",
+   "ko": "후이, 사무실 탕비실에 케이크 있던데. 한 조각 먹어도 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "후이, 아 웅 볼루 나 꾸징야 두 이쉬크리또리우. 임뽀르따쉬 뜨 끄 에우 꼬마 우마 파띠아?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Aquele de chocolate, que tem velas?",
+   "ko": "초콜릿 케이크, 초 꽂힌 거?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "아껠르 드 슈꿀라뜨, 끄 땡 벨라쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Esse. Aliás, já comi. Estava muito bom.",
+   "ko": "그거. 사실 벌써 먹었어. 진짜 맛있더라.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "에쓰. 알리아쉬, 자 꾸미. 이쉬따바 무이뚜 봉."
+  },
+  {
+   "speaker": "B",
+   "tl": "Estás a brincar! É para os anos da chefe!",
+   "ko": "농담이지! 그거 팀장님 생일 케이크야!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "이쉬따즈 아 브링까르! 에 빠라 우즈 아누쉬 다 셰프!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Para os anos da chefe? Não me disse ninguém! Que cena!",
+   "ko": "팀장님 생일? 아무도 말 안 해 줬어! 이게 무슨 일이야!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "빠라 우즈 아누쉬 다 셰프? 나웅 므 디쓰 닝겡! 끄 쎄나!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Era surpresa. A festa começa daqui a dez minutos, no final da reunião.",
+   "ko": "깜짝 파티였어. 10분 뒤에 회의 끝나고 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "에라 쑤르프레자. 아 페쉬따 꾸메싸 다끼 아 데쉬 미누뚜쉬, 누 피날 다 헤우니아웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ai... comi uma fatia bem grande. E agora, como é que fica?",
+   "ko": "아… 큰 조각으로 먹었는데. 이제 어떡해?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 7,
+   "rd": "아이... 꾸미 우마 파띠아 벵 그란드. 이 아고라, 꼬무 에 끄 피까?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Calma. Viramos o bolo para o outro lado.",
+   "ko": "진정해. 케이크를 반대쪽으로 돌려 놓자.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "깔마. 비라무즈 우 볼루 빠라 우 오우트루 라두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Achas que ela não percebe?",
+   "ko": "팀장님이 눈치 못 챌까?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 9,
+   "rd": "아샤쉬 끄 엘라 나웅 쁘르쎄브?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Com as velas acesas e todos a cantar? Não vai reparar ninguém.",
+   "ko": "촛불 켜고 다 같이 노래하는데? 아무도 몰라.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "꽁 아쉬 벨라즈 아쎄자즈 이 또두즈 아 깐따르? 나웅 바이 흐빠라르 닝겡."
+  },
+  {
+   "speaker": "A",
+   "tl": "É verdade. És um génio.",
+   "ko": "맞네. 너 천재다.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 11,
+   "rd": "에 브르다드. 에즈 웅 제니우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Mas cortas tu o bolo. Assim ninguém vê o buraco.",
+   "ko": "근데 케이크는 네가 잘라. 그래야 구멍이 안 보이지.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "마쉬 꼬르따쉬 뚜 우 볼루. 아씽 닝겡 베 우 부라꾸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está combinado. E dou-te a fatia maior.",
+   "ko": "좋아. 너한테 제일 큰 조각 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "이쉬따 꽁비나두. 이 도우 뜨 아 파띠아 마이오르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Fazes bem. O meu silêncio tem um preço!",
+   "ko": "잘 생각했어. 내 침묵은 공짜가 아니거든!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "파즈쉬 벵. 우 메우 씰렝씨우 땡 웅 프레쑤!"
+  }
+ ]
+}

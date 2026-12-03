@@ -14,6 +14,7 @@ toks, BAND, words, EXCL = ns['toks'], ns['BAND'], ns['words'], ns['EXCL']
 cls = json.load(open(ROOT / 'data/review/cliff_classify_pt.json', encoding='utf-8'))
 d = json.load(open(ROOT / 'assets/data/pt-PT/dialogues/male.json', encoding='utf-8'))
 eps = d if isinstance(d, list) else d.get('dialogues') or d.get('episodes')
+eps = [x for x in eps if x.get('kind') != 'new']   # 옛 회화만(새 회화 100편은 data/review/new_1203 에서 따로 셈)
 cast = {n.lower() for x in eps for v in x.get('speakers', {}).values() for n in re.findall(r'[^\W\d_]+', v.replace('{name}', ''))}
 PICK = re.compile(r'\{([^{}|]*)\|([^{}|]*)\}')
 texts = [x['tl'] for st in json.load(open(ROOT / 'assets/data/sentences/l0_sentences_pt.json', encoding='utf-8'))['sets'] for x in st['sentences']]

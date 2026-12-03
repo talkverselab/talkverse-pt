@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_30",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "애인이 내민 집 열쇠 — 그런데 룸메이트가 좋아한 이유",
+ "emoji": "💘",
+ "scene": "엔히크의 집 거실 — 엔히크가 작은 상자를 꺼냄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Henrique"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Fecha os olhos.",
+  "Faz o que te digo.",
+  "de qualquer maneira",
+  "Isso é verdade.",
+  "Já calculava!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Tenho aqui qualquer coisa para ti. Fecha os olhos.",
+   "ko": "너 줄 거 있어. 눈 감아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 1,
+   "rd": "뗑유 아끼 꽐께르 꼬이자 빠라 띠. 페샤 우즈 올류쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mais uma surpresa? Ainda nem é o meu aniversário.",
+   "ko": "또 서프라이즈? 아직 내 생일 아닌데.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 2,
+   "rd": "마이즈 우마 쑤르프레자? 아인다 넹 에 우 메우 아니브르싸리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Faz o que te digo. Pronto, abre.",
+   "ko": "하라는 대로 해. 됐어, 떠.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 3,
+   "rd": "파즈 우 끄 뜨 디구. 프론뚜, 아브르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Uma chave? De onde é?",
+   "ko": "열쇠? 무슨 열쇠야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "우마 샤브? 드 옹드 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Da minha casa. Assim já tens a tua própria chave e não precisas de esperar à porta.",
+   "ko": "우리 집 열쇠. 이제 네 열쇠가 있으니 문 앞에서 안 기다려도 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "다 밍야 까자. 아씽 자 뗑즈 아 뚜아 프로프리아 샤브 이 나웅 프르씨자쉬 드 이쉬쁘라르 아 뽀르따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Henrique… isto torna as coisas sérias.",
+   "ko": "엔히크… 이거 진짜 진지해지는 거잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "엔히끄… 이쉬뚜 또르나 아쉬 꼬이자쉬 쎄리아쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Eu sei. Estás sempre por cá, de qualquer maneira.",
+   "ko": "알아. 어차피 너 맨날 우리 집에 있잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "에우 쎄이. 이쉬따쉬 쎔프르 뽀르 까, 드 꽐께르 마네이라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Isso é verdade. Mas e o Zé?",
+   "ko": "그건 맞아. 근데 제는?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 8,
+   "rd": "이쑤 에 브르다드. 마즈 이 우 제?"
+  },
+  {
+   "speaker": "B",
+   "tl": "O Zé já sabe disso. Até gostou da ideia.",
+   "ko": "제는 벌써 알아. 오히려 좋아하더라.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 9,
+   "rd": "우 제 자 싸브 디쑤. 아떼 구쉬또우 다 이데이아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Por que é que ele ficou contente?",
+   "ko": "왜 좋아해?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 10,
+   "rd": "뽀르 끄 에 끄 엘르 피꼬우 꼰뗀뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Diz que agora és tu que vais lavar a loiça.",
+   "ko": "그럼 설거지는 네가 할 거래.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 11,
+   "rd": "디쉬 끄 아고라 에쉬 뚜 끄 바이쉬 라바르 아 로이싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já calculava! Isto era uma armadilha.",
+   "ko": "그럴 줄 알았어! 함정이 있었네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "자 깔꿀라바! 이쉬뚜 에라 우마 아르마딜랴."
+  }
+ ]
+}

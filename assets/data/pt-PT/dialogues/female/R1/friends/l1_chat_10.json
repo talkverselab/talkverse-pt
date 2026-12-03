@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_10",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구 생일을 깜빡했다",
+ "emoji": "💬",
+ "scene": "메신저 — 아침에 친구가 뭔가 잊은 거 없냐고 물어봄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Joana"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Não te esqueceste de nada?",
+  "Pensa bem.",
+  "Desculpa mesmo!",
+  "estás perdoad{o|a}",
+  "Muitos anos de vida!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Então? Não te esqueceste de nada, pois não?",
+   "ko": "저기요? 뭐 잊은 거 없어?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "엔따웅? 나웅 뜨 이쉬끄쎄쉬뜨 드 나다, 뽀이쉬 나웅?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum... de quê? Esqueci-me dos livros?",
+   "ko": "음… 뭘? 책?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "웅... 드 께? 이쉬끄씨 므 두쉬 리브루쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Hoje é dia vinte. Pensa bem.",
+   "ko": "오늘 이십 일이야. 잘 생각해 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "오즈 에 디아 빈뜨. 뻰싸 벵."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ai, o teu aniversário! Desculpa mesmo, a sério!",
+   "ko": "아, 네 생일! 진짜 미안해!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "아이, 우 떼우 아니브르싸리우! 드쉬꿀빠 메쥬무, 아 쎄리우!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Estou mesmo triste. Não vou falar contigo.",
+   "ko": "나 엄청 서운해. 너랑 말 안 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "num": 5,
+   "rd": "이쉬또우 메쥬무 트리쉬뜨. 나웅 보우 팔라르 꼰띠구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu pago o jantar hoje. Por favor!",
+   "ko": "오늘 저녁은 내가 살게. 제발!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "에우 빠구 우 잔따르 오즈. 뽀르 파보르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Jantar e bolo? Pronto, estás perdoada.",
+   "ko": "저녁이랑 케이크? 그럼 용서해 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "잔따르 이 볼루? 프론뚜, 이쉬따쉬 쁘르도아다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Parabéns, Joana! Muitos anos de vida para ti!",
+   "ko": "생일 축하해, 조아나! 오래오래 행복해!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "빠라벵쉬, 조아나! 무이뚜즈 아누쉬 드 비다 빠라 띠!"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "l3_scene_27",
+ "written_by": "c",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "도서관에 연체된 책을 반납했는데 안에 못 보낸 편지가",
+ "emoji": "☕",
+ "scene": "동네 도서관 반납 데스크 — 이용자와 사서(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Raquel"
+ },
+ "cast": {
+  "B": "fernanda"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "está com dez dias de atraso.",
+  "Ai, desculpe!",
+  "Isso é privado!",
+  "se calhar",
+  "merece uma resposta."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Boa tarde. Venho devolver este livro.",
+   "ko": "안녕하세요. 이 책 반납하러 왔어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "보아 따르드. 벵유 드불베르 에쉬뜨 리브루."
+  },
+  {
+   "speaker": "B",
+   "tl": "Boa tarde. Deixe-me ver… está com dez dias de atraso.",
+   "ko": "안녕하세요. 어디 보자… 열흘 연체네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "보아 따르드. 데이쉬 므 베르… 이쉬따 꽁 데쉬 디아쉬 드 아트라주."
+  },
+  {
+   "speaker": "A",
+   "tl": "Dez dias? Ai, desculpe! Pensei que era só uma semana.",
+   "ko": "열흘이요? 아, 죄송해요! 일주일인 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "데쉬 디아쉬? 아이, 드쉬꿀쁘! 뻰쎄이 끄 에라 쏘 우마 쓰마나."
+  },
+  {
+   "speaker": "B",
+   "tl": "São cinquenta cêntimos por dia. Cinco euros.",
+   "ko": "하루 50센트씩이에요. 5유로요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "싸웅 씽껜따 쎈띠무쉬 뽀르 디아. 씽꾸 에우루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem, é justo. Aqui tem.",
+   "ko": "네, 그럴 만하죠. 여기요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "이쉬따 벵, 에 주쉬뚜. 아끼 땡."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ah, e estava este papel dentro do livro. É seu?",
+   "ko": "아, 그리고 책 안에 이 종이가 있었어요. 손님 거예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "아, 이 이쉬따바 에쉬뜨 빠뻴 덴트루 두 리브루. 에 쎄우?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Que papel? Deixe ver…",
+   "ko": "무슨 종이요? 좀 볼게요…",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 7,
+   "rd": "끄 빠뻴? 데이쉬 베르…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Começa assim: \"Querida Rita, há meses que…\"",
+   "ko": "이렇게 시작하네요. \"히타에게, 몇 달 전부터…\"",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "꾸메싸 아씽: \"끄리다 히따, 아 메즈쉬 끄…\""
+  },
+  {
+   "speaker": "A",
+   "tl": "Ai, não leia! Isso é privado!",
+   "ko": "아, 읽지 마세요! 그건 개인적인 거예요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "아이, 나웅 레이아! 이쑤 에 프리바두!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Desculpe, só li a primeira linha. Juro.",
+   "ko": "죄송해요, 첫 줄만 읽었어요. 맹세해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "드쉬꿀쁘, 쏘 리 아 프리메이라 링야. 주루."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ainda bem. É uma carta que nunca enviei, cheia de sentimentos.",
+   "ko": "다행이다. 한 번도 못 보낸 편지예요, 마음이 가득 담긴.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 11,
+   "rd": "아인다 벵. 에 우마 까르따 끄 눙까 엔비에이, 셰이아 드 쎈띠멘뚜쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois… e se calhar devia enviar.",
+   "ko": "그러게요… 어쩌면 보내셔야 할지도 몰라요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 12,
+   "rd": "뽀이쉬… 이 쓰 깔랴르 데비아 엔비아르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Acha que sim? Não sei se ainda há esperança.",
+   "ko": "그렇게 생각하세요? 아직 희망이 있는지 모르겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 13,
+   "rd": "아샤 끄 씽? 나웅 쎄이 쓰 아인다 아 이쉬쁘란싸."
+  },
+  {
+   "speaker": "B",
+   "tl": "Acho. Quem escreve uma carta assim merece uma resposta.",
+   "ko": "네. 이런 편지를 쓰는 사람은 답장 받을 자격이 있죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 14,
+   "rd": "아슈. 껭 이쉬크레브 우마 까르따 아씽 므레쓰 우마 흐쉬뽀쉬따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então vou pensar nisso… e pagar os cinco euros.",
+   "ko": "그럼 생각해 볼게요… 그리고 5유로 낼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "엔따웅 보우 뻰싸르 니쑤… 이 빠가르 우쉬 씽꾸 에우루쉬."
+  }
+ ]
+}

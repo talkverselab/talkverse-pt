@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_03",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "친구가 자랑한 케이크 사진이 새까맣다",
+ "emoji": "💬",
+ "scene": "메신저 — 친구가 처음 구운 초콜릿 케이크 사진을 보냄",
+ "speakers": {
+  "A": "{name}",
+  "B": "Inês"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Que giro!",
+  "Parece ótimo.",
+  "se calhar",
+  "Confessa lá.",
+  "Só um bocadinho!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Vê a foto! Fiz um bolo.",
+   "ko": "사진 봐! 케이크 만들었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 1,
+   "rd": "베 아 포뚜! 피즈 웅 볼루."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que giro! Mas… porque é que está assim preto?",
+   "ko": "귀엽다! 근데… 왜 까매?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "끄 지루! 마쉬… 뿌르끄 에 끄 이쉬따 아씽 프레뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É de chocolate, claro!",
+   "ko": "초콜릿 케이크니까 그렇지!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "에 드 슈꿀라뜨, 끌라루!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, verdade. Parece ótimo.",
+   "ko": "아, 그렇구나. 맛있어 보인다.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 4,
+   "rd": "아, 브르다드. 빠레쓰 오띠무."
+  },
+  {
+   "speaker": "B",
+   "tl": "Queres provar? Guardei-te uma fatia.",
+   "ko": "먹어 볼래? 너 주려고 한 조각 남겨 놨어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "께르쉬 프루바르? 과르데이 뜨 우마 파띠아."
+  },
+  {
+   "speaker": "A",
+   "tl": "Hum… amanhã se calhar. Hoje estou cheia.",
+   "ko": "음… 아마 내일? 오늘은 배불러.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "웅… 아망양 쓰 깔랴르. 오즈 이쉬또우 셰이아."
+  },
+  {
+   "speaker": "B",
+   "tl": "Confessa lá. Queimei o bolo, não queimei?",
+   "ko": "솔직히 말해 봐. 나 케이크 태웠지, 그치?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "꼰페싸 라. 께이메이 우 볼루, 나웅 께이메이?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Só um bocadinho!",
+   "ko": "아주 쪼금!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 8,
+   "rd": "쏘 웅 부까딩유!"
+  }
+ ]
+}

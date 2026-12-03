@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_12",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "공포 영화는 싫지만 손을 잡아 준다면",
+ "emoji": "💬",
+ "scene": "메신저 — 오늘 밤 영화 보자는 약속을 잡는 중",
+ "speakers": {
+  "A": "{name}",
+  "B": "Carolina"
+ },
+ "cast": {
+  "B": "beatriz"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Logo à noite",
+  "Boa ideia!",
+  "não sou grande fã",
+  "Tens medo",
+  "pode ser"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Vamos ver um filme cá em casa logo à noite?",
+   "ko": "이따 밤에 우리 집에서 영화 볼래?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "바무쉬 베르 웅 필므 까 앵 까자 로구 아 노이뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Boa ideia! Qual é o filme?",
+   "ko": "좋은 생각! 무슨 영화?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "보아 이데이아! 꽐 에 우 필므?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Um de terror. Dizem que dá muito medo.",
+   "ko": "공포 영화. 엄청 무섭대.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 3,
+   "rd": "웅 드 뜨호르. 디젱 끄 다 무이뚜 메두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Terror? Hum… não sou grande fã.",
+   "ko": "공포? 음… 별로 안 좋아하는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "뜨호르? 웅… 나웅 쏘우 그란드 팡."
+  },
+  {
+   "speaker": "B",
+   "tl": "Tens medo, {name}?",
+   "ko": "무서워, {name}?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "뗑쉬 메두, {name}?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Eu? Nada disso! É que prefiro comédias.",
+   "ko": "내가? 전혀! 그냥 코미디가 더 좋을 뿐이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 6,
+   "rd": "에우? 나다 디쑤! 에 끄 프르피루 꾸메디아쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Tudo bem. Eu seguro-te a mão.",
+   "ko": "알았어. 내가 손 잡아 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "뚜두 벵. 에우 쓰구루 뜨 아 마웅."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então... pronto, pode ser terror.",
+   "ko": "그럼… 공포도 괜찮아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "엔따웅... 프론뚜, 뽀드 쎄르 뜨호르."
+  }
+ ]
+}

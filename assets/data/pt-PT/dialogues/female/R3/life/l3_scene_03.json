@@ -1,0 +1,180 @@
+{
+ "id": "l3_scene_03",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "시장에서 시식만 하다가 배가 불러 버림",
+ "emoji": "☕",
+ "scene": "동네 시장 과일 좌판 — 손님과 인심 좋은 주인 사이(존댓말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Graça"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Prove, prove!",
+  "Já não posso mais!",
+  "É por conta da casa.",
+  "A senhora sabe vender!"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Veja só estes morangos! Prove, prove!",
+   "ko": "이 딸기 좀 보세요! 드셔 보세요, 드셔 보세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "베자 쏘 이쉬뜨쉬 무랑구쉬! 프로브, 프로브!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigada. Hum… estão bem doces!",
+   "ko": "고맙습니다. 음… 엄청 달아요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "오브리가다. 웅… 이쉬따웅 벵 도쓰쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Vêm da minha aldeia, no Algarve. E prove também estas laranjas.",
+   "ko": "제 고향 마을, 알가르브에서 온 거예요. 이 오렌지도 드셔 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "벵잉 다 밍야 알데이아, 누 알가르브. 이 프로브 땀벵 이쉬따쉬 라란자쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que sabor tão natural! A quanto estão os morangos por quilo?",
+   "ko": "맛이 정말 자연 그대로네요! 딸기 1킬로에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 4,
+   "rd": "끄 싸보르 따웅 나뚜랄! 아 꽌뚜 이쉬따웅 우쉬 무랑구쉬 뽀르 낄루?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São quatro euros. Mas prove primeiro esta pera, que é da árvore do meu quintal.",
+   "ko": "4유로요. 근데 먼저 이 배 드셔 보세요, 우리 집 마당 나무에서 딴 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 5,
+   "rd": "싸웅 꽈트루 에우루쉬. 마쉬 프로브 프리메이루 에쉬따 뻬라, 끄 에 다 아르보르 두 메우 낀딸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já não posso mais! Já comi metade da sua banca.",
+   "ko": "이제 더는 못 먹겠어요! 가게 반은 먹은 것 같아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 6,
+   "rd": "자 나웅 뽀쑤 마이쉬! 자 꾸미 므따드 다 쑤아 방까."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ai, não faz mal nenhum. É por conta da casa.",
+   "ko": "아유, 괜찮아요. 그건 그냥 드리는 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 7,
+   "rd": "아이, 나웅 파쉬 말 넹융. 에 뽀르 꼰따 다 까자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então vou levar meio quilo de morangos e um quilo de laranjas.",
+   "ko": "그럼 딸기 반 킬로랑 오렌지 1킬로 살게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 8,
+   "rd": "엔따웅 보우 르바르 메이우 낄루 드 무랑구즈 이 웅 낄루 드 라란자쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "E as peras? Gostou tanto delas...",
+   "ko": "배는요? 그렇게 맛있어 하시더니…",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 9,
+   "rd": "이 아쉬 뻬라쉬? 구쉬또우 딴뚜 델라쉬..."
+  },
+  {
+   "speaker": "A",
+   "tl": "Pronto, dê-me duas peras também. A senhora sabe vender!",
+   "ko": "알겠어요, 배도 두 개요. 장사 정말 잘하시네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "프론뚜, 데 므 두아쉬 뻬라쉬 땀벵. 아 쎙요라 싸브 벤데르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "São quarenta anos neste mercado, querida.",
+   "ko": "이 시장에서 40년이에요, 우리 손님.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "싸웅 꽈렌따 아누쉬 네쉬뜨 므르까두, 끄리다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Nota-se, realmente! Quanto fica tudo?",
+   "ko": "정말 티가 나네요! 전부 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "노따 쓰, 헤알멘뜨! 꽌뚜 피까 뚜두?"
+  },
+  {
+   "speaker": "B",
+   "tl": "São seis euros e meio. E leve este limão, é oferta.",
+   "ko": "6유로 50센트요. 이 레몬도 가져가요, 덤이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 13,
+   "rd": "싸웅 쎄이즈 에우루즈 이 메이우. 이 레브 에쉬뜨 리마웅, 에 오페르따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigada! Volto amanhã, mas venho com mais fome.",
+   "ko": "고맙습니다! 내일 또 올게요, 배고플 때 올게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 14,
+   "rd": "오브리가다! 볼뚜 아망양, 마쉬 벵유 꽁 마이쉬 포므."
+  }
+ ]
+}

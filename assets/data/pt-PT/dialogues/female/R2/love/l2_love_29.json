@@ -1,0 +1,161 @@
+{
+ "id": "l2_love_29",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "두 번째 데이트는 상대가 정함 — 운동화 신고 오라고?",
+ "emoji": "💘",
+ "scene": "첫 데이트 다음 날 채팅 — 베라가 먼저 다음 약속을 잡음",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vera"
+ },
+ "cast": {
+  "B": "marta"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Passou tão depressa.",
+  "Já tenho saudades.",
+  "escolho eu",
+  "Não me digas",
+  "Não há problema."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Ontem foi bué fixe. Passou tão depressa.",
+   "ko": "어제 진짜 좋았어. 시간 엄청 빨리 갔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "온뗑 포이 부에 피쉬. 빠쏘우 따웅 드프레싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Também achei. Já tenho saudades.",
+   "ko": "나도. 벌써 보고 싶어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 2,
+   "rd": "땀벵 아셰이. 자 뗑유 싸우다드쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? Então temos de repetir.",
+   "ko": "아, 그래? 그럼 또 하자.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "아 쎄리우? 엔따웅 떼무쉬 드 흐쁘띠르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Para quando?",
+   "ko": "언제?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 4,
+   "rd": "빠라 꽌두?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sábado. Mas desta vez escolho eu.",
+   "ko": "토요일. 근데 이번엔 내가 고를래.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "싸바두. 마쉬 데쉬따 베즈 이쉬꼴류 에우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ok. Para onde é que vamos?",
+   "ko": "좋아. 어디 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "오께이. 빠라 옹드 에 끄 바무쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Segredo. Só te digo que tens de trazer sapatilhas.",
+   "ko": "비밀. 하나만 말해 줄게, 운동화 신고 와.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "쓰그레두. 쏘 뜨 디구 끄 뗑쉬 드 트라제르 싸빠띨랴쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Sapatilhas? Não me digas que vamos correr!",
+   "ko": "운동화? 설마 달리기 하는 거 아니지!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 8,
+   "rd": "싸빠띨랴쉬? 나웅 므 디가쉬 끄 바무쉬 꾸헤르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Quase isso. Vamos andar de bicicleta junto ao rio.",
+   "ko": "비슷해. 강 따라 자전거 탈 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 9,
+   "rd": "꽈즈 이쑤. 바무즈 안다르 드 비씨끌레따 준뚜 아우 히우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já não ando de bicicleta há dez anos! Nesta idade…",
+   "ko": "나 자전거 안 탄 지 10년 됐어! 내 나이에…",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 10,
+   "rd": "자 나웅 안두 드 비씨끌레따 아 데즈 아누쉬! 네쉬따 이다드…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não há problema. Vou ao teu lado o tempo todo.",
+   "ko": "문제없어. 내가 내내 옆에서 같이 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 11,
+   "rd": "나웅 아 프루블레마. 보우 아우 떼우 라두 우 뗌뿌 또두."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ok, convenceste-me. Deseja-me boa sorte!",
+   "ko": "알았어, 넘어갔어. 행운을 빌어 줘!",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 12,
+   "rd": "오께이, 꼰벵쎄쉬뜨 므. 드제자 므 보아 쏘르뜨!"
+  }
+ ]
+}

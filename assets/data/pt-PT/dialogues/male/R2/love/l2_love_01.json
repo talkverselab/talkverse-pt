@@ -1,0 +1,141 @@
+{
+ "id": "l2_love_01",
+ "written_by": "cg",
+ "region": "R2",
+ "island": "love",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "title": "파티 다음 날, 내 재킷을 가져간 사람이 먼저 연락해 옴",
+ "emoji": "💘",
+ "scene": "파티 다음 날 아침 문자 — 사라진 재킷 이야기로 시작",
+ "speakers": {
+  "A": "{name}",
+  "B": "Inês"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Lembras-te de mim?",
+  "Se calhar",
+  "Combinado.",
+  "Para ser sincera",
+  "A sério?"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Olá! Sou a Inês, estive na festa ontem. Lembras-te de mim?",
+   "ko": "좋은 아침! 나 이네쉬야, 어제 파티에서. 나 기억나?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "올라! 쏘우 아 이네쉬, 이쉬띠브 나 페쉬따 온뗑. 렘브라쉬 뜨 드 밍?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Claro! Contaste-me aquela história do teu tio na varanda.",
+   "ko": "당연하지! 베란다에서 너희 삼촌 얘기 해 줬잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 2,
+   "rd": "끌라루! 꼰따쉬뜨 므 아껠라 이쉬또리아 두 떼우 띠우 나 바란다."
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim. Olha, acho que trouxe o teu casaco comigo.",
+   "ko": "그치. 있잖아, 내가 네 재킷 가져온 것 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 3,
+   "rd": "씽. 올랴, 아슈 끄 트로쓰 우 떼우 까자꾸 꾸미구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, então estava contigo! Procurei-o pelo mundo todo.",
+   "ko": "아, 너한테 있었구나! 온 세상을 다 뒤졌어.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 4,
+   "rd": "아, 엔따웅 이쉬따바 꼰띠구! 프루꾸레이 우 뻴루 문두 또두."
+  },
+  {
+   "speaker": "B",
+   "tl": "Desculpa. Se calhar posso devolver-to hoje à tarde?",
+   "ko": "미안. 오늘 오후에 돌려줘도 될까?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 5,
+   "rd": "드쉬꿀빠. 쓰 깔랴르 뽀쑤 드불베르 또 오즈 아 따르드?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tudo bem. Onde é que nos encontramos?",
+   "ko": "좋아. 어디서 만날까?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "뚜두 벵. 옹드 에 끄 누즈 엥꼰트라무쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "No café ao lado da faculdade, às cinco?",
+   "ko": "학교 앞 카페에서, 다섯 시?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "누 까페 아우 라두 다 파꿀다드, 아쉬 씽꾸?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Está combinado. Obrigado por me escreveres.",
+   "ko": "그래. 연락해 줘서 고마워.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 8,
+   "rd": "이쉬따 꽁비나두. 오브리가두 뽀르 므 이쉬크르베르쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Para ser sincera… não foi sem querer.",
+   "ko": "솔직히 말하면… 실수로 가져간 거 아니야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "빠라 쎄르 씽쎄라… 나웅 포이 쎙 끄레르."
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? Então até às cinco. Também tenho algo para te contar.",
+   "ko": "진짜? 그럼 다섯 시에 봐. 나도 할 말 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 10,
+   "rd": "아 쎄리우? 엔따웅 아떼 아쉬 씽꾸. 땀벵 뗑유 알구 빠라 뜨 꼰따르."
+  }
+ ]
+}

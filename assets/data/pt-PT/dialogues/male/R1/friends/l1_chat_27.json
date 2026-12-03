@@ -1,0 +1,121 @@
+{
+ "id": "l1_chat_27",
+ "written_by": "cg",
+ "region": "R1",
+ "island": "friends",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "title": "한밤중 기타 소리, 알고 보니 이웃이 만든 노래",
+ "emoji": "💬",
+ "scene": "문자 — 자정에 옆집에서 기타 소리가 계속 들림",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vasco"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Ainda estás a tocar?",
+  "Ouve-se muito?",
+  "Paro já.",
+  "na verdade",
+  "mais cedo"
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Olá, vizinho! Já é meia-noite. Ainda estás a tocar?",
+   "ko": "안녕, 이웃! 자정이야. 아직도 연주해?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 1,
+   "rd": "올라, 비징유! 자 에 메이아 노이뜨. 아인다 이쉬따즈 아 뚜까르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Desculpa! Ouve-se muito aí?",
+   "ko": "미안! 많이 들려?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 2,
+   "rd": "드쉬꿀빠! 오우브 쓰 무이뚜 아이?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Um pouco. Tenho aula amanhã às oito.",
+   "ko": "좀. 내일 여덟 시에 수업 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "웅 뽀우꾸. 뗑유 아울라 아망양 아즈 오이뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "É verdade. Paro já.",
+   "ko": "맞아. 지금 바로 그만할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "num": 4,
+   "rd": "에 브르다드. 빠루 자."
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigado. Na verdade, a música era bem bonita.",
+   "ko": "고마워. 사실 음악은 좋았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 5,
+   "rd": "오브리가두. 나 브르다드, 아 무지까 에라 벵 부니따."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? É que era uma canção nova minha.",
+   "ko": "진짜? 내가 새로 만든 노래였어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 6,
+   "rd": "아 쎄리우? 에 끄 에라 우마 깐싸웅 노바 밍야."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então toca amanhã outra vez. Mas mais cedo!",
+   "ko": "그럼 내일 또 쳐 줘. 대신 좀 일찍!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 7,
+   "rd": "엔따웅 또까 아망양 오우트라 베쉬. 마쉬 마이쉬 쎄두!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Combinado. Às sete, na varanda então?",
+   "ko": "좋아. 일곱 시, 베란다에서?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "꽁비나두. 아쉬 쎄뜨, 나 바란다 엔따웅?"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "l3_scene_18",
+ "written_by": "cg",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L3",
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "title": "집들이 초대인 줄 알았는데 이삿짐 나르기",
+ "emoji": "☕",
+ "scene": "동네 카페 앞에서 우연히 만난 친구 사이(반말)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Inês"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "",
+ "expressions": [
+  "Estás livre?",
+  "Já estou a perceber.",
+  "Que sorte a minha!",
+  "Por favor, por favor!",
+  "Prometido."
+ ],
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "{name}, no sábado vou ter uma festa em minha casa. Estás livre?",
+   "ko": "{name}, 토요일에 우리 집에서 파티해. 시간 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "{name}, 누 싸바두 보우 떼르 우마 페쉬따 앵 밍야 까자. 이쉬따쉬 리브르?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Sim! É a festa da casa nova?",
+   "ko": "돼! 집들이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 2,
+   "rd": "씽! 에 아 페쉬따 다 까자 노바?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É. Aparece às nove.",
+   "ko": "응. 아홉 시에 와.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "에. 아빠레쓰 아쉬 노브."
+  },
+  {
+   "speaker": "A",
+   "tl": "Às nove da noite? Eu levo uma sobremesa.",
+   "ko": "밤 아홉 시? 디저트 가져갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 4,
+   "rd": "아쉬 노브 다 노이뜨? 에우 레부 우마 쑤브르메자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Não, são nove da manhã. E traz roupa velha.",
+   "ko": "아니, 아침 아홉 시. 그리고 헌 옷 입고 와.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "나웅, 싸웅 노브 다 망양. 이 트라쉬 호우빠 벨랴."
+  },
+  {
+   "speaker": "A",
+   "tl": "Roupa velha? Que espécie de festa é essa?",
+   "ko": "헌 옷? 그게 무슨 파티야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "호우빠 벨랴? 끄 이쉬뻬씨으 드 페쉬따 에 에싸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Bem… ainda tenho trinta caixas para subir ao terceiro andar. Algumas pesam como pedras.",
+   "ko": "음… 아직 3층으로 옮길 상자가 서른 개 있어. 몇 개는 돌처럼 무거워.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 7,
+   "rd": "벵… 아인다 뗑유 트린따 까이샤쉬 빠라 쑤비르 아우 뜨르쎄이루 안다르. 알구마쉬 뻬자웅 꼬무 뻬드라쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Já estou a perceber. Isto não é uma festa, é uma mudança!",
+   "ko": "이제 알겠다. 파티가 아니라 이사구나!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 8,
+   "rd": "자 이쉬또우 아 쁘르쓰베르. 이쉬뚜 나웅 에 우마 페쉬따, 에 우마 무단싸!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É uma festa de caixas! No fim há pizza e sumos.",
+   "ko": "상자 있는 파티야! 끝나면 피자랑 주스도 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 9,
+   "rd": "에 우마 페쉬따 드 까이샤쉬! 누 핑 아 삐쉬자 이 쑤무쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "O prédio tem elevador, não tem?",
+   "ko": "건물에 엘리베이터는 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 10,
+   "rd": "우 프레디우 땡 엘르바도르, 나웅 땡?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tem... mas não funciona desde março.",
+   "ko": "있는데… 3월부터 고장이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 11,
+   "rd": "땡... 마쉬 나웅 풍씨오나 데쥬드 마르쑤."
+  },
+  {
+   "speaker": "A",
+   "tl": "Olha que sorte a minha!",
+   "ko": "운도 좋지, 나!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 12,
+   "rd": "올랴 끄 쏘르뜨 아 밍야!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Por favor, por favor! Tu és a minha melhor amiga!",
+   "ko": "제발, 제발! 넌 내 베프잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "num": 13,
+   "rd": "뽀르 파보르, 뽀르 파보르! 뚜 에즈 아 밍야 믈료르 아미가!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ok, eu vou. Mas quero duas fatias de pizza.",
+   "ko": "알았어, 갈게. 근데 피자 두 조각은 먹을 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 14,
+   "rd": "오께이, 에우 보우. 마쉬 께루 두아쉬 파띠아쉬 드 삐쉬자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Três! Está prometido.",
+   "ko": "세 조각! 약속해.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 15,
+   "rd": "트레쉬! 이쉬따 프루므띠두."
+  }
+ ]
+}
