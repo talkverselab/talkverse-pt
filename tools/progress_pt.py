@@ -285,6 +285,7 @@ page = f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {CSS}</head><body><main>
 <header><h1>포르투갈어 절벽구간과 진행률</h1>
+<p class="note" style="margin:10px 0"><b>{html.escape(_st["top_conv"])}</b><br><b>{html.escape(_st["top_build"])}</b></p>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 {now:%H:%M} 기준입니다. 절벽구간 다섯 단계(L0 1~{fmt(ENDS[1])}위 · {E4}위, 기본형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 유럽 포르투갈어 {len(eps)}편입니다.</p>
 <p class="note" style="margin-top:10px"><b>구간 확정(사용자 12-03)</b>: 위 {fmt(POP)}개를 모집단으로 · 베트남어 방식, L0 는 하나로 합침.</p></header>
 {app_sec}

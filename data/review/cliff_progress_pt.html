@@ -41,17 +41,18 @@ summary:focus-visible{outline:2px solid var(--c3);outline-offset:3px}
 .rd{font-size:12px;color:var(--mut)} .ko{font-size:12px;overflow-wrap:anywhere}
 svg{width:100%;height:auto;display:block}.g{stroke:var(--line);stroke-width:1}.cut{stroke:var(--fg);stroke-width:1;stroke-dasharray:3 3}.ax{fill:var(--mut);font-size:11px;font-family:var(--kr)}.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}.fig{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}.tiles li.x{opacity:.55;border-style:dashed}.tiles li.x .vi{text-decoration:line-through;text-decoration-thickness:1px}</style></head><body><main>
 <header><h1>포르투갈어 절벽구간과 진행률</h1>
-<p class="mut">2026년 12월 3일 18:54 기준입니다. 절벽구간 다섯 단계(L0 1~45위 · L1 ~260 · L2 ~454 · L3 ~863 · L4 ~2,063위, 기본형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 유럽 포르투갈어 65편입니다.</p>
+<p class="note" style="margin:10px 0"><b>회화: 다 씀 100편(L1 33 · L2 30 · L3 37) — 앱·서버에 넣음</b><br><b>빌드: 40 끝(Android, 새 회화 100편) — https://apps.talkverse.uk/KtegX/946</b></p>
+<p class="mut">2026년 12월 3일 20:14 기준입니다. 절벽구간 다섯 단계(L0 1~45위 · L1 ~260 · L2 ~454 · L3 ~863 · L4 ~2,063위, 기본형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. 회화는 유럽 포르투갈어 65편입니다.</p>
 <p class="note" style="margin-top:10px"><b>구간 확정(사용자 12-03)</b>: 위 2,500개를 모집단으로 · 베트남어 방식, L0 는 하나로 합침.</p></header>
 <section><h2>앱 현황</h2>
 <div class="tw"><table><thead><tr><th>항목</th><th style="text-align:left">지금</th></tr></thead><tbody>
-<tr><th>회화 — 앱에 든 것</th><td class="tx">옛 회화 65편 684턴(남·여판), L1~L4 로 나눔 · L0 문장 200개(17묶음)</td></tr>
-<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 100편 · 본문 확정 100편 1,170줄(모델 문장 그대로 558 · Claude 가 고침 207 · 밑글 405) · 바꿔쓰기는 89편에서 그만두고(사용자 12-03 밤) 남은 L3 11편은 밑글을 본문으로 확정 · 사용자 검토 전 · 앱에 아직 안 넣음</td></tr>
+<tr><th>회화 — 앱에 든 것</th><td class="tx">회화 165편 1,854턴(남·여판 — 옛 65 · 새 100), L1~L4 로 나눔 · L0 문장 200개(17묶음)</td></tr>
+<tr><th>회화 — 새로 쓴 것</th><td class="tx">밑글 100편 · 본문 확정 100편 1,170줄(모델 문장 그대로 558 · Claude 가 고침 207 · 밑글 405) · 바꿔쓰기는 89편에서 그만두고(사용자 12-03 밤) 남은 L3 11편은 밑글을 본문으로 확정 · 앱·서버에 넣음(12-03 밤)</td></tr>
 <tr><th>무료 범위</th><td class="tx">L0 전부 · L1 절반 · L2~L4 다섯 편씩 · 언어감각 S5 까지 — 잠금은 편을 여는 화면에서</td></tr>
-<tr><th>화면 목록</th><td class="tx">93개(무료 35 · 이용권 58) · 시험 화면은 과정 안 레벨 시험으로 따로 세지 않음</td></tr>
+<tr><th>화면 목록</th><td class="tx">193개(무료 58 · 이용권 135) · 시험 화면은 과정 안 레벨 시험으로 따로 세지 않음</td></tr>
 <tr><th>화면 언어</th><td class="tx">지금 한국어 1개 · 화면 문구 약 541개 · 21개 언어(영어·일본어·번체 중국어·스페인어 … 베트남어) 틀을 옮기는 중 — 끝난 언어 0, 뜻풀이 0(화면 문구 다음 영어부터)</td></tr>
-<tr><th>음성</th><td class="tx">녹음 있는 줄: 회화 676턴 · L0 200문장(남·여) / 기기 음성: 회화 8턴(학습자 이름 자리) · 낱말·여행 표현·언어감각 / 녹음 대기: 확정 줄 0 — 새 회화 1,170줄은 앱에 넣은 뒤</td></tr>
-<tr><th>마지막 빌드</th><td class="tx">Android 37 · 2026-12-02(학습자 이름 Alex·Stella). 정규과정 화면(12-03 커밋)은 맥 디스크 여유가 30GB 를 넘으면 Android·iOS 함께 빌드</td></tr>
+<tr><th>음성</th><td class="tx">녹음 있는 줄: 회화 676턴 · L0 200문장(남·여) / 기기 음성: 회화 1,178턴(학습자 이름 자리) · 낱말·여행 표현·언어감각 / 녹음 대기: 새 회화 1,170줄(음성 작업은 멈춤 중 — 그동안 기기 음성)</td></tr>
+<tr><th>마지막 빌드</th><td class="tx">Android 40 · 2026-12-03(새 회화 100편 · 정규과정 화면 · 화면 언어 20개). iOS 는 M6 디스크 여유 부족으로 아직</td></tr>
 </tbody></table></div>
 <h2 style="margin-top:22px">낱말 그림 — 절벽 단어 L0~L4</h2>
 <div class="tw"><table><thead><tr><th>구간</th><th>낱말</th><th>그림 있음</th><th>그림 없음</th></tr></thead><tbody><tr><th><span class="dot c0"></span>L0</th><td>45</td><td>37</td><td>8</td></tr><tr><th><span class="dot c2"></span>L1</th><td>215</td><td>184</td><td>31</td></tr><tr><th><span class="dot c3"></span>L2</th><td>194</td><td>156</td><td>38</td></tr><tr><th><span class="dot c5"></span>L3</th><td>409</td><td>322</td><td>87</td></tr><tr><th><span class="dot c6"></span>L4</th><td>1,200</td><td>741</td><td>459</td></tr></tbody></table></div>
