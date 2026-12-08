@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
@@ -134,10 +135,12 @@ class _IslandGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final svc = DialogueService.instance;
     final islands = DialogueService.islands.where((i) => svc.regions.any((r) => svc.list(region: r, island: i).isNotEmpty)).toList();
+    // 카드 높이 = 레벨 줄 수에 맞춤(새 회화로 섬마다 레벨 줄이 늘어 182 고정이면 넘쳤다, 12-08 화면 찍기에서 발견)
+    final maxRows = islands.fold<int>(0, (m, i) => math.max(m, svc.regions.where((r) => a.progress(island: i, region: r).$2 > 0).length));
     return GridView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 182),
+      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: math.max(182.0, 92.0 + 22.0 * maxRows)),
       itemCount: islands.length,
       itemBuilder: (context, i) {
         final isl = islands[i];
