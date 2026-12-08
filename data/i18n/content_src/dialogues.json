@@ -5962,7 +5962,7 @@
 },
 {
 "ko": "괜찮아요. 혼자 살아서 빵을 그렇게 많이 못 먹어요.",
-"pt": "Não faça mal. Vivo sozinho, não aguento comer tanto pão."
+"pt": "Não faz mal. Vivo sozinho, não aguento comer tanto pão."
 },
 {
 "ko": "그래도 여섯 개로는 절대 모자라요. 여기 빵은 금방 없어지거든요.",
@@ -6374,7 +6374,7 @@
 },
 {
 "ko": "괜찮아요! 봉사료는 포함 안 돼 있고, 팁은 현금으로도 받아요.",
-"pt": "Não faça mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro."
+"pt": "Não faz mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro."
 },
 {
 "ko": "옷 가게에 재킷을 바꾸러 갔다가 설득당해서 그냥 나옴"
@@ -10372,11 +10372,11 @@
 },
 {
 "ko": "오늘 정말 즐거웠어.",
-"pt": "Divertime bué hoje."
+"pt": "Diverti-me bué hoje."
 },
 {
 "ko": "diverti-me = 즐거웠어",
-"pt": "Divertime bué hoje."
+"pt": "Diverti-me bué hoje."
 },
 {
 "ko": "나도. 도시가 이렇게 조용한 건 처음이야.",
@@ -10774,10 +10774,6 @@
 "pt": "Obrigada... Espera. Estás animada? Tu és do outro clube!"
 },
 {
-"ko": "pesada = 무거운",
-"pt": "Isto está pesada."
-},
-{
 "ko": "sozinha = 혼자",
 "pt": "Olá! Estás sozinha aí?"
 },
@@ -10807,7 +10803,7 @@
 },
 {
 "ko": "primo = 사촌",
-"pt": "Era a minha primo."
+"pt": "Era o meu primo."
 },
 {
 "ko": "obrigada = 감사합니다",
