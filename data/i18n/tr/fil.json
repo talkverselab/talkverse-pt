@@ -868,7 +868,18 @@
   "금(요일)": "Biy",
   "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Lahat ng usapan maliban sa libre (kalahati ng L1 at tiglilima sa L2–L4 ay libre)",
   "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Gramatika mula sa ika-3 pattern · Language Sense mula sa ika-6 na paksa (S6)",
-  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Lahat ng usapan, gramatika mula sa ika-3 pattern, Language Sense mula sa ika-6 na paksa (S6)"
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Lahat ng usapan, gramatika mula sa ika-3 pattern, Language Sense mula sa ika-6 na paksa (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제부터": "Lahat ng usapan, gramatika mula sa ika-3 pattern, Language Sense mula sa ika-6 na paksa",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제부터": "Gramatika mula sa ika-3 pattern · Language Sense mula sa ika-6 na paksa",
+  "오늘도 시작해요": "Simulan natin muli ngayon",
+  "기본 문형": "Mga batayang pattern ng pangungusap",
+  "레벨별 회화": "Mga usapan ayon sa antas",
+  "뜻 보고 떠올리기": "Tingnan ang kahulugan, alalahanin ang pangungusap",
+  "낱말 뒤집어 보기": "Baligtarin ang mga word card",
+  "회화에서 표현 찾기": "Humanap ng ekspresyon sa mga usapan",
+  "자주 쓰는 문장": "Mga karaniwang pangungusap",
+  "짧은 채팅": "Maiikling chat",
+  "긴 채팅": "Mahahabang chat"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

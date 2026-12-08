@@ -205,7 +205,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            tr('한국 학습자, 오늘도 시작해요'),
+                            tr('오늘도 시작해요'),
                             style: TextStyle(
                               fontSize: 13,
                               color: AppColors.tintaLight,
@@ -366,7 +366,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'INICIANTE 1' : meta.level,
+              tr('회화'),
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,
@@ -419,10 +419,10 @@ class _MenuGrid extends StatelessWidget {
       (tr('정규과정'), [
         _MenuItem(label: tr('언어감각 익히기'), sub: tr('매일 읽으세요'), badge: '🧠', color: AppColors.beni,
           builder: (_) => const SenseCourseScreen()),
-        _MenuItem(label: tr('L0 · 화자들이 가장 많이 쓰는 문장'), sub: tr('200문장 · 상황 17묶음'), badge: 'L0', color: AppColors.beni,
+        _MenuItem(label: tr('자주 쓰는 문장'), sub: tr('200문장 · 상황 17묶음'), badge: 'L0', color: AppColors.beni,
           builder: (_) => const L0CourseScreen()),
         for (final lv in DialogueLevel.all)
-          _MenuItem(label: tr(lv.title), sub: tr(lv.sub), badge: lv.code, color: AppColors.beniLight,
+          _MenuItem(label: tr(const {'L1': '짧은 채팅', 'L2': '긴 채팅', 'L3': '장면 회화', 'L4': '주제별 회화'}[lv.code] ?? lv.sub), sub: '', badge: lv.code, color: AppColors.beniLight,
             builder: (_) => DialogueLevelScreen(level: lv)),
         _MenuItem(label: tr('절벽 단어 L0~L4'), sub: tr('L0~L4 · 2,063낱말'), badge: 'F', color: AppColors.lusa,
           builder: (_) => const WordFreqScreen()),
@@ -430,16 +430,16 @@ class _MenuGrid extends StatelessWidget {
       (tr('기초'), [
         _MenuItem(label: tr('글자와 발음'), sub: tr('글자 띠 · 입 모양 · 예시 낱말'), badge: 'Ãã', color: AppColors.er,
           builder: (_) => const PtLettersScreen()),
-        _MenuItem(label: tr('문법'), sub: 'Gramática', badge: 'G', color: AppColors.rojoDeep,
+        _MenuItem(label: tr('문법'), sub: tr('기본 문형'), badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
         // 동사 활용(verbs_core.json 0개)·성·수(준비 중) 는 내용이 찰 때까지 메뉴에서 숨김 — 통합 앱 심사(11-23)에 빈 화면이 보이지 않게(11-22)
       ]),
       (tr('회화'), [
-        _MenuItem(label: tr('회화'), sub: 'Conversa', badge: 'Ch', color: AppColors.beniLight,
+        _MenuItem(label: tr('회화'), sub: tr('레벨별 회화'), badge: 'Ch', color: AppColors.beniLight,
           builder: (_) => const DialogueHomeScreen()),
         _MenuItem(label: tr('문장 말하기'), sub: tr('한글 보고 포르투갈어로 · 10초/5초/2초'), badge: '🎙', color: AppColors.rojo,
           builder: (_) => const SpeakingPracticeScreen()),
-        _MenuItem(label: tr('문장 카드'), sub: 'Frases', badge: 'S', color: AppColors.tinta,
+        _MenuItem(label: tr('문장 카드'), sub: tr('뜻 보고 떠올리기'), badge: 'S', color: AppColors.tinta,
           builder: (_) => const SentenceFlashcardScreen()),
         // AI 회화 작성(맞춤 회화) — 일본어앱과 같은 화면, 작성기·결제 흐름이 켜질 때까지 숨김(CURRICULUM_SPEC §11, 켜는 것은 사용자 결정)
         if (kCustomScriptLive)
@@ -449,17 +449,17 @@ class _MenuGrid extends StatelessWidget {
       (tr('단어'), [
         _MenuItem(label: tr('단어 퀴즈'), sub: tr('3단계 · 4지선다 10문제'), badge: 'Q', color: AppColors.irregular,
           builder: (_) => const WordQuizHome()),
-        _MenuItem(label: tr('단어'), sub: 'Vocabulário', badge: 'W', color: AppColors.oliva,
+        _MenuItem(label: tr('단어'), sub: tr('주제별 단어'), badge: 'W', color: AppColors.oliva,
           builder: (_) => const TopicVocabScreen()),
-        _MenuItem(label: tr('표현'), sub: 'Expressão', badge: 'E', color: AppColors.rojoLight,
+        _MenuItem(label: tr('표현'), sub: tr('주제별 표현'), badge: 'E', color: AppColors.rojoLight,
           builder: (_) => TopicVocabScreen(
               title: tr('주제별 표현'),
               asset: 'assets/data/vocab/travel_expressions.json')),
-        _MenuItem(label: tr('단어 카드'), sub: 'Cartões', badge: 'R', color: AppColors.gualdaDeep,
+        _MenuItem(label: tr('단어 카드'), sub: tr('낱말 뒤집어 보기'), badge: 'R', color: AppColors.gualdaDeep,
           builder: (_) => const WordFlashcardScreen()),
       ]),
       (tr('참고'), [
-        _MenuItem(label: tr('청크 검색'), sub: 'Pesquisa', badge: '🔍', color: AppColors.gualdaDeep,
+        _MenuItem(label: tr('청크 검색'), sub: tr('회화에서 표현 찾기'), badge: '🔍', color: AppColors.gualdaDeep,
           builder: (_) => const ChunkSearchScreen()),
         _MenuItem(label: tr('부록'), sub: tr('키보드 연습 · 여행 포르투갈어'), badge: '📎', color: AppColors.tinta,
           builder: (_) => const AppendixScreen()),
@@ -551,14 +551,16 @@ class _MenuTile extends StatelessWidget {
                   ),
                 ),
               ),
-              const SizedBox(height: 2),
-              Text(
-                item.sub,
-                style: const TextStyle(fontSize: 10, color: AppColors.tintaLight),
-                textAlign: TextAlign.center,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-              ),
+              if (item.sub.isNotEmpty) ...[
+                const SizedBox(height: 2),
+                Text(
+                  item.sub,
+                  style: const TextStyle(fontSize: 10, color: AppColors.tintaLight),
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ],
             ],
           ),
         ),

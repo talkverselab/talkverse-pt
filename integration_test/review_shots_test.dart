@@ -82,6 +82,14 @@ void main() {
   Future<void> run(WidgetTester t, String lang) async {
     await UiLang.set(lang);
     final s = lang;
+    if (lang != 'ko') {
+      await step('home_fresh', () async {
+        // 화면 언어를 바꾼 직후의 홈 — 뜻풀이 묶음이 온 뒤 카드 제목이 다시 그려지는지
+        await home(t);
+        await wait(t, 6000);
+        await shot(t, '01b_home_after_pack_$s');
+      });
+    }
     await step('home', () async {
       await home(t);
       await shot(t, '01_home_$s');
@@ -129,8 +137,15 @@ void main() {
     await step('ep_old', () async {
       await episode(t, 3, 'r1_travel_a1');
       await shot(t, '12_episode_old_art_audio_$s');
-      await t.drag(find.byType(Scrollable).last, const Offset(0, -500));
-      await shot(t, '13_episode_old_scrolled_$s');
+      // 새 낱말 카드·문법 한 장을 건너뛰고 대사 화면까지
+      for (final k in ['word-intro-skip', 'grammar-next']) {
+        final f = find.byKey(ValueKey(k));
+        if (f.evaluate().isNotEmpty) {
+          await t.tap(f.first, warnIfMissed: false);
+          await wait(t, 1500);
+        }
+      }
+      await shot(t, '13_episode_old_lines_$s');
     });
     await step('ep_new', () async {
       await episode(t, 0, 'l1_chat_01');
@@ -145,8 +160,10 @@ void main() {
     await step('paywall', () async {
       await home(t); // 앱과 같이 아래에서 올라오는 시트로 연다(PaywallScreen.show)
       PaywallScreen.show(nav(t).context).ignore();
-      await wait(t, 2500);
-      await shot(t, '16_paywall_$s');
+      await wait(t, 1500);
+      await shot(t, '16_paywall_$s'); // 스토어에 연결하는 중 — 위에 혜택·무료 범위
+      await wait(t, 14000); // 불러오기 제한 12초 뒤 실패 안내
+      await shot(t, '16b_paywall_fail_$s');
     });
     await step('cliff', () async {
       await open(t, const WordFreqScreen());

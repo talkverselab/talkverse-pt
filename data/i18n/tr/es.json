@@ -868,7 +868,18 @@
   "금(요일)": "Vie",
   "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Todos los diálogos fuera de los gratuitos (la mitad de L1 y cinco de cada L2–L4 son gratis)",
   "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Gramática desde el patrón 3 · Sentido del idioma desde el tema 6 (S6)",
-  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Todos los diálogos, gramática desde el patrón 3, sentido del idioma desde el tema 6 (S6)"
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Todos los diálogos, gramática desde el patrón 3, sentido del idioma desde el tema 6 (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제부터": "Todos los diálogos, gramática desde el patrón 3, sentido del idioma desde el tema 6",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제부터": "Gramática desde el patrón 3 · Sentido del idioma desde el tema 6",
+  "오늘도 시작해요": "Empezamos de nuevo hoy",
+  "기본 문형": "Estructuras básicas",
+  "레벨별 회화": "Diálogos por nivel",
+  "뜻 보고 떠올리기": "Ver el significado y recordar la frase",
+  "낱말 뒤집어 보기": "Dar la vuelta a las tarjetas",
+  "회화에서 표현 찾기": "Buscar expresiones en los diálogos",
+  "자주 쓰는 문장": "Frases frecuentes",
+  "짧은 채팅": "Chats cortos",
+  "긴 채팅": "Chats largos"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

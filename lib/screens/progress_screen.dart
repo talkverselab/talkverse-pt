@@ -52,7 +52,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text(tr('진행 · Progresso')),
+        title: Text(tr('진행')),
         actions: [
           IconButton(icon: const Icon(Icons.refresh), onPressed: _load),
         ],

@@ -48,7 +48,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
         (true, _) => tr('종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안)'),
       };
 
-  String _terms(Plan p) => p.lifetime ? tr('한 번 결제 · 자동 갱신 없음') : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : trf('{0}개월', [p.months])]);
+  String _terms(Plan p) => p.lifetime ? tr('한 번 결제 · 자동 갱신 없음') : trf('{0}마다 자동 갱신 · 언제든 해지', [tr(p.months == 1 ? '1개월' : p.months == 3 ? '3개월' : '1년')]);
 
   @override
   Widget build(BuildContext context) => ValueListenableBuilder<String?>(
@@ -72,14 +72,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text(tr('포르투갈어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
-                    Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
-                    const SizedBox(height: 10),
-                    // 혜택 = PAYWALL_SPEC §2 유료 목록(맞춤 회화는 켜졌을 때만)
-                    _row(Icons.check_circle, tr('무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)')),
-                    _row(Icons.check_circle, tr('문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터')),
-                    if (kCustomScriptLive) _row(Icons.check_circle, tr('AI 맞춤 회화 만들기')),
-                    _row(Icons.check_circle, tr('로그인하면 다른 기기에서도')),
+                    ..._head(),
                     const SizedBox(height: 10),
                     Text(tr('포르투갈어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),
@@ -141,12 +134,26 @@ class _PaywallScreenState extends State<PaywallScreen> {
         },
       );
 
+  /// 창 머리 — 이름·제목·혜택(무료 범위 포함). 상품을 못 불러와도 늘 보인다.
+  List<Widget> _head() => [
+        Text(tr('포르투갈어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
+        Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
+        const SizedBox(height: 10),
+        // 혜택 = PAYWALL_SPEC §2 유료 목록(맞춤 회화는 켜졌을 때만)
+        _row(Icons.check_circle, tr('무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)')),
+        _row(Icons.check_circle, tr('문법 3번째 문형부터 · 언어감각 6번째 주제부터')),
+        if (kCustomScriptLive) _row(Icons.check_circle, tr('AI 맞춤 회화 만들기')),
+        _row(Icons.check_circle, tr('로그인하면 다른 기기에서도')),
+      ];
+
   /// 상품을 불러오는 중·실패 — 끝없이 돌지 않게(불러오기는 12초 제한) 실패면 「잠시 뒤 다시 시도」와 닫기.
   Widget _storeState(BuildContext c, String ps) => SafeArea(
         top: false,
-        child: Padding(
-          padding: EdgeInsets.fromLTRB(24, 8, 24, 24 + bottomInset(c)),
+        child: SingleChildScrollView(
+          padding: EdgeInsets.fromLTRB(24, 0, 24, 24 + bottomInset(c)),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Align(alignment: Alignment.centerLeft, child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: _head())),
+            const SizedBox(height: 12),
             if (ps == 'loading') ...[
               const Padding(padding: EdgeInsets.all(16), child: CircularProgressIndicator()),
               Text(tr('스토어에 연결하는 중…'), style: const TextStyle(color: AppColors.tintaLight)),

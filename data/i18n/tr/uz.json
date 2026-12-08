@@ -868,7 +868,18 @@
   "금(요일)": "Ju",
   "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Bepullardan tashqari barcha suhbatlar (L1 ning yarmi va L2–L4 ning har biridan beshtasi bepul)",
   "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Grammatika 3-qolipdan · Til hissi 6-mavzudan (S6)",
-  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Barcha suhbatlar, grammatika 3-qolipdan, til hissi 6-mavzudan (S6)"
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Barcha suhbatlar, grammatika 3-qolipdan, til hissi 6-mavzudan (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제부터": "Barcha suhbatlar, grammatika 3-qolipdan, til hissi 6-mavzudan",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제부터": "Grammatika 3-qolipdan · Til hissi 6-mavzudan",
+  "오늘도 시작해요": "Bugun ham boshlaymiz",
+  "기본 문형": "Asosiy gap qoliplari",
+  "레벨별 회화": "Darajalar bo‘yicha suhbat",
+  "뜻 보고 떠올리기": "Ma’nosini ko‘ring, gapni eslang",
+  "낱말 뒤집어 보기": "So‘z kartalarini aylantiring",
+  "회화에서 표현 찾기": "Suhbatlardan ibora izlang",
+  "자주 쓰는 문장": "Tez-tez ishlatiladigan gaplar",
+  "짧은 채팅": "Qisqa chatlar",
+  "긴 채팅": "Uzun chatlar"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

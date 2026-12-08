@@ -868,7 +868,18 @@
   "금(요일)": "Jum",
   "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Semua percakapan di luar yang gratis (separuh L1 dan masing-masing lima di L2–L4 gratis)",
   "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Tata bahasa mulai pola ke-3 · Rasa bahasa mulai topik ke-6 (S6)",
-  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Semua percakapan, tata bahasa mulai pola ke-3, rasa bahasa mulai topik ke-6 (S6)"
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Semua percakapan, tata bahasa mulai pola ke-3, rasa bahasa mulai topik ke-6 (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제부터": "Semua percakapan, tata bahasa mulai pola ke-3, rasa bahasa mulai topik ke-6",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제부터": "Tata bahasa mulai pola ke-3 · Rasa bahasa mulai topik ke-6",
+  "오늘도 시작해요": "Ayo mulai lagi hari ini",
+  "기본 문형": "Pola kalimat dasar",
+  "레벨별 회화": "Dialog menurut level",
+  "뜻 보고 떠올리기": "Lihat arti, ingat kalimatnya",
+  "낱말 뒤집어 보기": "Balik kartu kata",
+  "회화에서 표현 찾기": "Cari ungkapan dalam dialog",
+  "자주 쓰는 문장": "Kalimat yang sering dipakai",
+  "짧은 채팅": "Obrolan singkat",
+  "긴 채팅": "Obrolan panjang"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

@@ -868,7 +868,18 @@
   "금(요일)": "Fri",
   "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Every dialogue beyond the free ones (half of L1 and five each in L2–L4 are free)",
   "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Grammar from pattern 3 · Language Sense from topic 6 (S6)",
-  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "All dialogues, grammar from pattern 3, Language Sense from topic 6 (S6)"
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "All dialogues, grammar from pattern 3, Language Sense from topic 6 (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제부터": "All dialogues, grammar from pattern 3, Language Sense from topic 6",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제부터": "Grammar from pattern 3 · Language Sense from topic 6",
+  "오늘도 시작해요": "Let's start again today",
+  "기본 문형": "Basic sentence patterns",
+  "레벨별 회화": "Dialogues by level",
+  "뜻 보고 떠올리기": "See the meaning, recall the sentence",
+  "낱말 뒤집어 보기": "Flip the word cards",
+  "회화에서 표현 찾기": "Find expressions in dialogues",
+  "자주 쓰는 문장": "Common sentences",
+  "짧은 채팅": "Short chats",
+  "긴 채팅": "Long chats"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

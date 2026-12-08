@@ -868,7 +868,18 @@
   "금(요일)": "T6",
   "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Tất cả hội thoại ngoài phần miễn phí (một nửa L1 và mỗi cấp L2–L4 năm bài miễn phí)",
   "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Ngữ pháp từ mẫu câu thứ 3 · Cảm nhận ngôn ngữ từ chủ đề 6 (S6)",
-  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Tất cả hội thoại, ngữ pháp từ mẫu câu thứ 3, cảm nhận ngôn ngữ từ chủ đề 6 (S6)"
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Tất cả hội thoại, ngữ pháp từ mẫu câu thứ 3, cảm nhận ngôn ngữ từ chủ đề 6 (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제부터": "Tất cả hội thoại, ngữ pháp từ mẫu câu thứ 3, cảm nhận ngôn ngữ từ chủ đề 6",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제부터": "Ngữ pháp từ mẫu câu thứ 3 · Cảm nhận ngôn ngữ từ chủ đề 6",
+  "오늘도 시작해요": "Hôm nay bắt đầu nhé",
+  "기본 문형": "Mẫu câu cơ bản",
+  "레벨별 회화": "Hội thoại theo cấp độ",
+  "뜻 보고 떠올리기": "Xem nghĩa, nhớ lại câu",
+  "낱말 뒤집어 보기": "Lật thẻ từ",
+  "회화에서 표현 찾기": "Tìm cách nói trong hội thoại",
+  "자주 쓰는 문장": "Câu hay dùng",
+  "짧은 채팅": "Chat ngắn",
+  "긴 채팅": "Chat dài"
  },
  "t": {
   "Achievement: load 실패 {0}": "",
