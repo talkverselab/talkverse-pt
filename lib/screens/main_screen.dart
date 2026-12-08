@@ -364,7 +364,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.level} · ${meta.title}',
+              '${meta.level} · ${tr(meta.title)}',
               style: const TextStyle(
                 color: AppColors.cal,
                 fontSize: 19,

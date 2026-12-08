@@ -159,7 +159,8 @@ class _IslandGrid extends StatelessWidget {
           rows.add(Padding(
             padding: const EdgeInsets.only(bottom: 6),
             child: Row(children: [
-              SizedBox(width: 38, child: Text(tr(DialogueService.levelKo[r] ?? r), style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: AppColors.muted))),
+              // 좁은 칸이라 단계 이름의 앞머리(「L3」「입문」)만 한 줄로 — 긴 이름이 세 줄로 접혀 카드가 넘쳤다(12-08)
+              SizedBox(width: 38, child: Text(tr(DialogueService.levelKo[r] ?? r).split(' · ').first, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: AppColors.muted))),
               Expanded(
                 child: Stack(children: [
                   Container(height: 7, decoration: BoxDecoration(color: AppColors.line, borderRadius: BorderRadius.circular(4))),
