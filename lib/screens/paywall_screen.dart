@@ -161,8 +161,26 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 Expanded(child: FilledButton(onPressed: Purchase.loadProducts, child: Text(tr('다시 시도')))),
               ]),
               const SizedBox(height: 6),
-              TextButton(onPressed: () => Purchase.restore(), child: Text(tr('이전 구매 복원'))),
             ],
+            // 스토어에서 상품을 못 불러와도(연결 중 포함) 복원·해지 경로·결제 안내·약관은 늘 보인다(uk 12-08, 애플 3.1.2)
+            const SizedBox(height: 10),
+            OutlinedButton(
+              style: OutlinedButton.styleFrom(shape: const StadiumBorder(), side: const BorderSide(color: _line), minimumSize: const Size.fromHeight(44)),
+              onPressed: () => Purchase.restore(),
+              child: Text(tr('이전 구매 복원'), style: const TextStyle(color: AppColors.tinta, fontWeight: FontWeight.w700)),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              '${isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.')} ${Usage.storeRefundLine}',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
+            ),
             const LegalLinks(),
           ]),
         ),

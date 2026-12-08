@@ -233,7 +233,7 @@ class _TravelCard extends StatelessWidget {
               Text(w.tl, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.2)),
               if (w.rd.isNotEmpty) KoReadingText(w.rd, textAlign: TextAlign.center, maxLines: 1, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
-              Text(w.ko, textAlign: TextAlign.center, maxLines: 1, overflow: TextOverflow.ellipsis,
+              Text(trWord(w.ko), textAlign: TextAlign.center, maxLines: 1, overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontSize: 12.5, color: AppColors.beni, fontWeight: FontWeight.w700)),
             ]),
           ),
@@ -322,7 +322,7 @@ class _TravelFlashcardScreenState extends State<TravelFlashcardScreen> {
               child: Column(mainAxisSize: MainAxisSize.min, children: [
                 SizedBox(width: 160, height: 160, child: TravelPicture(w, emojiSize: 84)),
                 const SizedBox(height: 14),
-                Text(w.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                Text(trWord(w.ko), textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 const SizedBox(height: 14),
                 if (_open) ...[
                   Text(w.tl, key: const ValueKey('travel-answer'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: AppColors.beni)),

@@ -189,7 +189,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
                   child: Column(children: [
-                    Text('${w.tl}  ${w.ko}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                    Text('${w.tl}  ${trWord(w.ko)}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                     if (w.rd.isNotEmpty) KoReadingText('[${w.rd}]', textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
                   ]),
                 ),
@@ -225,7 +225,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         Text(q.reverse ? tr('포르투갈어로 맞는 것을 고르세요.') : tr('뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
         if (_picked != null) ...[
           const SizedBox(height: 4),
-          Text('${w.tl} · ${w.ko}', style: const TextStyle(fontSize: 13, color: AppColors.beni, fontWeight: FontWeight.w700)),
+          Text('${w.tl} · ${trWord(w.ko)}', style: const TextStyle(fontSize: 13, color: AppColors.beni, fontWeight: FontWeight.w700)),
           if (w.rd.isNotEmpty) KoReadingText('[${w.rd}]', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
         ],
         const SizedBox(height: 14),

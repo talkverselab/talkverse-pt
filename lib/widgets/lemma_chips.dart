@@ -60,7 +60,7 @@ Future<void> showWordSheet(BuildContext context, WordEntry e) => showModalBottom
           ]),
           if (e.rd.isNotEmpty) Text(e.rd, style: const TextStyle(fontSize: 14, color: AppColors.muted)),
           const SizedBox(height: 8),
-          Text(e.ko, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+          Text(trWord(e.ko), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.sumi)),
           if (e.rank != null) Padding(padding: const EdgeInsets.only(top: 6), child: Text(trf('빈도 {0}위', [e.rank]), style: const TextStyle(fontSize: 11, color: AppColors.muted))),
         ]),
       ),

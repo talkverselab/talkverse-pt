@@ -374,7 +374,7 @@ class _PtLettersScreenState extends State<PtLettersScreen> {
             Text(w.rd, style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: AppColors.beni)),
             ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 120),
-              child: Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
+              child: Text(trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
             ),
           ]),
         ),

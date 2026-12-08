@@ -180,7 +180,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
                   children: [
                     if (w.ic.isNotEmpty) Text(w.ic, style: const TextStyle(fontSize: 64)),
                     const SizedBox(height: 12),
-                    Text(w.ko,
+                    Text(trWord(w.ko),
                         textAlign: TextAlign.center,
                         style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: AppColors.tinta)),
                     const SizedBox(height: 20),

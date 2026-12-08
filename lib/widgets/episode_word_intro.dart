@@ -185,7 +185,7 @@ class _WordCard extends StatelessWidget {
                     child: Text(trf('회화에서는 {0}', [seen]), style: const TextStyle(color: AppColors.muted, fontSize: 13)),
                   ),
                 const SizedBox(height: 12),
-                Text(w.ko, textAlign: TextAlign.center, style: const TextStyle(color: AppColors.sumiLight, fontSize: 18, fontWeight: FontWeight.w700, height: 1.35)),
+                Text(trWord(w.ko), textAlign: TextAlign.center, style: const TextStyle(color: AppColors.sumiLight, fontSize: 18, fontWeight: FontWeight.w700, height: 1.35)),
                 if (w.rank != null) Padding(padding: const EdgeInsets.only(top: 6), child: Text(trf('빈도 {0}위', [w.rank]), style: const TextStyle(fontSize: 11, color: AppColors.muted))),
                 const SizedBox(height: 14),
                 Row(mainAxisSize: MainAxisSize.min, children: [

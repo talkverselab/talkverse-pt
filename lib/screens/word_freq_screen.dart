@@ -436,7 +436,7 @@ class _WordTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final x = w.excluded;
-    final gloss = x == null ? w.ko : '${tr('제외')} · ${tr(x)}';
+    final gloss = x == null ? trWord(w.ko) : '${tr('제외')} · ${tr(x)}';
     return InkWell(
       onTap: () => TtsService.instance.speak(w.word),
       child: Container(

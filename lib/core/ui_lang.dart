@@ -52,7 +52,9 @@ class UiLang {
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
   static final Map<String, String> _memo = {};
+  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「보통」= Normal / usually)
   static final _hangul = RegExp('[가-힣]');
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
 
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
 
@@ -98,9 +100,11 @@ class UiLang {
     _memo.clear();
     _s = const {};
     _t = const [];
+    _c = const {};
     if (code == 'ko') return;
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
+    final c = <String, String>{};
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
     final texts = <String>[];
     try {
@@ -115,6 +119,9 @@ class UiLang {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) s[k] = v;
+        });
+        (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+          if (v is String && v.isNotEmpty) c[k] = v;
         });
         for (final e in (j['t'] as List? ?? const [])) {
           final ko = e[0] as String, tr = e[1] as String;
@@ -133,6 +140,7 @@ class UiLang {
     }
     _s = s;
     _t = t;
+    _c = c;
     if (fetch) _fetchContent(code).ignore();
   }
 
@@ -159,6 +167,9 @@ class UiLang {
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다(「나」= I, 화면 문구는 Me).
+  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
+
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
     if (code == 'ko' || ko.isEmpty || !_hangul.hasMatch(ko)) return ko;
@@ -177,6 +188,14 @@ class UiLang {
         if (mm == null) continue;
         out = tpl.replaceAllMapped(RegExp('\u0001(\\d+)\u0002'), (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
         break;
+      }
+      // 「💡 pesado = 무거운」「☕ 카페에서」처럼 앞에 그림 글자·기호가 붙은 내용 — 앞을 떼고 뒤만 옮긴다
+      if (identical(out, ko)) {
+        final pm = _lead.firstMatch(trimmed);
+        if (pm != null) {
+          final rest = tr(pm[2]!);
+          if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+        }
       }
     }
     if (_memo.length > 4000) _memo.clear();

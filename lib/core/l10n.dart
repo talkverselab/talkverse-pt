@@ -11,6 +11,9 @@ export 'ui_lang.dart';
 /// UI 문구 — 고른 화면 언어로. 묶음에 없으면 한국어 그대로.
 String tr(String ko) => UiLang.tr(ko);
 
+/// 낱말 뜻 — 화면 문구와 한국어가 같아도 학습 자료 쪽 번역을 쓴다(「나」= I · 「보통」= usually).
+String trWord(String ko) => UiLang.trWord(ko);
+
 /// 보간 문구 — 템플릿의 `{0}`, `{1}`… 자리에 값을 채운다.
 /// 예) trf('{0}단계 · 문장당 {1}초', [stage, sec])
 String trf(String template, List<Object?> args) {
