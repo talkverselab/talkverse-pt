@@ -2,7 +2,7 @@
 "files": {
 "cliff/domains_pt.json": "f6c39e200e48",
 "cliff/levels_pt.json": "0ea9e2021fec",
-"cliff/words_pt.json": "8a8766980a36",
+"cliff/words_pt.json": "bc5bf26a49a2",
 "grammar/lesson1.json": "68a4d0f2c943",
 "grammar/lesson10.json": "b57ac59ef0ac",
 "grammar/lesson11.json": "2144f70afb5e",
@@ -45,5 +45,5 @@
 "sentences/l0_sentences_pt.json": "4fabe4d386df",
 "wordsets/travel_pt.json": "f6132ab180f1"
 },
-"rev": 15
+"rev": 16
 }

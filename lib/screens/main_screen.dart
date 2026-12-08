@@ -298,7 +298,19 @@ class _TodayMissionState extends State<_TodayMission> {
   @override
   void initState() {
     super.initState();
+    UiLang.packRev.addListener(_onPack);
     _load();
+  }
+
+  // 화면 언어를 바꾼 직후에는 뜻풀이 묶음이 아직 안 와서 편 제목이 한국어로 그려진다 — 오면 다시 그린다.
+  void _onPack() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    UiLang.packRev.removeListener(_onPack);
+    super.dispose();
   }
 
   Future<void> _load() async {

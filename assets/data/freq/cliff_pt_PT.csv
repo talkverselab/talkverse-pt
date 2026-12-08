@@ -1,10 +1,10 @@
 rank,word,cum_pct,region,ko
-1,o,9.72,R1,그
+1,o,9.72,R1,그 (정관사 · 남성)
 2,de,13.83,R1,~의
 3,que,17.51,R1,~인 것
 4,ser,21.03,R1,~이다
 5,não,23.89,R1,아니다
-6,a,25.97,R1,그
+6,a,25.97,R1,그 (정관사 · 여성)
 7,eu,28.03,R1,나
 8,e,30.05,R1,그리고
 9,um,31.92,R1,하나의
@@ -14,7 +14,7 @@ rank,word,cum_pct,region,ko
 13,ter,37.21,R1,가지다
 14,para,38.27,R1,~을 위해
 15,ir,39.16,R1,가다
-16,ele,39.98,R1,그
+16,ele,39.98,R1,그 (남자)
 17,meu,40.74,R1,나의
 18,por,41.48,R1,~에 의해
 19,com,42.22,R1,~와 함께
@@ -95,7 +95,7 @@ rank,word,cum_pct,region,ko
 94,cá,61.54,R3,여기
 95,aquele,61.67,R3,저
 96,pensar,61.78,R3,생각하다
-97,achar,61.90,R3,찾다
+97,achar,61.90,R3,찾다 · 생각하다
 98,dever,62.02,R3,"~해야 하다, 의무"
 99,quê,62.13,R3,무엇
 100,chegar,62.25,R3,도착하다
@@ -157,7 +157,7 @@ rank,word,cum_pct,region,ko
 156,talvez,66.88,R3,아마
 157,vais,66.94,R3,(너) 간다 · ir
 158,sabe,67.00,R3,안다
-159,encontrar,67.06,R3,찾다
+159,encontrar,67.06,R3,찾다 · 만나다
 160,boa,67.12,R3,좋은
 161,viver,67.19,R3,살다
 162,antes,67.25,R3,전에
@@ -221,7 +221,7 @@ rank,word,cum_pct,region,ko
 220,deixa,70.17,R4,내버려 두다
 221,problema,70.21,R4,문제
 222,cabeça,70.26,R4,머리
-223,razão,70.30,R4,이유
+223,razão,70.30,R4,이유 · 까닭
 225,sério,70.39,R4,진지한
 226,trabalhar,70.43,R4,일하다
 227,vós,70.47,R4,너희
@@ -275,7 +275,7 @@ rank,word,cum_pct,region,ko
 275,ê,72.29,R4,"어이, 에"
 276,tratar,72.33,R4,다루다
 277,ar,72.36,R4,공기
-278,mês,72.40,R4,달
+278,mês,72.40,R4,달 (한 달)
 279,pôr,72.43,R4,놓다
 280,cima,72.46,R4,위
 281,mudar,72.50,R4,바꾸다
@@ -299,14 +299,14 @@ rank,word,cum_pct,region,ko
 299,rei,73.09,R4,왕
 300,pedro,73.12,R4,(이름) 페드루
 301,vejo,73.15,R4,본다
-302,tocar,73.18,R4,연주하다
-303,rua,73.21,R4,거리
+302,tocar,73.18,R4,만지다 · 연주하다
+303,rua,73.21,R4,거리 · 길
 304,polícia,73.24,R4,경찰
 305,amar,73.27,R4,사랑하다
 306,meio,73.30,R4,가운데
 307,maneira,73.34,R4,방식
 308,faltar,73.37,R4,"부족하다, 결석하다"
-309,buscar,73.40,R4,찾다
+309,buscar,73.40,R4,찾아보다 · 가져오다
 311,feliz,73.46,R4,행복한
 312,abrir,73.49,R4,열다
 313,rosa,73.52,R4,장미
@@ -341,7 +341,7 @@ rank,word,cum_pct,region,ko
 342,apanhar,74.35,R4,"잡다, 타다"
 343,ganhar,74.38,R4,이기다
 344,segundo,74.40,R4,두 번째
-345,perguntar,74.43,R4,묻다
+345,perguntar,74.43,R4,물어보다
 346,obrigar,74.46,R4,강요하다
 347,sonho,74.48,R4,꿈
 348,vontade,74.51,R4,의지
@@ -455,7 +455,7 @@ rank,word,cum_pct,region,ko
 457,senão,76.96,R4,그렇지 않으면
 458,nisso,76.98,R4,그것에
 459,sítio,77.00,R4,장소
-460,procurar,77.02,R4,찾다
+460,procurar,77.02,R4,찾아보다
 462,ao,77.06,R4,~에게
 463,ordem,77.08,R4,질서
 464,sol,77.09,R4,태양
@@ -562,7 +562,7 @@ rank,word,cum_pct,region,ko
 566,verdadeiro,78.78,R4,진짜의
 567,estavas,78.80,R4,(너) ~있었다 · estar
 568,trás,78.81,R4,뒤
-569,lua,78.83,R4,달
+569,lua,78.83,R4,달 (하늘의 달)
 570,igreja,78.84,R4,교회
 571,flor,78.86,R4,꽃
 572,atenção,78.87,R4,주의
@@ -606,11 +606,11 @@ rank,word,cum_pct,region,ko
 610,do,79.40,R4,~의
 611,querida,79.42,R4,사랑하는
 612,daniel,79.43,R4,(이름) 다니엘
-613,cavalo,79.45,R4,말
+613,cavalo,79.45,R4,말 (동물)
 614,memória,79.46,R4,기억
 615,jesus,79.47,R4,예수
 616,pilar,79.49,R4,기둥
-617,barco,79.50,R4,배
+617,barco,79.50,R4,배 (작은 배)
 618,impossível,79.51,R4,불가능한
 619,subir,79.53,R4,올라가다
 620,há-de,79.54,R4,~할 것이다 · haver de
@@ -627,7 +627,7 @@ rank,word,cum_pct,region,ko
 632,demais,79.70,R4,너무
 634,toda,79.72,R4,모든
 635,demasiado,79.74,R4,"너무, 지나치게"
-636,os,79.75,R4,그들
+636,os,79.75,R4,그 (정관사 · 남성 복수)
 637,procura,79.76,R4,찾다
 638,alegria,79.78,R4,기쁨
 639,pedra,79.79,R4,돌
@@ -671,7 +671,7 @@ rank,word,cum_pct,region,ko
 678,dançar,80.28,R5,춤추다
 680,vão,80.31,R5,간다
 681,língua,80.32,R5,언어
-682,levantar,80.33,R5,일으키다
+682,levantar,80.33,R5,들어 올리다 · 일으키다
 683,brasil,80.34,R5,브라질
 684,sala,80.35,R5,방
 685,cor,80.37,R5,색
@@ -782,7 +782,7 @@ rank,word,cum_pct,region,ko
 792,confiar,81.56,R5,"믿다, 신뢰하다"
 793,príncipe,81.57,R5,왕자
 794,natural,81.58,R5,자연스러운
-795,perna,81.59,R5,다리
+795,perna,81.59,R5,다리 (몸)
 796,eh,81.60,R5,"어, 에이"
 797,capitão,81.61,R5,대위
 799,casamento,81.63,R5,결혼식
@@ -793,9 +793,9 @@ rank,word,cum_pct,region,ko
 805,resposta,81.69,R5,대답
 806,local,81.70,R5,장소
 807,zé,81.71,R5,(이름) 제
-808,espécie,81.72,R5,종
+808,espécie,81.72,R5,종 · 종류
 809,atirar,81.73,R5,"던지다, 쏘다"
-810,fala,81.74,R5,말
+810,fala,81.74,R5,말 · 말씨
 811,breve,81.75,R5,짧은
 812,dou,81.76,R5,준다
 813,cheguei,81.77,R5,도착했다
@@ -873,7 +873,7 @@ rank,word,cum_pct,region,ko
 885,enorme,82.45,R5,거대한
 886,após,82.46,R5,~후에
 887,bairro,82.47,R5,동네
-888,doença,82.47,R5,병
+888,doença,82.47,R5,병 · 질병
 889,avisar,82.48,R5,"알리다, 경고하다"
 890,condição,82.49,R5,조건
 891,casaco,82.50,R5,"외투, 재킷"
@@ -1129,13 +1129,13 @@ rank,word,cum_pct,region,ko
 1150,feio,84.48,R5,못생긴
 1151,achas,84.48,R5,(너) 생각한다 · achar
 1152,início,84.49,R5,시작
-1153,dente,84.50,R5,이
+1153,dente,84.50,R5,이 (치아)
 1154,despedir,84.50,R5,해고하다
 1155,loucura,84.51,R5,광기
-1156,remédio,84.52,R5,약
-1157,consciência,84.52,R5,의식
+1156,remédio,84.52,R5,약 (먹는)
+1157,consciência,84.52,R5,의식 · 양심
 1158,cuidar,84.53,R5,돌보다
-1159,garrafa,84.53,R5,병
+1159,garrafa,84.53,R5,병 (유리병)
 1160,jeito,84.54,R5,방식
 1161,popular,84.55,R5,인기 있는
 1162,pesar,84.55,R5,무게를 재다
@@ -1380,7 +1380,7 @@ rank,word,cum_pct,region,ko
 1413,saí,86.04,R5,(나) 나갔다 · sair
 1414,telmo,86.04,R5,(이름) 텔무
 1415,montanha,86.05,R5,산
-1416,ponte,86.05,R5,다리
+1416,ponte,86.05,R5,다리 (건너는)
 1417,diogo,86.06,R5,(이름) 디오구
 1418,falaste,86.06,R5,(너) 말했다 · falar
 1419,venham,86.07,R5,오세요(여러분) · vir
@@ -1402,7 +1402,7 @@ rank,word,cum_pct,region,ko
 1438,samuel,86.17,R5,(이름) 사무엘
 1440,façam,86.18,R5,하세요
 1441,alexandre,86.19,R5,(이름) 알렉산드르
-1442,cerca,86.19,R5,약
+1442,cerca,86.19,R5,약 · 대략
 1443,vazio,86.20,R5,"빈, 공허"
 1444,tropa,86.20,R5,군대
 1445,perdoar,86.21,R5,용서하다
@@ -1495,13 +1495,13 @@ rank,word,cum_pct,region,ko
 1538,palma,86.67,R5,손바닥
 1539,libertar,86.67,R5,해방하다
 1540,perdoe,86.68,R5,용서하세요 · perdoar
-1541,barriga,86.68,R5,배
+1541,barriga,86.68,R5,배 (몸)
 1542,mala,86.69,R5,가방
 1543,pato,86.69,R5,오리
 1544,busca,86.70,R5,검색
 1545,queixa,86.70,R5,불평
 1546,arrancar,86.71,R5,뽑다
-1547,enterrar,86.71,R5,묻다
+1547,enterrar,86.71,R5,(땅에) 묻다
 1548,mataste,86.72,R5,(너) 죽였다 · matar
 1549,chato,86.72,R5,지루한
 1550,guitarra,86.73,R5,기타
@@ -1510,7 +1510,7 @@ rank,word,cum_pct,region,ko
 1553,queijo,86.74,R5,치즈
 1554,vens,86.74,R5,(너) 온다 · vir
 1555,nobre,86.75,R5,귀족의
-1556,revelar,86.75,R5,밝히다
+1556,revelar,86.75,R5,밝히다 · 드러내다
 1557,escolha,86.76,R5,선택
 1558,moeda,86.76,R5,동전
 1559,voo,86.77,R5,비행
@@ -1642,7 +1642,7 @@ rank,word,cum_pct,region,ko
 1694,pus,87.37,R5,고름
 1695,bora,87.37,R5,가자(구어)
 1696,doer,87.38,R5,아프다
-1697,causar,87.38,R5,일으키다
+1697,causar,87.38,R5,일으키다 · 초래하다
 1698,autoridade,87.39,R5,권위
 1699,cantiga,87.39,R5,노래 민요
 1700,destruir,87.39,R5,파괴하다
@@ -1654,7 +1654,7 @@ rank,word,cum_pct,region,ko
 1707,construir,87.42,R5,짓다
 1708,maldição,87.43,R5,저주
 1709,disco,87.43,R5,디스크
-1710,navio,87.44,R5,배
+1710,navio,87.44,R5,배 (큰 배)
 1711,exatamente,87.44,R5,정확히
 1712,qualidade,87.44,R5,품질
 1713,seco,87.45,R5,마른
@@ -1752,7 +1752,7 @@ rank,word,cum_pct,region,ko
 1812,dirigir,87.85,R5,지휘하다
 1813,pude,87.85,R5,(나) ~할 수 있었다 · poder
 1814,habituar,87.86,R5,익숙하게 하다
-1815,distância,87.86,R5,거리
+1815,distância,87.86,R5,거리 (떨어진 정도)
 1816,calado,87.87,R5,조용한
 1817,aquecer,87.87,R5,데우다
 1818,saiba,87.87,R5,알다
