@@ -3,6 +3,7 @@
 
   python3 tools/i18n/pack_content.py            # 묶음만 만들어 수를 본다(build/i18n_content/<코드>.json)
   python3 tools/i18n/pack_content.py --upload   # 서버 script/pt/i18n_content/<코드>.json 에 올린다
+  python3 tools/i18n/pack_content.py --upload en ja   # 코드를 적으면 그 언어만(끝난 언어부터 올리기, uk 공통 판정 12-08 ②)
 
 원고 = data/i18n/content_tr/<코드>/*.json {한국어: 번역}. 앱(lib/core/ui_lang.dart)은 고른 언어의 묶음만 받아
 화면 문구 묶음 뒤에 얹는다. 그래서 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다).
@@ -29,10 +30,12 @@ def main():
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     tr_root = ROOT / 'data/i18n/content_tr'
+    only = {a for a in sys.argv[1:] if not a.startswith('-')}
     if not tr_root.exists():
         sys.exit('번역 원고가 아직 없음 — data/i18n/content_tr/<코드>/<갈래>.json (지침 data/i18n/TRANSLATE_CONTENT_BRIEF.md)')
     for d in sorted(tr_root.iterdir()):
         if not d.is_dir(): continue
+        if only and d.name not in only: continue
         s, t, empty, han, ph = {}, [], 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():

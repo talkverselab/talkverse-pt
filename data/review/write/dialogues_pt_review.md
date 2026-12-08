@@ -1450,8 +1450,7 @@ Duarte, 야. 괜찮아? 뭔가 있어?
 
 **6. {name}** Isto está pesado.  
 이쉬뚜 이쉬따 쁘자두.  
-이거 무거워.  
-여성판: Isto está pesada.
+이거 무거워.
 
 **7. Beatriz** Esqueci-me da melancia!  
 이쉬끄씨 므 다 믈랑씨아!  
@@ -1872,7 +1871,7 @@ Duarte 생일 선물로 뭘 할까?
 **4. {name}** Era a minha prima.  
 에라 아 밍야 프리마.  
 내 사촌이었어.  
-여성판: Era a minha primo.
+여성판: Era o meu primo.
 
 **5. Inês** A sério? Só curiosidade.  
 아 쎄리우? 쏘 꾸리오지다드.  
@@ -2687,8 +2686,8 @@ Tiago, 커피 세 잔 부탁해.
 씽꾸 미누뚜쉬, 쓰군두 우 오라리우.  
 시간표로는 5분이야.
 
-**3. Inês** Divertime bué hoje.  
-디브르띠므 부에 오즈.  
+**3. Inês** Diverti-me bué hoje.  
+디브르띠 므 부에 오즈.  
 오늘 정말 즐거웠어.
 
 **4. {name}** Eu também. Nunca vi a cidade em tanto silêncio.  
@@ -5744,10 +5743,10 @@ SNS 첫 메시지 — 같은 헬스장 다니는 사람이 먼저 말을 검
 오, 뻬쑤 드쉬꿀빠. 자 띵야 꿀루까두 데쉬.  
 아, 죄송해요. 벌써 봉지에 열 개 넣어 버렸네요.
 
-**7. {name}** Não faça mal. Vivo sozinho, não aguento comer tanto pão.  
-나웅 파싸 말. 비부 쏘지뉴, 나웅 아겐뚜 꾸메르 딴뚜 빠웅.  
+**7. {name}** Não faz mal. Vivo sozinho, não aguento comer tanto pão.  
+나웅 파쉬 말. 비부 쏘지뉴, 나웅 아겐뚜 꾸메르 딴뚜 빠웅.  
 괜찮아요. 혼자 살아서 빵을 그렇게 많이 못 먹어요.  
-여성판: Não faça mal. Vivo sozinha, não aguento comer tanto pão.
+여성판: Não faz mal. Vivo sozinha, não aguento comer tanto pão.
 
 **8. Joana** É verdade, mas seis nunca são suficientes. O pão daqui desaparece depressa.  
 에 브르다드, 마쉬 쎄이쉬 눙까 싸웅 쑤피씨엔뜨쉬. 우 빠웅 다끼 드자빠레쓰 드프레싸.  
@@ -6159,8 +6158,8 @@ SNS 첫 메시지 — 같은 헬스장 다니는 사람이 먼저 말을 검
 괜찮아요, 고맙습니다. 잔돈은 넣어 두… 아, 카드구나.  
 여성판: Não precisa, obrigada. Fique com o troco... ah, é com cartão.
 
-**16. Sofia** Não faça mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro.  
-나웅 파싸 말! 우 쓰르비쑤 나웅 이쉬따 잉끌루이두, 이 아쎄이따무쉬 구르제따즈 앵 딩예이루.  
+**16. Sofia** Não faz mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro.  
+나웅 파쉬 말! 우 쓰르비쑤 나웅 이쉬따 잉끌루이두, 이 아쎄이따무쉬 구르제따즈 앵 딩예이루.  
 괜찮아요! 봉사료는 포함 안 돼 있고, 팁은 현금으로도 받아요.
 
 

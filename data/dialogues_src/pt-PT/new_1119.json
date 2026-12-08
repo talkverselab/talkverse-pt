@@ -125,7 +125,7 @@
    {"speaker": "B", "tl": "Olha, queres pêssegos?", "ko": "봐, 복숭아 원해?", "note": "olha = 봐; queres = 원해", "tags": ["expr:olha", "form:presente"], "emotion": "excited"},
    {"speaker": "A", "tl": "Um pouco, vá lá.", "ko": "조금만, 그래.", "note": "um pouco = 조금", "tags": ["expr:vá lá"], "emotion": "stiff"},
    {"speaker": "B", "tl": "A minha mãe quer cerejas.", "ko": "엄마도 체리 원해.", "note": "quer = 원한다", "tags": ["form:presente"], "emotion": "cheerful"},
-   {"speaker": "A", "tl": "Isto está pesad{o|a}.", "ko": "이거 무거워.", "note": "pesad{o|a} = 무거운", "tags": [], "emotion": "annoyed"},
+   {"speaker": "A", "tl": "Isto está pesado.", "ko": "이거 무거워.", "note": "pesado = 무거운", "tags": [], "emotion": "annoyed"},
    {"speaker": "B", "tl": "Esqueci-me da melancia!", "ko": "수박을 깜빡했어!", "note": "esqueci-me = 깜빡했어", "tags": ["form:pretérito", "twist"], "emotion": "surprised"},
    {"speaker": "A", "tl": "Pronto. Levo eu.", "ko": "자. 내가 들 게.", "note": "levo = 든다; pronto = 자", "tags": ["expr:pronto", "form:presente"], "emotion": "sad"}
   ]},
@@ -425,7 +425,7 @@
    {"speaker": "B", "tl": "Vi-te ontem no café.", "ko": "어제 카페에서 봤어.", "note": "vi-te = 너를 봤다", "tags": ["form:pretérito form:clítico"], "ui": "bubble", "at": "23:10", "emotion": "cheerful"},
    {"speaker": "A", "tl": "Viste-me? Com quem?", "ko": "나를 봤어? 누구랑?", "note": "viste-me = 나를 봤어", "tags": ["form:pretérito form:clítico"], "ui": "bubble", "at": "23:11", "emotion": "surprised"},
    {"speaker": "B", "tl": "Quem era a pessoa?", "ko": "그 사람이 누구였어?", "note": "quem era = 누구였어", "tags": ["form:imperfeito expr:quem era?"], "ui": "bubble", "at": "23:12", "emotion": "gentle"},
-   {"speaker": "A", "tl": "Era a minha {prima|primo}.", "ko": "내 사촌이었어.", "note": "{prima|primo} = 사촌", "tags": [], "ui": "bubble", "at": "23:13", "emotion": "neutral"},
+   {"speaker": "A", "tl": "Era {a minha prima|o meu primo}.", "ko": "내 사촌이었어.", "note": "{prima|primo} = 사촌", "tags": [], "ui": "bubble", "at": "23:13", "emotion": "neutral"},
    {"speaker": "B", "tl": "A sério? Só curiosidade.", "ko": "진짜? 그냥 궁금해서.", "note": "a sério? = 진짜?", "tags": ["expr:a sério?"], "ui": "bubble", "at": "23:14", "emotion": "shy"},
    {"speaker": "A", "tl": "Porque é que estiveste lá?", "ko": "너는 왜 거기 있었어?", "note": "estiveste = 네가 있었다", "tags": ["form:pretérito"], "ui": "bubble", "at": "23:15", "emotion": "teasing"},
    {"speaker": "B", "tl": "Não sei. Esperei uma hora fora. Não tive coragem.", "ko": "모르겠어. 밖에서 한 시간 기다렸어. 용기가 안 났어.", "note": "esperei = 기다렸다, uma hora = 한 시간", "tags": ["expr:não sei form:pretérito twist", "twist"], "ui": "bubble", "at": "23:16", "emotion": "flustered"},
@@ -894,7 +894,7 @@
   "turns":[
    {"speaker": "B", "tl": "Olha, quanto falta para o último elétrico?", "ko": "봐, 마지막 전차까지 얼마나 남았어?", "note": "último = 마지막", "tags": ["expr:olha"], "emotion": "polite"},
    {"speaker": "A", "tl": "Cinco minutos, segundo o horário.", "ko": "시간표로는 5분이야.", "note": "cinco = 다섯", "tags": ["form:numeral"], "emotion": "cheerful"},
-   {"speaker": "B", "tl": "Divertime bué hoje.", "ko": "오늘 정말 즐거웠어.", "note": "diverti-me = 즐거웠어", "tags": ["form:pretérito"], "emotion": "cheerful"},
+   {"speaker": "B", "tl": "Diverti-me bué hoje.", "ko": "오늘 정말 즐거웠어.", "note": "diverti-me = 즐거웠어", "tags": ["form:pretérito"], "emotion": "cheerful"},
    {"speaker": "A", "tl": "Eu também. Nunca vi a cidade em tanto silêncio.", "ko": "나도. 도시가 이렇게 조용한 건 처음이야.", "note": "silêncio = 침묵", "tags": [], "emotion": "gentle"},
    {"speaker": "B", "tl": "Pois, a esta hora Lisboa fica quieta. Adoro.", "ko": "그래, 이 시간이면 리스본이 조용해져. 제일 좋아해.", "note": "a esta hora = 이 시간에", "tags": ["expr:pois expr:fica"], "emotion": "gentle"},
    {"speaker": "A", "tl": "Porquê?", "ko": "왜?", "note": "porquê = 왜", "tags": [], "emotion": "gentle"},

@@ -136,7 +136,9 @@ Future<List<CliffWord>> loadCliffWords() async {
     dom = (jsonDecode(await ScriptSync.instance.load('cliff/domains_pt.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>;
   } catch (_) {}
   return [
+    // 12+ 기준(uk 판정 12-08): 비속어·성적 낱말·취함은 회색 「제외」 타일로도 보이지 않게 아예 뺀다(순위 번호는 그대로).
     for (final w in raw)
+      if (!isOffensiveWord(w['word'] as String, (w['ko'] as String?) ?? ''))
       CliffWord(
         rank: w['rank'] as int,
         word: w['word'] as String,

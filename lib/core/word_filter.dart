@@ -5,6 +5,8 @@ const Set<String> kOffensiveWords = {
   'foda', 'foda-se', 'fodase', 'foder', 'fodido', 'fodida', 'fodidos', 'fodidas', 'fode', 'fodes',
   'caralho', 'caralhos', 'puta', 'putas', 'porra', 'merda', 'merdas', 'cabrão', 'cabrões',
   'cona', 'conas', 'piça', 'pila', 'cu', 'sacana', 'paneleiro', 'broche', 'punheta', 'filho-da-puta',
+  // 취함(12+ 기준, uk 판정 12-08) — 비속어는 아니지만 화면에서 뺀다
+  'bêbado', 'bêbada', 'bêbados', 'bêbadas', 'embriagado', 'embriagada',
 };
 
 bool isOffensiveWord(String word, [String ko = '']) =>
