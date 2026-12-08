@@ -3,6 +3,8 @@
 기준 = `~/talkverse/VI_STANDARD.md`·`~/talkverse/NOTICES.md`·이 파일. 저장소의 CLAUDE.md 는 12-02 밤 사용자 지시로 지움(새로 만들지 않음).
 
 ## ▶ 12-03 저녁 상태
+## ▶ 12-08 재개(NOTICES 12-08) — 점검표 ~/talkverse/READY/pt.md 냄, uk 판정 대기. 뜻풀이 id 에이전트 돌림(Sonnet). th 에이전트는 자동 모드 권한 검사가 두 번 막아 못 띄움 — 사용자 허락 뒤 th 부터. 남은 15 = th ms fil my km lo hi uz kk mn de fr it nl vi.
+
 ## ▶ 12-04 상태 — 토큰 부족으로 추가 작업 중지(uk 전달). 다시 시작은 사용자가 말할 때
 - 메뉴 번역표 반영 끝(MENU_DONE 72a6dea). 요일 띠 일요일 칸 = 키 `일(요일)`.
 - 뜻풀이(c 묶음 5,089줄 = 회화·낱말): **en·ja·zh-Hant·es 끝**(커밋). 남은 16 = th id ms fil my km lo hi uz kk mn de fr it nl vi — Sonnet 에이전트 언어당 1개·동시 2개, 지침 data/i18n/TRANSLATE_CONTENT_BRIEF.md, 검사 tools/i18n/check_content.py.
