@@ -91,8 +91,16 @@ class ChunkIndexService {
   }
 
   /// 자주 나오는 단어 (검색 전 추천 칩).
+  /// 등장인물 이름 — 추천 칩에서 뺀다(12-08 uk 화면 리뷰 ⑨: Minjun·Inês 가 「자주 나오는 단어」에 보였다).
+  static final _names = {
+    for (final n in const ['Minjun', 'Alex', 'Stella', 'Afonso', 'Ana', 'André', 'Beatriz', 'Bruno', 'Carlos', 'Carolina', 'Catarina', 'Clara', 'Daniel', 'Diogo',
+      'Duarte', 'Fernanda', 'Fernando', 'Filipa', 'Filipe', 'Francisco', 'Gonçalo', 'Graça', 'Helena', 'Henrique', 'Hugo', 'Inês', 'Isabel', 'Joana', 'Joaquim',
+      'João', 'Laura', 'Leonor', 'Luís', 'Margarida', 'Mariana', 'Marta', 'Martim', 'Matilde', 'Miguel', 'Nuno', 'Patrícia', 'Pedro', 'Raquel', 'Ricardo', 'Rita',
+      'Rui', 'Sofia', 'Sónia', 'Teresa', 'Tiago', 'Vasco', 'Vera']) _norm(n),
+  };
+
   List<String> topWords(int n) {
-    final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1).toList()
+    final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1 && !_names.contains(e.key)).toList()
       ..sort((a, b) => b.value.length.compareTo(a.value.length));
     return [for (final e in singles.take(n)) _display(e.key)];
   }

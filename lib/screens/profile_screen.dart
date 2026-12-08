@@ -235,7 +235,7 @@ class _AccountSection extends StatelessWidget {
         builder: (context, _, _) => _box(ListTile(
           leading: Icon(Entitlement.premium ? Icons.verified : Icons.workspace_premium_outlined, color: AppColors.rojo),
           title: Text(tr('이용권')),
-          subtitle: Text(Entitlement.premium ? tr('이용 중 — 모든 단계가 열려 있어요') : tr('2단계 이상 회화·커리큘럼, 문법 3스텝~, 언어감각 S6~'), style: const TextStyle(fontSize: 12)),
+          subtitle: Text(Entitlement.premium ? tr('이용 중 — 모든 단계가 열려 있어요') : tr('모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터'), style: const TextStyle(fontSize: 12)),
           trailing: Entitlement.premium ? null : const Icon(Icons.chevron_right),
           onTap: Entitlement.premium ? null : () => Entitlement.showPaywall(context),
         )),

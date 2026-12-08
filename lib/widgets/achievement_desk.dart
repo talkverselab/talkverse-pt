@@ -97,11 +97,11 @@ class _WeekDots extends StatelessWidget {
   const _WeekDots({required this.a});
   static String _day(String k) {
     final v = tr(k);
-    return v == '일(요일)' ? '일' : v; // 한국어 화면(번역 없음)
+    return v == k ? k.replaceAll('(요일)', '') : v; // 한국어 화면(번역 없음)
   }
   @override
   Widget build(BuildContext context) {
-    const names = ['월', '화', '수', '목', '금', '토', '일(요일)']; // 「일」은 주제 이름(work)과 겹쳐 요일 칸만 따로
+    const names = ['월', '화', '수', '목(요일)', '금(요일)', '토', '일(요일)']; // 「일·목·금」은 낱말 뜻(일·목·금)과 겹쳐 요일 칸만 따로(12-08 목·금 추가)
     final week = a.week();
     return _card(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

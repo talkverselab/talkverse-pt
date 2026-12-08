@@ -863,7 +863,12 @@
   "🔥 {0}일 연속": "🔥 {0} jours d'affilée",
   "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Vous étudiez chaque jour depuis {0} jours. Bravo !",
   "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Vous êtes revenu en moins d'une semaine. Revenir, c'est ce que vous pouviez faire de mieux !",
-  "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Vous revoilà ! Le simple fait de revenir, c'est déjà très bien."
+  "🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Vous revoilà ! Le simple fait de revenir, c'est déjà très bien.",
+  "목(요일)": "Jeu",
+  "금(요일)": "Ven",
+  "무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)": "Tous les dialogues hors gratuits (la moitié de L1 et cinq par niveau en L2–L4 sont gratuits)",
+  "문법 3번째 문형부터 · 언어감각 6번째 주제(S6)부터": "Grammaire à partir du modèle 3 · Sens de la langue à partir du thème 6 (S6)",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 6번째 주제(S6)부터": "Tous les dialogues, grammaire à partir du modèle 3, sens de la langue à partir du thème 6 (S6)"
  },
  "t": {
   "Achievement: load 실패 {0}": "",
