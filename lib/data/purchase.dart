@@ -90,8 +90,12 @@ class Purchase {
     }
   }
 
+  static bool _loadingNow = false;
+
   /// 스토어에서 상품·가격을 받는다(12초 넘으면 실패로 — 결제 화면이 끝없이 돌지 않게).
   static Future<void> loadProducts() async {
+    if (_loadingNow) return; // 이미 받는 중이면 그 결과를 기다린다
+    _loadingNow = true;
     productsState.value = 'loading';
     try {
       // 스토어 확인과 상품 받기를 합쳐 12초 한 번(따로 걸면 8+12초까지 돌았다).
@@ -107,6 +111,8 @@ class Purchase {
       productsState.value = products.value.isEmpty ? 'fail' : 'ok';
     } catch (_) {
       productsState.value = 'fail';
+    } finally {
+      _loadingNow = false;
     }
   }
 
