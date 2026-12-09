@@ -879,7 +879,13 @@
   "회화에서 표현 찾기": "Trova espressioni nei dialoghi",
   "자주 쓰는 문장": "Frasi comuni",
   "짧은 채팅": "Chat brevi",
-  "긴 채팅": "Chat lunghe"
+  "긴 채팅": "Chat lunghe",
+  "없음 — 회화에서 「{0}」(으)로 보여요": "Nessuno — nei dialoghi appare come «{0}»",
+  "대사 속 내 이름 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.": "Verrà inserito al posto del tuo nome nelle battute. Puoi cambiarlo quando vuoi nella scheda «Io».",
+  "서울": "Seul",
+  "한국": "Corea",
+  "알렉스": "Alex",
+  "스텔라": "Stella"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

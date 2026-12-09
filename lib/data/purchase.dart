@@ -94,11 +94,15 @@ class Purchase {
   static Future<void> loadProducts() async {
     productsState.value = 'loading';
     try {
-      if (!await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 8))) {
+      // 스토어 확인과 상품 받기를 합쳐 12초 한 번(따로 걸면 8+12초까지 돌았다).
+      final r = await () async {
+        if (!await InAppPurchase.instance.isAvailable()) return null;
+        return InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id});
+      }().timeout(const Duration(seconds: 12));
+      if (r == null) {
         productsState.value = 'fail';
         return;
       }
-      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 12));
       products.value = {for (final d in r.productDetails) d.id: d};
       productsState.value = products.value.isEmpty ? 'fail' : 'ok';
     } catch (_) {

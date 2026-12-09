@@ -879,7 +879,13 @@
   "회화에서 표현 찾기": "Cari ungkapan dalam dialog",
   "자주 쓰는 문장": "Kalimat yang sering dipakai",
   "짧은 채팅": "Obrolan singkat",
-  "긴 채팅": "Obrolan panjang"
+  "긴 채팅": "Obrolan panjang",
+  "없음 — 회화에서 「{0}」(으)로 보여요": "Tidak ada — tampil sebagai “{0}” dalam percakapan",
+  "대사 속 내 이름 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.": "Mengisi bagian nama Anda dalam dialog. Bisa diubah kapan saja di tab “Saya”.",
+  "서울": "Seoul",
+  "한국": "Korea",
+  "알렉스": "Alex",
+  "스텔라": "Stella"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

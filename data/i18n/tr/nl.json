@@ -879,7 +879,13 @@
   "회화에서 표현 찾기": "Zoek uitdrukkingen in gesprekken",
   "자주 쓰는 문장": "Veelgebruikte zinnen",
   "짧은 채팅": "Korte chats",
-  "긴 채팅": "Lange chats"
+  "긴 채팅": "Lange chats",
+  "없음 — 회화에서 「{0}」(으)로 보여요": "Geen — in de dialogen staat er ‘{0}’",
+  "대사 속 내 이름 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.": "Komt op de plek van je naam in de tekst. Je kunt het altijd wijzigen op het tabblad ‘Ik’.",
+  "서울": "Seoel",
+  "한국": "Korea",
+  "알렉스": "Alex",
+  "스텔라": "Stella"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

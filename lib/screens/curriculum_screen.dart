@@ -552,7 +552,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
                   ),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(t.tl.replaceAll('{name}', LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '…'), style: const TextStyle(fontSize: 16, color: AppColors.sumi, height: 1.4)),
+                      Text(t.tl.replaceAll('{name}', LearnerPrefs.shownName()), style: const TextStyle(fontSize: 16, color: AppColors.sumi, height: 1.4)),
                       if (t.rd.isNotEmpty) Text(t.rd, style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep)),
                       if (_showKo && t.ko.isNotEmpty) Text(t.ko, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
                     ]),

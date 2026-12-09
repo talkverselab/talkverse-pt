@@ -319,7 +319,7 @@ class _LearnerSection extends StatelessWidget {
               ListTile(
                 leading: const Icon(Icons.badge_outlined, color: AppColors.rojo),
                 title: Text(tr('이름'), style: const TextStyle(fontWeight: FontWeight.w600)),
-                subtitle: Text(name.isNotEmpty ? trf('{0} — 회화 속 「나」로 나와요', [name]) : tr('없음 — 회화에서 「○○」로 보여요'),
+                subtitle: Text(name.isNotEmpty ? trf('{0} — 회화 속 「나」로 나와요', [name]) : trf('없음 — 회화에서 「{0}」(으)로 보여요', [LearnerPrefs.defaultName(ko: true)]),
                     style: const TextStyle(fontSize: 11, color: AppColors.tintaLight)),
                 trailing: const Icon(Icons.edit_outlined, color: AppColors.rojo, size: 18),
                 onTap: () => _editName(context),
