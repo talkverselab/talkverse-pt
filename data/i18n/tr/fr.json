@@ -885,7 +885,10 @@
   "서울": "Séoul",
   "한국": "Corée",
   "알렉스": "Alex",
-  "스텔라": "Stella"
+  "스텔라": "Stella",
+  "문법 3번째 문형부터 · 언어감각 S6부터": "Grammaire à partir du modèle 3 · Sens de la langue à partir de S6",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 S6부터": "Tous les dialogues, grammaire à partir du modèle 3, sens de la langue à partir de S6",
+  "로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "En vous connectant, vous acceptez les Conditions d'utilisation et la Politique de confidentialité."
  },
  "t": {
   "Achievement: load 실패 {0}": "",

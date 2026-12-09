@@ -141,7 +141,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
         const SizedBox(height: 10),
         // 혜택 = PAYWALL_SPEC §2 유료 목록(맞춤 회화는 켜졌을 때만)
         _row(Icons.check_circle, tr('무료 편 밖의 모든 회화(L1 절반·L2~L4 다섯 편씩은 무료)')),
-        _row(Icons.check_circle, tr('문법 3번째 문형부터 · 언어감각 6번째 주제부터')),
+        _row(Icons.check_circle, tr('문법 3번째 문형부터 · 언어감각 S6부터')),
         if (kCustomScriptLive) _row(Icons.check_circle, tr('AI 맞춤 회화 만들기')),
         _row(Icons.check_circle, tr('로그인하면 다른 기기에서도')),
       ];

@@ -6,6 +6,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../data/account.dart';
+import '../widgets/legal_links.dart';
 
 /// 로그인 — Talkverse 공용 계정(한자 앱 login_screen 이식, 2026-11-02).
 /// 구글·네이버·카카오·애플 네 버튼을 이 순서로 늘 보이고, 서버(/providers)에 아직 없는 제공자는 누르면 '준비 중'.
@@ -124,6 +125,8 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 10),
                     FilledButton(onPressed: busy != null ? null : _goEmail, child: Text(tr('로그인'))),
                   ],
+                  const SizedBox(height: 18),
+                  LegalLinks(lead: tr('로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.')),
                 ],
               ),
             ),

@@ -885,7 +885,10 @@
   "서울": "Seoel",
   "한국": "Korea",
   "알렉스": "Alex",
-  "스텔라": "Stella"
+  "스텔라": "Stella",
+  "문법 3번째 문형부터 · 언어감각 S6부터": "Grammatica vanaf patroon 3 · Taalgevoel vanaf S6",
+  "모든 회화, 문법 3번째 문형부터, 언어감각 S6부터": "Alle dialogen, grammatica vanaf patroon 3, taalgevoel vanaf S6",
+  "로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "Door in te loggen ga je akkoord met de Gebruiksvoorwaarden en het Privacybeleid."
  },
  "t": {
   "Achievement: load 실패 {0}": "",

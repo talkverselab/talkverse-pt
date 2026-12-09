@@ -169,6 +169,10 @@ void main() {
       await open(t, const WordFreqScreen());
       await shot(t, '17_cliff_words_$s');
     });
+    await step('login', () async {
+      await open(t, const LoginScreen()); // 동의 문구·약관·방침 링크(ko·en)
+      await shot(t, '27_login_$s');
+    });
     if (lang != 'ko') return;
     final rest = <(String, Widget)>[
       ('18_word_quiz', const WordQuizHome()),
@@ -180,7 +184,6 @@ void main() {
       ('24_speaking', const SpeakingPracticeScreen()),
       ('25_chunk_search', const ChunkSearchScreen()),
       ('26_appendix_keyboard_travel', const AppendixScreen()),
-      ('27_login', const LoginScreen()),
     ];
     for (final (n, w) in rest) {
       await step(n, () async {
