@@ -888,7 +888,9 @@
   "스텔라": "Stella",
   "문법 3번째 문형부터 · 언어감각 S6부터": "Grammar from pattern 3 · Language Sense from S6",
   "모든 회화, 문법 3번째 문형부터, 언어감각 S6부터": "All dialogues, grammar from pattern 3, Language Sense from S6",
-  "로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "By signing in, you agree to the Terms of Use and Privacy Policy."
+  "로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "By signing in, you agree to the Terms of Use and Privacy Policy.",
+  "내 언어와 다른 곳만 잠깐": "Only where it differs from your language",
+  "영상은 한국어로 되어 있어요": "The video is in Korean"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

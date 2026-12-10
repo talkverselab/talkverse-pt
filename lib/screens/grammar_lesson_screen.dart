@@ -119,7 +119,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                           title: Text(l.title,
                               style: const TextStyle(fontWeight: FontWeight.w800)),
                           subtitle: Text(
-                              '${l.subtitle.isEmpty ? '' : '${l.subtitle}\n'}${trf('패턴 {0} · 예문 {1}', [l.patterns.length, l.exampleCount])}',
+                              '${l.subtitle.isEmpty ? '' : '${tr(l.subtitle)}\n'}${trf('패턴 {0} · 예문 {1}', [l.patterns.length, l.exampleCount])}',
                               style: const TextStyle(fontSize: 12, height: 1.4)),
                           trailing: !Access.grammarStepOpen(l.number)
                               ? const Padding(padding: EdgeInsets.all(12), child: LockIcon())

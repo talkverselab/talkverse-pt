@@ -888,7 +888,9 @@
   "스텔라": "Stella",
   "문법 3번째 문형부터 · 언어감각 S6부터": "Grammatika 3-qolipdan · Til hissi S6-dan",
   "모든 회화, 문법 3번째 문형부터, 언어감각 S6부터": "Barcha suhbatlar, grammatika 3-qolipdan, til hissi S6-dan",
-  "로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "Tizimga kirish orqali siz Foydalanish shartlari va Maxfiylik siyosatiga rozilik bildirasiz."
+  "로그인하면 이용약관과 개인정보처리방침에 동의하는 것으로 봅니다.": "Tizimga kirish orqali siz Foydalanish shartlari va Maxfiylik siyosatiga rozilik bildirasiz.",
+  "내 언어와 다른 곳만 잠깐": "Faqat tilingizdan farq qiladigan joylar",
+  "영상은 한국어로 되어 있어요": "Video koreys tilida"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

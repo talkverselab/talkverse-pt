@@ -10,6 +10,7 @@ import 'package:portuguese_universe/data/db/seed_loader.dart';
 import 'package:portuguese_universe/data/entitlement.dart';
 import 'package:portuguese_universe/main.dart';
 import 'package:portuguese_universe/screens/curriculum_screen.dart';
+import 'package:portuguese_universe/screens/grammar_lesson_screen.dart';
 import 'package:portuguese_universe/screens/pt_letters_screen.dart';
 import 'package:portuguese_universe/screens/pt_sounds_screen.dart';
 import 'package:portuguese_universe/screens/sense_course_screen.dart';
@@ -102,6 +103,16 @@ void main() {
       await shot(t, 'en08_letters_detail');
       await open(t, const PtSoundsScreen());
       await shot(t, 'en09_sounds');
+      final b = find.text('B b');
+      if (b.evaluate().isNotEmpty) {
+        await t.tap(b.first);
+        await wait(t, 1500);
+        await shot(t, 'en10_sound_sheet');
+      }
+    });
+    await step('grammar', () async {
+      await open(t, const GrammarHubScreen());
+      await shot(t, 'en11_grammar_list');
     });
   });
 }

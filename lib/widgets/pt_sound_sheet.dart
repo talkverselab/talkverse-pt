@@ -81,7 +81,7 @@ class _SheetState extends State<_Sheet> {
               IconButton(iconSize: 44, color: c, tooltip: tr('다시 듣기'), icon: const Icon(Icons.play_circle_fill), onPressed: _play),
             ]),
             const SizedBox(height: 14),
-            _box(tr('🔊 예시'), '${s.example}\n${s.exampleKo}', c),
+            _box(tr('🔊 예시'), '${s.example}\n${tr(s.exampleKo)}', c),
             const SizedBox(height: 12),
             _box(tr('👄 소리 나는 곳 · 입모양'), s.place, c),
             if (s.consonant) ...[

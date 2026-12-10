@@ -432,7 +432,7 @@ class _Memorize extends StatelessWidget {
         ),
       if (footnotes.isNotEmpty) ...[
         const SizedBox(height: 16),
-        Text(tr('한국어와 다른 곳만 잠깐'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+        Text(UiLang.code == 'ko' ? '한국어와 다른 곳만 잠깐' : tr('내 언어와 다른 곳만 잠깐'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
         const SizedBox(height: 4),
         for (final f in footnotes)
           Padding(
@@ -524,6 +524,8 @@ class LessonVideo extends StatelessWidget {
               has ? const Icon(Icons.play_circle_fill, size: 56, color: AppColors.beni) : const Text('🎬', style: TextStyle(fontSize: 36)),
               const SizedBox(height: 6),
               Text(has ? tr('눌러서 영상 보기') : tr('영상 준비 중'), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+              // 영상은 한국어 자막·설명이라 다른 화면 언어에서는 한 줄 알림(uk 12-10, it 방식)
+              if (has && UiLang.code != 'ko') Text(tr('영상은 한국어로 되어 있어요'), style: const TextStyle(fontSize: 11, color: AppColors.sumiLight)),
             ]),
           ),
         ),
