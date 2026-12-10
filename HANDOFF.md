@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-10
 
+## ▶ 12-10 오후 영어 화면 네 곳 확인 끝(uk 전달 EN_SCREEN_CHECK.md) — 세션 닫음
+- **최종 빌드 52** = 4138c0b, Zealot https://apps.talkverse.uk/KtegX/1302 (SHA-1 확인·BUILD_DONE; PC 백업은 PC 이전 중이라 미룸). 빌드 51 = 52b3319(/1298).
+- 고친 것: 언어감각 대사 뜻·💡·회차 제목·각주가 번역을 거침(표시 붙은 뜻은 번역 뒤 나눔), 회차 알약 줄바꿈, 글자 화면 한글 이름·한글 소리 칸·한국어 비교 상자는 한국어 화면에서만, 큰/작은 글자 → 대문자/소문자, 소리 시트 예시 뜻, 문법 부제, 영상 아래 「영상은 한국어로 되어 있어요」(한국어 화면 제외), 「한국어와 다른 곳」 → 다른 화면 언어에선 「내 언어와 다른 곳」(내용은 그대로), 영어 「1 episode/session」 단수(trf).
+- 어근·접사·활용 화면은 앱에 없음(동사 활용 메뉴 12-08 제거). 컷 = READY/shots/pt/en_check(8장 + en_check.jpg), READY/pt.md 끝 한 줄.
+- 원어민 확인 안 된 번역 추가: 대문자/소문자(my·lo·km·mn), 새 두 줄(kk·km·lo·mn·my·uz).
+
 ## ▶ 12-10 세션 닫음(uk 전달, 사용자 지시 — 화면 리뷰 끝난 세션은 일단 닫기)
 - **최종 빌드 50** = 저장소 17c2929, Zealot https://apps.talkverse.uk/KtegX/1219 (SHA-1 9cc4bc93… 확인·PC 백업·BUILD_DONE). iOS 는 이번에도 안 올림(디스크·단독 iOS 멈춤).
 - **서버 원고 rev 17**(assets/data/script_rev.json). 화면 문구는 앱 안 묶음(assets/data/i18n/<코드>.json)으로 들어감 — 12-10 에 바꾼 화면 문구는 서버에 따로 올릴 것 없음.
