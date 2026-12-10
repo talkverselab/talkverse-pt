@@ -40,6 +40,7 @@ class _PtSoundsScreenState extends State<PtSoundsScreen> {
           Text(tr('탭하면 발음·IPA 상세'), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 2)),
         ]),
         actions: [
+          if (UiLang.code == 'ko') // 한글 독음은 한국어 화면 전용(NOTICES 10:45)
           IconButton(
             tooltip: tr('한글 독음'),
             icon: Text('한', style: TextStyle(fontWeight: FontWeight.w900, color: _rd ? AppColors.beni : AppColors.sumiLight)),
@@ -100,7 +101,7 @@ class _PtSoundsScreenState extends State<PtSoundsScreen> {
                     padding: const EdgeInsets.all(6),
                     child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                       FittedBox(fit: BoxFit.scaleDown, child: Text(s.label, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.sumi))),
-                      if (_rd && s.rd.isNotEmpty)
+                      if (_rd && UiLang.code == 'ko' && s.rd.isNotEmpty)
                         Text(s.rd, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 11, color: color, fontWeight: FontWeight.w700)),
                       if (s.ipa.isNotEmpty)
                         Text('[${s.ipa}]', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),

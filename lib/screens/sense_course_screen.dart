@@ -153,7 +153,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
         child: Row(children: [
           Expanded(
-            child: Text('S$lvNo  ${lv['title']}', // 세션 번호 = 원고에 놓인 차례(서버 원고로 차례를 바꾸거나 세션을 끼워도 차례대로, vi 23b0008)
+            child: Text('S$lvNo  ${tr('${lv['title'] ?? ''}')}', // 세션 번호 = 원고에 놓인 차례(서버 원고로 차례를 바꾸거나 세션을 끼워도 차례대로, vi 23b0008)
                 style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           ),
           if (!open) const LockIcon(),
@@ -179,13 +179,16 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
-                  SizedBox(
-                    width: 44,
-                    child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.beni)),
+                  ConstrainedBox(
+                    constraints: const BoxConstraints(minWidth: 44),
+                    child: Padding(
+                      padding: const EdgeInsets.only(right: 8),
+                      child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                          maxLines: 1, softWrap: false, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.beni)),
+                    ),
                   ),
                   Expanded(
-                    child: Text('${ls['title'] ?? ''}',
+                    child: Text(tr('${ls['title'] ?? ''}'),
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   ),
                   if (isDone)
@@ -263,7 +266,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title'] ?? ''}', overflow: TextOverflow.ellipsis),
+        title: Text('S${sensePos(all, lv)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr('${ls['title'] ?? ''}')}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(
@@ -314,13 +317,13 @@ class _Point extends StatelessWidget {
       decoration: BoxDecoration(color: AppColors.washi, borderRadius: BorderRadius.circular(12), border: Border.all(color: AppColors.line)),
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        Text('${point['head'] ?? ''}', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.beni)),
+        Text(tr('${point['head'] ?? ''}'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.beni)),
         if ((point['tip'] as String?)?.isNotEmpty ?? false) ...[
           const SizedBox(height: 8),
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(8)),
-            child: Text('💡 ${point['tip']}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
+            child: Text('💡 ${tr('${point['tip'] ?? ''}')}', style: const TextStyle(fontSize: 13, color: AppColors.sumi, height: 1.45)),
           ),
         ],
         const SizedBox(height: 6),
@@ -334,7 +337,7 @@ class _Point extends StatelessWidget {
                       style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                   if ((s['rd'] as String?)?.isNotEmpty ?? false)
                     KoReadingText(s['rd'] as String, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
-                  Text(plainMarked('${s['ko'] ?? ''}'), style: const TextStyle(fontSize: 13, color: AppColors.beni, fontWeight: FontWeight.w600)),
+                  Text(plainMarked(tr('${s['ko'] ?? ''}')), style: const TextStyle(fontSize: 13, color: AppColors.beni, fontWeight: FontWeight.w600)),
                 ]),
               ),
               IconButton(
@@ -412,12 +415,12 @@ class _Memorize extends StatelessWidget {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 if (sentences[i]['who'] != null)
-                  Text('${sentences[i]['who']}', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
+                  Text(tr('${sentences[i]['who']}'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumiLight)),
                 Text.rich(TextSpan(style: tlStyle, children: markedSpans('${sentences[i]['tl'] ?? ''}', tlStyle))),
                 if ((sentences[i]['rd'] as String?)?.isNotEmpty ?? false)
                   KoReadingText(sentences[i]['rd'] as String, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
                 const SizedBox(height: 4),
-                Text.rich(TextSpan(style: koStyle, children: markedSpans('${sentences[i]['ko'] ?? ''}', koStyle))),
+                Text.rich(TextSpan(style: koStyle, children: markedSpans(tr('${sentences[i]['ko'] ?? ''}'), koStyle))),
               ]),
             ),
             IconButton(
@@ -434,7 +437,7 @@ class _Memorize extends StatelessWidget {
         for (final f in footnotes)
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
     ]);

@@ -500,7 +500,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
     if (!Access.dialogueOpen(d)) {
       return Scaffold(
         backgroundColor: AppColors.washi,
-        appBar: AppBar(title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
+        appBar: AppBar(title: Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
         body: Center(
           child: Padding(
             padding: const EdgeInsets.all(28),
@@ -526,7 +526,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
+        title: Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
         actions: [
           TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
         ],

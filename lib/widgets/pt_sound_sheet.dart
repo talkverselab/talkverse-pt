@@ -74,7 +74,7 @@ class _SheetState extends State<_Sheet> {
               const SizedBox(width: 16),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  if (s.rd.isNotEmpty) Text(s.rd, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c)),
+                  if (UiLang.code == 'ko' && s.rd.isNotEmpty) Text(s.rd, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c)),
                   if (s.ipa.isNotEmpty) Text('IPA [${s.ipa}]', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                 ]),
               ),
@@ -102,6 +102,7 @@ class _SheetState extends State<_Sheet> {
                 ),
             ],
             const SizedBox(height: 12),
+            if (UiLang.code == 'ko') // 한글 소리 비교는 한국어 화면에서만
             _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), c),
           ],
         ),

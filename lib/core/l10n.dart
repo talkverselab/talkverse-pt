@@ -21,5 +21,12 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
-  return s;
+  return UiLang.code == 'en' ? _enSingular(s) : s;
 }
+
+/// 영어 화면에서 「1 episodes」「1 items」 같은 복수형을 단수로(uk 12-10 — 1 episode). 「0/1 episodes」처럼 분수는 그대로.
+final _enOne = RegExp(r'(?<![\d/.,])1 (episodes|items|lines|words|sentences|turns|cards|days|questions|lessons|points|sets|topics|patterns|minutes|hours|months|years)\b');
+String _enSingular(String s) => s.replaceAllMapped(_enOne, (m) => '1 ${switch (m[1]!) {
+      'sentences' => 'sentence',
+      _ => m[1]!.substring(0, m[1]!.length - 1),
+    }}');

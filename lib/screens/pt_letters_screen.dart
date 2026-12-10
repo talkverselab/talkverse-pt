@@ -240,7 +240,7 @@ class _PtLettersScreenState extends State<PtLettersScreen> {
         child: Row(children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('${u.glyph} · ${u.name}', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppColors.beniDeep)),
+              Text(UiLang.code == 'ko' ? '${u.glyph} · ${u.name}' : u.glyph, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: AppColors.beniDeep)),
               const SizedBox(height: 2),
               Text('IPA [${u.ipa}] · ${tr('유럽 포르투갈어')}', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
             ]),
@@ -263,8 +263,12 @@ class _PtLettersScreenState extends State<PtLettersScreen> {
       Expanded(child: _cell(letter ? tr('큰 글자') : tr('글자'), letter ? u.cap : u.glyph, h)),
       const SizedBox(width: 8),
       Expanded(child: _cell(letter ? tr('작은 글자') : 'IPA', letter ? u.glyph : u.ipa, h)),
-      const SizedBox(width: 8),
-      Expanded(child: _cell(tr('한글로'), u.ko, h, small: u.ko.length > 3)),
+      if (UiLang.code == 'ko' || letter) const SizedBox(width: 8),
+      // 한글 소리 칸은 한국어 화면 전용 — 다른 화면 언어에서는 글자면 IPA, 아니면 칸 없음(NOTICES 12-08 22:50 ②)
+      if (UiLang.code == 'ko')
+        Expanded(child: _cell(tr('한글로'), u.ko, h, small: u.ko.length > 3))
+      else if (letter)
+        Expanded(child: _cell('IPA', u.ipa, h, small: u.ipa.length > 3)),
     ]);
   }
 
