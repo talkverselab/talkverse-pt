@@ -1,4 +1,14 @@
-# HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-11-07
+# HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-10
+
+## ▶ 12-10 세션 닫음(uk 전달, 사용자 지시 — 화면 리뷰 끝난 세션은 일단 닫기)
+- **최종 빌드 50** = 저장소 17c2929, Zealot https://apps.talkverse.uk/KtegX/1219 (SHA-1 9cc4bc93… 확인·PC 백업·BUILD_DONE). iOS 는 이번에도 안 올림(디스크·단독 iOS 멈춤).
+- **서버 원고 rev 17**(assets/data/script_rev.json). 화면 문구는 앱 안 묶음(assets/data/i18n/<코드>.json)으로 들어감 — 12-10 에 바꾼 화면 문구는 서버에 따로 올릴 것 없음.
+- **화면 리뷰: uk 3차 통과**(READY/shots/pt/REVIEW.md). 컷 = READY/shots/pt(빌드 50, 37장, README 3차). 3차 뒤 요청 2건(혜택 「언어감각 S6부터」, 로그인 동의 문구+약관·방침 링크) 반영·컷 확인함.
+- 12-10 고친 것: 이용권 창이 「연결하는 중」에서 멈춤(제한 8+12초 → 12초 한 번, 창을 열 때 아직 못 받았으면 받기 시작·겹침 방지) · 이름 빈칸 ○○ → 기본 이름 Alex/Stella(한국어 화면 알렉스/스텔라), 대사 뜻은 번역한 뒤 이름 채움.
+- **남은 작은 것**: ① 원어민 확인 안 된 번역 — 이름 음역(km·lo·my·mn·hi·th), 「서울」(lo·km), S6·로그인 동의 문구(my·mn·kk·uz), 앞서의 정관사 뜻풀이(km·lo·my·mn·kk·hi)와 my·km·lo 줄거리 ② 커밋 안 한 설정·생성 파일 14개(analysis_options·gradle.properties·ios/macos/linux/windows 생성 파일, pbxproj 포함) — 일부러 그대로 둠, pbxproj 는 git checkout 금지 ③ 아래 옛 목록의 원문 확인 항목(r2_love_c3 등)·옛 회화 술 대사 2줄.
+- **다시 열면 할 일**: ~/talkverse/NOTICES.md 12-10 이후 공지부터 읽고 pt 해당분 처리. 화면 찍기는 줄 서기→찍기→시뮬레이터 끄기→`wait_turn.sh pt done` 을 한 스크립트로(예: 20초 대기·25분 제한·trap 으로 끄기와 done). `wait_turn.sh` 만 따로 걸어 두지 말 것(12-09 잠금 9시간 사고).
+- M6 디스크 여유 ~8GB(12-10) — 빌드는 CI 로, 로컬 build/ 는 지움.
+
 
 기준 = `~/talkverse/VI_STANDARD.md`·`~/talkverse/NOTICES.md`·이 파일. 저장소의 CLAUDE.md 는 12-02 밤 사용자 지시로 지움(새로 만들지 않음).
 
