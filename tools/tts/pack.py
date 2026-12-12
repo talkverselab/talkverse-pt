@@ -4,7 +4,7 @@
 조각마다 앞뒤 무음을 자르고 0.45초 넘는 쉼을 줄인 뒤 0.22초 간격으로 잇고 소리 크기를 맞춘다(-18 LUFS).
   python3 tools/tts/pack.py <wav폴더> <편id>... [--upload]   환경변수 TTS_POST=<1|2|3> = 음질 후처리, TTS_ENGINE=vox 와 함께면 48kHz 로 다루고 목록 줄에 engine·post 를 적는다
 목록 = data/tts/audio_pt.json(리뷰 페이지용). 주소에는 ?v=<sha1 앞 8자리>(서버 캐시가 1년)."""
-import datetime, hashlib, json, os, re, subprocess, sys, tempfile
+import datetime, hashlib, json, os, re, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 import ttslib as L
 R = L.R
@@ -65,10 +65,11 @@ def build(wav, ep, num, tag, n, out, tmp):
 
 
 def put(r):
-    for _ in range(3):
+    for k in range(5):
         x = subprocess.run(W + ['r2', 'object', 'put', f"talkverse-art/{r['key']}", '--file', r['f'], '--content-type', 'audio/mp4', '--remote'], cwd=R, capture_output=True, text=True)
         if x.returncode == 0:
             return None
+        time.sleep(15 * (k + 1))   # R2 API 429(Too Many Requests) — 12-13 pt 첫 묶음 12편 중 8편이 바로 다시 해도 실패해서 쉬었다가 다시
     return r['key'] + ' ' + x.stderr[-200:]
 
 
@@ -85,7 +86,7 @@ def main():
                 rows.append(dict(turn=t['num'], voice=g, speaker=x['voice'], emotion='+'.join(s[0] for s in x['segs']), key=f"audio/pt/{ep}/{t['num']:02d}_{g}.mp4",
                                  sha1=hashlib.sha1(open(f, 'rb').read()).hexdigest(), ms=int(d * 1000), text=x['text'], reading=x['reading'], rd=x['rd'], ko=x['ko'], f=f))
         if UP:
-            with ThreadPoolExecutor(8) as ex:
+            with ThreadPoolExecutor(4) as ex:
                 err = [e for e in ex.map(put, rows) if e]
             if err:
                 sys.exit('R2 실패 ' + ' | '.join(err[:3]))
