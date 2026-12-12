@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_05",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Com licença, este elétrico vai para a Baixa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Para a Baixa? Não, este segue para o castelo, no sentido contrário."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Não acredito! Apanhei o elétrico errado!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "É normal, acontece a todos. Está com pressa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Sim, um bocadinho. Tenho de ir a um jantar às oito."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ainda são seis e meia. Tem tempo de sobra."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Então o que é que eu faço? Saio na paragem seguinte?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Eu ficava. A vista do pôr do sol lá em cima é linda, o céu fica cor de laranja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "E depois desço a pé? Tenho de atravessar muitas ruas?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "São quinze minutos só a descer até ao centro. Não custa nada."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "O senhor conhece a zona muito bem."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Vivo aqui há cinquenta anos. Apanho este elétrico desde que era jovem."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Então vou acreditar em si. Vamos a isso!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Isso! E no jantar diga que se atrasou por causa da vista."
+    ]
+   ]
+  }
+ }
+}

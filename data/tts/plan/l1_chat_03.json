@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_03",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Vê a foto! Fiz um bolo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Que giro! Mas… porque é que está assim preto?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "É de chocolate, claro!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Ah, verdade. Parece ótimo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Queres provar? Guardei-te uma fatia."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Hum… amanhã se calhar. Hoje estou chei{o|a}."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Confessa lá. Queimei o bolo, não queimei?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Só um bocadinho!"
+    ]
+   ]
+  }
+ }
+}

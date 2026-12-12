@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_12",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Comédia ou terror? Tu escolhes."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Comédia. Não gosto nada de terror, tenho um medo de morte."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Que medricas!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Não sou medricas. É que depois não consigo dormir."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Isso é ser medricas. Mas não faz mal, não te quero ver a sofrer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Espera… a sessão da comédia já esgotou."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Que pena. Então só sobrou o terror: zombies e mortos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "És um diabo. Planeaste isto tudo, não foi?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Talvez. Mas olha que há uma vantagem."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Qual é?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Se tiveres medo, podes dar-me a mão."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Está bem, convenceste-me. Dois bilhetes, por favor."
+    ]
+   ]
+  }
+ }
+}

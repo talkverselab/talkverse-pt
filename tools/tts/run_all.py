@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """전편 회화 음성 생성 진행기(M6 에서 길게 돈다). 묶음마다: 작업 파일 → PC 생성 → 받아 오기 → 받아쓰기 검사·재생성(두 번까지) → mp4·R2·D1.
   <venv>/bin/python tools/tts/run_all.py <작업폴더> [묶음 크기=6] [--night] [--refs]   --refs = PC 에 없는 참고 음성만 먼저 만들고(VoxCPM, 기존 base 유지) §5 잡음 검사·재생성.   끝난 편은 <작업폴더>/done.txt 에 적히고 다시 돌리면 건너뛴다.
-PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090. 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
+TTS_ENGINE=vox = 문장도 2060 VoxCPM2(vox_jobs.json, language 칸 없음), TTS_POST=<1|2|3> = pack 음질 후처리 단계, TTS_EPS=<파일> = 그 파일의 편만(12-13 ar 2042a69 이식).
+PC 쪽은 작업 스케줄러 'TTS job 2060'(run_job.sh)이 돈다 — 참고 음성 2060, 문장 3090(vox 면 2060). 중간에 멈춰도 있는 파일은 건너뛰고 이어서 한다."""
 import glob, json, os, subprocess, sys, time
 import ttslib as L
 PC = 'Administrator@100.127.143.37'; HERE = os.path.dirname(os.path.abspath(__file__))
 _a = [x for x in sys.argv[1:] if x not in ('--night', '--refs', '--refs-only')]; work = _a[0]; N = int(_a[1]) if len(_a) > 1 else 6
 os.makedirs(f'{work}/job', exist_ok=True); os.makedirs(f'{work}/wav', exist_ok=True)
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
 
 
@@ -19,6 +21,8 @@ def pc_run(kind='moss'):
     """작업 스케줄러를 돌리고 JOB_END 까지 기다린다."""
     while 'Ready' not in sh('ssh', PC, "(Get-ScheduledTask -TaskName 'TTS job 2060').State", check=False).stdout:
         time.sleep(30)                     # 앞선 작업(참고 음성 등)이 끝날 때까지
+    if ENGINE == 'vox' and kind == 'moss':   # 같은 목록(out·text·reference)을 VoxCPM2 가 읽는다
+        os.replace(f'{work}/job/moss_jobs.json', f'{work}/job/vox_jobs.json'); kind = 'vox'
     other = 'vox' if kind == 'moss' else 'moss'
     J = 'D:\\tts_test\\job\\'
     # 작업 파일 이름은 여러 앱 공용(uk 11-22) — 다른 앱이 미리 올려 둔 파일이면 지우지 않고 잠시 옮겼다가 끝나면 되돌린다
@@ -53,7 +57,7 @@ def fetch(path):
 def refs():
     """PC 에 없는 참고 음성만 만들기 → 받아 오기 → 잡음 검사(§5, check_refs.py) → 미달분 seed 바꿔 두 번까지(태국어앱 refs() 이식, 11-22)."""
     os.makedirs(f'{work}/ref_pt', exist_ok=True)
-    sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', '--refs')
+    sh(sys.executable, f'{HERE}/make_jobs.py', f'{work}/job', '--refs', *(ids if os.environ.get('TTS_EPS') else []))   # TTS_EPS 면 그 편들에 쓰이는 참고 음성만
     have = set(sh('ssh', PC, 'cmd /c dir /b D:\\tts_test\\job\\out\\ref_pt', check=False).stdout.split())
     jobs = [j for j in json.load(open(f'{work}/job/vox_jobs.json')) if os.path.basename(j['out']) not in have]
     log('참고 음성 새로', len(jobs))
@@ -78,6 +82,8 @@ def refs():
 if __name__ == '__main__':
     done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
     ids = [e for e in L.planned() if e not in done and e.startswith(os.environ.get('TTS_ONLY', ''))]   # TTS_ONLY=l0_ = 그 접두 편만
+    if os.environ.get('TTS_EPS'):    # 편 목록 파일(공백·줄바꿈 구분)의 편만, 그 순서대로
+        _keep = open(os.environ['TTS_EPS']).read().split(); _s = set(ids); ids = [e for e in dict.fromkeys(_keep) if e in _s]
     log('남은 편', len(ids))
     if '--refs' in sys.argv:
         refs()

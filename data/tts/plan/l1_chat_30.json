@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_30",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Encontramo-nos na praça às oito?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sim! Em que praça? Há muitas."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "A do… tenho pouca bateria!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Depressa! Diz só o nome!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Praça do Com..."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Clara? Clara! Ainda estás aí?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Já voltei! Estou a carregar o telemóvel. Praça do Comércio!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ufa! Vemo-nos às oito, então."
+    ]
+   ]
+  }
+ }
+}

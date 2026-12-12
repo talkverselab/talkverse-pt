@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_17",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Rui, há um bolo na cozinha do escritório. Importas-te que eu coma uma fatia?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Aquele de chocolate, que tem velas?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Esse. Aliás, já comi. Estava muito bom."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Estás a brincar! É para os anos da chefe!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Para os anos da chefe? Não me disse ninguém! Que cena!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Era surpresa. A festa começa daqui a dez minutos, no final da reunião."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Ai... comi uma fatia bem grande. E agora, como é que fica?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Calma. Viramos o bolo para o outro lado."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Achas que ela não percebe?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Com as velas acesas e todos a cantar? Não vai reparar ninguém."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "É verdade. És um génio."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Mas cortas tu o bolo. Assim ninguém vê o buraco."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Está combinado. E dou-te a fatia maior."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Fazes bem. O meu silêncio tem um preço!"
+    ]
+   ]
+  }
+ }
+}

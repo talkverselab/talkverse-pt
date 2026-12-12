@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_18",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Desculpa, este elétrico vai para Belém?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Vai, sim. Eu também vou para lá. Segue-me."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Que bom! Estou um bocado perdida."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Não és de Lisboa? Julgava que sim."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Sou do Porto. Estou cá por uma semana."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Posso mostrar-te a melhor pastelaria de lá, além dos monumentos."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "A sério? Era ótimo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Então saímos na mesma paragem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Espera, tens o meu número? Para eu não me perder outra vez."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Boa desculpa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Não é desculpa nenhuma. É estratégia."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Pronto, gosto da estratégia. Dá cá o telemóvel."
+    ]
+   ]
+  }
+ }
+}

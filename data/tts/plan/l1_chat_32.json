@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_32",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "{name}? Estás por aí? Não dizes nada há dez minutos."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Hã? Sim, sim! Estou a ouvir."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Então, qual era a última pergunta?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Hum... era sobre... a página dez?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Estavas a dormir, não estavas? Eu vi tudo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Só fechei os olhos um bocadinho."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "E estavas a ressonar também? A câmara estava ligada!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Que vergonha! Não digas nada, por favor!"
+    ]
+   ]
+  }
+ }
+}

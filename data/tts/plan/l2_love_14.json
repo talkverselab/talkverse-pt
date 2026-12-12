@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_14",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "A loiça continua por lavar?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Estava mesmo a ir lavar!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ias sempre. Há três dias que ias."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Cheguei tarde do trabalho ontem. Não é justo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "E fui eu que fiz o jantar todos os dias."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ok, tens toda a razão. Deixa que eu lavo, que tal?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "E eu seco. Assim é mais rápido."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Vês? Juntos somos uma equipa contra a loiça."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Não mudes de assunto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Ora, não mudo. Amanhã faço eu o jantar."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Tu? Da última vez quase que chamámos os bombeiros."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Só saiu um bocadinho de fumo. Exageras sempre!"
+    ]
+   ]
+  }
+ }
+}

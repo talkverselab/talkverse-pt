@@ -1,0 +1,88 @@
+{
+ "ep": "l2_love_01",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá! Sou a Inês, estive na festa ontem. Lembras-te de mim?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Claro! Contaste-me aquela história do teu tio na varanda."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Sim. Olha, acho que trouxe o teu casaco comigo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, então estava contigo! Procurei-o pelo mundo todo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Desculpa. Se calhar posso devolver-to hoje à tarde?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tudo bem. Onde é que nos encontramos?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "No café ao lado da faculdade, às cinco?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Está combinado. Obrigad{o|a} por me escreveres."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Para ser sincera… não foi sem querer."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "A sério? Então até às cinco. Também tenho algo para te contar."
+    ]
+   ]
+  }
+ }
+}

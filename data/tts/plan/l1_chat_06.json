@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_06",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Desculpa lá a mensagem estranha de há bocado!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Qual? Só vi letras sem sentido nenhum."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Foi o meu gato. Sentou-se em cima do computador."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Não acredito! O gato escreve bem, então?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Escreve melhor do que eu. Mandou-te um coração."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, então quem mandou o coração foi ele?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Pois... mais ou menos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Então diz ao teu gato que gostei muito."
+    ]
+   ]
+  }
+ }
+}

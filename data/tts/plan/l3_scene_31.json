@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_31",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bom dia! Está à procura de alguma coisa especial?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Estou. A minha amiga faz anos hoje. Queria um ramo."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Que bom! Já tem alguma ideia?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenho. Estes crisântemos brancos são lindos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Crisântemos? Para os anos? Hum… não é boa ideia."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Porquê? São tão bonitos. Que beleza!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Aqui em Portugal são as flores do cemitério, para os mortos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Do cemitério? Ainda bem que me disse!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "A sua amiga ia ficar assustada."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ou zangada! Então o que me aconselha?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Girassóis. Trazem alegria e duram muito."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Perfeito. Ela adora amarelo. Quanto custa um ramo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Doze euros. E ponho um laço sem pagar mais."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Obrigad{o|a}! A senhora salvou a festa."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "E salvei a vossa amizade também!"
+    ]
+   ]
+  }
+ }
+}

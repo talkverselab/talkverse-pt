@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_23",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "A minha mãe quer ver-te. Almoço no domingo, que dizes?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Já? Estou a tremer só de pensar."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Calma, ela é simpática. O meu pai é que não fala muito."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Ainda pior! O que é que eu vou dizer?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenta falar de futebol. Ele é doido por futebol."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Mas eu não percebo nada daquilo. Nem sei jogar nada."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Então come tudo e elogia a comida."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Isso consigo. Deixa comigo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, e ela vai mostrar-te fotos de quando eu era menina."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Agora sim, estou mesmo com vontade de ir!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "annoyed",
+     "Nem penses em rir-te delas!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Prometo. Só um bocadinho."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_27",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Olá, vizinho! Já é meia-noite. Ainda estás a tocar?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Desculpa! Ouve-se muito aí?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Um pouco. Tenho aula amanhã às oito."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "É verdade. Paro já."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Obrigad{o|a}. Na verdade, a música era bem bonita."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "A sério? É que era uma canção nova minha."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Então toca amanhã outra vez. Mas mais cedo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Combinado. Às sete, na varanda então?"
+    ]
+   ]
+  }
+ }
+}

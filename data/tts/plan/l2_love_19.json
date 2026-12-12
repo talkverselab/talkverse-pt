@@ -1,0 +1,96 @@
+{
+ "ep": "l2_love_19",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Posso perguntar-te algo sério? É sobre o nosso futuro."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Claro. Assustaste-me. O que é que aconteceu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Andamos a sair há dois meses. O que é que nós somos?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Hum... boa pergunta. E tu, o que achas?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Não. Não me devolvas a pergunta."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Pronto. Eu... só saio contigo. Não saio com mais ninguém."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Eu também. E então?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Então… queres ser minha namorada?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Demoraste dois meses para isto! Para seres meu marido, vais levar vinte anos?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Mais vale tarde do que nunca, não é?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Sim. A resposta é sim, do fundo da alma."
+    ]
+   ]
+  }
+ }
+}

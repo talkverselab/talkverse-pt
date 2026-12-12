@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_37",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Queria inscrever-me no curso de português para principiantes."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Bom dia. Muito bem. Há quanto tempo está em Lisboa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Há seis meses. Vim trabalhar para uma empresa daqui."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "E o que faz nos tempos livres?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ando de bicicleta, vou ao mercado e às vezes vejo os jogos de futebol no café."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Futebol no café! É uma boa escola."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "É verdade. Aprendi muitas palavras… algumas não posso repetir aqui."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Imagino bem. E qual é o seu prato português preferido?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Bacalhau com natas. Mas o arroz de pato também é muito bom."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pronto. Já tenho a minha resposta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Resposta? Mas ainda não me inscrevi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Estivemos a conversar: era o teste de nível."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "O teste? Ninguém me avisou!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "É melhor assim, sem nervos. E o curso de principiantes não é para si."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Não? Então qual é?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "O intermédio. Parabéns! As aulas começam segunda-feira."
+    ]
+   ]
+  }
+ }
+}

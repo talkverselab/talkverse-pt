@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_14",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Queres ir correr amanhã às sete?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Às sete da manhã? Nem pensar!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Anda lá, é bom para a saúde!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Aos domingos eu durmo até ao meio-dia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Depois da corrida vamos tomar o pequeno-almoço. Eu pago."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Com torradas e um galão?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Torradas, galão e pastéis de nata. Tudo isso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Pronto, convenceste-me. Mas só corro dez minutos."
+    ]
+   ]
+  }
+ }
+}

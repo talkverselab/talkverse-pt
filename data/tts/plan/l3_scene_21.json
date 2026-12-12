@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_21",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Esqueci-me de um guarda-chuva ontem no metro. O guarda mandou-me vir aqui."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Um guarda-chuva? Boa sorte com isso. Temos aqui mais de cem."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Cem? O meu é azul e tem bolinhas brancas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Azul com bolinhas… deixe-me dar uma vista de olhos nesta caixa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "E tem um nome escrito por dentro: {name}."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Não… não está por aqui. Lamento imenso."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Que pena. Era um presente da minha mãe."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Espere aí… disse que era azul com bolinhas brancas?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sim. Porquê?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Hoje de manhã choveu e eu… peguei num da caixa para vir para o trabalho."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Não me diga! E onde é que ele está?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Está aqui, atrás da cadeira. Veja, tem o seu nome."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "É mesmo o meu! Que alívio!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Peço imensa desculpa. Sabia que hoje à tarde volta a chover?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Então pode ficar com ele hoje. Eu venho buscá-lo amanhã."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "A sério? É mesmo muito simpátic{o|a}. Obrigad{o|a}!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_21",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Nuno, recebi um áudio teu. Estavas a cantar?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Como assim? Não mandei nada!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Mandaste sim. São três minutos a cantar na cozinha."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ai, não! Apaga isso, faz favor!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Não vou apagar nada. Cantas mesmo bem!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "É verdade? Não estás a gozar comigo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "É verdade. Só que desafinaste um bocadinho no fim."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Pronto, nunca mais canto na cozinha."
+    ]
+   ]
+  }
+ }
+}

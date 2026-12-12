@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_21",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Criei uma playlist só para ti. Já te mandei o link."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Para mim? Que querida!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ouve por ordem, ok? Não saltes nenhuma."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Está bem. Estou a ouvir a primeira. É mesmo calma."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "E a número três?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Espera aí… é a música do nosso primeiro café!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Lembras-te? Achei que já não te lembras."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Claro que me lembro. Cantaste o refrão bem baixinho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ai, não! Ouviste? Não tem graça nenhuma!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Ouvi, sim. E a última música, qual é?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "É segredo. Ouve tudo e depois liga-me."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Já estou a ligar."
+    ]
+   ]
+  }
+ }
+}

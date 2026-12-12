@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_26",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "O plano para o Porto já está feito!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Que fixe! A que horas sai o comboio?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "São seis da manhã."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Às seis? Estás a brincar comigo!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "O bilhete estava muito mais barato."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Pronto. Mas eu durmo no comboio todo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Sem problema. Eu tiro-te fotos a dormir."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Nem te atrevas a fazer isso!"
+    ]
+   ]
+  }
+ }
+}

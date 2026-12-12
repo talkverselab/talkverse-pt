@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_25",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Tem cartão de cliente?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Não tenho. É só isto, por favor."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "As bananas… não foram pesadas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Como assim, pesadas? Não percebi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Aqui tem de pesar a fruta antes, na balança ao lado."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Ah, não fazia ideia! No meu bairro pesa-se na caixa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Cada loja tem as suas regras. Não faz mal."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Vou já lá. Peço desculpa a quem está na fila."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Não é preciso, eu vou lá. Num instante estou de volta."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "É muito simpática! Obrigad{o|a}."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Aqui está. As bananas são um euro e dez. Algo mais?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Só preciso de um saco, se faz favor."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "São dez cêntimos. Dá quatro euros e trinta ao todo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Tome. Já sei como é para a próxima."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Lembre-se: primeiro a balança e depois a caixa!"
+    ]
+   ]
+  }
+ }
+}

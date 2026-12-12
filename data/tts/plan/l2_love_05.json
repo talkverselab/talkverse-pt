@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_05",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá! Acho que andamos no mesmo ginásio. Sou a Beatriz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Olá! Sim, és a rapariga das aulas de terça?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Essa mesma. Não faz mal escrever-te por aqui?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "De nada! Fico até feliz por isso."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ainda bem. Tu ris-te sempre durante os exercícios difíceis."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "É dos nervos! Quando me dói o corpo todo, rio-me."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Tem piada. Também reparei noutra coisa…"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Ai é? O quê?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Olhas sempre para o espelho… mas para onde eu estou."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Que vergonha! Não sabia que se notava tanto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Notava-se bué. Queres ir beber um sumo na terça, depois da aula?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Contigo, sempre."
+    ]
+   ]
+  }
+ }
+}

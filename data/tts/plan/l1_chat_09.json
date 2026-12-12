@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_09",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Rui, onde estás? Estou à tua espera."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Já estou a chegar! Cinco minutos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Estou a ouvir um chuveiro no teu áudio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Chuveiro? Não, é... a chuva que está."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Está sol aqui, Rui."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Pronto, fui apanhado. Acabei de acordar."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "És impossível. Tens vinte minutos para chegar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Quinze! E o almoço pago eu."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_27",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Não estás a dormir?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Estou. Não consigo dormir. E tu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Eu também não. Estava aqui a pensar no dia de hoje."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "No museu? Foi giro, não foi? Aquelas armas antigas!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Foi. Mas não era no museu que estava a pensar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Então em quê? Naquela guerra dos romanos?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "No momento em que me deste a mão nas escadas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, foi só para tu não caíres!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Hum, tu é que sabes. Mas depois não a largaste logo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "…Pois não. Não me apeteceu largar."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Ainda bem. Amanhã vamos encontrar mais escadas?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Eu procuro umas. Boa noite, Hugo."
+    ]
+   ]
+  }
+ }
+}

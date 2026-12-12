@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_03",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Veja só estes morangos! Prove, prove!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Obrigad{o|a}. Hum… estão bem doces!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Vêm da minha aldeia, no Algarve. E prove também estas laranjas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Que sabor tão natural! A quanto estão os morangos por quilo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "São quatro euros. Mas prove primeiro esta pera, que é da árvore do meu quintal."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Já não posso mais! Já comi metade da sua banca."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ai, não faz mal nenhum. É por conta da casa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Então vou levar meio quilo de morangos e um quilo de laranjas."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "E as peras? Gostou tanto delas..."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Pronto, dê-me duas peras também. A senhora sabe vender!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "São quarenta anos neste mercado, querid{o|a}."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Nota-se, realmente! Quanto fica tudo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "São seis euros e meio. E leve este limão, é oferta."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Obrigad{o|a}! Volto amanhã, mas venho com mais fome."
+    ]
+   ]
+  }
+ }
+}

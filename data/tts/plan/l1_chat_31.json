@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_31",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Vais ao arraial logo à noite?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "O de Alfama? Claro que sim!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Vai estar a haver sardinhas e música até tarde."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Adoro sardinhas! Mas não sei dançar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Não há crise. Eu ensino-te."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Sabes dançar? Desde quando é que sabes?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Desde ontem. Estive a ver uns vídeos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Então vamos os dois fazer figuras tristes!"
+    ]
+   ]
+  }
+ }
+}

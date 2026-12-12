@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_23",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Desculpe, pode ajudar-me? Procuro o miradouro."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "O miradouro? É simples. Siga por esta rua sempre a subir até ao fim."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Até ao fim. E depois do quê?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Depois vire à direita, passe a igreja de Santo António e desça umas escadas."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Subo, viro, passo a igreja, desço… Fica muito longe?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Mais ou menos vinte minutos. Mas espere aí… deixe-me ver o seu mapa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Aqui tem. Quero chegar a este ponto azul."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Este ponto? Mas… olhe para trás."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Para trás? Ora pois!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "É mesmo aqui. Está mesmo diante de si agora."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Que figura! Estava de costas para a vista!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "É normal. As pessoas ficam no telemóvel e esquecem-se de olhar para cima."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "E o que me disse há bocado? Subir, virar, a igreja…"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Era o caminho mais bonito… para acabar no mesmo sítio."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Então amanhã faço esse caminho. Obrigad{o|a}, foi uma grande ajuda!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Não tem de quê. E aproveite bem a vista!"
+    ]
+   ]
+  }
+ }
+}

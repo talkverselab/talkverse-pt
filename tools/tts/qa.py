@@ -61,7 +61,7 @@ def main():
                 bad += 1
                 if q['tries'] < 3:
                     q['tries'] += 1
-                    jobs.append({'out': f"pt/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, 'language': 'Portuguese', 'reference': f'out/ref_pt/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
+                    jobs.append({'out': f"pt/retake/{k[:-4]}.t{q['tries']}.wav", 'text': text, **L.lang(), 'reference': f'out/ref_pt/{voice}_{emo}.wav', 'seed': 42 + 97 * q['tries']})
     json.dump(Q, open(qf, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     if jobs_out:
         json.dump(jobs, open(jobs_out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

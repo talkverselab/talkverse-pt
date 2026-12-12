@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_07",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Quem é aquele gajo na tua foto de ontem?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Qual foto?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Sabes muito bem. A do jardim, com o gelado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ah! Estás com ciúmes, não estás?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Eu? Nem pensar. Só estou curioso."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Curioso, claro. Mandaste três mensagens em dois minutos."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Pronto, está bem. Só quero entender. Quem é o rapaz?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "É o Rui, meu primo. Veio do Porto este fim de semana."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "O teu primo… Que figura!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Ele quer conhecer-te. Vamos jantar os três amanhã?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Combinado. Desculpa lá, dei em louco com ciúmes."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Só um bocado. Mas até foi giro."
+    ]
+   ]
+  }
+ }
+}

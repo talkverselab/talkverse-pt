@@ -1,0 +1,96 @@
+{
+ "ep": "l2_love_02",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá outra vez! O costume? Queres o galão?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Sim, o de sempre. E... posso perguntar-te uma coisa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Claro. Força, diz."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "A que horas é que sais daqui hoje? É importante."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Às seis, quando o patrão regressar. Porquê?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Queria perguntar se queres ir beber qualquer coisa. Sem pressão, ok?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Estás a brincar? Há duas semanas que quero perguntar o mesmo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "A sério? Então porque é que não disseste nada?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Tive vergonha. E tu pedes e vais embora tão depressa!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Ok, então às seis aqui à porta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Fica combinado. E o galão hoje é por minha conta."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_33",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá! O que é que mais gostas de comer em Lisboa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Pastéis de nata, sem dúvida nenhuma!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Eu também! Conheço a melhor padaria de Lisboa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "A melhor? Isso é o que todos dizem."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Então prova e depois dizes-me."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Estás a convidar-me?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Talvez. Sábado de manhã pode ser?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Está combinado! Mas pagas tu os pastéis."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_29",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Vens jantar cá a casa hoje? Eu cozinho!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Que bom! O que é que vais fazer?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "É surpresa. Confia em mim."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Não te esqueceste que não como carne, pois não?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Com certeza… espera um segundo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Hugo… o que é que tens aí no forno?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Era frango. Mas agora... passa a ser salada de batata."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Não há problema. O frango fica todo para ti!"
+    ]
+   ]
+  }
+ }
+}

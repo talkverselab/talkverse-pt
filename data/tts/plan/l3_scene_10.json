@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_10",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Precisa de ajuda?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Sim, por favor. O meu telemóvel não está a carregar desde ontem."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Já tentou usar outro carregador?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Já. Tentei com três. Acho que vou ter de comprar um telefone novo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Calma. Deixe-me dar uma vista de olhos primeiro."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Ele esteve na praia comigo no fim de semana…"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Pois, isto aqui dentro está cheio de areia."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Areia? Isso tem arranjo? Estão lá todas as minhas memórias!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Sim. Espere um minuto… pronto, está limpo. Experimente agora."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Já está a carregar! Salvou-me a vida!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Não exagere. Era só areia."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Quanto é que lhe devo?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Nada, não é nada. Mas da próxima vez deixe-o em casa."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Em casa? Eu não sei viver sem telemóvel!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Então compre uma capa para o proteger. Temos aqui várias, por acaso."
+    ]
+   ]
+  }
+ }
+}

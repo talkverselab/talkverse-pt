@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_18",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, no sábado vou ter uma festa em minha casa. Estás livre?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Sim! É a festa da casa nova?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "É. Aparece às nove."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Às nove da noite? Eu levo uma sobremesa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Não, são nove da manhã. E traz roupa velha."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Roupa velha? Que espécie de festa é essa?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Bem… ainda tenho trinta caixas para subir ao terceiro andar. Algumas pesam como pedras."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Já estou a perceber. Isto não é uma festa, é uma mudança!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "É uma festa de caixas! No fim há pizza e sumos."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "O prédio tem elevador, não tem?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Tem... mas não funciona desde março."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Olha que sorte a minha!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Por favor, por favor! Tu és {o meu melhor amigo|a minha melhor amiga}!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Ok, eu vou. Mas quero duas fatias de pizza."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Três! Está prometido."
+    ]
+   ]
+  }
+ }
+}

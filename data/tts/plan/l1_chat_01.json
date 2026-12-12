@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_01",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá! Vi o teu perfil. Está tudo bem?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá, Rita! Tudo bem, e contigo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tudo ótimo. Onde moras?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Moro em Campo de Ourique, ali perto do mercado."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "A sério? Eu trabalho na padaria ali ao lado!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Espera… aquela padaria do pão quente às sete?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Essa mesma! És {o|a} que pede sempre dois croissants?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Fui apanhad{o|a}! Então, até amanhã."
+    ]
+   ]
+  }
+ }
+}

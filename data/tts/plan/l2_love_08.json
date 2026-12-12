@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_08",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Olá. Obrigad{o|a} por teres aparecido."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Hum. Tenho apenas dez minutos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Ontem passei das marcas. Desculpa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Disseste que eu não te ouço nunca. Aquilo doeu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Eu sei. Estava cansad{o|a} e descarreguei em ti."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Pois, foi isso. Continua."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Trouxe-te isto para fazermos as pazes. Não é grande coisa, mas…"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Um pastel de nata? Ainda está quente?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Acordei cedo e fui à pastelaria às oito só por causa disto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Tu sabes mesmo como me ganhar."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Então… ainda só tens dez minutos?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Se calhar agora tenho a tarde toda."
+    ]
+   ]
+  }
+ }
+}

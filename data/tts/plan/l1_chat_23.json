@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_23",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Qual é que levo hoje? A camisa amarela ou a laranja?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Hum… posso ser sincer{o|a}?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Com certeza. Para isso é que servem os amigos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "São as duas horríveis."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Como assim? Comprei as duas ontem!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ainda as podes trocar, não podes?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Não posso. Estavam em promoção."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Então leva a amarela. Pelo menos é alegre."
+    ]
+   ]
+  }
+ }
+}

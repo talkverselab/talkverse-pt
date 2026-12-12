@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_04",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Então, vamos à praia amanhã às dez?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Já viste o tempo? Vai chover bué."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Tanto faz. Eu levo o guarda-chuva."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Um guarda-chuva na praia? Estás maluco?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Só um bocadinho. Mas a praia vazia é fixe."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "E o frio? Tu odeias o frio."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "É verdade... tens razão. Café em casa, então?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Combinado! Eu levo os bolos."
+    ]
+   ]
+  }
+ }
+}

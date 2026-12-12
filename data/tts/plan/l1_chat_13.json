@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_13",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Gonçalo, sabes fazer bacalhau com natas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Com certeza! É fácil, é a receita da minha avó."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Passas-me a receita? Por favorzinho!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Hum… essa receita é um segredo de família."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Vá lá! A sério que não digo a ninguém."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Está bem. Primeiro, tens de ligar à minha avó."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "À tua avó? E o que faço depois?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ela convida-te para vir jantar. É sempre assim."
+    ]
+   ]
+  }
+ }
+}

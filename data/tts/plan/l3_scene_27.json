@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_27",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Venho devolver este livro."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Boa tarde. Deixe-me ver… está com dez dias de atraso."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Dez dias? Ai, desculpe! Pensei que era só uma semana."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "São cinquenta cêntimos por dia. Cinco euros."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Está bem, é justo. Aqui tem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, e estava este papel dentro do livro. É seu?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Que papel? Deixe ver…"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Começa assim: \"Querida Rita, há meses que…\""
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ai, não leia! Isso é privado!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Desculpe, só li a primeira linha. Juro."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Ainda bem. É uma carta que nunca enviei, cheia de sentimentos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Pois… e se calhar devia enviar."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Acha que sim? Não sei se ainda há esperança."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Acho. Quem escreve uma carta assim merece uma resposta."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Então vou pensar nisso… e pagar os cinco euros."
+    ]
+   ]
+  }
+ }
+}

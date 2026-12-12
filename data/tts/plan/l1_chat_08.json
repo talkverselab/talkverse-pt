@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_08",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Consegui dois bilhetes para o concerto de sábado."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Que sorte! Com quem é que vais?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Ainda não sei. Estás livre no sábado?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Eu? A sério? Claro que sim!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Fixe! Mas atenção, eu canto bué alto."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tudo bem. Eu é que danço muito mal."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Então somos a dupla perfeita."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Mal posso esperar que chegue sábado!"
+    ]
+   ]
+  }
+ }
+}

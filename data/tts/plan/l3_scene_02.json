@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_02",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde! Ainda têm pão?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sim, há. Diga, faz favor."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Queria seis papo-secos e um de forma."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Dezasseis? Está a preparar uma festa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Não, não! Seis. Apenas seis. Sou simples."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Oh, peço desculpa. Já tinha colocado dez."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Não faz mal. Vivo sozinh{o|a}, não aguento comer tanto pão."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "É verdade, mas seis nunca são suficientes. O pão daqui desaparece depressa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "É verdade. Ontem comi três ao pequeno-almoço."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Então leve oito. Fica para amanhã."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Está bem, oito. Quanto é que fica?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Fica em três euros e vinte."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "polite",
+     "Aqui está. E o pão de forma é de hoje?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Saiu agora mesmo do forno. Ainda está quente. Infelizmente para a sua dieta!"
+    ]
+   ]
+  }
+ }
+}

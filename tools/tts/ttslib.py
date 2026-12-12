@@ -10,6 +10,12 @@ EP = {os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/assets/data/pt-PT/dia
 EP.update({os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/data/tts/sense_ep/*.json')})   # L0 문장 편 l0_dayN(tools/tts/l0_ep.py) — 남·여 같은 파일
 PICK = re.compile(r'\{([^{}|]*)\|([^{}|]*)\}')
 SIL = re.compile(r'[\s….,!?«»]')
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')   # vox = 문장도 2060 VoxCPM2(참고 음성 복제, 언어 칸 없음) — 12-12 id 8682ee0·ar 2042a69 이식
+
+
+def lang():
+    """문장 작업의 언어 칸 — MOSS 는 'Portuguese', VoxCPM2(TTS_ENGINE=vox)는 없음."""
+    return {} if ENGINE == 'vox' else {'language': 'Portuguese'}
 
 
 def pick(s, g):

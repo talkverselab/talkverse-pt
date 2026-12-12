@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_08",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Com licença! Pode trazer a conta, por favor?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Com certeza. A comida estava boa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Gostei imenso. O bacalhau estava excelente."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Fico feliz. Aqui está: são vinte e dois euros."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Vinte e dois? Estava à espera de dezoito. Pode explicar-me?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "São mais quatro euros do pão, das azeitonas e do queijo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Mas eu não pedi nada disso. Já estava na mesa quando cheguei."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Sim, em Portugal o sistema é simples: se comer, tem de pagar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "E se eu não comer?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Não paga. Mas, de facto, comeu o queijo todo."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "É verdade, não tenho desculpa. Estava ótimo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Agora fica a saber para a próxima."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Compreendido. Posso pagar com cartão?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "neutral",
+     "Pode, claro. Quer NIF na fatura?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "flustered",
+     "Não precisa, obrigad{o|a}. Fique com o troco... ah, é com cartão."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Não faz mal! O serviço não está incluído, e aceitamos gorjetas em dinheiro."
+    ]
+   ]
+  }
+ }
+}

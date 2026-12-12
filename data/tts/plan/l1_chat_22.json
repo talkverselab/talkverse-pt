@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_22",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Não vou à aula hoje. Estou doente."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Oh, coitada! O que é que tens?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Febre e dor de cabeça. Estou de rastos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Queres que te leve uma sopa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Não é preciso. Não quero dar-te trabalho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Não é nada. Pode ser daqui a uma hora?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "És um amor. Obrigada, {name}."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Melhoras! E fica na cama, tá?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_15",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Diogo, perdi o autocarro!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "De novo? O próximo só passa daqui a meia hora."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Eu sei. Que azar. Vou chegar tarde."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Espera aí… onde é que estás agora?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Estou na paragem ao lado da escola."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Estou aqui ao lado com o carro. Vou buscar-te."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Mesmo? Salvaste-me o dia!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Mas pagas tu o café, tá?"
+    ]
+   ]
+  }
+ }
+}

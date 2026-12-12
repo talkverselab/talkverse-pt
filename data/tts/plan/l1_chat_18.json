@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_18",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Vi a foto que puseste da praia. Que bonita!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Obrigad{o|a}! Foi no último fim de semana."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "E quem é aquele rapaz ao teu lado?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ah, aquele? Porque queres saber?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Por nada. É só curiosidade."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "É apenas o meu irmão, Mariana."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "O teu irmão? Ainda bem! Ele é solteiro?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ah, então a curiosidade era por causa dele!"
+    ]
+   ]
+  }
+ }
+}

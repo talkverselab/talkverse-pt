@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_15",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde! Faça favor de entrar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Então é este o apartamento do anúncio?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Sim, é este. Tem dois quartos, cozinha nova e vista para o rio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Que ótimo! De onde se vê? Da sala? Da janela?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Não bem... é na casa de banho."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Como é que é? Na casa de banho?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Sim. Se subir para cima da banheira, consegue ver o rio entre os prédios."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Hum... ya, estou a ver. Dá para ver um bocadinho de azul."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "É pequeno, mas é rio! E o chão é todo novo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "E a renda, quanto é por mês?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "São novecentos euros, com a água já incluída. E tem imenso espaço."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Novecentos? É um bocado puxado."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Posso fazer oitocentos e cinquenta para si. O prédio está num estado ótimo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "E se eu não contar com a vista da banheira, consegue fazer oitocentos?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Que piada! Ok, vou pensar no assunto."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_19",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Vi o anúncio ali na montra. Ainda precisam de alguém?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Precisamos, sim. Já tem experiência em cafés ou restaurantes?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Estive dois anos num café. Sei tirar cafés e servir às mesas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Muito bem. E quanto às línguas? Fala inglês?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Falo inglês, francês, um pouco de espanhol e estou a estudar português."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Já fala português muito bem."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "É muita simpatia sua, mas ainda erro imenso."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "E quando é que pode começar?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Na próxima semana, se der. Vou deixar-lhe o meu contacto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "E agora? Podia começar hoje?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Agora? Como assim?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Olhe para a esplanada. Está cheia e o meu empregado faltou ao trabalho."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Mas eu não tenho sequer avental!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Tome, use este. A mesa cinco quer dois cafés."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Está bem, vamos lá! Que entrevista mais rápida!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Não há entrevista melhor: mãos à obra!"
+    ]
+   ]
+  }
+ }
+}

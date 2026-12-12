@@ -2,7 +2,8 @@
 """감정 계획 → PC 작업 파일(D:\\tts_test\\job 에 넣는다). 포르투갈어 = language 'Portuguese'.
   python3 tools/tts/make_jobs.py <출력폴더> --refs [편id...]   쓰이는 (목소리, 감정) 참고 음성 → vox_jobs.json (편을 주면 그 편들만)
   PC 출력은 out/pt/<편>/, 참고 음성은 out/ref_pt/ 에 둔다(편 id·목소리 이름이 언어와 같아 일본어 결과가 있으면 건너뛰어 버림) — 일본어 out/ref/ 와 이름(am·af·man_y…)이 겹쳐 건너뛰기 때문.
-  python3 tools/tts/make_jobs.py <출력폴더> <편id>...          문장 조각 → moss_jobs.json (out/pt/<편>/<턴>_<조각>_<c|m|f>.wav)"""
+  python3 tools/tts/make_jobs.py <출력폴더> <편id>...          문장 조각 → moss_jobs.json (out/pt/<편>/<턴>_<조각>_<c|m|f>.wav)
+  TTS_ENGINE=vox 면 문장 작업에 language 칸을 넣지 않는다(run_all 이 vox_jobs.json 으로 바꿔 2060 VoxCPM2 로 보낸다)."""
 import json, sys
 import ttslib as L
 
@@ -17,7 +18,7 @@ def main():
             x, E = L.V['voices'][v], L.V['emotions'][e]
             vox.append({'out': f'ref_pt/{v}_{e}.wav', 'text': E['ref'], 'instruct': f"{x['desc']}, {E['instruct']}", 'reference': f'out/ref_pt/{v}_base.wav'})
         json.dump(vox, open(f'{out}/vox_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(vox), 'vox'); return
-    moss = [{'out': f'pt/{ep}/{f}', 'text': text, 'language': 'Portuguese', 'reference': f'out/ref_pt/{v}_{e}.wav'} for ep in eps for f, v, e, text in L.seg_files(ep)]
+    moss = [{'out': f'pt/{ep}/{f}', 'text': text, **L.lang(), 'reference': f'out/ref_pt/{v}_{e}.wav'} for ep in eps for f, v, e, text in L.seg_files(ep)]
     json.dump(moss, open(f'{out}/moss_jobs.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(moss), 'moss')
 
 

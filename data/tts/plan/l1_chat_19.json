@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_19",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Amanhã mudo-me. Dás-me uma mão?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Amanhã? Hum… tenho muito que fazer."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "É só levar um sofá e umas caixas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "O sofá grande? Estás a gozar, não estás?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Depois há pizza e gelados para todos."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Pizza? A que horas é que começamos?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Às oito. Já sabia que vinhas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Atenção que eu só vou para comer a pizza!"
+    ]
+   ]
+  }
+ }
+}

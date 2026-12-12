@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_28",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Socorro! O meu cão fugiu-se!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "O Bolinhas? Há quanto tempo?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Há uma hora. Já procurei por todo o lado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Tem calma. Eu ajudo-te a procurá-lo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Obrigada, és um anjo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Espera aí… tenho um cão à porta."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "É pequeno, branco e tem uma orelha preta?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Esse mesmo. Está a comer-me o pequeno-almoço!"
+    ]
+   ]
+  }
+ }
+}

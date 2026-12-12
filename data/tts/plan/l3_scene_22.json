@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_22",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa noite, bem-vind{o|a}. Tem reserva?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa noite. Tenho, sim. Está em nome de {name}."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Só um momento… Sim, já encontrei. Quarto duplo por três noites."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Isso mesmo. Ainda bem. Estou muito cansad{o|a}."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Só que há aqui um pequeno problema."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Que problema?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "A reserva é para o dia doze de junho, mas hoje é doze de maio."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Junho? Não é possível! Deixe-me ver… Ai, é verdade!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "É normal acontecer. Mas não se preocupe, nesta altura do ano ainda há quartos livres."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "A sério? E mantém-se o preço?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Hoje está um pouco mais caro. Está a haver um concerto no parque da cidade."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Quanto é a mais?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Mais vinte euros por noite. Mas o quarto tem varanda."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Tem varanda? Então aceito. E quanto à reserva de junho?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Fica para a próxima. Assim tem de regressar a Lisboa!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "É boa ideia. Duas viagens em vez de só uma!"
+    ]
+   ]
+  }
+ }
+}

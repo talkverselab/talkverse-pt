@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_12",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá! Pode sentar-se aqui. O que vamos fazer hoje?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Só quero cortar as pontas. Sobretudo, que não fique muito curto."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Só as pontas. Tem alguma imagem do estilo que quer fazer?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Tenho uma fotografia. Espere aí... já está."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Hum... mas isto é um gato."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "O quê? Ai, enganei-me na fotografia! É o meu gato."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "É muito giro. Mas fazer aquele corte é difícil."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "É verdade, ele tem pelos por todo o lado. Pronto, aqui está a certa."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ah, isto é que é. Mais curto à frente e comprido atrás? Fica bem com o seu rosto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Isso mesmo. Confio em si."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Vamos lavar primeiro. A água está boa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Está ótima. Que bom! Estou quase a adormecer."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Sinta-se à vontade para dormir. Eu acordo-{o|a} quando terminar."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Só peço que não me corte o cabelo como o gato!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Não se preocupe. Os bigodes não fazem parte do serviço."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "ep": "l2_love_16",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Estás aí parad{o|a} há meia hora. Não danças? Pareces um padre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Eu? Tenho dois pés esquerdos. Desde que nasci."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Toda a gente tem. Anda, pega na minha mão."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Não sei não. Vou passar vergonha. Deixa-me estar!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Então passamos vergonha juntos. Despacha-te!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Pronto... Ai, desculpa! Pisei-te o pé."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Não faz mal. Olha para mim e não para os pés."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Assim é melhor. Ou talvez pior."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Como assim, mais difícil?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "É que fico nervos{o|a} quando olho para ti."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Ainda bem. Era essa a ideia."
+    ]
+   ]
+  }
+ }
+}

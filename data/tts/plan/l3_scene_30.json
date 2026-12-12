@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_30",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Desculpe, a senhora sabe como funciona esta máquina?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Sei, sim. Põe as moedas aqui e escolhe o programa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Obrigad{o|a}. Já lavei uma vez, mas olhe o resultado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Ai! As camisas brancas ficaram cor-de-rosa!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Pois ficaram. Não sei porquê."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Deixe-me ver… está aqui o culpado! Uma meia vermelha."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "A minha meia da sorte! Traiu-me. Nunca lhe vou perdoar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Acontece a toda a gente, até a mim."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "E agora? As camisas estão perdidas?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Não. Lave outra vez com água quente e um pouco de lixívia."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Lixívia? Não tenho."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Eu tenho aqui. Fique com ela."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "A senhora é muito querida. Obrigad{o|a}!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "De nada. E a meia vermelha… lave-a sozinha!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "ep": "l2_love_03",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Onde estás? O filme começa dentro de dez minutos."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Já estou quase a chegar! A sério."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Disseste a mesma coisa há vinte minutos."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "O metro parou por falta de luz. Não foi culpa minha."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Outra vez? O metro deve amar-te."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Vá, fica calma. Eu pago as pipocas."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Hum… mas são pipocas grandes?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Fechado. Já estou na rua do cinema."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Espera aí. Que rua? Eu ainda nem saí de casa."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Estás a gozar comigo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Desculpa! Vou já sair. Eu pago as pipocas."
+    ]
+   ]
+  }
+ }
+}

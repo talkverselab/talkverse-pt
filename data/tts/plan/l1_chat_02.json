@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_02",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Mãe, chego a casa às nove. Beijos!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Olá! Acho que te enganaste no número."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, a sério? Que vergonha. Desculpa lá!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Não faz mal. Isso acontece a toda a gente."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Já agora... qual é o teu nome?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Manda primeiro a mensagem à tua mãe!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Já mandei. Ela disse para te dar olá."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "És mesmo rápido! Chamo-me {name}."
+    ]
+   ]
+  }
+ }
+}

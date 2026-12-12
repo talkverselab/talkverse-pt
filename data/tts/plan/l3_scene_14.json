@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_14",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Pode sentar-se. Então, o que se passa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Bom dia, doutora. Não tenho dormido bem há uma semana."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sente mais alguma coisa além disso?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "O coração bate muito rápido. Estou preocupad{o|a}. Será que é alguma doença?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Compreendo. É uma situação comum. Tem trabalhado muito?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Sim, bastante. E ainda tenho exames no final do mês."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "E quantos cafés é que bebe por dia?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Não tenho a certeza… seis? Sete?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sete cafés! Então já está explicado."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Mas os cafés em Portugal são tão pequenos!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "É pequeno, mas é forte. Tem de ter cuidado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "sad",
+     "Então não posso tomar café? Nem sequer um único?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Pode, mas apenas dois por dia. E nada a partir das quatro da tarde."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "sad",
+     "Apenas dois… Vai ser difícil, mas vou tentar."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Venha voltar daqui a duas semanas. Até lá, tente dormir bem e cuide de si."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Está bem. Agora vou… tomar um chá."
+    ]
+   ]
+  }
+ }
+}

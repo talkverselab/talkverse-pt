@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_22",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Bruno, estás a ouvir?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sim, sim. Sou todo ouvidos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "O que é que eu disse agora?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Hum... que o jantar estava ótimo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Disse que já chega de telemóvel à mesa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "É verdade. Desculpa, era um caso do trabalho."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Às dez da noite? Que raio de trabalho é esse?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Pronto, não era. Estava a procurar uma coisa para ti."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Para mim? Não acredito mesmo."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Vê lá. Bilhetes para aquele concerto que querias."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ai, que querido! Mas mesmo assim, mete o telemóvel na mala."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Já está. Agora sou todo teu."
+    ]
+   ]
+  }
+ }
+}

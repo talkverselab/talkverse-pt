@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_24",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Um bilhete, se faz favor. Tem troco para cinquenta?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Cinquenta euros? Não tenho, não. Não há hipótese."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Não tenho mais dinheiro. Vou sair, então?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Espere aí. Qual é o seu destino?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Vou para a Graça. Acho que é a quarta paragem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Está bem, sente-se. Depois paga na próxima."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "A sério? É muito amável."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Mas faça-me um favor: avise-me quando for a paragem da Graça."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Eu? Mas o senhor é que é o motorista!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Sou, sim. Mas é a minha primeira vez nesta linha."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Agora é que estamos bem arranjados!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Tenho o mapa aqui, mas não dá para ler e conduzir ao mesmo tempo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Tudo bem. Hoje eu sou o seu mapa. Atenção à estrada!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Combinado. Se nos perdermos, a culpa é nossa."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "excited",
+     "Olhe, a próxima é a Graça! Pode parar, se faz favor."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Missão cumprida! E amanhã não se esqueça das moedas."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_04",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Em que posso ajudar?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Tem alguma coisa para a pele queimada do sol?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Tenho, sim. Deixe-me ver… Uau, está mesmo vermelh{o|a}!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Sim. É que ontem adormeci na praia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Quanto tempo é que ficou ao sol?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Mais ou menos três horas. Foi sem querer."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Três horas! É perigoso. E pôs protetor?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Pus… mas apenas na cara."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Então a cara está bem e o resto não."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Exatamente. Sinto muita dor nas costas e nas pernas. É grave?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Não tem de ir ao hospital. Use este creme três vezes por dia e beba muita água."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "E amanhã já posso ir à praia?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "annoyed",
+     "Nem pensar! Pelo menos dois dias à sombra, a descansar."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Tudo bem, senhora doutora. Fica prometido."
+    ]
+   ]
+  }
+ }
+}

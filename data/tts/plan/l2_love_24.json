@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_24",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Está a cair uma chuva enorme! Não trouxeste guarda-chuva?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Não. De manhã o sol apareceu e enganou-me."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Anda cá, cabemos os dois."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Tens a certeza? Vais ficar todo molhado."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Não faz mal nenhum. Para onde vais?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Vou para a estação. São dez minutos a pé."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Olha que coincidência, eu também. Afinal, as coincidências existem mesmo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "A sério? Não moras do outro lado da cidade?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Moro. Apanhaste-me bem."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Então porque é que estás a vir comigo?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Dez minutos ao teu lado valem a chuva toda."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Que lamechas! Mas pronto, chega-te mais para cá."
+    ]
+   ]
+  }
+ }
+}

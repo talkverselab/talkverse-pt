@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_07",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa noite. Já decidiu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa noite. Penso que sim. Vou querer o polvo à lagareiro."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Excelente escolha. É o prato da casa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Boa. Eu adoro frango."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Frango? Com licença, mas o polvo não é frango."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Não? Então o que é que é?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "É um animal do mar com oito braços. Não conta como carne nem peixe."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, já percebi! Confundi os termos. Que estúpid{o|a}!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Acontece muito. Prefere mudar para frango grelhado?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Não, quero provar o polvo. Quem não arrisca não petisca."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Isso! E para beber, o que deseja?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Queria um sumo de laranja natural e uma garrafa de água, por favor."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Com gás ou natural?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Sem gás. E se eu não gostar do polvo, a culpa é sua!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Está combinado. Mas vai adorar, garanto-lhe. Eu corro esse risco."
+    ]
+   ]
+  }
+ }
+}

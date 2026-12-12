@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_12",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Vamos ver um filme cá em casa logo à noite?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Boa ideia! Qual é o filme?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Um de terror. Dizem que dá muito medo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Terror? Hum… não sou grande fã."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Tens medo, {name}?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Eu? Nada disso! É que prefiro comédias."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tudo bem. Eu seguro-te a mão."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Então... pronto, pode ser terror."
+    ]
+   ]
+  }
+ }
+}

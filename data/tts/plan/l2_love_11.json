@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_11",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Ai, não! Mandei-te um áudio sem querer."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Já ouvi. Agora é tarde demais."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Não! Ouviste tudo? Diz alguma coisa!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Tudo. Estavas a falar com a tua irmã de alguém…"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Não faço ideia do que estás a falar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "\"Tem uns olhos lindos e ri-se bué.\" Quem é?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "É um colega. Não tem nada a ver contigo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Pena. Eu também me rio bué."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "…Está bem, eras tu. Pronto, já disse."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Eu sei. No fim, ouvi o meu nome."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Que vergonha! Quero desaparecer da face da terra."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Não vale. Amanhã quero ouvir isso da tua boca."
+    ]
+   ]
+  }
+ }
+}

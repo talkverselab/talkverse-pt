@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_28",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Para onde vamos?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Para o aeroporto, por favor. O meu avião sai às sete."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Temos tempo. Ainda são cinco e um quarto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Ótimo. Gostei muito de Lisboa. Passou a correr."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Volte sempre! Tem tudo? Passaporte, bilhete?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Tenho tudo aqui na mala… espere."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Está tudo bem?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Não encontro o passaporte!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Procure com calma. Nos bolsos?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Não está. Ficou no cofre do quarto do hotel!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Não há problema. Voltamos ao hotel, são dez minutos."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "E vamos chegar a tempo? Ainda tenho de passar pela segurança."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Vamos. Conheço os atalhos todos."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "O senhor é um anjo."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Não sou anjo, conduzo este táxi há trinta anos. Já vi isto mil vezes!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Mil vezes? Então não sou {o único|a única}!"
+    ]
+   ]
+  }
+ }
+}

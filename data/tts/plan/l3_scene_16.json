@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_16",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Desculpe estar a incomodar. Deixe-me apresentar: sou o Duarte, o vizinho de baixo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde! Muito prazer. Posso ajudar em alguma coisa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Bem... todas as noites, por volta das duas, ouve-se barulho no seu apartamento."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Às duas? Mas eu trabalho à noite. A essa hora nunca estou em casa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Então quem é que está aí a cantar? E é fado, para ajudar!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Cantar? Não faço ideia. Vivo sozinh{o|a}."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Ai, agora até fiquei com medo. Será que é algum espírito?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Espere lá... o senhor escuta isso pelo teto ou pela parede?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "É pela parede, junto à escada. Já ia chamar a polícia!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Então agora já sei o que é. É do apartamento ao lado, o do estudante."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, peço imensa desculpa! Enganei-me de porta."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Não tem problema. Pelo menos agora já nos conhecemos."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "É verdade. Apareça lá em casa para tomar um café um dia destes."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Com certeza. Mas não às duas da manhã!"
+    ]
+   ]
+  }
+ }
+}

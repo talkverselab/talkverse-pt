@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_17",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Olá, {name}. Posso perguntar uma coisa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Sim, à vontade, diz lá."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Gostas de café?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Gosto muito. Porque é que perguntas?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Sei de um café giro ali junto ao rio."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Hum... isso foi um convite?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Se calhar sim. O que achas?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Acho que sim. Amanhã às cinco pode ser?"
+    ]
+   ]
+  }
+ }
+}

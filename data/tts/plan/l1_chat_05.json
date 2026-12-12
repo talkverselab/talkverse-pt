@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_05",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Marta, estou feit{o|a}. Perdi as chaves!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Outra vez? Por onde é que passaste hoje?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Estive no café, no autocarro e na tua casa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Espera aí. Vou ver aqui uma coisa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Diz-me que as tens aí, por favor!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Estão aqui no sofá. Junto com o teu gorro."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Que alívio! Vou já buscá-las."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Traz pão para o jantar. É o preço."
+    ]
+   ]
+  }
+ }
+}

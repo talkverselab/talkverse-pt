@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_32",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Qual é o filme?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Queria ver um filme em português. Há algum?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Os filmes estrangeiros aqui têm legendas. Ouve-se a língua original."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Ah. E não há nenhum dobrado em português, como na televisão?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Há um. Mas é um filme de animação… para crianças."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Para crianças? Tanto faz. Quero treinar o ouvido."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "É a sessão das quatro. O público é todo de miúdos."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Melhor ainda. Os miúdos falam devagar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Estes não. Gritam o filme todo!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Faz parte. Um bilhete, por favor."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Com pipocas? Na sessão das crianças vêm com um brinquedo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Um brinquedo? Então quero, claro!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "São nove euros com tudo. Sala três, fila cinco."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Obrigad{o|a}. Amanhã volto e conto-lhe o fim."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Não é preciso. Já o vi sete vezes, com os meus sobrinhos!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_26",
+ "cast": {
+  "B": "fernanda"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Vamos a Sintra este fim de semana. Já está decidido."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Já está? E eu não tenho palavra?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Claro que tens. Escolhes tu a hora do comboio."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Que generosa! Então que seja às onze."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Às onze? Não, melhor às oito. Há muita gente a essa altura."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Às oito ao sábado? Isso é que não."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Pronto, às nove. Último preço."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Está feito. E ficamos a dormir lá?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Já reservei um quarto ao pé do palácio. Vamos dormir como reis."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Já reservaste? Quando é que fizeste isso?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Há um mês. Só estava à espera da altura certa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Estás sempre um passo à frente de tudo."
+    ]
+   ]
+  }
+ }
+}

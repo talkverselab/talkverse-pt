@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_35",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bom dia! Diga lá, o que vai querer?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bom dia. Vou fazer um jantar para quatro amigos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Que bom! Frango, porco, vaca?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Pensei em frango assado. Um frango grande chega?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Para quatro? Leve dois. Os portugueses comem bem!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Dois, então. E… espere um momento."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Esqueceu-se de alguma coisa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Acabei de me lembrar: dois dos meus amigos são vegetarianos!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Vegetarianos? Então estamos mal!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Pois é. Então só um frango, para os outros dois."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "E para os vegetarianos? Aqui só tenho carne, como vê."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Pois… onde é que compro bons legumes?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Na loja ao lado. A dona é a minha mulher. Diga que vem da minha parte."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Assim fica tudo em família!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Pois fica. Casámos há vinte anos e ela faz desconto aos meus clientes."
+    ]
+   ]
+  }
+ }
+}

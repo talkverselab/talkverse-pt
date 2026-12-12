@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_30",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Tenho aqui qualquer coisa para ti. Fecha os olhos."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Mais uma surpresa? Ainda nem é o meu aniversário."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Faz o que te digo. Pronto, abre."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Uma chave? De onde é?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Da minha casa. Assim já tens a tua própria chave e não precisas de esperar à porta."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Henrique… isto torna as coisas sérias."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Eu sei. Estás sempre por cá, de qualquer maneira."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Isso é verdade. Mas e o Zé?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "O Zé já sabe disso. Até gostou da ideia."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Por que é que ele ficou contente?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Diz que agora és tu que vais lavar a loiça."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Já calculava! Isto era uma armadilha."
+    ]
+   ]
+  }
+ }
+}

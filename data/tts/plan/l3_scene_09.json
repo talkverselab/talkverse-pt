@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_09",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Gostava de trocar este casaco, se for possível."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Com certeza. Qual é o problema?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ganhei isto, mas é demasiado grande. A minha mãe acha que ainda vou crescer."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Traz o talão?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Tenho, aqui está. Têm um tamanho menor? Ou talvez outra cor?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Temos. Mas posso dizer-lhe algo? Este modelo é para ficar largo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Largo? Mas as mangas chegam-me aos dedos!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Vista-o só um pouco. Dobre as mangas assim."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Hum… até fica bem."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Fica ótimo. Agora usa-se assim, tanto com saia como com calças."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Então, afinal, não vou trocar?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "A decisão é sua. Mas se decidir trocar, eu fico triste."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Tinha vindo trocar e… pronto, convenceu-me."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfeito! E diga à pessoa que lhe deu o presente que tem bom gosto."
+    ]
+   ]
+  }
+ }
+}

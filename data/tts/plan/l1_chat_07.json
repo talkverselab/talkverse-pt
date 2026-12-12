@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_07",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Andas a estudar para o exame de sexta?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Sexta? Não é só para a semana?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Não, é esta sexta mesmo. Daqui a dois dias."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Estou tramad{o|a}. Não estudei nadinha!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Calma, calma. Deixa-me ver isso outra vez."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Diz-me que te enganaste, vá lá!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Enganei-me. É só na sexta da próxima semana."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Pedro! Ai, quase morri de susto!"
+    ]
+   ]
+  }
+ }
+}

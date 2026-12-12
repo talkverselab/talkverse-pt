@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_29",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ontem foi bué fixe. Passou tão depressa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Também achei. Já tenho saudades."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "A sério? Então temos de repetir."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Para quando?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Sábado. Mas desta vez escolho eu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ok. Para onde é que vamos?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Segredo. Só te digo que tens de trazer sapatilhas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Sapatilhas? Não me digas que vamos correr!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Quase isso. Vamos andar de bicicleta junto ao rio."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Já não ando de bicicleta há dez anos! Nesta idade…"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Não há problema. Vou ao teu lado o tempo todo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ok, convenceste-me. Deseja-me boa sorte!"
+    ]
+   ]
+  }
+ }
+}

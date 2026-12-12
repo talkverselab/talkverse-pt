@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_01",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Bom dia! O que vai ser?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Queria um galão e uma torrada, por favor."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "É para comer aqui ou para levar?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Para comer aqui. Posso sentar-me ali fora, junto à janela?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Claro que sim. Eu levo-lhe tudo para a mesa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Obrigad{o|a}. Quanto fica?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ah, já está tudo pago."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Pago? Como é que isso? Ainda não paguei nada."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "O senhor da mesa do canto, aquele do jornal, pagou. Disse que é seu vizinho."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "O senhor Manuel? Não acredito! Ele costuma passar por mim sem dizer palavra."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Sim, mas hoje disse que costuma fumar um cigarro à janela e ouvir a sua música todas as noites."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Ai, ele ouve tudo? Que vergonha a minha!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Ouve, sim. Mas parece que ele gosta. Diz que é a melhor companhia."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Então vou lá agradecer. E vou baixar o volume hoje à noite!"
+    ]
+   ]
+  }
+ }
+}

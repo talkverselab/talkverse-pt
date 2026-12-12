@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_25",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "{name}, tenho uma notícia para te contar! Adivinha!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Hum... arranjaste namorada?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Não! Fiquei com o trabalho no hotel!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Muitos parabéns! Eu sabia que ias conseguir!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Começo na segunda. Estou nervoso."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Vai correr bem, vais ver que sim."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "E a namorada... se calhar arranjo uma lá também."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Primeiro tens de tratar do trabalho, André!"
+    ]
+   ]
+  }
+ }
+}

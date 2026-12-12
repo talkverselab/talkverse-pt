@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_28",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Pronto, eu pago hoje. Ai… Não pode ser."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "O que se passa? Roubaram-te?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Deixei a carteira em casa. Que vergonha, a sério."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Não faz mal. Hoje pago eu, não sou ric{o|a} mas chega."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Não, eu é que te convidei!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Então pagas no próximo jantar, então."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Próximo jantar? Então vai haver outro?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Claro. Ficas a dever-me um jantar."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "A verdade é que... a carteira está no bolso."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Estás a gozar comigo? Mentiste? Que crime!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Só queria ter a certeza que havia outro encontro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Pronto, então pagas hoje e no próximo também."
+    ]
+   ]
+  }
+ }
+}

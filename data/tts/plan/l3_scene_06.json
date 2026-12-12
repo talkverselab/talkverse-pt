@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_06",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Queria dois bilhetes para Sintra, ida e volta, por favor."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Com certeza. O comboio parte daqui a três minutos."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Três minutos? Ai, meu Deus! A minha amiga ainda não chegou."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "O próximo sai daqui a vinte minutos. Preferem esse?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Aguarde um momento, ela está a telefonar-me…"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Esteja à vontade."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Ela diz que já entrou no comboio!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Então quem está atrasad{o|a} é {o senhor|a senhora}."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "É verdade! E ela vai viajar sem bilhete."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Aqui tem os dois. Fica em oito euros e oitenta."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Posso pagar com cartão? Estou mesmo à rasca!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Pode sim. Pronto, aqui tem. Linha dois, à esquerda, a seguir ao balcão de informações."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Muito obrigad{o|a}! Até à próxima!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Corra! E diga à sua amiga que da próxima compra ela o bilhete."
+    ]
+   ]
+  }
+ }
+}

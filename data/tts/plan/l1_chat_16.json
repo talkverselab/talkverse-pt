@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_16",
+ "cast": {
+  "B": "ines"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Leonor, ficaste com o meu guarda-chuva?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "O azul? Pensei que era o meu!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "O teu é que é verde, Leonor."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ai, que vergonha! Estás a levar com a chuva?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Estou mesmo encharcad{o|a}!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Desculpa! Vou já ter contigo."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Traz um café quente também, por favor."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Café e guarda-chuva. Fica por minha conta!"
+    ]
+   ]
+  }
+ }
+}

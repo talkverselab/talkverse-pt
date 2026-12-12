@@ -1,5 +1,6 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-10
 
+- **12-13 회화 음성(문법 세션, 사용자 12-11 「VoxCPM 회화 음성 맡아서」)**: 새 회화 100편(1,170턴·2,340줄·조각 1,769) 계획 data/tts/plan/ 만듦(check_plan 0) → 2060 VoxCPM2 + 후처리 2단계로 생성 중, 작업 폴더 ~/tts_work/pt/run_1213(go.sh·run.log·done.txt, 멈춤 = touch PAUSE). 옛 65편 MOSS 음성은 그대로. tools/tts 에 TTS_ENGINE=vox·TTS_POST·TTS_EPS 추가(ar 2042a69 와 같게, 환경변수 없으면 종전과 같음).
 ## ▶ 12-10 오후 영어 화면 네 곳 확인 끝(uk 전달 EN_SCREEN_CHECK.md) — 세션 닫음
 - **최종 빌드 52** = 4138c0b, Zealot https://apps.talkverse.uk/KtegX/1302 (SHA-1 확인·BUILD_DONE; PC 백업은 PC 이전 중이라 미룸). 빌드 51 = 52b3319(/1298).
 - 고친 것: 언어감각 대사 뜻·💡·회차 제목·각주가 번역을 거침(표시 붙은 뜻은 번역 뒤 나눔), 회차 알약 줄바꿈, 글자 화면 한글 이름·한글 소리 칸·한국어 비교 상자는 한국어 화면에서만, 큰/작은 글자 → 대문자/소문자, 소리 시트 예시 뜻, 문법 부제, 영상 아래 「영상은 한국어로 되어 있어요」(한국어 화면 제외), 「한국어와 다른 곳」 → 다른 화면 언어에선 「내 언어와 다른 곳」(내용은 그대로), 영어 「1 episode/session」 단수(trf).

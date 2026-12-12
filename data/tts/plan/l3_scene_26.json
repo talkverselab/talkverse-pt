@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_26",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Faça favor de se sentar."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Gostaria de abrir uma conta neste banco."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Com certeza. Tem consigo o passaporte e o número de contribuinte?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Sim, trouxe. Aqui estão os dois."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Perfeito. Agora faz-se necessário um comprovativo de morada."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Trouxe isto: tirei uma fotografia à porta da minha casa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Uma fotografia da porta, a sério?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Sim! Veja, até dá para ver o número."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "É uma porta bem bonita, mas não serve para isto."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Não serve? E o que é que é preciso então?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Uma conta da luz ou da água, ou o contrato da casa."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Ah, o contrato está no e-mail! Pode ser assim?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Pode ser. Envie para este endereço que eu imprimo."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Já enviei! E desculpe lá a fotografia…"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Não faz mal. Foi a melhor coisa do meu dia."
+    ]
+   ]
+  }
+ }
+}

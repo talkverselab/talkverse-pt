@@ -1,0 +1,72 @@
+{
+ "ep": "l1_chat_11",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "O teu português está ótimo!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "A sério? Obrigad{o|a}, ainda estou a aprender."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Usas palavras bem difíceis. Estou impressionado."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Pois… tenho de te dizer uma coisa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Diz lá, o que é que se passa?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Uso o tradutor de vez em quando."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Ah! Então estou a falar com o tradutor?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Não! Esta foi escrita por mim sozinh{o|a}. Juro!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_11",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. A quanto é que vende esta máquina fotográfica antiga?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Essa? São cinquenta euros. Era do meu avô."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Cinquenta? É muito caro. Ofereço-lhe vinte."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Vinte? Está a brincar comigo! Ainda está a funcionar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Funciona mesmo? Posso experimentar?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Claro. Veja, é só carregar aqui."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Funciona mesmo! Pronto, vinte e cinco."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Quarenta. É uma peça com muita história. O meu avô ficava triste."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Trinta, e não se fala mais nisso."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Trinta e cinco, e ofereço a capa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Está combinado! Negócio fechado."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Obrigad{o|a}. Fez um ótimo negócio. Isto é quase uma obra de arte."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Espere aí… o senhor tem outra igual ali na caixa?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Ah, aquela… também pertencia ao meu avô."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Tinha muitas máquinas o seu avô… ou o senhor está a mentir-me?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Tinha dez. Era um homem de muitos gostos!"
+    ]
+   ]
+  }
+ }
+}

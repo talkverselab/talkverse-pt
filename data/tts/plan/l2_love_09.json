@@ -1,0 +1,96 @@
+{
+ "ep": "l2_love_09",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Amanhã tens o jantar com os teus amigos, não é?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Sim, às oito. Estás nervoso?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Um pouco. Tenho medo que não gostem de mim."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Não te preocupes. Eles são mesmo simpáticos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "O que é que eu levo? Flores? Sobremesa? Não sou capaz de decidir."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Leva só boa disposição. O resto não importa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Isso não se vende em lado nenhum."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Tens razão. Então leva aquele bolo de chocolate que tu fazes."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "O bolo? Da última vez ficou todo queimado!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Pois, e eu comi aquilo tudo. Foi aí que me apaixonei por ti."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "...Pronto, vou fazer outro logo à noite."
+    ]
+   ]
+  }
+ }
+}

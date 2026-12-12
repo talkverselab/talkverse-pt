@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_33",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Sou o canalizador. O que é que se passa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Bom dia, entre. Não tenho água quente desde ontem."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Desde ontem? E água fria há?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Fria há. Tomei banho frio hoje de manhã. Foi horrível."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Imagino. Onde está o esquentador?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Está na cozinha, ao lado do frigorífico."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Hum… e a garrafa de gás?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Que garrafa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Esta, aqui em baixo. Está vazia. Não tem nem uma gota."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Vazia? Então descobriu o problema num minuto?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Pois. Compra-se uma nova na loja da esquina e fica resolvido."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Desculpe o incómodo. O senhor veio cá por nada."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "neutral",
+     "Não faz mal. Mas a visita custa vinte euros."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "sad",
+     "Vinte euros… pronto, aprendi a lição."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Faço-lhe um desconto: dez euros e um café."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Combinado! Mas o café vai ter de esperar pelo gás novo."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "ep": "l3_scene_29",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Queria alugar uma bicicleta elétrica para o dia todo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bom dia. Lamento, as elétricas já acabaram. Só temos normais."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Não faz mal. Quero ir até ao castelo e depois a Alfama."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "De bicicleta normal? Ao castelo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Sim. Estou em forma. Sou capaz de tudo!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Lisboa é a cidade das sete colinas. Boa sorte com isso."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Sete? Pensava que eram só uma ou duas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "E é bonito? Não há muito vento?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Muito. Rio, sol, barcos, e pastéis de nata no fim."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Assim já me convence. Quanto custa?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Quinze euros por dia, com capacete e cadeado."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Perfeito. E o castelo fica para amanhã… de elétrico."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Essa é a melhor ideia do dia!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "l2_love_06",
+ "cast": {
+  "B": "beatriz"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Só mais uma, prometo!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Já disseste isso há três lojas. Já não posso mais."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Vá lá, é só ver umas calças."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Sofia, estou de rastos. Preciso de ar."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Coitadinh{o|a}. Senta-te ali, eu sou rápida."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Rápida como daquela vez? Uma hora?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Isso foi diferente! Eram uns sapatos para a minha prima, que se vai casar."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Está bem. Fico aqui com os teus sacos enquanto vais."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Já voltei! E olha… trouxe isto para ti."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Para mim? É uma camisola?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Estava à procura dela desde que acordei. Valeu a pena, não?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Retiro tudo o que disse."
+    ]
+   ]
+  }
+ }
+}

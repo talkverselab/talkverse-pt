@@ -1,0 +1,96 @@
+{
+ "ep": "l2_love_20",
+ "cast": {
+  "B": "duarte"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Tu ficas com a cebola, eu faço o arroz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Está combinado. Mas eu fico sempre a chorar com a cebola."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Chorar? Por mim, tudo bem."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Não te armes em engraçado."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Foi mal, não resisti."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Afonso… que cheiro é aquilo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "O arroz! Esqueci-me completamente! Pobre do arroz."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Estavas a olhar para mim e esqueceste-te do tacho."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "A culpa é tua. És demasiado lind{o|a}."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Pronto, adeus arroz. Hoje jantamos pizza."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Eu pago. É o mínimo."
+    ]
+   ]
+  }
+ }
+}

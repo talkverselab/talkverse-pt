@@ -1,0 +1,128 @@
+{
+ "ep": "l3_scene_13",
+ "cast": {
+  "B": "tiago"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Olá! És nov{o|a} por aqui, certo?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Sim. Inscrevi-me ontem. Podes dar-me uma ajuda com as máquinas?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Com certeza. Jogas futebol ou fazes mais alguma coisa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Sim. Vou correr todos os dias."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Boa! Quantos quilómetros fazes?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Hum… vou de casa até à paragem do autocarro."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Isso conta? Estás a gozar comigo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Conta, sim! O autocarro nunca me espera."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Pronto, então vamos começar devagar. Dez minutos de bicicleta."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Só dez? Isso é canja."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "A seguir, vinte agachamentos e um minuto de prancha, para ganhares força."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Um minuto inteiro? Na minha idade? Não aguento isso!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Ninguém morre por isso. Respira fundo. Vá lá, coragem!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Está bem… mas se amanhã não conseguir andar, a culpa é tua."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Combinado. E amanhã vens a correr... até à paragem!"
+    ]
+   ]
+  }
+ }
+}

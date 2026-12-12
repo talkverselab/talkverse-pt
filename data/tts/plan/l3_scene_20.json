@@ -1,0 +1,136 @@
+{
+ "ep": "l3_scene_20",
+ "cast": {
+  "B": "marta"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Próximo! Boa tarde, pois diga."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Boa tarde. Queria mandar esta encomenda para o Porto."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Quer normal ou registada?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Registada, por favor. É um presente de anos."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Certo. Deixe-me dar uma vista de olhos na morada…"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Está tudo bem escrito? A minha letra é um bocado má."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Hum… a morada de cima é igual à de baixo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Iguais? Não é possível!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Veja: Rua das Flores, número dez, nas duas vezes."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Que distração! Escrevi a minha morada duas vezes."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Senão o presente acabava por voltar para si."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "E eu ia achar que alguém se tinha lembrado dos meus anos!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Aqui tem uma etiqueta nova. Faça com calma."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Pronto, agora sim. Quanto é que fica?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "neutral",
+     "São quatro euros e cinquenta. É entregue amanhã ou depois."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfeito. Ainda bem que reparou!"
+    ]
+   ]
+  }
+ }
+}
