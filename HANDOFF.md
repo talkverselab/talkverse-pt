@@ -1,4 +1,13 @@
-# HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-10
+# HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-13
+
+## ▶ 12-13 외부 리뷰 수정·L0 그림 지도 끝(uk RELAY_from_uk_20261213.md, 사용자 지시) — uk 닫기 알림 기다림
+- **최종 빌드 54** = cc3392c, Zealot https://apps.talkverse.uk/KtegX/1393 (SHA-1 9cc4bc93… 확인·BUILD_DONE·PC 백업 D:\OneDrive\app project\talkverse-pt). iOS 는 안 올림(통합 앱은 uk).
+- 고친 것: 구매·복원 예외/20초 제한, 영수증은 400 만 버림, 기한 지난 구독은 「복원됨」 아님, 종합 이용권 공용 칸은 덮지 않고 합침, 이용 기록 = 공용 원본 복사(로그인 때만, 로그아웃·탈퇴 때 clear), 로그인·탈퇴 요청 15초 제한, 탈퇴 창에 「구독은 스토어에서 따로 해지」, 결제창 X·해지 안내 「설정」·혜택 풀어 쓴 말·빈 묶음 숨김·실패 화면에도 복원 결과, 환불 = 「스토어 정책」, 그림 내려받기는 묻고 시작·「나중에」는 멈춤·실패 수 알림·본문 60초 제한, 시작 대기 15→5초·준비 단계 실패해도 계속, 뒤로 가면 소리·마이크 멈춤, 듀오 옆 여백(core/platform.dart), 연속 학습 칩 실제 일수, 홈 L0~L4·절벽 단어 → 쉬운 말, 말하기 = 설명 뒤 권한·설정 열기·다시 시도·진행 중 뒤로 가면 확인, pt-PT 목소리 없으면 설치 안내, spanish_decor → pt_decor.
+- 안드로이드: REQUEST_INSTALL_PACKAGES·설치 채널·업데이트 화면 뺌, Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0(1eac4f4). **android/gradle.properties 는 이번에 커밋함**(Flutter 가 넣은 builtInKotlin·newDsl false 두 줄이 이 조합에 필요 — de 와 같음). pubspec.lock 은 로컬 Flutter 3.50.1 이 바꾼 것을 되돌림(CI 는 3.47.7).
+- **L0 지도**: 코드 지도 → 서버 그림 art/map/pt/l0_town.jpg(assets/images/map). 장소 id·자리 = ko map_places.json(ix·iy), 옛 빌드용 x·y 는 옛 코드 지도 자리. 쓰는 장소 8(집·가게·카페·회사·학교·지하철역·트램 정류장·공원), 묶음 17 그대로(광장→회사, 거리→트램 정류장, 역→지하철역). 장소 이름은 화면 문구(L0Place.names)로 20개 언어 — 낱말 뜻(회사=company)보다 이기게 뜻풀이 묶음을 다시 올림(pack_content --upload).
+- 화면 컷: tools/pane_shots.py 를 flutter test 로 바꿈(3.50 drive 는 print 안 넘김), 시뮬레이터 TV-iPhone(FAA5F574…). integration_test/review_1213_test.dart.
+- **남김**: 구독 기한을 기기에서 계산(서버 기한 필요) · 안드로이드 구독 바꿀 때 기존 구매 정보 · PrivacyInfo.xcprivacy·Info.plist 권한 문구 언어별(pbxproj 를 고쳐야 함) · 키 없을 때 디버그 키 서명 폴백(서명 설정 안 건드림) · release.yml 이 아직 latest.json 을 만듦(앱 안 업데이트는 뺐으니 무해).
+- 원어민 확인 안 된 새 문구 33개(특히 my·km·lo, iOS·Android 설정 메뉴 이름 hi·kk·fil·id).
 
 - **12-13 회화 음성(문법 세션, 사용자 12-11 「VoxCPM 회화 음성 맡아서」)**: 새 회화 100편(1,170턴·2,340줄·조각 1,769) 계획 data/tts/plan/ 만듦(check_plan 0) → 2060 VoxCPM2 + 후처리 2단계로 생성 중, 작업 폴더 ~/tts_work/pt/run_1213(go.sh·run.log·done.txt, 멈춤 = touch PAUSE). 옛 65편 MOSS 음성은 그대로. tools/tts 에 TTS_ENGINE=vox·TTS_POST·TTS_EPS 추가(ar 2042a69 와 같게, 환경변수 없으면 종전과 같음).
 ## ▶ 12-10 오후 영어 화면 네 곳 확인 끝(uk 전달 EN_SCREEN_CHECK.md) — 세션 닫음
