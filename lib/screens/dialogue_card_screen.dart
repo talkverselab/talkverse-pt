@@ -13,7 +13,7 @@ import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/lemma_chips.dart';
 import '../widgets/lemma_text.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/pt_decor.dart';
 import 'speaking_practice_screen.dart';
 
 /// 회화 → 플래시카드 → 문장 말하기(베트남어앱 12-02 차례). 플래시카드 아래 「다음: 문장 말하기」가 그 편의 말하기로 바꿔 연다.

@@ -5,7 +5,7 @@ import '../core/tr_text.dart';
 import '../core/theme.dart';
 import '../embed.dart';
 import '../widgets/achievement_desk.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/pt_decor.dart';
 import '../core/l10n.dart';
 
 /// 진행 — 턴 학습 / 동사 / 단어 집계.

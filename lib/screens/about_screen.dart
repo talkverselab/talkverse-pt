@@ -7,7 +7,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/pt_decor.dart';
 
 /// 앱 소개 — 이 앱의 뼈대인 절벽구간과 다섯 단계(L0~L4)의 뜻을 설명한다(2026-12-03 확정 기준, 베트남어앱 18931a6 이식).
 /// 글과 숫자는 `assets/data/cliff/levels_pt.json`(tools/build_cliff_app_pt.py) — 서버 원고(ScriptSync)로도 받아 새 빌드 없이 고친다.

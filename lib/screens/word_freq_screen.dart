@@ -215,7 +215,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
         title: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(tr('절벽 단어'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
+            Text(tr('자주 쓰는 단어'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
             const SizedBox(height: 2),
             Text(trf('자주 쓰는 낱말 {0}개 · 분야별 묶음 · 탭하면 발음', ['2,063']), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 0.5)),
           ],

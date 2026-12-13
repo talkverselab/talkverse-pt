@@ -216,7 +216,13 @@ class ContentSync {
         if (res.statusCode != 200) return false;
         final tmp = File('${f.path}.part');
         final sink = tmp.openWrite();
-        await res.pipe(sink);
+        try {
+          await res.pipe(sink).timeout(const Duration(seconds: 60)); // 본문이 멈추면 이 파일은 실패로(진행 막대가 서지 않게)
+        } on TimeoutException {
+          await sink.close().catchError((_) {});
+          if (tmp.existsSync()) tmp.deleteSync();
+          return false;
+        }
         await tmp.rename(f.path);
         return true;
       } finally {

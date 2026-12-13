@@ -32,7 +32,7 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/pt';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 15);
+  static const startupWait = Duration(seconds: 5); // 15초 → 5초(외부 리뷰 12-13): 못 받으면 앱을 먼저 열고 뒤에서 받는다
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;

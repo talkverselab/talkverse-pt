@@ -4,7 +4,7 @@ import '../core/tr_text.dart';
 import '../core/pane.dart';
 import '../core/theme.dart';
 import '../embed.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/pt_decor.dart';
 import 'episode_screen.dart';
 import '../core/l10n.dart';
 

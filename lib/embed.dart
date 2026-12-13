@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'core/platform.dart' show avoidDisplayFeatures;
+import 'services/tts_service.dart' show TtsService;
 
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
@@ -39,11 +41,19 @@ Future<void> embedInit({bool standalone = false}) async {
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
-  await KoReadingPrefs.load();
-  await Entitlement.load();
-  await LearnerPrefs.load();
-  await AchievementService.instance.load();
+  // 준비 단계 하나가 실패해도 시작 화면에 멈추지 않게 — 실패한 것은 기본값으로 연다(외부 리뷰 12-13)
+  Future<void> step(Future<void> Function() f) async {
+    try {
+      await f();
+    } catch (e) {
+      debugPrint('startup step failed: $e');
+    }
+  }
+  await step(() => SeedLoader(appDb).seedIfNeeded());
+  await step(KoReadingPrefs.load);
+  await step(Entitlement.load);
+  await step(LearnerPrefs.load);
+  await step(AchievementService.instance.load);
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다(Purchase.onPurchaseUpdates).
@@ -66,11 +76,15 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await sync.timeout(ScriptSync.startupWait);
   } catch (_) {}
-  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다(vi d0b2495)
+  await step(UiLang.init); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받는다(vi d0b2495)
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10)); // 목록을 끝없이 기다리지 않게
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 · 설정에 「다른 언어 배우기」.
@@ -94,6 +108,7 @@ class PortugueseUniverseApp extends StatelessWidget {
         key: ValueKey('app-$lang'),
         title: tr('포르투갈어유니버스'),
         debugShowCheckedModeBanner: false,
+        scaffoldMessengerKey: TtsService.messenger, // 목소리 없음 안내 등 서비스가 띄우는 아래 알림
         theme: AppTheme.light(),
         darkTheme: AppTheme.dark(),
         themeMode: ThemeMode.light,
@@ -103,14 +118,14 @@ class PortugueseUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: child ?? const SizedBox.shrink(),
+            child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 옆 상태 표시줄·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
           );
         },
         // 단독 앱을 처음 켜면 화면 언어부터 고른다(2026-12-03). 고르면 UiLang.notifier 가 앱을 다시 그려 아래로 간다.
         // 통합 앱(Talkverse)은 언어를 앱 쪽에서 정하므로 여기서 묻지 않는다 — 프로필 · 설정에서 바꿀 수 있다.
         home: !embedded && !UiLang.chosen
             ? UiLangSelectScreen(onDone: () {})
-            : syncFirst
+            : syncFirst && !SyncScreen.passed
                 ? const SyncScreen(next: MainScreen())
                 : const MainScreen(),
       ),

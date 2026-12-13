@@ -14,7 +14,7 @@ import '../widgets/episode_grammar_intro.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/episode_word_intro.dart';
 import '../widgets/lemma_text.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/pt_decor.dart';
 import 'dialogue_card_screen.dart';
 import '../data/access.dart';
 

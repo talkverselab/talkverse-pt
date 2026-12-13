@@ -50,8 +50,11 @@ class L0Sit {
   const L0Sit(this.id, this.title, this.place, this.items, this.words, this.grammar);
 }
 
-/// 동네 지도의 장소 — x·y 는 지도 폭·높이에 대한 비율.
+/// 동네 지도의 장소 — 자리는 지도 폭·높이에 대한 비율(그림 지도용 ix·iy, 없으면 옛 x·y).
 class L0Place {
+  /// 장소 이름 — 화면 문구로 뽑혀 번역된다(낱말 뜻 「회사 = company」보다 화면 문구가 이긴다). 자료의 name 과 같게 둘 것.
+  static const names = ['집', '가게', '카페', '회사', '학교', '지하철역', '트램 정류장', '공원'];
+
   final String id, name, emoji;
   final double x, y;
   const L0Place(this.id, this.name, this.emoji, this.x, this.y);
@@ -115,7 +118,7 @@ class L0Data {
     ];
     final places = [
       for (final p in (j['places'] as List? ?? const []).cast<Map<String, dynamic>>())
-        L0Place(p['id'] as String, p['name'] as String, p['emoji'] as String? ?? '📍', (p['x'] as num).toDouble(), (p['y'] as num).toDouble()),
+        L0Place(p['id'] as String, p['name'] as String, p['emoji'] as String? ?? '📍', ((p['ix'] ?? p['x']) as num).toDouble(), ((p['iy'] ?? p['y']) as num).toDouble()),
     ];
     final v1 = [for (final d in (j['v1_days'] as List? ?? const [])) (d as List).cast<String>()];
     return L0Course(sits, places, v1);
@@ -296,7 +299,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
     final c = _c;
     return Scaffold(
       backgroundColor: AppColors.washi,
-      appBar: AppBar(title: Text(tr('L0 자주 쓰는 문장 200')), actions: const [KoReadingToggleAction()]),
+      appBar: AppBar(title: Text(tr('자주 쓰는 문장 200')), actions: const [KoReadingToggleAction()]),
       body: c == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)), children: [
@@ -362,7 +365,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
             child: Row(children: [
               Text(p.emoji, style: const TextStyle(fontSize: 26)),
               const SizedBox(width: 10),
-              Text('${p.name} · ${trf('상황 {0}개', [ns.length])}', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.sumi)),
+              Text('${tr(p.name)} · ${trf('상황 {0}개', [ns.length])}', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900, color: AppColors.sumi)),
             ]),
           ),
           for (final n in ns) _row(c, n, before: () => Navigator.pop(sheet)),
@@ -403,7 +406,7 @@ class _L0CourseScreenState extends State<L0CourseScreen> {
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('${place?.emoji ?? ''} ${s.title}'.trim(), style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  Text('${place?.emoji ?? ''} ${tr(s.title)}'.trim(), style: const TextStyle(fontSize: 15.5, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   Text(!done && seen > 0 ? '$sub · ${trf('본 문장 {0}/{1}', [seen, s.items.length])}' : sub,
                       style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
                 ]),
@@ -433,9 +436,12 @@ class L0PlaceMap extends StatelessWidget {
           clipBehavior: Clip.antiAlias,
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), border: Border.all(color: AppColors.line)),
           child: LayoutBuilder(builder: (context, c) {
-            final pin = (c.maxWidth / 10).clamp(32.0, 56.0);
+            final pin = (c.maxWidth / 10).clamp(44.0, 56.0);
             return Stack(children: [
-              const Positioned.fill(child: CustomPaint(painter: _TownPainter())),
+              // 그림 지도 = 서버 art/map/pt/l0_town.jpg(모든 나라 같은 배치, 12-13 uk L0_MAP_GUIDE). 못 읽으면 코드로 그린 동네
+              Positioned.fill(
+                child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
+              ),
               for (final p in places)
                 Positioned(
                   left: p.x * c.maxWidth - pin,
@@ -526,7 +532,7 @@ class _Pin extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Semantics(
         button: true,
-        label: place.name,
+        label: tr(place.name),
         child: GestureDetector(
           key: ValueKey('l0-pin-${place.id}'),
           onTap: onTap,
@@ -559,7 +565,10 @@ class _Pin extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 1),
               decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(8)),
-              child: Text(place.name, maxLines: 1, style: TextStyle(fontSize: (size * 0.26).clamp(10.0, 13.0), fontWeight: FontWeight.w800, color: AppColors.beni)),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(place.name, maxLines: 1, style: TextStyle(fontSize: (size * 0.26).clamp(10.0, 13.0), fontWeight: FontWeight.w800, color: AppColors.beni)),
+              ),
             ),
           ]),
         ),
@@ -625,7 +634,7 @@ class _L0BundleScreenState extends State<L0BundleScreen> {
     if (_stage < 2) {
       return Scaffold(
         backgroundColor: AppColors.washi,
-        appBar: AppBar(title: Text('${s.title} · ${_stage == 0 ? tr('새 단어') : tr('문법')}'), actions: const [KoReadingToggleAction()]),
+        appBar: AppBar(title: Text('${tr(s.title)} · ${_stage == 0 ? tr('새 단어') : tr('문법')}'), actions: const [KoReadingToggleAction()]),
         body: _stage == 0
             ? L0WordIntro(key: const ValueKey('l0-words'), words: s.words, onDone: () => setState(() => _stage = 1))
             : L0GrammarCard(key: const ValueKey('l0-grammar'), course: c, points: s.grammar, onDone: () => _toSentences(s)),

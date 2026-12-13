@@ -7,7 +7,7 @@ import 'ui_lang_select_screen.dart';
 
 import '../core/pane.dart';
 import '../core/theme.dart';
-import '../widgets/spanish_decor.dart';
+import '../widgets/pt_decor.dart';
 import '../core/l10n.dart';
 import '../widgets/usage_rate_tile.dart';
 import '../data/account.dart';
@@ -275,7 +275,7 @@ class _AccountSection extends StatelessWidget {
       context: context,
       builder: (c) => AlertDialog(
         title: Text(tr('계정을 삭제할까요?')),
-        content: Text(tr('Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.')),
+        content: Text(tr('Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다. 구독은 계정을 지워도 해지되지 않으니 App Store·Google Play 에서 따로 해지해 주세요.')),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),
           TextButton(

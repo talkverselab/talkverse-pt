@@ -43,9 +43,9 @@ void main() {
     await wait(t, 3000);
     await shot(t, '40_home_menu');
 
-    await t.scrollUntilVisible(find.text('절벽 단어'), 200, scrollable: find.byType(Scrollable).first);
+    await t.scrollUntilVisible(find.text('자주 쓰는 단어'), 200, scrollable: find.byType(Scrollable).first);
     await wait(t, 500);
-    await t.tap(find.text('절벽 단어').first);
+    await t.tap(find.text('자주 쓰는 단어').first);
     await wait(t, 2500);
     await shot(t, '41_cliff_words');
     await t.tap(find.textContaining('회화 단어 포함'));

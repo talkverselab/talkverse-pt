@@ -29,6 +29,14 @@ class SpeechService {
   String? get lastError => _lastError;
   String get localeId => _localeId;
 
+  /// 이미 쓸 수 있다고 확인됐는가(권한을 다시 묻지 않고 바로 시작해도 되는가).
+  bool get ready => _available == true;
+
+  /// 실패를 잊는다 — 설정에서 권한을 허용하고 「다시 시도」했을 때 앱을 껐다 켜지 않아도 다시 초기화(외부 리뷰 12-13).
+  void reset() {
+    if (_available == false) _available = null;
+  }
+
   /// 1회 초기화 (마이크 권한 요청 포함). 실패 시 false.
   Future<bool> init() async {
     if (_available != null) return _available!;

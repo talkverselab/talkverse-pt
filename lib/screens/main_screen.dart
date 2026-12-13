@@ -5,7 +5,8 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../embed.dart';
-import '../widgets/spanish_decor.dart';
+import '../services/curriculum_service.dart';
+import '../widgets/pt_decor.dart';
 import 'about_screen.dart';
 import 'chunk_search_screen.dart';
 import 'conversation_screen.dart';
@@ -215,8 +216,17 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
-                    const SizedBox(width: 8),
+                    // 연속 학습 = 커리큘럼 오늘 분량을 이어서 한 날 수(늘 1 이던 것, 외부 리뷰 12-13). 0 이면 칩을 숨긴다
+                    FutureBuilder(
+                      future: CurriculumService.instance.ensureLoaded(),
+                      builder: (_, _) => ValueListenableBuilder<int>(
+                        valueListenable: CurriculumService.instance.changed,
+                        builder: (_, _, _) {
+                          final n = CurriculumService.instance.state.streakShown(CurriculumService.instance.today);
+                          return n > 0 ? Padding(padding: const EdgeInsets.only(right: 8), child: StreakChip(days: n)) : const SizedBox.shrink();
+                        },
+                      ),
+                    ),
                     Container(
                       width: 36,
                       height: 36,
@@ -419,12 +429,12 @@ class _MenuGrid extends StatelessWidget {
       (tr('정규과정'), [
         _MenuItem(label: tr('언어감각 익히기'), sub: tr('매일 읽으세요'), badge: '🧠', color: AppColors.beni,
           builder: (_) => const SenseCourseScreen()),
-        _MenuItem(label: tr('자주 쓰는 문장'), sub: tr('200문장 · 상황 17묶음'), badge: 'L0', color: AppColors.beni,
+        _MenuItem(label: tr('자주 쓰는 문장'), sub: tr('200문장 · 상황 17묶음'), badge: '💬', color: AppColors.beni,
           builder: (_) => const L0CourseScreen()),
         for (final lv in DialogueLevel.all)
-          _MenuItem(label: tr(const {'L1': '짧은 채팅', 'L2': '긴 채팅', 'L3': '장면 회화', 'L4': '주제별 회화'}[lv.code] ?? lv.sub), sub: '', badge: lv.code, color: AppColors.beniLight,
+          _MenuItem(label: tr(const {'L1': '짧은 채팅', 'L2': '긴 채팅', 'L3': '장면 회화', 'L4': '주제별 회화'}[lv.code] ?? lv.sub), sub: '', badge: lv.code.substring(1), color: AppColors.beniLight, // 배지 = 단계 숫자(내부 코드 L1~L4 는 화면에 내지 않음)
             builder: (_) => DialogueLevelScreen(level: lv)),
-        _MenuItem(label: tr('절벽 단어 L0~L4'), sub: tr('L0~L4 · 2,063낱말'), badge: 'F', color: AppColors.lusa,
+        _MenuItem(label: tr('자주 쓰는 단어'), sub: tr('많이 쓰는 차례로 2,063낱말'), badge: '📊', color: AppColors.lusa,
           builder: (_) => const WordFreqScreen()),
       ]),
       (tr('기초'), [

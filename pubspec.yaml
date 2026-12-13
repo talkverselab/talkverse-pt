@@ -73,6 +73,7 @@ flutter:
     - assets/data/wordsets/
     - assets/data/i18n/
     - assets/images/ipa/
+    - assets/images/map/
     - assets/data/alphabet/
     - assets/images/articulation/
 
