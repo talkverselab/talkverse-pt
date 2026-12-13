@@ -1,4 +1,12 @@
-# HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-13
+# HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-14
+
+## ▶ 12-14 토크버스 필수 회화 5편 + 태그 읽는 빌드(uk TV_ESSENTIAL_ROLLOUT_20261214, 사용자 지시) — uk 보고 뒤 대기
+- **빌드 55** = 2fcb2c5, Zealot https://apps.talkverse.uk/KtegX/1447 (SHA-1 9cc4bc93… 확인·BUILD_DONE·PC 백업). iOS 안 올림.
+- 5편 `tv_01~05`(숫자·시간·요일·돈·큰 숫자, 14줄씩): 원고 `data/dialogues_src/pt-PT/tv_1214.json`. **Claude 가 씀**(PC Grok 크롬 작업 Grok-Chrome-pt-9260 이 없어짐 — zh·ja 와 같은 방식) → 제미나이 검수 1회(M4 크롬 9226, 프롬프트·답 `data/review/tv_gemini_*_20261214.txt`) 반영. 남긴 판단: 4편 1줄 「Quanto custam…?」(목표 표현이라 유지), 2편 10줄 「Sais agora?!」(초급에 쉬운 쪽).
+- 묶음 넣기: build_dialogues 는 tv_1214.json 만 넘겨 편 파일(R3/life)을 만들고, 성별 묶음에는 5편만 덧붙임(모든 원고를 다시 돌리면 다른 165편이 바뀜 — 묶음 쪽에 뒤에 붙은 칸들이 있음).
+- 앱: `Dialogue.series`·`essential`, 단계 목록 `groupLevel()` 이 series 편을 맨 위 줄(⭐ 토크버스 필수 회화)로, 카드에 「★ 필수」(EssentialBadge). **`hidden: true` 편은 건너뜀** — 그림이 오면 서버 원고에서 hidden 만 지우고 `script_publish.py --publish`(빌드 불필요). 시험 test/essential_series_test.dart(series 떼면 생활 줄로 내려감), 컷 integration_test/essential_1214_test.dart(showHidden).
+- 서버 원고 rev 18. 그림 요청서 `~/talkverse/READY/pt_tv_scene_request_20261214.md`(5편 35컷).
+- **번역 멈춤(12-14 공지)**: 뱃지 두 문구는 vi 묶음 것(vi 묶음에 vi 가 없어 vi 만 ko 값). 5편 제목·장면·뜻 20개 언어 번역 **남음** — uk 가 재개를 알릴 때까지 하지 않음. 음성(MOSS/CPM)도 시작 안 함.
 
 ## ▶ 12-13 외부 리뷰 수정·L0 그림 지도 끝(uk RELAY_from_uk_20261213.md, 사용자 지시) — uk 닫기 알림 기다림
 - **최종 빌드 54** = cc3392c, Zealot https://apps.talkverse.uk/KtegX/1393 (SHA-1 9cc4bc93… 확인·BUILD_DONE·PC 백업 D:\OneDrive\app project\talkverse-pt). iOS 는 안 올림(통합 앱은 uk).
