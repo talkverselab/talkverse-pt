@@ -1,0 +1,183 @@
+{
+ "id": "tv_01",
+ "written_by": "c+gemini-1214",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "숫자 외우기 · 번호 좀 주세요",
+ "emoji": "🔢",
+ "scene": "리스본 동네 카페. 손님마다 바리스타 이네스에게 번호를 달라는데, 이네스는 손님마다 다른 「번호」를 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Inês",
+  "C": "손님 1",
+  "D": "손님 2"
+ },
+ "cast": {
+  "B": "ines",
+  "C": "duarte",
+  "D": "tiago"
+ },
+ "register": "formal",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "숫자 0~9 와 휴대폰 번호 읽기(세 자리씩)",
+ "expressions": [],
+ "cliff": "L1",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "C",
+   "tl": "Um café, se faz favor. E o número de telemóvel também.",
+   "ko": "커피 한 잔 주세요. 그리고 휴대폰 번호도요.",
+   "note": "se faz favor = 주세요(포르투갈에서 por favor 보다 흔함) · telemóvel = 휴대폰",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "웅 까페, 쓰 파쉬 파보르. 이 우 누메루 드 뜰르모벨 땀벵."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ora essa. Cento e doze. Quem é o próximo?",
+   "ko": "그럼요. 백십이요. 다음 분은요?",
+   "note": "112 = 유럽 긴급 전화번호 — 농담으로 거절한 것",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 2,
+   "rd": "오라 에싸. 쎈뚜 이 도즈. 껭 에 우 쁘로씨무?"
+  },
+  {
+   "speaker": "D",
+   "tl": "Dois galões, se faz favor. Mas eu quero o número a sério.",
+   "ko": "갈랑 두 잔이요. 근데 저는 진짜 번호를 원해요.",
+   "note": "galão = 우유를 많이 넣은 커피 · a sério = 진짜로",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 3,
+   "rd": "도이쉬 갈로잉쉬, 쓰 파쉬 파보르. 마즈 에우 께루 우 누메루 아 쎄리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pronto, está bem. O seu número é o três.",
+   "ko": "네, 알겠어요. 손님 번호는 3번이에요.",
+   "note": "pronto = 자, 그럼(포르투갈 사람이 아주 자주 쓰는 말)",
+   "tags": [],
+   "emotion": "polite",
+   "num": 4,
+   "rd": "프론뚜, 이쉬따 벵. 우 쎄우 누메루 에 우 트레쉬."
+  },
+  {
+   "speaker": "D",
+   "tl": "Três? Só três?",
+   "ko": "3번요? 그냥 3?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 5,
+   "rd": "트레쉬? 쏘 트레쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Sim, é a sua senha. Espere ali ao lado, se faz favor.",
+   "ko": "네, 대기 번호예요. 저쪽 옆에서 기다려 주세요.",
+   "note": "senha = 대기 번호표",
+   "tags": [],
+   "emotion": "polite",
+   "num": 6,
+   "rd": "씽, 에 아 쑤아 쎙야. 이쉬뻬르 알리 아우 라두, 쓰 파쉬 파보르."
+  },
+  {
+   "speaker": "A",
+   "tl": "Olá, Inês. Um café, se faz favor.",
+   "ko": "안녕하세요, 이네스. 커피 한 잔 주세요.",
+   "note": "um café = 에스프레소 한 잔",
+   "tags": [],
+   "emotion": "polite",
+   "num": 7,
+   "rd": "올라, 이네쉬. 웅 까페, 쓰 파쉬 파보르."
+  },
+  {
+   "speaker": "B",
+   "tl": "Um café. E também quer o meu número?",
+   "ko": "커피 한 잔. 제 번호도 원하세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "웅 까페. 이 땀벵 께르 우 메우 누메루?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, obrigada. Só o café mesmo.",
+   "ko": "아니요, 괜찮아요. 딱 커피만요.",
+   "note": "남자는 obrigado, 여자는 obrigada · mesmo = 딱, 정말",
+   "tags": [],
+   "emotion": "shy",
+   "num": 9,
+   "rd": "나웅, 오브리가다. 쏘 우 까페 메쥬무."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério? Então tome lá: nove, um, dois…",
+   "ko": "정말요? 그럼 받으세요: 9, 1, 2…",
+   "note": "tome lá = 자, 받으세요 · 포르투갈 휴대폰 번호는 9로 시작하는 아홉 자리",
+   "tags": [],
+   "emotion": "amused",
+   "num": 10,
+   "rd": "아 쎄리우? 엔따웅 또므 라: 노브, 웅, 도이쉬…"
+  },
+  {
+   "speaker": "A",
+   "tl": "Espere, mais devagar! Nove, um, dois…",
+   "ko": "잠깐만요, 더 천천히요! 9, 1, 2…",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 11,
+   "rd": "이쉬뻬르, 마이쉬 드바가르! 노브, 웅, 도이쉬…"
+  },
+  {
+   "speaker": "B",
+   "tl": "Três, quatro, cinco. Seis, sete, oito.",
+   "ko": "3, 4, 5. 6, 7, 8.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "트레쉬, 꽈트루, 씽꾸. 쎄이쉬, 쎄뜨, 오이뚜."
+  },
+  {
+   "speaker": "A",
+   "tl": "Nove, um, dois; três, quatro, cinco; seis, sete, oito. Certo?",
+   "ko": "912, 345, 678. 맞아요?",
+   "note": "번호는 세 자리씩 끊어 읽는다",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 13,
+   "rd": "노브, 웅, 도이쉬; 트레쉬, 꽈트루, 씽꾸; 쎄이쉬, 쎄뜨, 오이뚜. 쎄르뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois é. É o número da minha mãe. Ligue-lhe primeiro.",
+   "ko": "바로 그거예요. 우리 엄마 번호예요. 엄마한테 먼저 전화하세요.",
+   "note": "pois é = 그렇죠 · ligue-lhe = 그분에게 전화하세요",
+   "tags": [],
+   "emotion": "amused",
+   "num": 14,
+   "rd": "뽀이즈 에. 에 우 누메루 다 밍야 마잉. 리그 리 프리메이루."
+  }
+ ],
+ "hidden": true
+}

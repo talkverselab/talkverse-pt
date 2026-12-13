@@ -1,0 +1,179 @@
+{
+ "id": "tv_05",
+ "written_by": "c+gemini-1214",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "큰 숫자 · 리스본 집세",
+ "emoji": "🏠",
+ "scene": "리스본 부동산. 중개인 두아르트가 집값을 부를 때마다 내 얼굴이 굳고, 내 예산에 맞는 「집」이 나온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Duarte"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "formal",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "큰 숫자 — cem, mil, cem mil, um milhão",
+ "expressions": [],
+ "cliff": "L1",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Este T1 são mil e quinhentos euros por mês.",
+   "ko": "이 T1 은 월 1,500유로예요.",
+   "note": "T1 = 방 하나짜리 집",
+   "tags": [],
+   "emotion": "polite",
+   "num": 1,
+   "rd": "에쉬뜨 트1 싸웅 밀 이 낑옌뚜즈 에우루쉬 뽀르 메쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mil e quinhentos?! Por mês?",
+   "ko": "1,500이요?! 한 달에?",
+   "note": "mil = 천",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 2,
+   "rd": "밀 이 낑옌뚜쉬?! 뽀르 메쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois é. E a caução são dois meses: três mil euros.",
+   "ko": "그렇죠. 그리고 보증금은 두 달 치라서 3,000유로예요.",
+   "note": "caução = 보증금",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 3,
+   "rd": "뽀이즈 에. 이 아 까우싸웅 싸웅 도이쉬 메즈쉬: 트레쉬 밀 에우루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Três mil… E para comprar?",
+   "ko": "3,000… 그럼 사려면요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 4,
+   "rd": "트레쉬 밀… 이 빠라 꽁프라르?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Para comprar, são quatrocentos e cinquenta mil euros.",
+   "ko": "사시려면 45만 유로예요.",
+   "note": "quatrocentos e cinquenta mil = 450,000",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "빠라 꽁프라르, 싸웅 꽈트루쎈뚜즈 이 씽껜따 밀 에우루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Quatrocentos e cinquenta mil! Quase meio milhão!",
+   "ko": "45만! 거의 50만이잖아요!",
+   "note": "meio milhão = 반 백만 = 50만",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 6,
+   "rd": "꽈트루쎈뚜즈 이 씽껜따 밀! 꽈즈 메이우 밀랴웅!"
+  },
+  {
+   "speaker": "B",
+   "tl": "É Lisboa. Quanto é que tem?",
+   "ko": "리스본이니까요. 얼마 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 7,
+   "rd": "에 리쉬보아. 꽌뚜 에 끄 땡?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Tenho dez mil euros.",
+   "ko": "만 유로 있어요.",
+   "note": "dez mil = 10,000",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "뗑유 데쉬 밀 에우루쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Dez mil… Tenho uma coisa mesmo a calhar para si.",
+   "ko": "만 유로라… 손님께 딱 맞는 게 하나 있어요.",
+   "note": "mesmo a calhar = 딱 맞는",
+   "tags": [],
+   "emotion": "gentle",
+   "num": 9,
+   "rd": "데쉬 밀… 뗑유 우마 꼬이자 메쥬무 아 깔랴르 빠라 씨."
+  },
+  {
+   "speaker": "A",
+   "tl": "A sério? Tem quarto?",
+   "ko": "정말요? 방이 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "num": 10,
+   "rd": "아 쎄리우? 땡 꽈르뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não tem quarto. Nem cozinha. Nem casa de banho.",
+   "ko": "방은 없어요. 부엌도요. 화장실도요.",
+   "note": "casa de banho = 화장실(포르투갈 말)",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "나웅 땡 꽈르뚜. 넹 꾸징야. 넹 까자 드 방유."
+  },
+  {
+   "speaker": "A",
+   "tl": "Mas… o que é?",
+   "ko": "그럼… 뭔데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "num": 12,
+   "rd": "마쉬… 우 끄 에?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É um lugar de garagem. Mas fica no centro de Lisboa!",
+   "ko": "주차 자리예요. 그래도 리스본 한가운데예요!",
+   "note": "lugar de garagem = 차고 주차 자리",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 13,
+   "rd": "에 웅 루가르 드 가라젱. 마쉬 피까 누 쎈트루 드 리쉬보아!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Obrigado. Fico em casa da minha avó.",
+   "ko": "고마워요. 할머니 집에서 지낼게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "num": 14,
+   "rd": "오브리가두. 피꾸 앵 까자 다 밍야 아보."
+  }
+ ],
+ "hidden": true
+}

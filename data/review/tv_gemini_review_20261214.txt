@@ -1,0 +1,154 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+유럽 포르투갈어(pt-PT) 기준으로 5편 초안을 꼼꼼히 검수했습니다. 포르투갈 본토 감각에 맞게 자연스러운 구어체, 호칭(você 대신 3인칭·tu·para si 활용), 시차 논리 등을 손봤습니다.
+1. 줄별 자연스러움 및 수정
+1편 숫자 외우기 · 번호 좀 주세요
+1. 손님 1: Um café, se faz favor. E o número de telemóvel também. — 포르투갈 카페에서는 por favor보다 se faz favor가 훨씬 흔하고, 모르는 손님에게 o seu를 쓰기보다 관사 생략 또는 o seu를 줄여 말하는 편이 자연스럽습니다.
+2. Inês: Ora essa. Cento e doze. Quem é o próximo? — Claro도 쓰이지만 카페 바리스타의 퉁명스러운/유쾌한 응대에는 Ora essa나 Tome lá: cento e doze. Quem segue? 같은 구어가 더 살아납니다.
+3. 손님 2: Dois galões, se faz favor. Mas eu quero o número a sério. — verdadeiro보다 일상 구어에서는 a sério가 자연스럽습니다.
+4. Inês: Pronto, está bem. O seu número é o três. — Com certeza는 호텔·고급 서비스 톤에 가까워 동네 카페 바리스타에게는 Pronto, está bem이 더 어울립니다.
+6. Inês: Sim, é a sua senha. Espere ali ao lado, se faz favor. — senha는 은행·약국·관공서·빵집/델리 대기표에 쓰는 말이 맞고, 카페에서 엉뚱하게 대기표처럼 굴 때 Espere ali ao lado를 붙이면 장면이 더 선명해집니다.
+8. Inês: Um café. E também quer o meu número? — 어순상 também quer가 구어에서 더 자연스럽습니다.
+9. 나: Não, obrigado. (여성 화자라면 Não, obrigada.) Só o café mesmo. — Só o café 뒤에 mesmo를 붙이면 "딱 커피만"이라는 뜻으로 자연스럽습니다.
+10. Inês: A sério? Então tome lá: nove, um, dois… — 건네주며 말할 때 tome lá가 아주 포르투갈스럽습니다.
+13. 나: Nove, um, dois; três, quatro, cinco; seis, sete, oito. Certo? — 전화번호를 3자리씩 끊어 읽을 때 쉼표와 세미콜론으로 끊어 읽는 리듬을 살리는 편이 좋습니다.
+14. Inês: Pois é. É o número da minha mãe. Ligue-lhe primeiro. — Certo 반복보다 Pois é("그렇지 말입니다 / 그거지")로 받으면 마지막 반전의 시니컬한 맛이 삽니다.
+2편 시간 읽기 · 5분만!
+2. Tiago: Às oito. Mas só devo chegar às oito e um quarto. — 약속 시간보다 늦을 때 só devo chegar("아마 ~쯤 도착할 듯")를 넣으면 변명하는 뉘앙스가 살아납니다.
+5. Tiago: Estou quase a chegar! Cinco minutos. — Estou quase 단독보다 Estou quase a chegar가 실제 회화에 훨씬 자연스럽습니다.
+7. Tiago: Desculpa! Dez minutos, juro-te. — 친구 사이(tu)이므로 juro보다 juro-te가 자연스럽습니다.
+10. 나: Saíres agora?! Ainda estás em casa? — 상대의 말("Saio agora")을 되받아 놀랄 때 Sais agora?!도 쓰이지만 A sério que vais sair agora?!나 Saíres agora?!가 더 실감 납니다.
+11. Tiago: Estou no banho. Mas já saio! — 포르투갈에서는 duche도 쓰지만 일상 가정/친구 대화에서는 banho("Estou a tomar banho" / "Estou no banho")가 매우 흔하고, "바로 나가"는 já saio가 훨씬 자연스럽습니다.
+12. 나: Tiago… que horas são aí onde estás? — que horas são aí?만으로도 통하지만 맥락상 aí로 충분하되, 말줄임표와 함께 que horas são aí?를 유지해도 좋습니다(문법·자연스러움 문제 없음).
+3편 요일 · 일요일은 어때?
+3. Beatriz: À segunda trabalho até tarde. — 요일 습관·반복을 말할 때 Segunda trabalho보다 À segunda 또는 Às segundas가 자연스럽습니다.
+5. Beatriz: À terça vou ao ginásio. — tenho ginásio보다 vou ao ginásio("헬스장 가")가 훨씬 자연스럽습니다.
+7. Beatriz: À quarta tenho aula de dança e à quinta janto com a minha avó. — À quarta / À quinta로 통일하고, é a aula보다 tenho aula de dança가 자연스럽습니다.
+9. Beatriz: Sexta? À sexta é só para dormir. — Sexta é para dormir도 뜻은 통하지만 À sexta é só para dormir로 하면 금요일 저녁/하루의 핑계 느낌이 살아납니다.
+11. Beatriz: No sábado vai chover. Vi na televisão. — Sábado vai chover보다 No sábado가 구어에서 더 자연스럽습니다.
+13. Beatriz: No domingo está ótimo! Combinado! — No domingo로 통일하는 것이 좋습니다.
+14. 나: Ah, não pode ser. Ao domingo tenho aula de português. — 일요일마다 있는 정기 수업이라면 Ao domingo가 자연스럽습니다.
+4편 돈 세기 · 얼마예요?
+1. 나: Bom dia! A quanto estão as laranjas? (또는 Quanto custam as laranjas?) — 시장·가게에서 가격을 물을 때 A quanto estão…?도 아주 자연스럽습니다.
+2. Fernanda: É a um euro e vinte o quilo. — Um euro e vinte o quilo도 가능하지만 É a um euro e vinte o quilo가 상인 말투로 자연스럽습니다.
+6. Fernanda: Para si, faço a dois euros e cinquenta. — 깎아 주며 가격을 제시할 때 faço a…를 쓰면 상인 느낌이 납니다.
+7. 나: Obrigado. (여성 화자라면 Obrigada.) E as laranjas? Faz por um euro e cinquenta? — Faz por…은 "얼마에 해 줄 수 있나요?"라는 뜻으로 쓸 수 있으나, 시장에서는 Faz a um euro e cinquenta?가 더 자연스럽습니다. (단, 학습 목표에 Faz por…? 표현을 넣으려는 의도라면 그대로 두어도 뜻은 통합니다.)
+10. Fernanda: Cem euros? Não tenho troco para tanto. — Não tenho troco도 자연스럽고 para tanto를 붙이면 "그렇게 큰돈은 거스름돈이 없어요"라는 뉘앙스가 됩니다.
+12. 나: …vinte cêntimos, dez, cinco, dois… — 유로 동전에는 2 cêntimos가 있지만 실생활에서는 1·2·5센트 동전을 잘 안 쓰거나 귀찮아하는 편이라 dez, cinco, dois로 세는 설정 자체는 웃음을 유발하는 장치로 기능합니다.
+13. Fernanda: Já chega, já chega! Deixe ficar num euro. — Fica por um euro도 쓰이지만 상인이 포기하며 던지는 말로는 Deixe ficar num euro.나 Fica a um euro.가 자연스럽습니다.
+5편 큰 숫자 · 리스본 집세
+1. Duarte: Este T1 são mil e quinhentos euros por mês. — 월세나 가격을 말할 때 custa 대신 são을 쓰는 경우가 많습니다.
+3. Duarte: Pois é. E a caução são dois meses: três mil euros. — Sim 대신 Pois é를 쓰면 중개인 말투가 조금 더 살아납니다.
+5. Duarte: Para comprar, são quatrocentos e cinquenta mil euros. — são을 넣으면 자연스럽습니다.
+7. Duarte: É Lisboa. Quanto é que tem? — 구어 의문문에서 Quanto tem?보다 Quanto é que tem?이 훨씬 자연스럽습니다.
+9. Duarte: Dez mil… Tenho uma coisa mesmo a calhar para si. — mesmo a calhar("딱 맞는")을 넣으면 중개인 멘트답습니다.
+13. Duarte: É um lugar de garagem. Mas fica no centro de Lisboa! — é보다 fica("위치하다")가 자연스럽습니다.
+2. 포르투갈 현실 고증 및 호칭 점검
+1편 (112 농담 · senha · 전화번호 읽기):
+112 농담: 포르투갈 긴급전화 번호가 112인 것은 맞지만, 바리스타가 커피값 대신 Cento e doze라고 부르는 것은 한국어권의 "112에 신고한다" 같은 직관적 펀치라인과는 결이 조금 다릅니다. 포르투갈 사람에게는 "112유로냐? / 긴급번호냐?"로 잠깐 헷갈릴 수 있어, 차라리 Cento e doze euros가 아니라는 점이나 긴급전화 112를 연상시키는 엉뚱함으로 받아들이게 됩니다.
+senha: 은행·병의원·약국·관공서·일부 빵집/델리의 대기 번호표가 senha입니다. 카페에서 진짜 번호 대신 대기 번호(senha)를 주는 설정은 한국어권의 "번호표 뽑아라"와 통하고 포르투갈어 단어도 정확합니다.
+휴대폰 번호 읽기: 포르투갈 휴대폰 번호는 보통 9자리(91x xxx xxx, 92x xxx xxx, 93x xxx xxx, 96x xxx xxx)이며, 실제 읽을 때는 3자리-3자리-3자리 또는 2자리-2자리-2자리-3자리 등으로 끊어 읽습니다. 912, 345, 678처럼 3자리씩 묶어 읽는 방식은 현실과 잘 맞습니다.
+2편 (um quarto · nove menos um quarto · 아소르스 시차):
+oito e um quarto(8시 15분), nove menos um quarto(8시 45분)는 유럽 포르투갈어에서 매우 자연스럽고 정확한 시간 표현입니다.
+아소르스 시차 반전: 아소르스 제도는 포르투갈 본토(리스본)보다 1시간 느립니다. 리스본이 9시라면 아소르스는 8시이므로, 티아구가 "여긴 8시야, 나 아소르스야"라고 하는 것은 시차 방향이 정확히 맞습니다. (다만 14번에서 o jantar é em Lisboa, não é?라고 깨닫는 타이밍이 다소 늦게 오는 편이라, 시차 계산이 틀린 게 아니라 "아, 우리가 리스본에서 만나기로 했었지!"로 초점을 맞추는 것이 자연스럽습니다.)
+3편 (요일 이름과 Sexta é para dormir):
+segunda-feira~sábado는 -feira를 빼고 segunda, terça, quarta, quinta, sexta, sábado, domingo로 말하는 것이 일상 회화에서 정확합니다.
+Sexta é para dormir는 관용적 속담이라기보다 화자의 핑계 대사인데, 금요일 밤에 놀거나 쉬는 분위기 속에서 핑계로 쓰기에 자연스럽습니다.
+4편 (시장 과일 가격과 Faz por…?):
+오렌지 1kg 1.20유로, 딸기 한 상자 3유로는 동네 시장·과일가게 기준으로 아주 그럴듯한 가격대입니다.
+포르투갈 동네 시장·가게에서는 보통 정찰제에 가깝고 한국 재래시장처럼 흥정(regatear)이 일상적이지는 않지만, 초급 학습용 상황극으로 Faz por…? / negocie를 쓰는 것은 학습 목적상 이해할 수 있습니다. 다만 Faz por…보다 Faz a…가 더 자연스럽습니다.
+100유로 지폐를 내밀 때 소규모 가게에서 거스름돈(troco)이 없다고 하는 것은 포르투갈에서도 매우 흔한 현실입니다.
+5편 (리스본 T1 월세·보증금·매매가·주차 자리):
+리스본 시내의 T1(방 1개 + 거실/주방 구조) 월세 1,500유로, 보증금(caução) 2개월 치(3,000유로), 매매가 45만 유로는 최근 리스본 부동산 시장 현실과 매우 부합합니다.
+1만 유로 예산으로 "방·부엌·화장실 없는 리스본 중심가 주차 자리(lugar de garagem)"를 제안하는 반전은 리스본 도심 주차난과 높은 부동산 가격을 반영해 현실감이 있습니다.
+호칭 점검 (o senhor / você / 3인칭 / tu):
+포르투갈 본토에서는 낯선 사람에게 você를 직접 쓰는 것을 피하거나 무례하게 들릴 수 있으므로, 1편·4편·5편처럼 o seu número, quer, tome, Para si, tenho uma coisa para si, Quanto tem? 등 3인칭 동사 활용과 para si를 쓴 점은 아주 좋습니다.
+2편(친구 티아구)과 3편(친구 베아트리스)에서 tu(estás, vais, juro-te, Vamos)를 일관되게 쓴 점도 적절합니다.
+3. 초급 학습자(A1~A2)를 위한 쉬운 대안
+senha (대기 번호표) → 초급에서는 número de espera 또는 senha를 뜻풀이와 함께 제시
+caução (보증금) → A1~A2에는 다소 어려우므로 entrada 또는 caução (보증금)으로 병기
+negoceie (협상하다/깎다) → baixe o preço 또는 faça mais barato가 초급에게 훨씬 직관적
+lugar de garagem (주차 공간) → lugar de estacionamento 또는 garagem도 함께 알려주면 좋음
+4. 반전(끝줄) 평가
+1편: 엄마 전화번호를 알려주며 "엄마한테 먼저 전화해 봐"라고 하는 끝줄은 퉁명스러운 카페 알바 캐릭터와 어울려 가볍게 웃을 수 있습니다.
+2편: 리스본과 아소르스의 시차(1시간)를 활용한 반전은 포르투갈 사람에게도 공감 가는 소재입니다. 다만 8시 약속인데 9시 넘어서야 시차를 꺼내는 흐름이 조금 느슨하므로, "아, 맞다, 약속은 리스본이었지!"라는 뉘앙스를 조금 더 잽싸게 주면 더 좋습니다.
+3편: 온갖 핑계를 대던 화자가 막상 일요일이 되자 정작 자기 포르투갈어 수업 때문에 못 간다고 뒤집는 반전은 깔끔하고 웃깁니다.
+4편: 깎으려다 오히려 더 비싸게 부르고, 동전으로 세다 지친 상인이 1유로만 내라며 포기하고 "다음엔 깎지 마, 더 비싸져"라고 경고하는 결말은 코믹한 흐름이 잘 살아 있습니다.
+5편: 1만 유로로 살 수 있는 "리스본 한가운데 집"이 알고 보니 주차 자리이고, 결국 할머니 집으로 돌아간다는 결말은 리스본 집값 현실을 찌르는 유쾌한 마무리입니다.
+5. 수정본 (포르투갈어만, 줄 번호 유지)
+1편
+Cliente 1: Um café, se faz favor. E o número de telemóvel também.
+Inês: Ora essa. Cento e doze. Quem é o próximo?
+Cliente 2: Dois galões, se faz favor. Mas eu quero o número a sério.
+Inês: Pronto, está bem. O seu número é o três.
+Cliente 2: Três? Só três?
+Inês: Sim, é a sua senha. Espere ali ao lado, se faz favor.
+Eu: Olá, Inês. Um café, se faz favor.
+Inês: Um café. E também quer o meu número?
+Eu: Não, obrigado. Só o café mesmo.
+Inês: A sério? Então tome lá: nove, um, dois…
+Eu: Espere, mais devagar! Nove, um, dois…
+Inês: Três, quatro, cinco. Seis, sete, oito.
+Eu: Nove, um, dois; três, quatro, cinco; seis, sete, oito. Certo?
+Inês: Pois é. É o número da minha mãe. Ligue-lhe primeiro.
+2편
+Eu: Tiago, a que horas é o jantar?
+Tiago: Às oito. Mas só devo chegar às oito e um quarto.
+Eu: Oito e um quarto? Está bem.
+Eu: Já são oito e meia. Onde estás?
+Tiago: Estou quase a chegar! Cinco minutos.
+Eu: Tiago, são nove menos um quarto!
+Tiago: Desculpa! Dez minutos, juro-te.
+Eu: Já são nove horas. O restaurante fecha às dez.
+Tiago: Está bem, está bem. Saio agora.
+Eu: Saíres agora?! Ainda estás em casa?
+Tiago: Estou no banho. Mas já saio!
+Eu: Tiago… que horas são aí?
+Tiago: Aqui? São oito. Estou nos Açores.
+Tiago: Ah… o jantar é em Lisboa, não é?
+3편
+Beatriz: Vamos à praia esta semana?
+Eu: Boa ideia! Segunda-feira?
+Beatriz: À segunda trabalho até tarde.
+Eu: Terça?
+Beatriz: À terça vou ao ginásio.
+Eu: Quarta ou quinta?
+Beatriz: À quarta tenho aula de dança e à quinta janto com a minha avó.
+Eu: E sexta?
+Beatriz: Sexta? À sexta é só para dormir.
+Eu: Sábado, então!
+Beatriz: No sábado vai chover. Vi na televisão.
+Eu: Então… domingo?
+Beatriz: No domingo está ótimo! Combinado!
+Eu: Ah, não pode ser. Ao domingo tenho aula de português.
+4편
+Eu: Bom dia! A quanto estão as laranjas?
+Fernanda: É a um euro e vinte o quilo.
+Eu: E os morangos?
+Fernanda: Três euros a caixa.
+Eu: Três euros? É caro!
+Fernanda: Para si, faço a dois euros e cinquenta.
+Eu: Obrigado. E as laranjas? Faz por um euro e cinquenta?
+Fernanda: Um euro e cinquenta? Feito!
+Eu: Ótimo! Pago com esta nota de cem euros.
+Fernanda: Cem euros? Não tenho troco para tanto.
+Eu: Então pago com moedas. Um euro…
+Eu: …vinte cêntimos, dez, cinco, dois…
+Fernanda: Já chega, já chega! Deixe ficar num euro.
+Fernanda: Mas para a próxima, não negoceie. Sai mais caro.
+5편
+Duarte: Este T1 são mil e quinhentos euros por mês.
+Eu: Mil e quinhentos?! Por mês?
+Duarte: Pois é. E a caução são dois meses: três mil euros.
+Eu: Três mil… E para comprar?
+Duarte: Para comprar, são quatrocentos e cinquenta mil euros.
+Eu: Quatrocentos e cinquenta mil! Quase meio milhão!
+Duarte: É Lisboa. Quanto é que tem?
+Eu: Tenho dez mil euros.
+Duarte: Dez mil… Tenho uma coisa mesmo a calhar para si.
+Eu: A sério? Tem quarto?
+Duarte: Não tem quarto. Nem cozinha. Nem casa de banho.
+Eu: Mas… o que é?
+Duarte: É um lugar de garagem. Mas fica no centro de Lisboa!
+Eu: Obrigado. Fico em casa da minha avó.
+화자 「나」의 성별(남성 obrigado / 여성 obrigada)이나 앱에 넣을 섀도잉·발음 가이드 형식에 맞춰 더 다듬고 싶은 부분이 있으신가요?

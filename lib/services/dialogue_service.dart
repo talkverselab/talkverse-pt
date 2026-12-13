@@ -84,6 +84,9 @@ class Dialogue {
   final String cliff;
   /// 이용권 없이 열리는 편(편 파일의 `free`) — L1 절반 · L2·L3·L4 다섯 편씩, 서버 원고로 바꿀 수 있다(12-03 vi 기준).
   final bool free;
+  /// 묶음 이름(편 파일의 `series`, 서버 원고로 붙이고 뗀다). 「토크버스 필수 회화」 편은 단계 목록 맨 위 줄로 모이고 「★ 필수」 뱃지가 붙는다(12-14, ko 68c3d3e·vi b8ba227d 와 같은 방식 — 편 id 를 코드에 적지 않는다).
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -102,6 +105,7 @@ class Dialogue {
     this.variant = 'pt-PT',
     this.cliff = '',
     this.free = false,
+    this.series = '',
   });
 
   /// 새 회화 묶음(`tools/build_dialogues.py` → `assets/data/pt-PT/dialogues/<성별>.json`)의 편 하나.
@@ -126,6 +130,7 @@ class Dialogue {
       variant: j['variant'] as String? ?? 'pt-PT',
       cliff: j['cliff'] as String? ?? '',
       free: j['free'] == true,
+      series: j['series'] as String? ?? '',
     );
   }
 
@@ -145,6 +150,12 @@ class Dialogue {
 class DialogueService {
   DialogueService._();
   static final DialogueService instance = DialogueService._();
+
+  /// 숨긴 편(`hidden: true`)도 보이기 — 시험·화면 찍기용(`--dart-define=SHOW_HIDDEN=true`).
+  static bool showHidden = const bool.fromEnvironment('SHOW_HIDDEN');
+
+  /// 「토크버스 필수 회화」 줄의 키 — 단계 목록에서 늘 맨 위.
+  static const essentialKey = 'essential';
 
   static const islands = ['survival', 'friends', 'love', 'life', 'travel', 'culture', 'work', 'study'];
   static const islandKo = {
@@ -221,7 +232,9 @@ class DialogueService {
     try {
       final list = json.decode(await ScriptSync.instance.load('pt-PT/dialogues/$g.json')) as List;
       for (final e in list) {
-        final d = Dialogue.fromJson(e as Map<String, dynamic>);
+        final m = e as Map<String, dynamic>;
+        if (m['hidden'] == true && !showHidden) continue; // 그림이 올 때까지 숨긴 편 — 서버 원고에서 hidden 을 지우면 빌드 없이 나온다
+        final d = Dialogue.fromJson(m);
         if (d.turns.isNotEmpty) all.add(d);
       }
     } catch (_) {}
