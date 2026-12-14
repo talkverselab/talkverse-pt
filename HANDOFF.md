@@ -6,6 +6,7 @@
 - 묶음 넣기: build_dialogues 는 tv_1214.json 만 넘겨 편 파일(R3/life)을 만들고, 성별 묶음에는 5편만 덧붙임(모든 원고를 다시 돌리면 다른 165편이 바뀜 — 묶음 쪽에 뒤에 붙은 칸들이 있음).
 - 앱: `Dialogue.series`·`essential`, 단계 목록 `groupLevel()` 이 series 편을 맨 위 줄(⭐ 토크버스 필수 회화)로, 카드에 「★ 필수」(EssentialBadge). **`hidden: true` 편은 건너뜀** — 그림이 오면 서버 원고에서 hidden 만 지우고 `script_publish.py --publish`(빌드 불필요). 시험 test/essential_series_test.dart(series 떼면 생활 줄로 내려감), 컷 integration_test/essential_1214_test.dart(showHidden).
 - 서버 원고 rev 18. 그림 요청서 `~/talkverse/READY/pt_tv_scene_request_20261214.md`(5편 35컷).
+- **Fable 재작성 대기(12-14 11:00 공지 — 원고는 Fable 하위 에이전트만)**: 호출이 한도로 실패(「resets Dec 19 at 1pm」) → Opus 로 대신 쓰지 않고 uk 에 알림. 12-19 13시 뒤 Agent model fable 로 다시 씀 → 제미나이 검수(Opus 하위 에이전트) → `script_publish.py --publish`(빌드 불필요) → 그림 요청서 다시 쓰고 첫 줄 「Fable 작성 원고」 → uk 에 「pt 필수 회화 Fable 재작성 끝」. 지금 서버의 5편은 Opus 원고(hidden).
 - **번역 멈춤(12-14 공지)**: 뱃지 두 문구는 vi 묶음 것(vi 묶음에 vi 가 없어 vi 만 ko 값). 5편 제목·장면·뜻 20개 언어 번역 **남음** — uk 가 재개를 알릴 때까지 하지 않음. 음성(MOSS/CPM)도 시작 안 함.
 
 ## ▶ 12-13 외부 리뷰 수정·L0 그림 지도 끝(uk RELAY_from_uk_20261213.md, 사용자 지시) — uk 닫기 알림 기다림
