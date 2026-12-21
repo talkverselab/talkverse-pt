@@ -118,7 +118,11 @@ class PortugueseUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 옆 상태 표시줄·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
+            // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로(12-13) — 대화상자·메뉴도 이 아래라 함께 바뀐다
+            child: Directionality(
+              textDirection: UiLang.isRtl(lang) ? TextDirection.rtl : TextDirection.ltr,
+              child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 옆 상태 표시줄·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
+            ),
           );
         },
         // 단독 앱을 처음 켜면 화면 언어부터 고른다(2026-12-03). 고르면 UiLang.notifier 가 앱을 다시 그려 아래로 간다.

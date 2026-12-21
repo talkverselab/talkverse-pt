@@ -13,6 +13,7 @@ import 'prefs.dart';
 /// 옛 표시 언어(`app_lang`: en·ja·zh, 옛 수동 사전 l10n_dict.dart)를 고른 사람은 그 언어로 이어 간다. 원문은 한국어이고, 번역 묶음 `i18n/<코드>.json` 이
 /// 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 빌드 없이 고칠 수 있다.
 /// 묶음에 없는 문장은 한국어 그대로 나온다.
+/// + 사용자 12-13 추가 8개(간체 중국어·러시아어·튀르키예어·폴란드어·헝가리어·그리스어·아랍어·페르시아어, 한국어앱과 같은 목록) = 29개.
 class UiLang {
   UiLang._();
 
@@ -39,7 +40,19 @@ class UiLang {
     ('it', 'Italiano', '이탈리아어'),
     ('nl', 'Nederlands', '네덜란드어'),
     ('vi', 'Tiếng Việt', '베트남어'),
+    ('zh-Hans', '简体中文', '중국어 간체'),
+    ('ru', 'Русский', '러시아어'),
+    ('tr', 'Türkçe', '튀르키예어'),
+    ('pl', 'Polski', '폴란드어'),
+    ('hu', 'Magyar', '헝가리어'),
+    ('el', 'Ελληνικά', '그리스어'),
+    ('ar', 'العربية', '아랍어'),
+    ('fa', 'فارسی', '페르시아어'),
   ];
+
+  /// 오른쪽에서 왼쪽으로 쓰는 말(아랍어·페르시아어) — 앱 틀(MaterialApp.builder)이 화면 전체를 RTL 로 그린다.
+  static bool isRtl(String c) => c == 'ar' || c == 'fa';
+  static bool get rtl => isRtl(code);
 
   static String code = 'ko';
   static bool chosen = false;
@@ -65,13 +78,14 @@ class UiLang {
     final p = await Prefs.getInstance();
     var c = p.getString(_key);
     if (c == null) {
-      // 옛 표시 언어를 이어받는다(한 번만): zh 는 대만 표기 묶음으로
+      // 옛 표시 언어를 이어받는다(한 번만): 옛 「中文」은 간체였다 → 간체(12-13 간체가 생김)
       final old = p.getString(_oldKey);
       if (old != null && old != 'ko') {
-        c = old == 'zh' ? 'zh-Hant' : old;
+        c = old == 'zh' ? 'zh-Hans' : old;
         await p.setString(_key, c);
       }
     }
+    if (c == 'zh') c = 'zh-Hans'; // 옛 간체 값 → 간체
     chosen = c != null;
     if (c != null && langs.any((l) => l.$1 == c)) {
       code = c;
@@ -83,7 +97,10 @@ class UiLang {
   /// 기기 언어에서 짐작한 첫 제안.
   static String guess() {
     final l = PlatformDispatcher.instance.locale;
-    if (l.languageCode == 'zh') return 'zh-Hant';
+    // 중국어: 간체(글자 표시 Hans, 또는 본토·싱가포르·말레이시아) / 번체(대만·홍콩·마카오)
+    if (l.languageCode == 'zh') {
+      return (l.scriptCode == 'Hans' || (l.scriptCode == null && const {'CN', 'SG', 'MY'}.contains(l.countryCode))) ? 'zh-Hans' : 'zh-Hant';
+    }
     if (l.languageCode == 'tl') return 'fil';
     return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'en';
   }
@@ -208,6 +225,9 @@ class UiLang {
     return _memo[ko] = out;
   }
 }
+
+/// 「A → B」 사이 화살표 — 오른쪽에서 왼쪽으로 쓰는 화면(아랍어·페르시아어)에서는 차례가 거꾸로 그려지므로 ←(12-13).
+String get arrowFwd => UiLang.rtl ? '←' : '→';
 
 extension UiLangString on String {
   /// 화면 언어로 옮긴 문장.
