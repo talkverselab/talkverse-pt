@@ -10,11 +10,11 @@ void main() {
   List<Map<String, dynamic>> bundle() =>
       (json.decode(File('assets/data/pt-PT/dialogues/male.json').readAsStringSync()) as List).cast<Map<String, dynamic>>();
 
-  test('series 가 있는 편 = L1 맨 위 줄 다섯 편', () {
+  test('series 가 있는 편 = L1 맨 위 줄(L1 필수 편 전부)', () {
     final l1 = bundle().map(Dialogue.fromJson).where((d) => d.cliff == 'L1').toList();
     final g = groupLevel(l1);
     expect(g.keys.first, DialogueService.essentialKey);
-    expect(g[DialogueService.essentialKey]!.map((d) => d.id), ['tv_01', 'tv_02', 'tv_03', 'tv_04', 'tv_05']);
+    expect(g[DialogueService.essentialKey]!.map((d) => d.id), ['tv_01', 'tv_02', 'tv_03', 'tv_04', 'tv_05', 'tv_06', 'tv_07', 'tv_09']);
   });
 
   test('서버 원고에서 series 를 떼면 맨 위 줄이 사라지고 생활 줄로 내려간다', () {

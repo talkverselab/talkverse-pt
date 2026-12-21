@@ -1,6 +1,6 @@
 {
  "id": "tv_03",
- "written_by": "c+gemini-1214",
+ "written_by": "fable-1221",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -11,169 +11,170 @@
  "domain": [
   "essential"
  ],
- "title": "요일 · 일요일은 어때?",
+ "title": "요일 · 다이어트는 월요일부터",
  "emoji": "📅",
- "scene": "공원 벤치. 친구 베아트리스와 바닷가에 갈 날을 잡는데, 요일마다 핑계가 나온다",
+ "scene": "월요일 오후, 동네 빵집. 이네스가 파스텔 드 나타를 또 집으면서 다이어트는 다른 요일에 시작한다고 계속 미룬다.",
  "speakers": {
   "A": "{name}",
-  "B": "Beatriz"
+  "B": "Inês"
  },
  "cast": {
-  "B": "beatriz"
+  "B": "ines"
  },
  "register": "casual",
  "twist": 0,
  "twist_type": "",
  "flags": [],
- "goal": "요일 — segunda-feira 부터 domingo 까지",
+ "goal": "월~일 요일 이름과 na terça(이번 화요일)·à sexta(금요일마다) 구별",
  "expressions": [],
  "cliff": "L1",
  "free": true,
  "series": "토크버스 필수 회화",
+ "why": "요일 이름이 '둘째 장날(segunda-feira)'식 숫자라 헷갈리고, 앞에 na 를 붙이느냐 à 를 붙이느냐로 뜻이 달라진다.",
+ "hidden": true,
  "variant": "pt-PT",
  "learner_gender": "male",
  "draft": true,
  "turns": [
   {
+   "speaker": "A",
+   "tl": "Inês, outro pastel de nata? E a dieta?",
+   "ko": "이네스, 파스텔 드 나타 또 먹어? 다이어트는?",
+   "note": "outro = 또 하나 · pastel de nata = 에그타르트",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 1,
+   "rd": "이네쉬, 오우트루 빠쉬뗄 드 나따? 이 아 디에따?"
+  },
+  {
    "speaker": "B",
-   "tl": "Vamos à praia esta semana?",
-   "ko": "이번 주에 바닷가 갈래?",
+   "tl": "A dieta começa na segunda-feira.",
+   "ko": "다이어트는 월요일에 시작해.",
+   "note": "começa = 시작한다 · na segunda-feira = (이번) 월요일에",
+   "tags": [],
+   "emotion": "proud",
+   "num": 2,
+   "rd": "아 디에따 꾸메싸 나 쓰군다 페이라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Hoje é segunda-feira.",
+   "ko": "오늘이 월요일이야.",
    "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 3,
+   "rd": "오즈 에 쓰군다 페이라."
+  },
+  {
+   "speaker": "B",
+   "tl": "Ah. Então começa na terça.",
+   "ko": "아. 그럼 화요일에 시작해.",
+   "note": "terça(-feira) = 화요일 — 말할 때는 -feira 를 자주 뺀다",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 4,
+   "rd": "아. 엔따웅 꾸메싸 나 떼르싸."
+  },
+  {
+   "speaker": "A",
+   "tl": "Na terça a Beatriz faz anos. Há bolo.",
+   "ko": "화요일은 베아트리스 생일이야. 케이크 있어.",
+   "note": "faz anos = 생일이다 · há = ~이 있다 · bolo = 케이크",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 5,
+   "rd": "나 떼르싸 아 베아트리쉬 파즈 아누쉬. 아 볼루."
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois é… Então na quarta.",
+   "ko": "그러네… 그럼 수요일에.",
+   "note": "quarta = 수요일",
+   "tags": [],
+   "emotion": "worried",
+   "num": 6,
+   "rd": "뽀이즈 에… 엔따웅 나 꽈르따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Na quarta jantas com a tua avó.",
+   "ko": "수요일엔 너 할머니랑 저녁 먹잖아.",
+   "note": "jantas = 너는 저녁을 먹는다 · avó = 할머니",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 7,
+   "rd": "나 꽈르따 잔따쉬 꽁 아 뚜아 아보."
+  },
+  {
+   "speaker": "B",
+   "tl": "Quinta!",
+   "ko": "목요일!",
+   "note": "quinta = 목요일",
    "tags": [],
    "emotion": "excited",
-   "num": 1,
-   "rd": "바무즈 아 프라이아 에쉬따 쓰마나?"
+   "num": 8,
+   "rd": "낀따!"
   },
   {
    "speaker": "A",
-   "tl": "Boa ideia! Segunda-feira?",
-   "ko": "좋아! 월요일?",
-   "note": "segunda-feira = 월요일(일요일 다음 「둘째 날」)",
+   "tl": "Na quinta temos o jantar da turma.",
+   "ko": "목요일엔 우리 반 저녁 모임이 있어.",
+   "note": "temos = 우리는 ~이 있다 · turma = 반",
    "tags": [],
-   "emotion": "cheerful",
-   "num": 2,
-   "rd": "보아 이데이아! 쓰군다 페이라?"
+   "emotion": "neutral",
+   "num": 9,
+   "rd": "나 낀따 떼무즈 우 잔따르 다 뚜르마."
   },
   {
    "speaker": "B",
-   "tl": "À segunda trabalho até tarde.",
-   "ko": "월요일은 늦게까지 일해.",
-   "note": "à segunda = 월요일에(늘 그런 일)",
-   "tags": [],
-   "emotion": "neutral",
-   "num": 3,
-   "rd": "아 쓰군다 트라발류 아떼 따르드."
-  },
-  {
-   "speaker": "A",
-   "tl": "Terça?",
-   "ko": "화요일?",
-   "note": "terça-feira = 화요일 — 줄여서 terça",
-   "tags": [],
-   "emotion": "neutral",
-   "num": 4,
-   "rd": "떼르싸?"
-  },
-  {
-   "speaker": "B",
-   "tl": "À terça vou ao ginásio.",
-   "ko": "화요일엔 헬스장 가.",
-   "note": "",
-   "tags": [],
-   "emotion": "neutral",
-   "num": 5,
-   "rd": "아 떼르싸 보우 아우 지나지우."
-  },
-  {
-   "speaker": "A",
-   "tl": "Quarta ou quinta?",
-   "ko": "수요일이나 목요일?",
-   "note": "quarta = 수요일, quinta = 목요일",
-   "tags": [],
-   "emotion": "neutral",
-   "num": 6,
-   "rd": "꽈르따 오우 낀따?"
-  },
-  {
-   "speaker": "B",
-   "tl": "À quarta tenho aula de dança e à quinta janto com a minha avó.",
-   "ko": "수요일은 춤 수업이고, 목요일은 할머니랑 저녁 먹어.",
-   "note": "",
-   "tags": [],
-   "emotion": "gentle",
-   "num": 7,
-   "rd": "아 꽈르따 뗑유 아울라 드 단싸 이 아 낀따 잔뚜 꽁 아 밍야 아보."
-  },
-  {
-   "speaker": "A",
    "tl": "E sexta?",
    "ko": "그럼 금요일은?",
    "note": "sexta = 금요일",
    "tags": [],
    "emotion": "worried",
-   "num": 8,
+   "num": 10,
    "rd": "이 쌔이쉬따?"
   },
   {
-   "speaker": "B",
-   "tl": "Sexta? À sexta é só para dormir.",
-   "ko": "금요일? 금요일은 그냥 자는 날이야.",
-   "note": "",
+   "speaker": "A",
+   "tl": "À sexta comemos sempre gelado.",
+   "ko": "금요일마다 우리 늘 아이스크림 먹잖아.",
+   "note": "à sexta = 금요일마다(습관) ↔ na sexta = 이번 금요일 · gelado = 아이스크림",
    "tags": [],
    "emotion": "teasing",
-   "num": 9,
-   "rd": "쌔이쉬따? 아 쌔이쉬따 에 쏘 빠라 두르미르."
-  },
-  {
-   "speaker": "A",
-   "tl": "Sábado, então!",
-   "ko": "그럼 토요일!",
-   "note": "sábado = 토요일 — 「-feira」가 붙지 않는다",
-   "tags": [],
-   "emotion": "excited",
-   "num": 10,
-   "rd": "싸바두, 엔따웅!"
-  },
-  {
-   "speaker": "B",
-   "tl": "No sábado vai chover. Vi na televisão.",
-   "ko": "토요일엔 비 온대. 텔레비전에서 봤어.",
-   "note": "",
-   "tags": [],
-   "emotion": "worried",
    "num": 11,
-   "rd": "누 싸바두 바이 슈베르. 비 나 뜰르비자웅."
-  },
-  {
-   "speaker": "A",
-   "tl": "Então… domingo?",
-   "ko": "그럼… 일요일?",
-   "note": "domingo = 일요일",
-   "tags": [],
-   "emotion": "shy",
-   "num": 12,
-   "rd": "엔따웅… 두밍구?"
+   "rd": "아 쌔이쉬따 꾸메무쉬 쎔프르 즐라두."
   },
   {
    "speaker": "B",
-   "tl": "No domingo está ótimo! Combinado!",
-   "ko": "일요일 좋아! 약속!",
-   "note": "combinado = 정했다, 약속",
+   "tl": "E ao sábado e ao domingo ninguém faz dieta.",
+   "ko": "그리고 토요일이랑 일요일엔 아무도 다이어트 안 해.",
+   "note": "ao sábado·ao domingo = 토·일요일마다 · ninguém = 아무도",
    "tags": [],
-   "emotion": "excited",
-   "num": 13,
-   "rd": "누 두밍구 이쉬따 오띠무! 꽁비나두!"
+   "emotion": "proud",
+   "num": 12,
+   "rd": "이 아우 싸바두 이 아우 두밍구 닝겡 파쉬 디에따."
   },
   {
    "speaker": "A",
-   "tl": "Ah, não pode ser. Ao domingo tenho aula de português.",
-   "ko": "아, 안 되겠다. 일요일엔 포르투갈어 수업이 있어.",
-   "note": "ao domingo = 일요일마다",
+   "tl": "Então quando é que começa?",
+   "ko": "그럼 언제 시작하는데?",
+   "note": "quando é que…? = 언제 ~해?",
    "tags": [],
-   "emotion": "flustered",
+   "emotion": "tsukkomi",
+   "num": 13,
+   "rd": "엔따웅 꽌두 에 끄 꾸메싸?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Na segunda-feira. Eu bem disse!",
+   "ko": "월요일에. 내가 그랬잖아!",
+   "note": "eu bem disse = 내가 분명히 말했잖아",
+   "tags": [],
+   "emotion": "cheerful",
    "num": 14,
-   "rd": "아, 나웅 뽀드 쎄르. 아우 두밍구 뗑유 아울라 드 뿌르뚜게쉬."
+   "rd": "나 쓰군다 페이라. 에우 벵 디쓰!"
   }
- ],
- "hidden": true
+ ]
 }

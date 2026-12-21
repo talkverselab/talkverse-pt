@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-14
 
+## ▶ 12-21 필수 회화 10편 Fable 판 (서버 미반영)
+- `data/dialogues_src/pt-PT/tv_1221.json` = tv_01~10, 모두 Fable 하위 에이전트 작성(written_by fable-1221). 01~05 는 Opus 판(tv_1214.json, 삭제)을 새로 쓴 것, 06 이름과 가족 · 07 호칭(tu/você/a senhora) · 08 ser/estar · 09 시제(했다·한다·할 거다) · 10 시제 2(-ava/-ei, estar a) 는 새 편. 08·10 은 L2.
+- 앱 묶음(male/female.json 175편)·편 파일에 hidden:true 로 들어감. **서버 원고는 아직 rev 18(Opus 5편)** — 사용자가 말하면 `python3 tools/script_publish.py --publish`(지금 dry-run: 바뀜 2) 후 script_rev.json 커밋. 빌드·번역·음성·그림 요청도 사용자 지시 대기.
+- 제미나이 검수 못 함(이 세션 전용 크롬·gemini_send 없음). 검수 때 볼 줄 = `data/review/tv_fable_notes_20261221.md`. 한글 표기 「티아구」(원고) vs 「치아구」(CHARACTERS.md) 통일 남음.
+- 아티팩트 「포르투갈어 필수 회화」 https://claude.ai/artifact/5qajNxPXEcuasg9MqhMFPD (원본 `data/review/tv_artifact/index.html`, 원고가 바뀌면 다시 만들어 올림).
+- 그림 요청서 `~/talkverse/READY/pt_tv_scene_request_20261214.md` 는 옛 Opus 원고 기준 — 쓰지 말 것. 사용자 지시가 오면 Fable 판 기준으로 새로 씀(첫 줄 「Fable 작성 원고」).
+- 12-21 회화 장면 그림 계획 119편: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/pt.json`(uk 에 보고함). 하위 에이전트는 전부 Fable(12-21 밤 사용자 지시).
+
 ## ▶ 12-14 토크버스 필수 회화 5편 + 태그 읽는 빌드(uk TV_ESSENTIAL_ROLLOUT_20261214, 사용자 지시) — uk 보고 뒤 대기
 - **빌드 55** = 2fcb2c5, Zealot https://apps.talkverse.uk/KtegX/1447 (SHA-1 9cc4bc93… 확인·BUILD_DONE·PC 백업). iOS 안 올림.
 - 5편 `tv_01~05`(숫자·시간·요일·돈·큰 숫자, 14줄씩): 원고 `data/dialogues_src/pt-PT/tv_1214.json`. **Claude 가 씀**(PC Grok 크롬 작업 Grok-Chrome-pt-9260 이 없어짐 — zh·ja 와 같은 방식) → 제미나이 검수 1회(M4 크롬 9226, 프롬프트·답 `data/review/tv_gemini_*_20261214.txt`) 반영. 남긴 판단: 4편 1줄 「Quanto custam…?」(목표 표현이라 유지), 2편 10줄 「Sais agora?!」(초급에 쉬운 쪽).

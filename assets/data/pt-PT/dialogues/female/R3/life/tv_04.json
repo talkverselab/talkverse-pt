@@ -1,6 +1,6 @@
 {
  "id": "tv_04",
- "written_by": "c+gemini-1214",
+ "written_by": "fable-1221",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -11,9 +11,9 @@
  "domain": [
   "essential"
  ],
- "title": "돈 세기 · 얼마예요?",
+ "title": "돈 세기 · 5센트가 모자라요",
  "emoji": "💶",
- "scene": "동네 시장 과일 가게. 값을 깎으려던 나는 오히려 더 비싸게 부르고, 큰 지폐를 내민다",
+ "scene": "리스본 동네 빵집 계산대. 동전 몇 개뿐인 '나'가 주인 페르난다에게 값을 하나씩 묻는다.",
  "speakers": {
   "A": "{name}",
   "B": "Fernanda"
@@ -25,155 +25,176 @@
  "twist": 0,
  "twist_type": "",
  "flags": [],
- "goal": "돈 — euro, cêntimo, Quanto custa?",
+ "goal": "Quanto custa…? · Quanto é? 로 값을 묻고 euros e cêntimos 를 듣고 말하기",
  "expressions": [],
  "cliff": "L1",
  "free": true,
  "series": "토크버스 필수 회화",
+ "why": "값을 말할 때 cêntimos 를 빼고 'um euro e trinta'라고만 하고, 하나의 값(custa)과 합계(é)를 다르게 묻는다.",
+ "hidden": true,
  "variant": "pt-PT",
  "learner_gender": "female",
  "draft": true,
  "turns": [
   {
    "speaker": "A",
-   "tl": "Bom dia! Quanto custam as laranjas?",
-   "ko": "안녕하세요! 오렌지는 얼마예요?",
-   "note": "quanto custa(m)? = 얼마예요?",
+   "tl": "Boa tarde! Quanto custa um café?",
+   "ko": "안녕하세요! 커피 한 잔 얼마예요?",
+   "note": "Quanto custa…? = ~ 얼마예요? · um café = 에스프레소 한 잔",
    "tags": [],
-   "emotion": "polite",
+   "emotion": "cheerful",
    "num": 1,
-   "rd": "봉 디아! 꽌뚜 꾸쉬따웅 아쉬 라란자쉬?"
+   "rd": "보아 따르드! 꽌뚜 꾸쉬따 웅 까페?"
   },
   {
    "speaker": "B",
-   "tl": "É a um euro e vinte o quilo.",
-   "ko": "1킬로에 1유로 20센트요.",
-   "note": "유로(euro)와 센트(cêntimo) — 「um euro e vinte」처럼 cêntimos 는 흔히 뺀다",
+   "tl": "Um euro.",
+   "ko": "1유로요.",
+   "note": "",
    "tags": [],
-   "emotion": "cheerful",
+   "emotion": "neutral",
    "num": 2,
-   "rd": "에 아 웅 에우루 이 빈뜨 우 낄루."
+   "rd": "웅 에우루."
   },
   {
    "speaker": "A",
-   "tl": "E os morangos?",
-   "ko": "딸기는요?",
+   "tl": "E um pastel de nata?",
+   "ko": "파스텔 드 나타는요?",
    "note": "",
    "tags": [],
    "emotion": "neutral",
    "num": 3,
-   "rd": "이 우쉬 무랑구쉬?"
+   "rd": "이 웅 빠쉬뗄 드 나따?"
   },
   {
    "speaker": "B",
-   "tl": "Três euros a caixa.",
-   "ko": "한 상자에 3유로요.",
-   "note": "",
+   "tl": "Um euro e trinta.",
+   "ko": "1유로 30센트요.",
+   "note": "um euro e trinta = 1,30 € — cêntimos 는 보통 말하지 않는다",
    "tags": [],
-   "emotion": "polite",
+   "emotion": "neutral",
    "num": 4,
-   "rd": "트레즈 에우루즈 아 까이샤."
+   "rd": "웅 에우루 이 트린따."
   },
   {
    "speaker": "A",
-   "tl": "Três euros? É caro!",
-   "ko": "3유로요? 비싸요!",
-   "note": "",
+   "tl": "E um sumo de laranja?",
+   "ko": "오렌지 주스는요?",
+   "note": "sumo de laranja = 오렌지 주스",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "이 웅 쑤무 드 라란자?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Três euros e cinquenta.",
+   "ko": "3유로 50센트요.",
+   "note": "cinquenta = 50",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "트레즈 에우루즈 이 씽껜따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Três e cinquenta?! Que caro!",
+   "ko": "3유로 50이요?! 비싸네요!",
+   "note": "que caro! = 정말 비싸다 · caro = 비싼",
    "tags": [],
    "emotion": "surprised",
-   "num": 5,
-   "rd": "트레즈 에우루쉬? 에 까루!"
-  },
-  {
-   "speaker": "B",
-   "tl": "Para si, faço a dois euros e cinquenta.",
-   "ko": "손님한테는 2유로 50센트에 드릴게요.",
-   "note": "faço a … = …에 해 드릴게요 · para si = 당신에게(정중한 말)",
-   "tags": [],
-   "emotion": "gentle",
-   "num": 6,
-   "rd": "빠라 씨, 파쑤 아 도이즈 에우루즈 이 씽껜따."
-  },
-  {
-   "speaker": "A",
-   "tl": "Obrigada. E as laranjas? Faz a um euro e cinquenta?",
-   "ko": "고마워요. 그럼 오렌지는요? 1유로 50센트에 해 주실래요?",
-   "note": "값을 깎으려다 1유로 20센트보다 비싸게 불렀다",
-   "tags": [],
-   "emotion": "shy",
    "num": 7,
-   "rd": "오브리가다. 이 아쉬 라란자쉬? 파즈 아 웅 에우루 이 씽껜따?"
-  },
-  {
-   "speaker": "B",
-   "tl": "Um euro e cinquenta? Feito!",
-   "ko": "1유로 50센트요? 좋아요!",
-   "note": "feito = 거래 성사",
-   "tags": [],
-   "emotion": "amused",
-   "num": 8,
-   "rd": "웅 에우루 이 씽껜따? 페이뚜!"
+   "rd": "트레즈 이 씽껜따?! 끄 까루!"
   },
   {
    "speaker": "A",
-   "tl": "Ótimo! Pago com esta nota de cem euros.",
-   "ko": "좋아요! 이 100유로짜리 지폐로 낼게요.",
-   "note": "nota = 지폐",
+   "tl": "Então quero um café e um pastel de nata. Quanto é?",
+   "ko": "그럼 커피 한 잔이랑 파스텔 드 나타 하나 주세요. 얼마예요?",
+   "note": "quero = 주세요(원해요) · Quanto é? = (다 해서) 얼마예요?",
    "tags": [],
-   "emotion": "cheerful",
-   "num": 9,
-   "rd": "오띠무! 빠구 꽁 에쉬따 노따 드 쎙 에우루쉬."
+   "emotion": "neutral",
+   "num": 8,
+   "rd": "엔따웅 께루 웅 까페 이 웅 빠쉬뗄 드 나따. 꽌뚜 에?"
   },
   {
    "speaker": "B",
-   "tl": "Cem euros? Não tenho troco para tanto.",
-   "ko": "100유로요? 그렇게 큰돈은 거스름돈이 없어요.",
-   "note": "troco = 거스름돈",
+   "tl": "São dois euros e trinta.",
+   "ko": "2유로 30센트예요.",
+   "note": "são = (합계가) ~이다",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 9,
+   "rd": "싸웅 도이즈 에우루즈 이 트린따."
+  },
+  {
+   "speaker": "A",
+   "tl": "Só tenho dois euros e vinte e cinco cêntimos.",
+   "ko": "2유로 25센트밖에 없어요.",
+   "note": "só tenho = ~밖에 없다 · cêntimos = 센트",
+   "tags": [],
+   "emotion": "embarrassed",
+   "num": 10,
+   "rd": "쏘 뗑유 도이즈 에우루즈 이 빈뜨 이 씽꾸 쎈띠무쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Faltam cinco cêntimos.",
+   "ko": "5센트가 모자라요.",
+   "note": "faltam = 모자라다(faltar)",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "팔따웅 씽꾸 쎈띠무쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Posso pagar com cartão?",
+   "ko": "카드로 내도 돼요?",
+   "note": "posso…? = ~해도 돼요? · pagar com cartão = 카드로 내다",
    "tags": [],
    "emotion": "worried",
-   "num": 10,
-   "rd": "쎙 에우루쉬? 나웅 뗑유 트로꾸 빠라 딴뚜."
-  },
-  {
-   "speaker": "A",
-   "tl": "Então pago com moedas. Um euro…",
-   "ko": "그럼 동전으로 낼게요. 1유로…",
-   "note": "moeda = 동전",
-   "tags": [],
-   "emotion": "flustered",
-   "num": 11,
-   "rd": "엔따웅 빠구 꽁 모에다쉬. 웅 에우루…"
-  },
-  {
-   "speaker": "A",
-   "tl": "…vinte cêntimos, dez, cinco, dois…",
-   "ko": "…20센트, 10, 5, 2…",
-   "note": "",
-   "tags": [],
-   "emotion": "flustered",
    "num": 12,
-   "rd": "…빈뜨 쎈띠무쉬, 데쉬, 씽꾸, 도이쉬…"
+   "rd": "뽀쑤 빠가르 꽁 까르따웅?"
   },
   {
    "speaker": "B",
-   "tl": "Já chega, já chega! Deixe ficar num euro.",
-   "ko": "됐어요, 됐어요! 1유로만 주세요.",
-   "note": "já chega = 이제 됐어요",
+   "tl": "Com cartão, só a partir de cinco euros.",
+   "ko": "카드는 5유로부터만 돼요.",
+   "note": "a partir de = ~부터 — 작은 가게는 카드 최소 금액이 있는 곳이 많다",
    "tags": [],
-   "emotion": "amused",
+   "emotion": "neutral",
    "num": 13,
-   "rd": "자 셰가, 자 셰가! 데이쉬 피까르 눙 에우루."
+   "rd": "꽁 까르따웅, 쏘 아 빠르띠르 드 씽꾸 에우루쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então… quero também o sumo.",
+   "ko": "그럼… 주스도 주세요.",
+   "note": "também = ~도",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 14,
+   "rd": "엔따웅… 께루 땀벵 우 쑤무."
   },
   {
    "speaker": "B",
-   "tl": "Mas para a próxima, não negoceie. Sai mais caro.",
-   "ko": "그런데 다음엔 깎지 마세요. 더 비싸져요.",
-   "note": "",
+   "tl": "Muito bem! São cinco euros e oitenta.",
+   "ko": "좋아요! 5유로 80센트예요.",
+   "note": "oitenta = 80",
    "tags": [],
-   "emotion": "teasing",
-   "num": 14,
-   "rd": "마쉬 빠라 아 쁘로씨마, 나웅 느고쎄이으. 싸이 마이쉬 까루."
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "무이뚜 벵! 싸웅 씽꾸 에우루즈 이 오이뗀따."
+  },
+  {
+   "speaker": "A",
+   "tl": "E eu só queria um café…",
+   "ko": "난 그냥 커피 한 잔 마시려던 건데…",
+   "note": "só queria = 그냥 ~하고 싶었을 뿐",
+   "tags": [],
+   "emotion": "sad",
+   "num": 16,
+   "rd": "이 에우 쏘 께리아 웅 까페…"
   }
- ],
- "hidden": true
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "tv_02",
- "written_by": "c+gemini-1214",
+ "written_by": "fable-1221",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -11,169 +11,170 @@
  "domain": [
   "essential"
  ],
- "title": "시간 읽기 · 5분만!",
+ "title": "시간 읽기 · 5분만 더",
  "emoji": "⏰",
- "scene": "메시지. 저녁 여덟 시에 만나기로 한 친구 티아구가 계속 「거의 다 왔다」는데, 알고 보니 다른 시간대에 있다",
+ "scene": "아침, 셰어하우스. '나'가 룸메이트 두아르트를 깨우는데 두아르트는 계속 5분만 더 잔다고 한다.",
  "speakers": {
   "A": "{name}",
-  "B": "Tiago"
+  "B": "Duarte"
  },
  "cast": {
-  "B": "tiago"
+  "B": "duarte"
  },
  "register": "casual",
  "twist": 0,
  "twist_type": "",
  "flags": [],
- "goal": "시각 읽기 — às oito, e um quarto, e meia, menos um quarto",
+ "goal": "São … horas, e um quarto, e meia, menos um quarto, às oito 로 시간 말하기",
  "expressions": [],
  "cliff": "L1",
  "free": true,
  "series": "토크버스 필수 회화",
+ "why": "15분은 um quarto, 30분은 meia, '몇 분 전'은 menos 로 말해서 숫자만 알아서는 시간을 못 읽는다.",
+ "hidden": true,
  "variant": "pt-PT",
  "learner_gender": "female",
  "draft": true,
  "turns": [
   {
    "speaker": "A",
-   "tl": "Tiago, a que horas é o jantar?",
-   "ko": "티아구, 저녁 몇 시야?",
-   "note": "",
+   "tl": "Duarte, acorda! São sete horas.",
+   "ko": "두아르트, 일어나! 일곱 시야.",
+   "note": "acorda = 일어나(acordar) · São sete horas = 일곱 시다",
    "tags": [],
    "emotion": "cheerful",
    "num": 1,
-   "rd": "띠아구, 아 끄 오라즈 에 우 잔따르?"
+   "rd": "두아르뜨, 아꼬르다! 싸웅 쎄뜨 오라쉬."
   },
   {
    "speaker": "B",
-   "tl": "Às oito. Mas só devo chegar às oito e um quarto.",
-   "ko": "여덟 시. 근데 난 여덟 시 십오 분쯤에나 도착할 것 같아.",
-   "note": "um quarto = 15분(4분의 1시간) · devo chegar = 도착할 것 같다",
+   "tl": "Sete? Só mais cinco minutos…",
+   "ko": "일곱 시? 5분만 더…",
+   "note": "só mais = 딱 ~만 더",
    "tags": [],
-   "emotion": "cheerful",
+   "emotion": "neutral",
    "num": 2,
-   "rd": "아즈 오이뚜. 마쉬 쏘 데부 쉬가르 아즈 오이뚜 이 웅 꽈르뚜."
+   "rd": "쎄뜨? 쏘 마이쉬 씽꾸 미누뚜쉬…"
   },
   {
    "speaker": "A",
-   "tl": "Oito e um quarto? Está bem.",
-   "ko": "여덟 시 십오 분? 알았어.",
-   "note": "",
+   "tl": "Duarte! Já são sete e um quarto.",
+   "ko": "두아르트! 벌써 일곱 시 십오 분이야.",
+   "note": "e um quarto = 15분(4분의 1) · já = 벌써",
    "tags": [],
-   "emotion": "neutral",
+   "emotion": "worried",
    "num": 3,
-   "rd": "오이뚜 이 웅 꽈르뚜? 이쉬따 벵."
-  },
-  {
-   "speaker": "A",
-   "tl": "Já são oito e meia. Onde estás?",
-   "ko": "벌써 여덟 시 반이야. 어디야?",
-   "note": "e meia = 30분",
-   "tags": [],
-   "emotion": "worried",
-   "num": 4,
-   "rd": "자 싸웅 오이뚜 이 메이아. 옹드 이쉬따쉬?"
+   "rd": "두아르뜨! 자 싸웅 쎄뜨 이 웅 꽈르뚜."
   },
   {
    "speaker": "B",
-   "tl": "Estou quase a chegar! Cinco minutos.",
-   "ko": "거의 다 왔어! 5분.",
+   "tl": "Mais cinco minutos…",
+   "ko": "5분 더…",
    "note": "",
-   "tags": [],
-   "emotion": "flustered",
-   "num": 5,
-   "rd": "이쉬또우 꽈즈 아 쉬가르! 씽꾸 미누뚜쉬."
-  },
-  {
-   "speaker": "A",
-   "tl": "Tiago, são nove menos um quarto!",
-   "ko": "티아구, 아홉 시 십오 분 전이야!",
-   "note": "nove menos um quarto = 8시 45분",
-   "tags": [],
-   "emotion": "annoyed",
-   "num": 6,
-   "rd": "띠아구, 싸웅 노브 메누즈 웅 꽈르뚜!"
-  },
-  {
-   "speaker": "B",
-   "tl": "Desculpa! Dez minutos, juro-te.",
-   "ko": "미안! 10분, 진짜야.",
-   "note": "juro-te = 맹세해(친구에게)",
-   "tags": [],
-   "emotion": "flustered",
-   "num": 7,
-   "rd": "드쉬꿀빠! 데쉬 미누뚜쉬, 주루 뜨."
-  },
-  {
-   "speaker": "A",
-   "tl": "Já são nove horas. O restaurante fecha às dez.",
-   "ko": "벌써 아홉 시야. 식당은 열 시에 닫아.",
-   "note": "",
-   "tags": [],
-   "emotion": "annoyed",
-   "num": 8,
-   "rd": "자 싸웅 노브 오라쉬. 우 흐쉬따우란뜨 페샤 아쉬 데쉬."
-  },
-  {
-   "speaker": "B",
-   "tl": "Está bem, está bem. Saio agora.",
-   "ko": "알았어, 알았어. 지금 나가.",
-   "note": "",
-   "tags": [],
-   "emotion": "flustered",
-   "num": 9,
-   "rd": "이쉬따 벵, 이쉬따 벵. 싸이우 아고라."
-  },
-  {
-   "speaker": "A",
-   "tl": "Sais agora?! Ainda estás em casa?",
-   "ko": "지금 나간다고?! 아직 집이야?",
-   "note": "",
-   "tags": [],
-   "emotion": "surprised",
-   "num": 10,
-   "rd": "싸이즈 아고라?! 아인다 이쉬따즈 앵 까자?"
-  },
-  {
-   "speaker": "B",
-   "tl": "Estou no banho. Mas já saio!",
-   "ko": "샤워 중이야. 그래도 바로 나가!",
-   "note": "estar no banho = 씻는 중 · já saio = 바로 나가",
-   "tags": [],
-   "emotion": "flustered",
-   "num": 11,
-   "rd": "이쉬또우 누 방유. 마쉬 자 싸이우!"
-  },
-  {
-   "speaker": "A",
-   "tl": "Tiago… que horas são aí?",
-   "ko": "티아구… 거기 몇 시야?",
-   "note": "",
-   "tags": [],
-   "emotion": "worried",
-   "num": 12,
-   "rd": "띠아구… 끄 오라쉬 싸웅 아이?"
-  },
-  {
-   "speaker": "B",
-   "tl": "Aqui? São oito. Estou nos Açores.",
-   "ko": "여기? 여덟 시야. 나 아소르스에 있어.",
-   "note": "아소르스 제도는 리스본보다 한 시간 느리다",
    "tags": [],
    "emotion": "neutral",
-   "num": 13,
-   "rd": "아끼? 싸웅 오이뚜. 이쉬또우 누즈 아쏘르쉬."
+   "num": 4,
+   "rd": "마이쉬 씽꾸 미누뚜쉬…"
+  },
+  {
+   "speaker": "A",
+   "tl": "São sete e meia!",
+   "ko": "일곱 시 반이야!",
+   "note": "e meia = 반(30분)",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 5,
+   "rd": "싸웅 쎄뜨 이 메이아!"
   },
   {
    "speaker": "B",
-   "tl": "Ah… o jantar é em Lisboa, não é?",
-   "ko": "아… 저녁은 리스본에서지, 그렇지?",
+   "tl": "Hmm… cinco minutos…",
+   "ko": "음… 5분…",
    "note": "",
    "tags": [],
-   "emotion": "shy",
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "… 씽꾸 미누뚜쉬…"
+  },
+  {
+   "speaker": "A",
+   "tl": "São oito menos um quarto! O autocarro é às oito!",
+   "ko": "여덟 시 십오 분 전이야! 버스는 여덟 시야!",
+   "note": "oito menos um quarto = 8시 15분 전(7:45) · autocarro = 버스",
+   "tags": [],
+   "emotion": "shout",
+   "num": 7,
+   "rd": "싸웅 오이뚜 메누즈 웅 꽈르뚜! 우 아우뚜까후 에 아즈 오이뚜!"
+  },
+  {
+   "speaker": "B",
+   "tl": "A que horas?",
+   "ko": "몇 시에?",
+   "note": "A que horas? = 몇 시에?",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 8,
+   "rd": "아 끄 오라쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Às oito! E já são oito menos dez!",
+   "ko": "여덟 시에! 그리고 벌써 여덟 시 십 분 전이야!",
+   "note": "às oito = 여덟 시에 · menos dez = 10분 전",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 9,
+   "rd": "아즈 오이뚜! 이 자 싸웅 오이뚜 메누쉬 데쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Então ainda tenho dez minutos.",
+   "ko": "그럼 아직 10분 남았네.",
+   "note": "ainda = 아직 · tenho = 나는 가지고 있다",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 10,
+   "rd": "엔따웅 아인다 뗑유 데쉬 미누뚜쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Duarte!! São oito em ponto! Perdeste o autocarro!",
+   "ko": "두아르트!! 여덟 시 정각이야! 버스 놓쳤어!",
+   "note": "em ponto = 정각 · perdeste = 너는 놓쳤다(perder)",
+   "tags": [],
+   "emotion": "shout",
+   "num": 11,
+   "rd": "두아르뜨!! 싸웅 오이뚜 앵 뽄뚜! 쁘르데쉬뜨 우 아우뚜까후!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Que autocarro? Hoje é domingo.",
+   "ko": "무슨 버스? 오늘 일요일이야.",
+   "note": "hoje = 오늘 · domingo = 일요일",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 12,
+   "rd": "끄 아우뚜까후? 오즈 에 두밍구."
+  },
+  {
+   "speaker": "A",
+   "tl": "Domingo…?",
+   "ko": "일요일…?",
+   "note": "",
+   "tags": [],
+   "emotion": "embarrassed",
+   "num": 13,
+   "rd": "두밍구…?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pois. Acorda-me ao meio-dia. Boa noite!",
+   "ko": "그래. 정오에 깨워 줘. 잘 자!",
+   "note": "pois = 그래, 그렇지 · ao meio-dia = 정오에 · acorda-me = 나를 깨워 줘",
+   "tags": [],
+   "emotion": "teasing",
    "num": 14,
-   "rd": "아… 우 잔따르 에 앵 리쉬보아, 나웅 에?"
+   "rd": "뽀이쉬. 아꼬르다 므 아우 메이우 디아. 보아 노이뜨!"
   }
- ],
- "hidden": true
+ ]
 }

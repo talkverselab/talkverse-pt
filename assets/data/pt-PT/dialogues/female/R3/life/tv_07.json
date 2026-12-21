@@ -1,0 +1,182 @@
+{
+ "id": "tv_07",
+ "written_by": "fable-1221",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "호칭 · tu? você? a senhora?",
+ "emoji": "🙋",
+ "scene": "페르난다의 빵집. '나'가 주인 페르난다에게 tu 로 말을 걸자, 직원 티아구가 옆에서 호칭을 고쳐 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Fernanda",
+  "C": "Tiago"
+ },
+ "cast": {
+  "B": "fernanda",
+  "C": "tiago"
+ },
+ "register": "mixed",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "tu(친구) · a senhora/o senhor(어른·손님) 구별, você 는 포르투갈에서 피하기",
+ "expressions": [],
+ "cliff": "L1",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "why": "교재는 você 를 존댓말로 가르치지만 포르투갈에서는 어색하거나 무례하게 들려서, 어른에게는 a senhora·o senhor 나 이름+3인칭을 써야 한다.",
+ "hidden": true,
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Bom dia! Tu tens pastéis de nata?",
+   "ko": "안녕하세요! 너 파스텔 드 나타 있어?",
+   "note": "tu tens = 너는 가지고 있다 — 친구끼리 쓰는 말",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "봉 디아! 뚜 뗑쉬 빠쉬떼이쉬 드 나따?"
+  },
+  {
+   "speaker": "C",
+   "tl": "Psst! «Tu» não. É a patroa!",
+   "ko": "쉿! 'tu'는 안 돼. 사장님이셔!",
+   "note": "patroa = (여자) 사장",
+   "tags": [],
+   "emotion": "worried",
+   "num": 2,
+   "rd": "프쓰트! «뚜» 나웅. 에 아 빠트로아!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah, desculpe! Você tem pastéis de nata?",
+   "ko": "아, 죄송해요! você 는 파스텔 드 나타 있어요?",
+   "note": "desculpe = 죄송합니다 · você tem = 3인칭 동사",
+   "tags": [],
+   "emotion": "embarrassed",
+   "num": 3,
+   "rd": "아, 드쉬꿀쁘! 부쎄 땡 빠쉬떼이쉬 드 나따?"
+  },
+  {
+   "speaker": "C",
+   "tl": "«Você» também não! Aqui soa mal.",
+   "ko": "'você'도 안 돼! 여기서는 듣기 안 좋아.",
+   "note": "soa mal = 안 좋게 들린다 — 포르투갈에서 você 는 차갑거나 무례하게 들릴 수 있다",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 4,
+   "rd": "«부쎄» 땀벵 나웅! 아끼 쏘아 말."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então como é que eu digo?",
+   "ko": "그럼 뭐라고 해야 돼?",
+   "note": "como é que eu digo? = 어떻게 말해?",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 5,
+   "rd": "엔따웅 꼬무 에 끄 에우 디구?"
+  },
+  {
+   "speaker": "C",
+   "tl": "«A senhora». A senhora tem pastéis de nata?",
+   "ko": "'a senhora'. '사모님은 파스텔 드 나타 있으세요?'",
+   "note": "a senhora(여)·o senhor(남) + 3인칭 동사 = 존댓말 · 이름을 알면 「A Dona Fernanda tem…?」",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "«아 쎙요라». 아 쎙요라 땡 빠쉬떼이쉬 드 나따?"
+  },
+  {
+   "speaker": "A",
+   "tl": "A senhora tem pastéis de nata?",
+   "ko": "파스텔 드 나타 있으세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "아 쎙요라 땡 빠쉬떼이쉬 드 나따?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tenho, sim. Mas «a senhora»? Não sou assim tão velha!",
+   "ko": "네, 있어요. 그런데 'a senhora'요? 나 그렇게 늙지 않았어요!",
+   "note": "tenho, sim = 네, 있어요 · assim tão velha = 그렇게까지 늙은",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "뗑유, 씽. 마쉬 «아 쎙요라»? 나웅 쏘우 아씽 따웅 벨랴!"
+  },
+  {
+   "speaker": "A",
+   "tl": "Desculpe… Então é «tu»?",
+   "ko": "죄송해요… 그럼 'tu'예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 9,
+   "rd": "드쉬꿀쁘… 엔따웅 에 «뚜»?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Claro! Trata-me por tu. Sou a Fernanda.",
+   "ko": "그럼! 말 편하게 해. 난 페르난다야.",
+   "note": "trata-me por tu = 나한테 tu 로 말해(말 놓아)",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "끌라루! 트라따 므 뽀르 뚜. 쏘우 아 프르난다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está bem. Fernanda, tens pastéis de nata?",
+   "ko": "알았어. 페르난다, 파스텔 드 나타 있어?",
+   "note": "está bem = 알았어",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 11,
+   "rd": "이쉬따 벵. 프르난다, 뗑쉬 빠쉬떼이쉬 드 나따?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tenho. Estão quentinhos!",
+   "ko": "있지. 따끈따끈해!",
+   "note": "quentinhos = quentes(따뜻한) + -inho",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "뗑유. 이쉬따웅 껜띵유쉬!"
+  },
+  {
+   "speaker": "C",
+   "tl": "Então eu também posso dizer «tu», Fernanda?",
+   "ko": "그럼 저도 'tu'라고 해도 돼요, 페르난다?",
+   "note": "posso dizer = 말해도 된다",
+   "tags": [],
+   "emotion": "excited",
+   "num": 13,
+   "rd": "엔따웅 에우 땀벵 뽀쑤 디제르 «뚜», 프르난다?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tu não. Para ti é «a senhora». E vai trabalhar!",
+   "ko": "넌 안 돼. 너한테는 'a senhora'야. 가서 일이나 해!",
+   "note": "para ti = 너한테는 · vai trabalhar = 가서 일해",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 14,
+   "rd": "뚜 나웅. 빠라 띠 에 «아 쎙요라». 이 바이 트라발랴르!"
+  }
+ ]
+}

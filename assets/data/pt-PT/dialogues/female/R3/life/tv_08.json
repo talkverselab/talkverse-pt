@@ -1,0 +1,180 @@
+{
+ "id": "tv_08",
+ "written_by": "fable-1221",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "ser 와 estar · 넌 원래 그래",
+ "emoji": "⚖️",
+ "scene": "아침, 셰어하우스 부엌. '나'가 ser 와 estar 를 섞어 쓰자 룸메이트 두아르트가 하나씩 고쳐 주다가 마지막에 한 방 맞는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Duarte"
+ },
+ "cast": {
+  "B": "duarte"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "ser(원래 그런 것: 출신·직업·성격) 와 estar(지금 상태·있는 곳) 구별",
+ "expressions": [],
+ "cliff": "L2",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "why": "한국어 '이다/있다'로는 안 갈리는 구별이고, 'é chato(원래 짜증 나는 사람)'와 'está chato(오늘따라)'처럼 뜻이 바뀐다.",
+ "hidden": true,
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "B",
+   "tl": "Bom dia! Como estás?",
+   "ko": "좋은 아침! 어때?",
+   "note": "Como estás? = (지금) 어때? — 안부는 estar",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "봉 디아! 꼬무 이쉬따쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Bom dia. Sou cansada.",
+   "ko": "좋은 아침. 나는 (원래) 피곤한 사람이야.",
+   "note": "남자는 cansado, 여자는 cansada · sou = ser — 여기서는 틀린 말",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "봉 디아. 쏘우 깐싸다."
+  },
+  {
+   "speaker": "B",
+   "tl": "«Sou»? Para sempre? Hoje diz-se «estou».",
+   "ko": "'sou'? 평생? 오늘 그런 거면 'estou'라고 해.",
+   "note": "para sempre = 영원히 · diz-se = ~라고 말한다",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 3,
+   "rd": "«쏘우»? 빠라 쎔프르? 오즈 디쉬 쓰 «이쉬또우»."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah! Estou cansada. E o café é frio.",
+   "ko": "아! 나 피곤해. 그리고 커피는 (원래) 차가워.",
+   "note": "estou = 지금 ~한 상태다 · frio = 차가운",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "아! 이쉬또우 깐싸다. 이 우 까페 에 프리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "O café «está» frio. O gelado «é» frio.",
+   "ko": "커피는 '지금' 식은 거지. '원래' 차가운 건 아이스크림이고.",
+   "note": "está frio = 식었다(지금) · é frio = 원래 차갑다",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 5,
+   "rd": "우 까페 «이쉬따» 프리우. 우 즐라두 «에» 프리우."
+  },
+  {
+   "speaker": "A",
+   "tl": "Está frio. E tu és de Lisboa, certo?",
+   "ko": "식었어. 그리고 넌 리스본 출신이지, 맞지?",
+   "note": "és de = ~ 출신이다(ser) · certo? = 맞지?",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 6,
+   "rd": "이쉬따 프리우. 이 뚜 에쉬 드 리쉬보아, 쎄르뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Isso! Sou de Lisboa. «Ser» é para sempre.",
+   "ko": "그거야! 난 리스본 출신이야. 'ser'는 변하지 않는 것.",
+   "note": "isso! = 바로 그거야",
+   "tags": [],
+   "emotion": "proud",
+   "num": 7,
+   "rd": "이쑤! 쏘우 드 리쉬보아. «쎄르» 에 빠라 쎔프르."
+  },
+  {
+   "speaker": "A",
+   "tl": "E agora estás em casa.",
+   "ko": "그리고 지금은 집에 있고.",
+   "note": "estás em = ~에 있다(estar) · agora = 지금",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 8,
+   "rd": "이 아고라 이쉬따즈 앵 까자."
+  },
+  {
+   "speaker": "B",
+   "tl": "Perfeito! «Estar» é para agora.",
+   "ko": "완벽해! 'estar'는 지금 그런 것.",
+   "note": "",
+   "tags": [],
+   "emotion": "proud",
+   "num": 9,
+   "rd": "쁘르페이뚜! «이쉬따르» 에 빠라 아고라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então… eu sou estudante e estou com fome.",
+   "ko": "그럼… 나는 학생이고, 배가 고파.",
+   "note": "sou estudante = 학생이다(신분) · estou com fome = 배고프다(지금)",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "엔따웅… 에우 쏘우 이쉬뚜단뜨 이 이쉬또우 꽁 포므."
+  },
+  {
+   "speaker": "B",
+   "tl": "Muito bem! Mais uma frase?",
+   "ko": "아주 좋아! 한 문장 더?",
+   "note": "mais uma frase = 문장 하나 더",
+   "tags": [],
+   "emotion": "excited",
+   "num": 11,
+   "rd": "무이뚜 벵! 마이즈 우마 프라즈?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Duarte, tu és chato.",
+   "ko": "두아르트, 넌 짜증 나는 애야.",
+   "note": "chato = 귀찮은, 짜증 나게 하는",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "두아르뜨, 뚜 에쉬 샤뚜."
+  },
+  {
+   "speaker": "B",
+   "tl": "«Estou» chato. Só hoje, não é?",
+   "ko": "'estou' chato 지. 오늘만 그런 거지, 그치?",
+   "note": "só hoje = 오늘만 · não é? = 그렇지?",
+   "tags": [],
+   "emotion": "worried",
+   "num": 13,
+   "rd": "«이쉬또우» 샤뚜. 쏘 오즈, 나웅 에?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não, não. «És». É para sempre.",
+   "ko": "아니, 아니. 'és'야. 평생 그래.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 14,
+   "rd": "나웅, 나웅. «에쉬». 에 빠라 쎔프르."
+  }
+ ]
+}

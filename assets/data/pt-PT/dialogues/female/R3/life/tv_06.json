@@ -1,0 +1,190 @@
+{
+ "id": "tv_06",
+ "written_by": "fable-1221",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "이름과 가족 · 이름이 네 개?",
+ "emoji": "👨‍👩‍👧‍👦",
+ "scene": "카페 테이블. '나'가 연락처에 저장하려고 이네스의 정식 이름을 묻다가 온 가족의 긴 이름과 애칭을 듣게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Inês"
+ },
+ "cast": {
+  "B": "ines"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "mãe·pai·irmão·irmã·avô·avó 와 긴 이름·애칭(-inho/-inha) 알아듣기",
+ "expressions": [],
+ "cliff": "L1",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "why": "포르투갈 이름은 어머니 성 + 아버지 성까지 네댓 낱말인데 실제로는 Chico·Zé·-inha 같은 애칭으로 불러서, 이름 듣기가 첫 고비다.",
+ "hidden": true,
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Inês, qual é o teu nome completo?",
+   "ko": "이네스, 네 정식 이름이 뭐야?",
+   "note": "nome completo = 성까지 다 붙인 이름",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "이네쉬, 꽐 에 우 떼우 노므 꽁쁠레뚜?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Inês Maria Pereira de Almeida.",
+   "ko": "이네스 마리아 페레이라 드 알메이다.",
+   "note": "이름 둘 + 성 둘이 보통이다",
+   "tags": [],
+   "emotion": "proud",
+   "num": 2,
+   "rd": "이네쉬 마리아 쁘레이라 드 알메이다."
+  },
+  {
+   "speaker": "A",
+   "tl": "Quatro nomes?! Tantos!",
+   "ko": "이름이 네 개?! 그렇게 많아?",
+   "note": "tantos = 그렇게 많이",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 3,
+   "rd": "꽈트루 노므쉬?! 딴뚜쉬!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pereira é da minha mãe. Almeida é do meu pai.",
+   "ko": "페레이라는 우리 엄마 성이야. 알메이다는 우리 아빠 성이고.",
+   "note": "mãe = 엄마 · pai = 아빠 — 어머니 성이 앞, 아버지 성이 맨 뒤",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "쁘레이라 에 다 밍야 마잉. 알메이다 에 두 메우 빠이."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ah! E o teu irmão?",
+   "ko": "아! 그럼 네 남동생은?",
+   "note": "irmão = 남자 형제(형·오빠·남동생)",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 5,
+   "rd": "아! 이 우 떼우 이르마웅?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Francisco Pereira de Almeida. Mas é o Chico.",
+   "ko": "프란시스쿠 페레이라 드 알메이다. 근데 그냥 시쿠야.",
+   "note": "Chico = Francisco 의 애칭 · 이름 앞에 o/a 를 붙여 부른다",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 6,
+   "rd": "프랑씨쉬꾸 쁘레이라 드 알메이다. 마즈 에 우 시꾸."
+  },
+  {
+   "speaker": "A",
+   "tl": "E a tua irmã?",
+   "ko": "네 여동생은?",
+   "note": "irmã = 여자 형제(누나·언니·여동생)",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 7,
+   "rd": "이 아 뚜아 이르망?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ana Teresa Pereira de Almeida. A Teresinha.",
+   "ko": "아나 테레자 페레이라 드 알메이다. 테레지냐라고 불러.",
+   "note": "-inha = 작고 귀엽게 부르는 말(여성) · 남성은 -inho",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 8,
+   "rd": "아나 뜨레자 쁘레이라 드 알메이다. 아 뜨르징야."
+  },
+  {
+   "speaker": "A",
+   "tl": "E o teu avô?",
+   "ko": "너희 할아버지는?",
+   "note": "avô = 할아버지(입을 좁게 '오')",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 9,
+   "rd": "이 우 떼우 아보?"
+  },
+  {
+   "speaker": "B",
+   "tl": "José António Rocha de Almeida. O avô Zé.",
+   "ko": "주제 안토니우 호샤 드 알메이다. 제 할아버지.",
+   "note": "Zé = José 의 애칭",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 10,
+   "rd": "주제 안또니우 호샤 드 알메이다. 우 아보 제."
+  },
+  {
+   "speaker": "A",
+   "tl": "E a tua avó?",
+   "ko": "너희 할머니는?",
+   "note": "avó = 할머니(입을 크게 '아') — avô 와 소리만 다르다",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 11,
+   "rd": "이 아 뚜아 아보?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Maria Rosa Lopes de Almeida. A avó Rosinha.",
+   "ko": "마리아 호자 로페스 드 알메이다. 호지냐 할머니.",
+   "note": "Rosinha = Rosa + -inha",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 12,
+   "rd": "마리아 호자 로쁘쉬 드 알메이다. 아 아보 후징야."
+  },
+  {
+   "speaker": "A",
+   "tl": "Nomes tão longos! E a ti, como te chamam em casa?",
+   "ko": "이름이 다 엄청 기네! 그럼 너는 집에서 뭐라고 불러?",
+   "note": "tão longos = 그렇게 긴 · como te chamam? = 너를 뭐라고 불러?",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 13,
+   "rd": "노므쉬 따웅 롱구쉬! 이 아 띠, 꼬무 뜨 샤마웅 앵 까자?"
+  },
+  {
+   "speaker": "B",
+   "tl": "A mim? …Nini.",
+   "ko": "나? …니니.",
+   "note": "a mim = 나를",
+   "tags": [],
+   "emotion": "shy",
+   "num": 14,
+   "rd": "아 밍? …니니."
+  },
+  {
+   "speaker": "A",
+   "tl": "Quatro nomes para dizer «Nini»?!",
+   "ko": "이름 네 개 지어 놓고 '니니'라고 부른다고?!",
+   "note": "para dizer = ~라고 말하려고",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 15,
+   "rd": "꽈트루 노므쉬 빠라 디제르 «니니»?!"
+  }
+ ]
+}

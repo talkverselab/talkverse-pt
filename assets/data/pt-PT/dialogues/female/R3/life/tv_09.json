@@ -1,0 +1,160 @@
+{
+ "id": "tv_09",
+ "written_by": "fable-1221",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L1",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "시제 · 밀어 봤어?",
+ "emoji": "🚪",
+ "scene": "티아구네 카페 유리문 앞. 문이 안 열려서 '나'는 밀고 두드리는데, 안에 있는 티아구가 유리 너머로 해 봤냐고 차례로 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tiago"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "규칙 동사 -ar·-er·-ir 를 「했다(-ei/-i) · 한다(-o) · 할 거다(vou + 원형)」 세 꼴로 바꾸기",
+ "expressions": [],
+ "cliff": "L1",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "why": "포르투갈어는 시제마다 동사 끝이 바뀌므로, 규칙 동사 세 갈래의 과거·현재·미래 꼴을 한 틀로 입에 붙여야 다음으로 나갈 수 있다.",
+ "hidden": true,
+ "variant": "pt-PT",
+ "learner_gender": "female",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Tiago! A porta do café não abre!",
+   "ko": "티아구! 카페 문이 안 열려!",
+   "note": "porta = 문 · não abre = 안 열린다(abrir)",
+   "tags": [],
+   "emotion": "worried",
+   "num": 1,
+   "rd": "띠아구! 아 뽀르따 두 까페 나웅 아브르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Já empurraste?",
+   "ko": "밀어 봤어?",
+   "note": "já = 이미, ~해 봤어? · empurraste = 너는 밀었다(empurrar)",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "자 엠뿌하쉬뜨?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já empurrei. Empurro, empurro… e nada! Vou empurrar outra vez.",
+   "ko": "밀어 봤어. 밀고 또 밀어도… 안 돼! 또 밀 거야.",
+   "note": "-ar: empurrei(밀었다) · empurro(민다) · vou empurrar(밀 것이다) · outra vez = 또",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 3,
+   "rd": "자 엠뿌헤이. 엠뿌후, 엠뿌후… 이 나다! 보우 엠뿌하르 오우트라 베쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "Já bateste à porta?",
+   "ko": "문 두드려 봤어?",
+   "note": "bateste = 너는 두드렸다(bater) · bater à porta = 문을 두드리다",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 4,
+   "rd": "자 바떼쉬뜨 아 뽀르따?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Já bati. Bato, bato… e nada! Vou bater outra vez.",
+   "ko": "두드려 봤어. 두드리고 또 두드려도… 안 돼! 또 두드릴 거야.",
+   "note": "-er: bati(두드렸다) · bato(두드린다) · vou bater(두드릴 것이다)",
+   "tags": [],
+   "emotion": "annoyed",
+   "num": 5,
+   "rd": "자 바띠. 바뚜, 바뚜… 이 나다! 보우 바떼르 오우트라 베쉬."
+  },
+  {
+   "speaker": "B",
+   "tl": "E não desistes?",
+   "ko": "포기는 안 해?",
+   "note": "desistes = 너는 포기한다(desistir)",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 6,
+   "rd": "이 나웅 드지쉬뜨쉬?"
+  },
+  {
+   "speaker": "A",
+   "tl": "Não desisti, não desisto e não vou desistir!",
+   "ko": "포기 안 했고, 안 하고, 앞으로도 안 할 거야!",
+   "note": "-ir: desisti(포기했다) · desisto(포기한다) · vou desistir(포기할 것이다)",
+   "tags": [],
+   "emotion": "proud",
+   "num": 7,
+   "rd": "나웅 드지쉬띠, 나웅 드지쉬뚜 이 나웅 보우 드지쉬띠르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Muito bem. E já olhaste para o papel na porta?",
+   "ko": "훌륭해. 그런데 문에 붙은 종이는 봤어?",
+   "note": "olhaste para = 너는 ~을 봤다(olhar) · papel = 종이",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 8,
+   "rd": "무이뚜 벵. 이 자 올랴쉬뜨 빠라 우 빠뻴 나 뽀르따?"
+  },
+  {
+   "speaker": "A",
+   "tl": "O papel? Diz «PUXE». Eu sei: é «push», empurrar!",
+   "ko": "종이? 'PUXE'라고 쓰여 있네. 나 알아. 'push', 미는 거잖아!",
+   "note": "diz = ~라고 쓰여 있다 · eu sei = 나 알아",
+   "tags": [],
+   "emotion": "proud",
+   "num": 9,
+   "rd": "우 빠뻴? 디쉬 «뿌쉬». 에우 쎄이: 에 «뿌쉬», 엠뿌하르!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não. «Puxe» é ao contrário. Puxa!",
+   "ko": "아니야. 'puxe'는 그 반대야. 당겨!",
+   "note": "puxar = 당기다(영어 push 와 반대!) · ao contrário = 반대로 · puxa! = 당겨",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "num": 10,
+   "rd": "나웅. «뿌쉬» 에 아우 꼰트라리우. 뿌샤!"
+  },
+  {
+   "speaker": "A",
+   "tl": "…Abriu.",
+   "ko": "…열렸네.",
+   "note": "abriu = 열렸다(abrir)",
+   "tags": [],
+   "emotion": "embarrassed",
+   "num": 11,
+   "rd": "…아브리우."
+  },
+  {
+   "speaker": "B",
+   "tl": "Abriu hoje, abre sempre e vai abrir amanhã.",
+   "ko": "오늘도 열렸고, 늘 열리고, 내일도 열릴 거야.",
+   "note": "abriu(열렸다) · abre(열린다) · vai abrir(열릴 것이다)",
+   "tags": [],
+   "emotion": "teasing",
+   "num": 12,
+   "rd": "아브리우 오즈, 아브르 쎔프르 이 바이 아브리르 아망양."
+  }
+ ]
+}

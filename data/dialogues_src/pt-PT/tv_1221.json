@@ -1,0 +1,1526 @@
+[
+ {
+  "id": "tv_01",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "숫자 외우기 · 내 휴대폰 어디 갔지?",
+  "emoji": "🔢",
+  "scene": "리스본의 공원 벤치. 이네스가 휴대폰이 없어졌다며 '나'에게 전화를 걸어 달라고 하고, 번호를 세 자리씩 불러 준다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Inês"
+  },
+  "cast": {
+   "B": "ines"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "숫자 0~9 와 휴대폰 번호를 세 자리씩 끊어 읽고 받아 적기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "포르투갈 번호는 아홉 자리를 한 자리씩 불러 주는데, seis(6)·sete(7)가 비슷하게 들려 첫날부터 틀린다.",
+  "turns": [
+   {
+    "speaker": "B",
+    "tl": "Ai, não encontro o meu telemóvel!",
+    "ko": "어떡해, 내 휴대폰이 안 보여!",
+    "note": "telemóvel = 휴대폰(포르투갈식) · encontro = 찾다(encontrar)",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "A",
+    "tl": "Calma. Eu ligo-te. Qual é o teu número?",
+    "ko": "진정해. 내가 전화해 볼게. 네 번호가 뭐야?",
+    "note": "ligo-te = 너에게 전화할게(ligar + te) · Qual é o teu número? = 번호가 뭐야?",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Nove, nove, zero…",
+    "ko": "구, 구, 영…",
+    "note": "9 nove · 0 zero — 번호는 세 자리씩 끊어 읽는다",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Nove, nove, zero.",
+    "ko": "구, 구, 영.",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Um, dois, três…",
+    "ko": "일, 이, 삼…",
+    "note": "1 um · 2 dois · 3 três",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Um, dois, três.",
+    "ko": "일, 이, 삼.",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Quatro, cinco, seis.",
+    "ko": "사, 오, 육.",
+    "note": "4 quatro · 5 cinco · 6 seis",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Quatro, cinco, sete?",
+    "ko": "사, 오, 칠?",
+    "note": "7 sete — seis(6)와 헷갈리기 쉽다",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "Sete não! Seis. Quatro, cinco, seis.",
+    "ko": "칠 아니야! 육. 사, 오, 육.",
+    "note": "",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "A",
+    "tl": "Pronto. Está a chamar…",
+    "ko": "됐다. 신호 가고 있어…",
+    "note": "pronto = 됐어, 자 · está a chamar = (전화가) 걸리는 중",
+    "tags": [],
+    "emotion": "relieved"
+   },
+   {
+    "speaker": "B",
+    "tl": "Ah, olha! Estava no bolso.",
+    "ko": "어, 이것 봐! 주머니에 있었네.",
+    "note": "olha = 이것 봐 · bolso = 주머니 · estava = 있었다",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "No bolso?! A sério?",
+    "ko": "주머니에?! 진짜로?",
+    "note": "a sério = 진짜로",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "B",
+    "tl": "A sério. E agora tens o meu número.",
+    "ko": "진짜로. 그리고 이제 너한테 내 번호가 있네.",
+    "note": "tens = 너는 가지고 있다(ter) · o meu número = 내 번호",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "A",
+    "tl": "…E tu tens o meu.",
+    "ko": "…너한테도 내 번호가 있고.",
+    "note": "o meu = 내 것",
+    "tags": [],
+    "emotion": "shy"
+   },
+   {
+    "speaker": "B",
+    "tl": "Então liga-me amanhã. Às oito!",
+    "ko": "그럼 내일 전화해. 여덟 시에!",
+    "note": "liga-me = 나한테 전화해 · 8 oito · às oito = 여덟 시에",
+    "tags": [],
+    "emotion": "teasing"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_02",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "시간 읽기 · 5분만 더",
+  "emoji": "⏰",
+  "scene": "아침, 셰어하우스. '나'가 룸메이트 두아르트를 깨우는데 두아르트는 계속 5분만 더 잔다고 한다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Duarte"
+  },
+  "cast": {
+   "B": "duarte"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "São … horas, e um quarto, e meia, menos um quarto, às oito 로 시간 말하기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "15분은 um quarto, 30분은 meia, '몇 분 전'은 menos 로 말해서 숫자만 알아서는 시간을 못 읽는다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Duarte, acorda! São sete horas.",
+    "ko": "두아르트, 일어나! 일곱 시야.",
+    "note": "acorda = 일어나(acordar) · São sete horas = 일곱 시다",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "Sete? Só mais cinco minutos…",
+    "ko": "일곱 시? 5분만 더…",
+    "note": "só mais = 딱 ~만 더",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Duarte! Já são sete e um quarto.",
+    "ko": "두아르트! 벌써 일곱 시 십오 분이야.",
+    "note": "e um quarto = 15분(4분의 1) · já = 벌써",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "Mais cinco minutos…",
+    "ko": "5분 더…",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "São sete e meia!",
+    "ko": "일곱 시 반이야!",
+    "note": "e meia = 반(30분)",
+    "tags": [],
+    "emotion": "annoyed"
+   },
+   {
+    "speaker": "B",
+    "tl": "Hmm… cinco minutos…",
+    "ko": "음… 5분…",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "São oito menos um quarto! O autocarro é às oito!",
+    "ko": "여덟 시 십오 분 전이야! 버스는 여덟 시야!",
+    "note": "oito menos um quarto = 8시 15분 전(7:45) · autocarro = 버스",
+    "tags": [],
+    "emotion": "shout"
+   },
+   {
+    "speaker": "B",
+    "tl": "A que horas?",
+    "ko": "몇 시에?",
+    "note": "A que horas? = 몇 시에?",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Às oito! E já são oito menos dez!",
+    "ko": "여덟 시에! 그리고 벌써 여덟 시 십 분 전이야!",
+    "note": "às oito = 여덟 시에 · menos dez = 10분 전",
+    "tags": [],
+    "emotion": "annoyed"
+   },
+   {
+    "speaker": "B",
+    "tl": "Então ainda tenho dez minutos.",
+    "ko": "그럼 아직 10분 남았네.",
+    "note": "ainda = 아직 · tenho = 나는 가지고 있다",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "A",
+    "tl": "Duarte!! São oito em ponto! Perdeste o autocarro!",
+    "ko": "두아르트!! 여덟 시 정각이야! 버스 놓쳤어!",
+    "note": "em ponto = 정각 · perdeste = 너는 놓쳤다(perder)",
+    "tags": [],
+    "emotion": "shout"
+   },
+   {
+    "speaker": "B",
+    "tl": "Que autocarro? Hoje é domingo.",
+    "ko": "무슨 버스? 오늘 일요일이야.",
+    "note": "hoje = 오늘 · domingo = 일요일",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Domingo…?",
+    "ko": "일요일…?",
+    "note": "",
+    "tags": [],
+    "emotion": "embarrassed"
+   },
+   {
+    "speaker": "B",
+    "tl": "Pois. Acorda-me ao meio-dia. Boa noite!",
+    "ko": "그래. 정오에 깨워 줘. 잘 자!",
+    "note": "pois = 그래, 그렇지 · ao meio-dia = 정오에 · acorda-me = 나를 깨워 줘",
+    "tags": [],
+    "emotion": "teasing"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_03",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "요일 · 다이어트는 월요일부터",
+  "emoji": "📅",
+  "scene": "월요일 오후, 동네 빵집. 이네스가 파스텔 드 나타를 또 집으면서 다이어트는 다른 요일에 시작한다고 계속 미룬다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Inês"
+  },
+  "cast": {
+   "B": "ines"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "월~일 요일 이름과 na terça(이번 화요일)·à sexta(금요일마다) 구별",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "요일 이름이 '둘째 장날(segunda-feira)'식 숫자라 헷갈리고, 앞에 na 를 붙이느냐 à 를 붙이느냐로 뜻이 달라진다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Inês, outro pastel de nata? E a dieta?",
+    "ko": "이네스, 파스텔 드 나타 또 먹어? 다이어트는?",
+    "note": "outro = 또 하나 · pastel de nata = 에그타르트",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "B",
+    "tl": "A dieta começa na segunda-feira.",
+    "ko": "다이어트는 월요일에 시작해.",
+    "note": "começa = 시작한다 · na segunda-feira = (이번) 월요일에",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "A",
+    "tl": "Hoje é segunda-feira.",
+    "ko": "오늘이 월요일이야.",
+    "note": "",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "B",
+    "tl": "Ah. Então começa na terça.",
+    "ko": "아. 그럼 화요일에 시작해.",
+    "note": "terça(-feira) = 화요일 — 말할 때는 -feira 를 자주 뺀다",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "A",
+    "tl": "Na terça a Beatriz faz anos. Há bolo.",
+    "ko": "화요일은 베아트리스 생일이야. 케이크 있어.",
+    "note": "faz anos = 생일이다 · há = ~이 있다 · bolo = 케이크",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "B",
+    "tl": "Pois é… Então na quarta.",
+    "ko": "그러네… 그럼 수요일에.",
+    "note": "quarta = 수요일",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "A",
+    "tl": "Na quarta jantas com a tua avó.",
+    "ko": "수요일엔 너 할머니랑 저녁 먹잖아.",
+    "note": "jantas = 너는 저녁을 먹는다 · avó = 할머니",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "B",
+    "tl": "Quinta!",
+    "ko": "목요일!",
+    "note": "quinta = 목요일",
+    "tags": [],
+    "emotion": "excited"
+   },
+   {
+    "speaker": "A",
+    "tl": "Na quinta temos o jantar da turma.",
+    "ko": "목요일엔 우리 반 저녁 모임이 있어.",
+    "note": "temos = 우리는 ~이 있다 · turma = 반",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "E sexta?",
+    "ko": "그럼 금요일은?",
+    "note": "sexta = 금요일",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "A",
+    "tl": "À sexta comemos sempre gelado.",
+    "ko": "금요일마다 우리 늘 아이스크림 먹잖아.",
+    "note": "à sexta = 금요일마다(습관) ↔ na sexta = 이번 금요일 · gelado = 아이스크림",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "B",
+    "tl": "E ao sábado e ao domingo ninguém faz dieta.",
+    "ko": "그리고 토요일이랑 일요일엔 아무도 다이어트 안 해.",
+    "note": "ao sábado·ao domingo = 토·일요일마다 · ninguém = 아무도",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "A",
+    "tl": "Então quando é que começa?",
+    "ko": "그럼 언제 시작하는데?",
+    "note": "quando é que…? = 언제 ~해?",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "B",
+    "tl": "Na segunda-feira. Eu bem disse!",
+    "ko": "월요일에. 내가 그랬잖아!",
+    "note": "eu bem disse = 내가 분명히 말했잖아",
+    "tags": [],
+    "emotion": "cheerful"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_04",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "돈 세기 · 5센트가 모자라요",
+  "emoji": "💶",
+  "scene": "리스본 동네 빵집 계산대. 동전 몇 개뿐인 '나'가 주인 페르난다에게 값을 하나씩 묻는다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Fernanda"
+  },
+  "cast": {
+   "B": "fernanda"
+  },
+  "register": "formal",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "Quanto custa…? · Quanto é? 로 값을 묻고 euros e cêntimos 를 듣고 말하기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "값을 말할 때 cêntimos 를 빼고 'um euro e trinta'라고만 하고, 하나의 값(custa)과 합계(é)를 다르게 묻는다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Boa tarde! Quanto custa um café?",
+    "ko": "안녕하세요! 커피 한 잔 얼마예요?",
+    "note": "Quanto custa…? = ~ 얼마예요? · um café = 에스프레소 한 잔",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "Um euro.",
+    "ko": "1유로요.",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "E um pastel de nata?",
+    "ko": "파스텔 드 나타는요?",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Um euro e trinta.",
+    "ko": "1유로 30센트요.",
+    "note": "um euro e trinta = 1,30 € — cêntimos 는 보통 말하지 않는다",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "E um sumo de laranja?",
+    "ko": "오렌지 주스는요?",
+    "note": "sumo de laranja = 오렌지 주스",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Três euros e cinquenta.",
+    "ko": "3유로 50센트요.",
+    "note": "cinquenta = 50",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Três e cinquenta?! Que caro!",
+    "ko": "3유로 50이요?! 비싸네요!",
+    "note": "que caro! = 정말 비싸다 · caro = 비싼",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "A",
+    "tl": "Então quero um café e um pastel de nata. Quanto é?",
+    "ko": "그럼 커피 한 잔이랑 파스텔 드 나타 하나 주세요. 얼마예요?",
+    "note": "quero = 주세요(원해요) · Quanto é? = (다 해서) 얼마예요?",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "São dois euros e trinta.",
+    "ko": "2유로 30센트예요.",
+    "note": "são = (합계가) ~이다",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Só tenho dois euros e vinte e cinco cêntimos.",
+    "ko": "2유로 25센트밖에 없어요.",
+    "note": "só tenho = ~밖에 없다 · cêntimos = 센트",
+    "tags": [],
+    "emotion": "embarrassed"
+   },
+   {
+    "speaker": "B",
+    "tl": "Faltam cinco cêntimos.",
+    "ko": "5센트가 모자라요.",
+    "note": "faltam = 모자라다(faltar)",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Posso pagar com cartão?",
+    "ko": "카드로 내도 돼요?",
+    "note": "posso…? = ~해도 돼요? · pagar com cartão = 카드로 내다",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "Com cartão, só a partir de cinco euros.",
+    "ko": "카드는 5유로부터만 돼요.",
+    "note": "a partir de = ~부터 — 작은 가게는 카드 최소 금액이 있는 곳이 많다",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Então… quero também o sumo.",
+    "ko": "그럼… 주스도 주세요.",
+    "note": "também = ~도",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "B",
+    "tl": "Muito bem! São cinco euros e oitenta.",
+    "ko": "좋아요! 5유로 80센트예요.",
+    "note": "oitenta = 80",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "E eu só queria um café…",
+    "ko": "난 그냥 커피 한 잔 마시려던 건데…",
+    "note": "só queria = 그냥 ~하고 싶었을 뿐",
+    "tags": [],
+    "emotion": "sad"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_05",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "큰 숫자 · 100유로짜리 방",
+  "emoji": "🏠",
+  "scene": "리스본에서 집을 구하는 '나'. 집주인 마르타가 부르는 집세가 반씩 내려가고, 마지막에 100유로짜리가 나온다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Marta"
+  },
+  "cast": {
+   "B": "marta"
+  },
+  "register": "formal",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "cem·cento e…·duzentos~novecentos·mil·dois mil 로 집세 말하기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "100은 cem 인데 101부터는 cento e…, 500은 quinhentos 처럼 백 단위가 불규칙이고 1,000은 um 없이 mil 이다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Boa tarde. Procuro casa em Lisboa.",
+    "ko": "안녕하세요. 리스본에서 집을 구하고 있어요.",
+    "note": "procuro = 찾고 있다(procurar) · casa = 집",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "Tenho um T2. São dois mil euros por mês.",
+    "ko": "T2 가 하나 있어요. 한 달에 2,000유로예요.",
+    "note": "T2 = 방 둘짜리 집 · dois mil = 2,000 · por mês = 한 달에",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Dois mil?! E um T1?",
+    "ko": "2,000이요?! T1 은요?",
+    "note": "T1 = 방 하나짜리 집",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "B",
+    "tl": "O T1 são mil e duzentos.",
+    "ko": "T1 은 1,200이에요.",
+    "note": "mil e duzentos = 1,200 — 1,000은 um 없이 mil",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Mil e duzentos… E só um quarto?",
+    "ko": "1,200… 방 하나만은요?",
+    "note": "quarto = 방",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "Um quarto são seiscentos euros.",
+    "ko": "방 하나는 600유로예요.",
+    "note": "seiscentos = 600",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Seiscentos! Eu só tenho quinhentos.",
+    "ko": "600! 저는 500밖에 없어요.",
+    "note": "quinhentos = 500(불규칙)",
+    "tags": [],
+    "emotion": "sad"
+   },
+   {
+    "speaker": "B",
+    "tl": "Quinhentos? Então um quarto partilhado: trezentos.",
+    "ko": "500이요? 그럼 같이 쓰는 방이요. 300.",
+    "note": "partilhado = 같이 쓰는 · trezentos = 300",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "E a caução?",
+    "ko": "보증금은요?",
+    "note": "caução = 보증금",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "São dois meses: seiscentos euros.",
+    "ko": "두 달 치예요. 600유로.",
+    "note": "dois meses = 두 달",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Novecentos no total! E por cem euros, o que é que há?",
+    "ko": "다 해서 900이잖아요! 그럼 100유로로는 뭐가 있어요?",
+    "note": "novecentos = 900 · cem = 100 · o que é que há? = 뭐가 있어요?",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "B",
+    "tl": "Por cem euros? Há o sofá da sala.",
+    "ko": "100유로요? 거실 소파가 있어요.",
+    "note": "sala = 거실",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "O sofá?!",
+    "ko": "소파요?!",
+    "note": "",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "B",
+    "tl": "Com almofada, são cento e vinte.",
+    "ko": "베개 포함하면 120이에요.",
+    "note": "almofada = 베개·쿠션 · cento e vinte = 120 — 100 뒤에 수가 붙으면 cem 이 cento 가 된다",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "A",
+    "tl": "Fico com o sofá. Sem almofada.",
+    "ko": "소파로 할게요. 베개는 빼고요.",
+    "note": "fico com = ~로 할게요 · sem = ~ 없이",
+    "tags": [],
+    "emotion": "neutral"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_06",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "이름과 가족 · 이름이 네 개?",
+  "emoji": "👨‍👩‍👧‍👦",
+  "scene": "카페 테이블. '나'가 연락처에 저장하려고 이네스의 정식 이름을 묻다가 온 가족의 긴 이름과 애칭을 듣게 된다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Inês"
+  },
+  "cast": {
+   "B": "ines"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "mãe·pai·irmão·irmã·avô·avó 와 긴 이름·애칭(-inho/-inha) 알아듣기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "포르투갈 이름은 어머니 성 + 아버지 성까지 네댓 낱말인데 실제로는 Chico·Zé·-inha 같은 애칭으로 불러서, 이름 듣기가 첫 고비다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Inês, qual é o teu nome completo?",
+    "ko": "이네스, 네 정식 이름이 뭐야?",
+    "note": "nome completo = 성까지 다 붙인 이름",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "Inês Maria Pereira de Almeida.",
+    "ko": "이네스 마리아 페레이라 드 알메이다.",
+    "note": "이름 둘 + 성 둘이 보통이다",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "A",
+    "tl": "Quatro nomes?! Tantos!",
+    "ko": "이름이 네 개?! 그렇게 많아?",
+    "note": "tantos = 그렇게 많이",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "B",
+    "tl": "Pereira é da minha mãe. Almeida é do meu pai.",
+    "ko": "페레이라는 우리 엄마 성이야. 알메이다는 우리 아빠 성이고.",
+    "note": "mãe = 엄마 · pai = 아빠 — 어머니 성이 앞, 아버지 성이 맨 뒤",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Ah! E o teu irmão?",
+    "ko": "아! 그럼 네 남동생은?",
+    "note": "irmão = 남자 형제(형·오빠·남동생)",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Francisco Pereira de Almeida. Mas é o Chico.",
+    "ko": "프란시스쿠 페레이라 드 알메이다. 근데 그냥 시쿠야.",
+    "note": "Chico = Francisco 의 애칭 · 이름 앞에 o/a 를 붙여 부른다",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "E a tua irmã?",
+    "ko": "네 여동생은?",
+    "note": "irmã = 여자 형제(누나·언니·여동생)",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Ana Teresa Pereira de Almeida. A Teresinha.",
+    "ko": "아나 테레자 페레이라 드 알메이다. 테레지냐라고 불러.",
+    "note": "-inha = 작고 귀엽게 부르는 말(여성) · 남성은 -inho",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "E o teu avô?",
+    "ko": "너희 할아버지는?",
+    "note": "avô = 할아버지(입을 좁게 '오')",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "José António Rocha de Almeida. O avô Zé.",
+    "ko": "주제 안토니우 호샤 드 알메이다. 제 할아버지.",
+    "note": "Zé = José 의 애칭",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "E a tua avó?",
+    "ko": "너희 할머니는?",
+    "note": "avó = 할머니(입을 크게 '아') — avô 와 소리만 다르다",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Maria Rosa Lopes de Almeida. A avó Rosinha.",
+    "ko": "마리아 호자 로페스 드 알메이다. 호지냐 할머니.",
+    "note": "Rosinha = Rosa + -inha",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "Nomes tão longos! E a ti, como te chamam em casa?",
+    "ko": "이름이 다 엄청 기네! 그럼 너는 집에서 뭐라고 불러?",
+    "note": "tão longos = 그렇게 긴 · como te chamam? = 너를 뭐라고 불러?",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "B",
+    "tl": "A mim? …Nini.",
+    "ko": "나? …니니.",
+    "note": "a mim = 나를",
+    "tags": [],
+    "emotion": "shy"
+   },
+   {
+    "speaker": "A",
+    "tl": "Quatro nomes para dizer «Nini»?!",
+    "ko": "이름 네 개 지어 놓고 '니니'라고 부른다고?!",
+    "note": "para dizer = ~라고 말하려고",
+    "tags": [],
+    "emotion": "tsukkomi"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_07",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "호칭 · tu? você? a senhora?",
+  "emoji": "🙋",
+  "scene": "페르난다의 빵집. '나'가 주인 페르난다에게 tu 로 말을 걸자, 직원 티아구가 옆에서 호칭을 고쳐 준다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Fernanda",
+   "C": "Tiago"
+  },
+  "cast": {
+   "B": "fernanda",
+   "C": "tiago"
+  },
+  "register": "mixed",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "tu(친구) · a senhora/o senhor(어른·손님) 구별, você 는 포르투갈에서 피하기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "교재는 você 를 존댓말로 가르치지만 포르투갈에서는 어색하거나 무례하게 들려서, 어른에게는 a senhora·o senhor 나 이름+3인칭을 써야 한다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Bom dia! Tu tens pastéis de nata?",
+    "ko": "안녕하세요! 너 파스텔 드 나타 있어?",
+    "note": "tu tens = 너는 가지고 있다 — 친구끼리 쓰는 말",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "C",
+    "tl": "Psst! «Tu» não. É a patroa!",
+    "ko": "쉿! 'tu'는 안 돼. 사장님이셔!",
+    "note": "patroa = (여자) 사장",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "A",
+    "tl": "Ah, desculpe! Você tem pastéis de nata?",
+    "ko": "아, 죄송해요! você 는 파스텔 드 나타 있어요?",
+    "note": "desculpe = 죄송합니다 · você tem = 3인칭 동사",
+    "tags": [],
+    "emotion": "embarrassed"
+   },
+   {
+    "speaker": "C",
+    "tl": "«Você» também não! Aqui soa mal.",
+    "ko": "'você'도 안 돼! 여기서는 듣기 안 좋아.",
+    "note": "soa mal = 안 좋게 들린다 — 포르투갈에서 você 는 차갑거나 무례하게 들릴 수 있다",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "A",
+    "tl": "Então como é que eu digo?",
+    "ko": "그럼 뭐라고 해야 돼?",
+    "note": "como é que eu digo? = 어떻게 말해?",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "C",
+    "tl": "«A senhora». A senhora tem pastéis de nata?",
+    "ko": "'a senhora'. '사모님은 파스텔 드 나타 있으세요?'",
+    "note": "a senhora(여)·o senhor(남) + 3인칭 동사 = 존댓말 · 이름을 알면 「A Dona Fernanda tem…?」",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "A senhora tem pastéis de nata?",
+    "ko": "파스텔 드 나타 있으세요?",
+    "note": "",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Tenho, sim. Mas «a senhora»? Não sou assim tão velha!",
+    "ko": "네, 있어요. 그런데 'a senhora'요? 나 그렇게 늙지 않았어요!",
+    "note": "tenho, sim = 네, 있어요 · assim tão velha = 그렇게까지 늙은",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "A",
+    "tl": "Desculpe… Então é «tu»?",
+    "ko": "죄송해요… 그럼 'tu'예요?",
+    "note": "",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "B",
+    "tl": "Claro! Trata-me por tu. Sou a Fernanda.",
+    "ko": "그럼! 말 편하게 해. 난 페르난다야.",
+    "note": "trata-me por tu = 나한테 tu 로 말해(말 놓아)",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "Está bem. Fernanda, tens pastéis de nata?",
+    "ko": "알았어. 페르난다, 파스텔 드 나타 있어?",
+    "note": "está bem = 알았어",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "Tenho. Estão quentinhos!",
+    "ko": "있지. 따끈따끈해!",
+    "note": "quentinhos = quentes(따뜻한) + -inho",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "C",
+    "tl": "Então eu também posso dizer «tu», Fernanda?",
+    "ko": "그럼 저도 'tu'라고 해도 돼요, 페르난다?",
+    "note": "posso dizer = 말해도 된다",
+    "tags": [],
+    "emotion": "excited"
+   },
+   {
+    "speaker": "B",
+    "tl": "Tu não. Para ti é «a senhora». E vai trabalhar!",
+    "ko": "넌 안 돼. 너한테는 'a senhora'야. 가서 일이나 해!",
+    "note": "para ti = 너한테는 · vai trabalhar = 가서 일해",
+    "tags": [],
+    "emotion": "tsukkomi"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_08",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L2",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "ser 와 estar · 넌 원래 그래",
+  "emoji": "⚖️",
+  "scene": "아침, 셰어하우스 부엌. '나'가 ser 와 estar 를 섞어 쓰자 룸메이트 두아르트가 하나씩 고쳐 주다가 마지막에 한 방 맞는다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Duarte"
+  },
+  "cast": {
+   "B": "duarte"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "ser(원래 그런 것: 출신·직업·성격) 와 estar(지금 상태·있는 곳) 구별",
+  "expressions": [],
+  "cliff": "L2",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "한국어 '이다/있다'로는 안 갈리는 구별이고, 'é chato(원래 짜증 나는 사람)'와 'está chato(오늘따라)'처럼 뜻이 바뀐다.",
+  "turns": [
+   {
+    "speaker": "B",
+    "tl": "Bom dia! Como estás?",
+    "ko": "좋은 아침! 어때?",
+    "note": "Como estás? = (지금) 어때? — 안부는 estar",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "A",
+    "tl": "Bom dia. Sou {cansado|cansada}.",
+    "ko": "좋은 아침. 나는 (원래) 피곤한 사람이야.",
+    "note": "남자는 cansado, 여자는 cansada · sou = ser — 여기서는 틀린 말",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "«Sou»? Para sempre? Hoje diz-se «estou».",
+    "ko": "'sou'? 평생? 오늘 그런 거면 'estou'라고 해.",
+    "note": "para sempre = 영원히 · diz-se = ~라고 말한다",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "A",
+    "tl": "Ah! Estou {cansado|cansada}. E o café é frio.",
+    "ko": "아! 나 피곤해. 그리고 커피는 (원래) 차가워.",
+    "note": "estou = 지금 ~한 상태다 · frio = 차가운",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "O café «está» frio. O gelado «é» frio.",
+    "ko": "커피는 '지금' 식은 거지. '원래' 차가운 건 아이스크림이고.",
+    "note": "está frio = 식었다(지금) · é frio = 원래 차갑다",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "A",
+    "tl": "Está frio. E tu és de Lisboa, certo?",
+    "ko": "식었어. 그리고 넌 리스본 출신이지, 맞지?",
+    "note": "és de = ~ 출신이다(ser) · certo? = 맞지?",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Isso! Sou de Lisboa. «Ser» é para sempre.",
+    "ko": "그거야! 난 리스본 출신이야. 'ser'는 변하지 않는 것.",
+    "note": "isso! = 바로 그거야",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "A",
+    "tl": "E agora estás em casa.",
+    "ko": "그리고 지금은 집에 있고.",
+    "note": "estás em = ~에 있다(estar) · agora = 지금",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "B",
+    "tl": "Perfeito! «Estar» é para agora.",
+    "ko": "완벽해! 'estar'는 지금 그런 것.",
+    "note": "",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "A",
+    "tl": "Então… eu sou estudante e estou com fome.",
+    "ko": "그럼… 나는 학생이고, 배가 고파.",
+    "note": "sou estudante = 학생이다(신분) · estou com fome = 배고프다(지금)",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "Muito bem! Mais uma frase?",
+    "ko": "아주 좋아! 한 문장 더?",
+    "note": "mais uma frase = 문장 하나 더",
+    "tags": [],
+    "emotion": "excited"
+   },
+   {
+    "speaker": "A",
+    "tl": "Duarte, tu és chato.",
+    "ko": "두아르트, 넌 짜증 나는 애야.",
+    "note": "chato = 귀찮은, 짜증 나게 하는",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "B",
+    "tl": "«Estou» chato. Só hoje, não é?",
+    "ko": "'estou' chato 지. 오늘만 그런 거지, 그치?",
+    "note": "só hoje = 오늘만 · não é? = 그렇지?",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "A",
+    "tl": "Não, não. «És». É para sempre.",
+    "ko": "아니, 아니. 'és'야. 평생 그래.",
+    "note": "",
+    "tags": [],
+    "emotion": "teasing"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_09",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L1",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "시제 · 밀어 봤어?",
+  "emoji": "🚪",
+  "scene": "티아구네 카페 유리문 앞. 문이 안 열려서 '나'는 밀고 두드리는데, 안에 있는 티아구가 유리 너머로 해 봤냐고 차례로 묻는다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Tiago"
+  },
+  "cast": {
+   "B": "tiago"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "규칙 동사 -ar·-er·-ir 를 「했다(-ei/-i) · 한다(-o) · 할 거다(vou + 원형)」 세 꼴로 바꾸기",
+  "expressions": [],
+  "cliff": "L1",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "포르투갈어는 시제마다 동사 끝이 바뀌므로, 규칙 동사 세 갈래의 과거·현재·미래 꼴을 한 틀로 입에 붙여야 다음으로 나갈 수 있다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Tiago! A porta do café não abre!",
+    "ko": "티아구! 카페 문이 안 열려!",
+    "note": "porta = 문 · não abre = 안 열린다(abrir)",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "Já empurraste?",
+    "ko": "밀어 봤어?",
+    "note": "já = 이미, ~해 봤어? · empurraste = 너는 밀었다(empurrar)",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Já empurrei. Empurro, empurro… e nada! Vou empurrar outra vez.",
+    "ko": "밀어 봤어. 밀고 또 밀어도… 안 돼! 또 밀 거야.",
+    "note": "-ar: empurrei(밀었다) · empurro(민다) · vou empurrar(밀 것이다) · outra vez = 또",
+    "tags": [],
+    "emotion": "annoyed"
+   },
+   {
+    "speaker": "B",
+    "tl": "Já bateste à porta?",
+    "ko": "문 두드려 봤어?",
+    "note": "bateste = 너는 두드렸다(bater) · bater à porta = 문을 두드리다",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Já bati. Bato, bato… e nada! Vou bater outra vez.",
+    "ko": "두드려 봤어. 두드리고 또 두드려도… 안 돼! 또 두드릴 거야.",
+    "note": "-er: bati(두드렸다) · bato(두드린다) · vou bater(두드릴 것이다)",
+    "tags": [],
+    "emotion": "annoyed"
+   },
+   {
+    "speaker": "B",
+    "tl": "E não desistes?",
+    "ko": "포기는 안 해?",
+    "note": "desistes = 너는 포기한다(desistir)",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "A",
+    "tl": "Não desisti, não desisto e não vou desistir!",
+    "ko": "포기 안 했고, 안 하고, 앞으로도 안 할 거야!",
+    "note": "-ir: desisti(포기했다) · desisto(포기한다) · vou desistir(포기할 것이다)",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "B",
+    "tl": "Muito bem. E já olhaste para o papel na porta?",
+    "ko": "훌륭해. 그런데 문에 붙은 종이는 봤어?",
+    "note": "olhaste para = 너는 ~을 봤다(olhar) · papel = 종이",
+    "tags": [],
+    "emotion": "teasing"
+   },
+   {
+    "speaker": "A",
+    "tl": "O papel? Diz «PUXE». Eu sei: é «push», empurrar!",
+    "ko": "종이? 'PUXE'라고 쓰여 있네. 나 알아. 'push', 미는 거잖아!",
+    "note": "diz = ~라고 쓰여 있다 · eu sei = 나 알아",
+    "tags": [],
+    "emotion": "proud"
+   },
+   {
+    "speaker": "B",
+    "tl": "Não. «Puxe» é ao contrário. Puxa!",
+    "ko": "아니야. 'puxe'는 그 반대야. 당겨!",
+    "note": "puxar = 당기다(영어 push 와 반대!) · ao contrário = 반대로 · puxa! = 당겨",
+    "tags": [],
+    "emotion": "tsukkomi"
+   },
+   {
+    "speaker": "A",
+    "tl": "…Abriu.",
+    "ko": "…열렸네.",
+    "note": "abriu = 열렸다(abrir)",
+    "tags": [],
+    "emotion": "embarrassed"
+   },
+   {
+    "speaker": "B",
+    "tl": "Abriu hoje, abre sempre e vai abrir amanhã.",
+    "ko": "오늘도 열렸고, 늘 열리고, 내일도 열릴 거야.",
+    "note": "abriu(열렸다) · abre(열린다) · vai abrir(열릴 것이다)",
+    "tags": [],
+    "emotion": "teasing"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "tv_10",
+  "written_by": "fable-1221",
+  "region": "R3",
+  "island": "life",
+  "kind": "new",
+  "level_new": "L2",
+  "purpose": [
+   "essential"
+  ],
+  "domain": [
+   "essential"
+  ],
+  "title": "시제 2 · 어제는 쳤어",
+  "emoji": "🎸",
+  "scene": "문 닫을 무렵의 카페. 구석에 세워 둔 기타를 본 '나'가 티아구에게 묻고, 티아구는 예전에 치던 이야기와 어제 다시 친 까닭을 말한다.",
+  "speakers": {
+   "A": "{name}",
+   "B": "Tiago"
+  },
+  "cast": {
+   "B": "tiago"
+  },
+  "register": "casual",
+  "twist": 0,
+  "twist_type": "",
+  "flags": [],
+  "goal": "늘 하던 일(tocava) · 한 번 일어난 일(toquei) · 하는 중(estava a / estou a + 원형) 구별",
+  "expressions": [],
+  "cliff": "L2",
+  "free": true,
+  "series": "토크버스 필수 회화",
+  "why": "한국어 '-었다' 하나가 포르투갈어에서는 '하곤 했다(-ava)'와 '했다(-ei)'로 갈리고, 진행은 포르투갈식 estar a + 원형으로 말한다.",
+  "turns": [
+   {
+    "speaker": "A",
+    "tl": "Tiago, essa guitarra é tua?",
+    "ko": "티아구, 그 기타 네 거야?",
+    "note": "essa = 그 · é tua? = 네 거야?",
+    "tags": [],
+    "emotion": "cheerful"
+   },
+   {
+    "speaker": "B",
+    "tl": "É. Antes, eu tocava todos os dias.",
+    "ko": "응. 예전에는 매일 쳤어.",
+    "note": "antes = 예전에 · tocava = 치곤 했다(늘 하던 일) · todos os dias = 매일",
+    "tags": [],
+    "emotion": "neutral"
+   },
+   {
+    "speaker": "A",
+    "tl": "Tocavas? E agora já não tocas?",
+    "ko": "쳤었어? 지금은 이제 안 쳐?",
+    "note": "já não = 이제는 ~하지 않는다 · tocas = 너는 친다",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "B",
+    "tl": "Não. Um dia parei.",
+    "ko": "응. 어느 날 그만뒀어.",
+    "note": "um dia = 어느 날 · parei = 그만뒀다(한 번 일어난 일)",
+    "tags": [],
+    "emotion": "sad"
+   },
+   {
+    "speaker": "A",
+    "tl": "Porquê?",
+    "ko": "왜?",
+    "note": "porquê? = 왜?",
+    "tags": [],
+    "emotion": "worried"
+   },
+   {
+    "speaker": "B",
+    "tl": "Tocava sempre para uma pessoa. Um dia, ela foi-se embora.",
+    "ko": "늘 한 사람을 위해서 쳤거든. 어느 날 그 사람이 떠났어.",
+    "note": "para uma pessoa = 한 사람을 위해 · foi-se embora = 떠나 버렸다(ir-se embora)",
+    "tags": [],
+    "emotion": "sad"
+   },
+   {
+    "speaker": "A",
+    "tl": "Que pena… E nunca mais tocaste?",
+    "ko": "저런… 그 뒤로 한 번도 안 쳤어?",
+    "note": "que pena = 안됐다 · nunca mais = 그 뒤로 다시는",
+    "tags": [],
+    "emotion": "sad"
+   },
+   {
+    "speaker": "B",
+    "tl": "Nunca mais. Mas ontem toquei.",
+    "ko": "한 번도. 그런데 어제는 쳤어.",
+    "note": "ontem = 어제 · toquei = 쳤다(tocar — 철자 c → qu)",
+    "tags": [],
+    "emotion": "shy"
+   },
+   {
+    "speaker": "A",
+    "tl": "Ontem? O que aconteceu ontem?",
+    "ko": "어제? 어제 무슨 일이 있었는데?",
+    "note": "o que aconteceu? = 무슨 일이 있었어?",
+    "tags": [],
+    "emotion": "surprised"
+   },
+   {
+    "speaker": "B",
+    "tl": "Ontem tu entraste no café. Eu estava a limpar as mesas.",
+    "ko": "어제 네가 카페에 들어왔잖아. 나는 테이블을 닦고 있었고.",
+    "note": "entraste = 들어왔다(한 번) · estava a limpar = 닦고 있었다(그때 하던 중)",
+    "tags": [],
+    "emotion": "shy"
+   },
+   {
+    "speaker": "A",
+    "tl": "E eu pedi um galão. Só isso!",
+    "ko": "그리고 난 갈랑 한 잔 시켰지. 그게 다잖아!",
+    "note": "pedi = 주문했다(pedir) · galão = 우유 많이 넣은 커피 · só isso = 그것뿐",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "B",
+    "tl": "Pediste um galão e sorriste. À noite, toquei três horas.",
+    "ko": "갈랑을 시키고 웃었잖아. 그날 밤 세 시간을 쳤어.",
+    "note": "sorriste = 너는 웃었다(sorrir) · à noite = 밤에",
+    "tags": [],
+    "emotion": "shy"
+   },
+   {
+    "speaker": "A",
+    "tl": "Tiago… eu não sorri. Estava a bocejar.",
+    "ko": "티아구… 나 웃은 거 아니야. 하품하고 있었어.",
+    "note": "estava a bocejar = 하품하고 있었다 · bocejar = 하품하다",
+    "tags": [],
+    "emotion": "embarrassed"
+   },
+   {
+    "speaker": "B",
+    "tl": "A sério?! …Bem, eu já estou a afinar a guitarra.",
+    "ko": "진짜?! …뭐, 난 벌써 기타 줄 맞추고 있어.",
+    "note": "estou a afinar = 조율하는 중이다(estar a + 원형 = 포르투갈식 진행)",
+    "tags": [],
+    "emotion": "flustered"
+   },
+   {
+    "speaker": "A",
+    "tl": "Então toca. Desta vez sorrio a sério.",
+    "ko": "그럼 쳐 봐. 이번에는 진짜로 웃을게.",
+    "note": "toca = 쳐 봐 · desta vez = 이번에는 · sorrio = 나는 웃는다",
+    "tags": [],
+    "emotion": "cheerful"
+   }
+  ],
+  "hidden": true
+ }
+]

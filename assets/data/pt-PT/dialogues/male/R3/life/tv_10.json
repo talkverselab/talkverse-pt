@@ -1,0 +1,190 @@
+{
+ "id": "tv_10",
+ "written_by": "fable-1221",
+ "region": "R3",
+ "island": "life",
+ "kind": "new",
+ "level_new": "L2",
+ "purpose": [
+  "essential"
+ ],
+ "domain": [
+  "essential"
+ ],
+ "title": "시제 2 · 어제는 쳤어",
+ "emoji": "🎸",
+ "scene": "문 닫을 무렵의 카페. 구석에 세워 둔 기타를 본 '나'가 티아구에게 묻고, 티아구는 예전에 치던 이야기와 어제 다시 친 까닭을 말한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tiago"
+ },
+ "cast": {
+  "B": "tiago"
+ },
+ "register": "casual",
+ "twist": 0,
+ "twist_type": "",
+ "flags": [],
+ "goal": "늘 하던 일(tocava) · 한 번 일어난 일(toquei) · 하는 중(estava a / estou a + 원형) 구별",
+ "expressions": [],
+ "cliff": "L2",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "why": "한국어 '-었다' 하나가 포르투갈어에서는 '하곤 했다(-ava)'와 '했다(-ei)'로 갈리고, 진행은 포르투갈식 estar a + 원형으로 말한다.",
+ "hidden": true,
+ "variant": "pt-PT",
+ "learner_gender": "male",
+ "draft": true,
+ "turns": [
+  {
+   "speaker": "A",
+   "tl": "Tiago, essa guitarra é tua?",
+   "ko": "티아구, 그 기타 네 거야?",
+   "note": "essa = 그 · é tua? = 네 거야?",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 1,
+   "rd": "띠아구, 에싸 기따하 에 뚜아?"
+  },
+  {
+   "speaker": "B",
+   "tl": "É. Antes, eu tocava todos os dias.",
+   "ko": "응. 예전에는 매일 쳤어.",
+   "note": "antes = 예전에 · tocava = 치곤 했다(늘 하던 일) · todos os dias = 매일",
+   "tags": [],
+   "emotion": "neutral",
+   "num": 2,
+   "rd": "에. 안뜨쉬, 에우 뚜까바 또두즈 우쉬 디아쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tocavas? E agora já não tocas?",
+   "ko": "쳤었어? 지금은 이제 안 쳐?",
+   "note": "já não = 이제는 ~하지 않는다 · tocas = 너는 친다",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 3,
+   "rd": "뚜까바쉬? 이 아고라 자 나웅 또까쉬?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Não. Um dia parei.",
+   "ko": "응. 어느 날 그만뒀어.",
+   "note": "um dia = 어느 날 · parei = 그만뒀다(한 번 일어난 일)",
+   "tags": [],
+   "emotion": "sad",
+   "num": 4,
+   "rd": "나웅. 웅 디아 빠레이."
+  },
+  {
+   "speaker": "A",
+   "tl": "Porquê?",
+   "ko": "왜?",
+   "note": "porquê? = 왜?",
+   "tags": [],
+   "emotion": "worried",
+   "num": 5,
+   "rd": "뽀르께?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Tocava sempre para uma pessoa. Um dia, ela foi-se embora.",
+   "ko": "늘 한 사람을 위해서 쳤거든. 어느 날 그 사람이 떠났어.",
+   "note": "para uma pessoa = 한 사람을 위해 · foi-se embora = 떠나 버렸다(ir-se embora)",
+   "tags": [],
+   "emotion": "sad",
+   "num": 6,
+   "rd": "뚜까바 쎔프르 빠라 우마 뻬쏘아. 웅 디아, 엘라 포이 쓰 엠보라."
+  },
+  {
+   "speaker": "A",
+   "tl": "Que pena… E nunca mais tocaste?",
+   "ko": "저런… 그 뒤로 한 번도 안 쳤어?",
+   "note": "que pena = 안됐다 · nunca mais = 그 뒤로 다시는",
+   "tags": [],
+   "emotion": "sad",
+   "num": 7,
+   "rd": "끄 뻬나… 이 눙까 마이쉬 뚜까쉬뜨?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Nunca mais. Mas ontem toquei.",
+   "ko": "한 번도. 그런데 어제는 쳤어.",
+   "note": "ontem = 어제 · toquei = 쳤다(tocar — 철자 c → qu)",
+   "tags": [],
+   "emotion": "shy",
+   "num": 8,
+   "rd": "눙까 마이쉬. 마즈 온뗑 뚜께이."
+  },
+  {
+   "speaker": "A",
+   "tl": "Ontem? O que aconteceu ontem?",
+   "ko": "어제? 어제 무슨 일이 있었는데?",
+   "note": "o que aconteceu? = 무슨 일이 있었어?",
+   "tags": [],
+   "emotion": "surprised",
+   "num": 9,
+   "rd": "온뗑? 우 끄 아꼰뜨쎄우 온뗑?"
+  },
+  {
+   "speaker": "B",
+   "tl": "Ontem tu entraste no café. Eu estava a limpar as mesas.",
+   "ko": "어제 네가 카페에 들어왔잖아. 나는 테이블을 닦고 있었고.",
+   "note": "entraste = 들어왔다(한 번) · estava a limpar = 닦고 있었다(그때 하던 중)",
+   "tags": [],
+   "emotion": "shy",
+   "num": 10,
+   "rd": "온뗑 뚜 엔트라쉬뜨 누 까페. 에우 이쉬따바 아 림빠르 아쉬 메자쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "E eu pedi um galão. Só isso!",
+   "ko": "그리고 난 갈랑 한 잔 시켰지. 그게 다잖아!",
+   "note": "pedi = 주문했다(pedir) · galão = 우유 많이 넣은 커피 · só isso = 그것뿐",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 11,
+   "rd": "이 에우 쁘디 웅 갈라웅. 쏘 이쑤!"
+  },
+  {
+   "speaker": "B",
+   "tl": "Pediste um galão e sorriste. À noite, toquei três horas.",
+   "ko": "갈랑을 시키고 웃었잖아. 그날 밤 세 시간을 쳤어.",
+   "note": "sorriste = 너는 웃었다(sorrir) · à noite = 밤에",
+   "tags": [],
+   "emotion": "shy",
+   "num": 12,
+   "rd": "쁘디쉬뜨 웅 갈라웅 이 쑤히쉬뜨. 아 노이뜨, 뚜께이 트레즈 오라쉬."
+  },
+  {
+   "speaker": "A",
+   "tl": "Tiago… eu não sorri. Estava a bocejar.",
+   "ko": "티아구… 나 웃은 거 아니야. 하품하고 있었어.",
+   "note": "estava a bocejar = 하품하고 있었다 · bocejar = 하품하다",
+   "tags": [],
+   "emotion": "embarrassed",
+   "num": 13,
+   "rd": "띠아구… 에우 나웅 쑤히. 이쉬따바 아 부쓰자르."
+  },
+  {
+   "speaker": "B",
+   "tl": "A sério?! …Bem, eu já estou a afinar a guitarra.",
+   "ko": "진짜?! …뭐, 난 벌써 기타 줄 맞추고 있어.",
+   "note": "estou a afinar = 조율하는 중이다(estar a + 원형 = 포르투갈식 진행)",
+   "tags": [],
+   "emotion": "flustered",
+   "num": 14,
+   "rd": "아 쎄리우?! …벵, 에우 자 이쉬또우 아 아피나르 아 기따하."
+  },
+  {
+   "speaker": "A",
+   "tl": "Então toca. Desta vez sorrio a sério.",
+   "ko": "그럼 쳐 봐. 이번에는 진짜로 웃을게.",
+   "note": "toca = 쳐 봐 · desta vez = 이번에는 · sorrio = 나는 웃는다",
+   "tags": [],
+   "emotion": "cheerful",
+   "num": 15,
+   "rd": "엔따웅 또까. 데쉬따 베쉬 쏘히우 아 쎄리우."
+  }
+ ]
+}
