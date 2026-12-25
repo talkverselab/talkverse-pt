@@ -35,7 +35,8 @@ class _SyncScreenState extends State<SyncScreen> {
 
   @override
   void dispose() {
-    ContentSync.instance.cancel(); // 뒤로 가기로 나가도 뒤에서 몰래 받지 않는다
+    // 뒤에서 몰래 받지 않는다. 이미 나가며 멈췄으면 또 멈추지 않는다 — 곧바로 다시 열어 받는 것을 끊지 않게(mn de0e380)
+    if (!_left) ContentSync.instance.cancel();
     super.dispose();
   }
 
@@ -153,7 +154,16 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) => PopScope(
+        onPopInvokedWithResult: (out, _) {
+          if (!out || _left) return;
+          _left = true; // 뒤로 가기로 나감 — 나가는 순간 멈춘다
+          ContentSync.instance.cancel();
+        },
+        child: _page(),
+      );
+
+  Widget _page() => Scaffold(
         backgroundColor: AppColors.washi,
         appBar: _fromSettings ? AppBar(title: Text(tr('그림 내려받기'))) : null,
         body: SafeArea(

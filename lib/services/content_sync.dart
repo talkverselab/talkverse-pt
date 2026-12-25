@@ -191,7 +191,10 @@ class ContentSync {
   Future<void>? _running;
   Future<void> download() {
     final r = _running;
-    if (r != null && _cancel) return r.then((_) => download()); // 멈추는 중이면 다 멈춘 다음 새로 받는다(mn 066de6d)
+    if (r != null && _cancel) {
+      final stops = _stops; // 멈추는 중이면 다 멈춘 다음 새로 받는다(mn 066de6d) — 기다리는 사이 또 멈추면 받지 않는다(my b15a30b)
+      return r.then((_) => stops == _stops ? download() : null);
+    }
     return _running ??= _download().whenComplete(() => _running = null);
   }
 
@@ -227,8 +230,10 @@ class ContentSync {
   }
 
   /// 받기를 멈춘다 — 받던 연결도 바로 끊는다.
+  int _stops = 0;
   void cancel() {
     if (_running == null) return;
+    _stops++;
     _cancel = true;
     for (final c in _active.toList()) {
       c.close(force: true);

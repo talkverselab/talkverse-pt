@@ -94,6 +94,35 @@ void main() {
     }, _RealHttp());
   });
 
+  test('받기·멈춤을 빨리 되풀이해도 마지막이 멈춤이면 받지 않는다', () async {
+    await HttpOverrides.runWithHttpOverrides(() async {
+      final gate = Completer<void>();
+      var hits = 0;
+      final srv = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+      srv.listen((q) async {
+        hits++;
+        await gate.future;
+        try {
+          await q.response.close();
+        } catch (_) {}
+      });
+      sync.setForTest(dir: dir, base: 'http://127.0.0.1:${srv.port}', wanted: {for (var i = 0; i < 40; i++) 'pt/512/$i.webp': '1'});
+      sync.download().ignore();
+      while (hits < 6) {
+        await Future<void>.delayed(const Duration(milliseconds: 10));
+      }
+      sync.cancel();
+      final again = sync.download();
+      sync.cancel();
+      await again.timeout(const Duration(seconds: 5));
+      await Future<void>.delayed(const Duration(milliseconds: 200));
+      expect(hits, 6);
+      expect(sync.progress.value.running, isFalse);
+      gate.complete();
+      await srv.close(force: true);
+    }, _RealHttp());
+  });
+
   test('「나중에」를 고른 그림 버전은 켤 때 다시 묻지 않고, 그림이 바뀌면 다시 묻는다', () async {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (_) async => dir.path);
     var v = '1';
