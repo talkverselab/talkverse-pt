@@ -17,10 +17,13 @@ ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
 
+# 지금 코드에는 없지만 이미 나간 앱이 쓰는 문구 — 앱은 서버 묶음을 통째로 쓰므로 빼면 옛 앱에서 한국어로 나온다
+KEEP = {'그림 {0}장을 받지 못했어요. 다음에 앱을 켤 때 다시 받아요.'}  # 빌드 56 까지의 내려받기 화면
+
 
 def main():
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
-    S, T = set(src['s']), set(src['t'])
+    S, T = set(src['s']) | KEEP, set(src['t'])
     todo = ROOT / 'data/i18n/zh-Hant_simplified_todo.json'
     zh_skip = set(json.loads(todo.read_text(encoding='utf-8'))['keys']) if todo.exists() else set()
     out_dir = ROOT / 'assets/data/i18n'

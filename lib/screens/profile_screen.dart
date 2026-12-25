@@ -3,6 +3,7 @@ import '../core/tr_text.dart';
 
 import 'about_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 import 'ui_lang_select_screen.dart';
 
 import '../core/pane.dart';
@@ -13,6 +14,7 @@ import '../widgets/usage_rate_tile.dart';
 import '../data/account.dart';
 import '../data/purchase.dart';
 import '../embed.dart';
+import '../services/content_sync.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../data/entitlement.dart';
@@ -85,6 +87,26 @@ class ProfileScreen extends StatelessWidget {
                   onTap: () => KoReadingToggleAction.toggle(context)),
               _SettingItem(icon: Icons.public, title: tr('변종'), subtitle: tr('유럽 포르투갈어 (Portugal)')),
             ]),
+          ),
+          const SizedBox(height: 8),
+          // 첫 실행에서 「나중에」를 골랐거나 받다 만 그림을 이어 받는 곳(uk 12-25 23:00)
+          ValueListenableBuilder<SyncProgress>(
+            valueListenable: ContentSync.instance.progress,
+            builder: (context, p, _) {
+              final (n, mb) = ContentSync.instance.remaining;
+              return _SettingsGroup(items: [
+                _SettingItem(
+                    icon: Icons.download_outlined,
+                    title: tr('그림 내려받기'),
+                    subtitle: switch (p.phase) {
+                      'done' => tr('그림을 모두 받았어요.'),
+                      'download' => trf('그림 {0}장 · 약 {1}MB', [n, mb]),
+                      'offline' => tr('목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.'),
+                      _ => tr('확인 중…'),
+                    },
+                    onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen()))),
+              ]);
+            },
           ),
           const SizedBox(height: 16),
           _SectionTitle(tr('정보')),
