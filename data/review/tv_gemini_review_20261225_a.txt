@@ -1,0 +1,116 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 자연스러움 및 브라질식 표현 검수
+고칠 것이 있는 줄만 추렸습니다. 전반적으로 pt-PT 어휘(telemóvel, autocarro, sumo, pequeno/partilhado 등)를 잘 지켰고 브라질식 표현이 크게 섞이진 않았지만, 초급 회화 관점에서의 미세한 어색함과 문법·관용 보완이 필요합니다.
+1편 1번 → Ai, não encontro o meu telemóvel! — 유지 가능하나 Ai, não acho o meu telemóvel! 또는 Ai, não sei onde pus o telemóvel!이 공원 벤치 구어에 더 자연스럽습니다. (원문도 틀린 건 아니므로 아래 최종판에서는 살려도 무방하나, 구어감 강조 시 não encontro는 약간 문어적입니다.)
+1편 2번 → Calma. Ligo-te eu. Qual é o teu número? — 주격 대명사 Eu를 앞에 두면 살짝 강조·번역투 느낌이 납니다.
+1편 10번 → Pronto. Está a chamar… — 문법적으로 틀리진 않으나 일상에서는 Está a tocar…이 훨씬 직관적입니다(2번 확인 목록 참고).
+2편 14번 → Pois. Acorda-me ao meio-dia. Boa noite! — Boa noite는 밤에 헤어질 때 쓰는 말이라 아침에 다시 자며 하는 농담으로는 Até ao meio-dia!나 Durmo até ao meio-dia!가 더 자연스럽습니다.
+3편 1번 → Inês, outro pastel de nata? E a dieta? — 구어에서는 Então e a dieta?가 훨씬 자연스럽습니다.
+3편 5번 → Na terça é os anos da Beatriz. Há bolo. — fazer anos는 맞지만 a Beatriz faz anos보다 é o aniversário da Beatriz나 a Beatriz faz anos na terça가 어순상 자연스럽습니다.
+3편 11번 → Às sextas comemos sempre gelado. — 단수 À sexta보다 복수 Às sextas가 습관·반복의 뜻으로 더 자연스럽습니다(2번 확인 목록 참고).
+4편 1번 → Boa tarde. Quanto custa um café? — 느낌표 대신 마침표나 Quanto é um café?가 빵집 계산대에서 더 담백합니다.
+4편 8번 → Então queria um café e um pastel de nata. Quanto é? — quero 대신 queria가 정중합니다(2번 확인 목록 참고).
+4편 14번 → Então… leve também o sumo. / Então… junte também o sumo. — quero 대신 queria 또는 ponha também o sumo가 자연스럽습니다.
+5편 1번 → Boa tarde. Ando à procura de casa em Lisboa. — Procuro casa도 가능하지만 부동산/집주인에게 말할 때는 Ando à procura de casa가 훨씬 자연스럽습니다.
+5편 8번 → Quinhentos? Então um quarto partilhado: trezentos euros. — 2번 확인 목록의 300과 통일성을 맞추거나 단위(euros)를 명시해 주는 편이 좋습니다.
+5편 14번 → Com almofada, são cento e vinte euros. — 앞 문장들과의 호응 및 초급 학습자 청취 편의를 위해 단위 명시가 좋습니다.
+2. 포르투갈(리스본) 현실·관행 확인 목록
+1편 10번 「Está a chamar…」: 괜찮음 (통신사·상황에 따라 쓰이지만, 리스본 일상에서는 Está a tocar가 더 흔합니다.)
+1편 3~9번 (세 자리씩 끊어 한 자리씩 부르기): 괜찮음 (실제 포르투갈에서도 받아 적게 하거나 통화 품질이 안 좋을 때는 한 자리씩 끊어 읽는 습관이 있습니다.)
+1편 13~15번 (가벼운 플러팅): 괜찮음 (번호 교환과 내일 8시 통화 제안이 담백하고 가벼운 썸/플러팅 뉘앙스로 자연스럽습니다.)
+2편 7번 「oito menos um quarto」, 9번 「oito menos dez」: 리스본 구어에서는 um quarto para as oito / dez para as oito 쪽도 매우 흔하지만, 초급 본문에는 menos um quarto / menos dez를 두는 편이 좋습니다. (배울 것의 menos um quarto와 직결되고, para as 계열과 병기해 두면 혼란이 적습니다.)
+3편 11번 「À sexta comemos sempre gelado」: 괜찮음 (의미는 통하나 습관 강조에는 Às sextas가 더 자연스럽습니다. na terça(특정·다가오는 화요일)와 à sexta(금요일마다)의 대조 구도는 학습 목적에 맞습니다.)
+3편 14번 「Eu bem disse!」: 괜찮음 ("내가 그랬잖아!"의 핀잔·확인 말맛이 잘 삽니다.)
+4편 13번 「Com cartão, só a partir de cinco euros」: 괜찮음 (MB Way가 널리 퍼졌어도 소규모 빵집·카페에서는 카드 최소 결제 금액 관행이 여전히 남아 있습니다.)
+4편 가격 (커피 1 €, 파스텔 드 나타 1,30 €, 오렌지 주스 3,50 €): 괜찮음 (리스본 중심가 기준으로는 다소 저렴한 편이나, 동네 빵집·카운터 기준으로는 그럴듯한 설정입니다.)
+4편 8번·14번 「quero」: 손님 주문에서는 queria가 낫습니다. (quero는 직설적이라 초급 교재라도 공손한 요청형 queria를 함께 익히는 편이 안전합니다.)
+5편 2번·4번·6번 값에 são 사용: 괜찮음 (가격·합계를 말할 때 São...을 쓰는 것은 pt-PT에서 매우 자연스럽습니다.)
+5편 15번 「Fico com o sofá」: 괜찮음 ("그걸로 할게요 / 제가 가져갈게요"의 자연스러운 관용 표현입니다.)
+5편 집세와 관행 (T2 2.000 €, T1 1.200 €, 방 600 €, 공용 방 300 €, 보증금 2개월 치): 괜찮음 (최근 리스본 임대 시장의 높은 수준과 보증금 관행을 반영한 현실적인 설정입니다.)
+5편 전체 호칭 (1~3편 tu, 4·5편 격식): 괜찮음 (친구 사이는 tu가 맞고, 4·5편은 초급 학습자 난이도를 고려해 você를 남발하지 않고 담백한 존댓말 뉘앙스를 유지한 점이 무난합니다.)
+3. 초급 학습자용 쉬운 대안 (「배울 것」 유지)
+5편 8번 quarto partilhado → 초급용으로는 quarto a dividir 또는 quarto partilhado를 쓰되 해설에 "같이 쓰는 방"으로 병기하면 됩니다.
+5편 9번 caução → 초급에 다소 낯선 명사이므로 본문 유지 시 해설에 entrada/depósito와 함께 안내하세요.
+3편 5번 faz anos → 초급 관용구로 좋으므로 유지하되, 직역 혼동을 막기 위해 "생일이 되다"로 풀어 주세요.
+4. 반전(끝줄) 평가
+1편: 무난하지만 살짝 약함. 대안: 15. Inês: Então liga-me amanhã. Às oito! (E já agora, não te esqueças do carregador.)
+2편: 꽤 웃김(일요일 아침 알람+Boa noite 역전). 대안: 14. Duarte: Pois. Acorda-me ao meio-dia… da segunda.
+3편: 좋음(핑계 루프의 자기모순이 살아 있음). 대안: 유지 추천.
+4편: 좋음(최소 카드 결제 금액 때문에 메뉴를 늘리는 소시민적 반전). 대안: 유지 추천.
+5편: 좋음(집값 폭등 풍자 + "베개 빼고 소파만"이라는 건조한 유머). 대안: 유지 추천.
+최종 수정본
+Inês: Ai, não encontro o meu telemóvel!
+나: Calma. Ligo-te eu. Qual é o teu número?
+Inês: Nove, nove, zero…
+나: Nove, nove, zero.
+Inês: Um, dois, três…
+나: Um, dois, três.
+Inês: Quatro, cinco, seis.
+나: Quatro, cinco, sete?
+Inês: Sete não! Seis. Quatro, cinco, seis.
+나: Pronto. Está a chamar…
+Inês: Ah, olha! Estava no bolso.
+나: No bolso?! A sério?
+Inês: A sério. E agora tens o meu número.
+나: …E tu tens o meu.
+Inês: Então liga-me amanhã. Às oito!
+나: Duarte, acorda! São sete horas.
+Duarte: Sete? Só mais cinco minutos…
+나: Duarte! Já são sete e um quarto.
+Duarte: Mais cinco minutos…
+나: São sete e meia!
+Duarte: Hmm… cinco minutos…
+나: São oito menos um quarto! O autocarro é às oito!
+Duarte: A que horas?
+나: Às oito! E já são oito menos dez!
+Duarte: Então ainda tenho dez minutos.
+나: Duarte!! São oito em ponto! Perdeste o autocarro!
+Duarte: Que autocarro? Hoje é domingo.
+나: Domingo…?
+Duarte: Pois. Acorda-me ao meio-dia. Até ao meio-dia!
+나: Inês, outro pastel de nata? Então e a dieta?
+Inês: A dieta começa na segunda-feira.
+나: Hoje é segunda-feira.
+Inês: Ah. Então começa na terça.
+나: Na terça é os anos da Beatriz. Há bolo.
+Inês: Pois é… Então na quarta.
+나: Na quarta jantas com a tua avó.
+Inês: Quinta!
+나: Na quinta temos o jantar da turma.
+나: E sexta?
+나: Às sextas comemos sempre gelado.
+Inês: E ao sábado e ao domingo ninguém faz dieta.
+나: Então quando é que começa?
+Inês: Na segunda-feira. Eu bem disse!
+나: Boa tarde. Quanto custa um café?
+Fernanda: Um euro.
+나: E um pastel de nata?
+Fernanda: Um euro e trinta.
+나: E um sumo de laranja?
+Fernanda: Três euros e cinquenta.
+나: Três e cinquenta?! Que caro!
+나: Então queria um café e um pastel de nata. Quanto é?
+Fernanda: São dois euros e trinta.
+나: Só tenho dois euros e vinte e cinco cêntimos.
+Fernanda: Faltam cinco cêntimos.
+나: Posso pagar com cartão?
+Fernanda: Com cartão, só a partir de cinco euros.
+나: Então… queria também o sumo.
+Fernanda: Muito bem! São cinco euros e oitenta.
+나: E eu só queria um café…
+나: Boa tarde. Ando à procura de casa em Lisboa.
+Marta: Tenho um T2. São dois mil euros por mês.
+나: Dois mil?! E um T1?
+Marta: O T1 são mil e duzentos.
+나: Mil e duzentos… E só um quarto?
+Marta: Um quarto são seiscentos euros.
+나: Seiscentos! Eu só tenho quinhentos.
+Marta: Quinhentos? Então um quarto partilhado: trezentos euros.
+나: E a caução?
+Marta: São dois meses: seiscentos euros.
+나: Novecentos no total! E por cem euros, o que é que há?
+Marta: Por cem euros? Há o sofá da sala.
+나: O sofá?!
+Marta: Com almofada, são cento e vinte euros.
+나: Fico com o sofá. Sem almofada.

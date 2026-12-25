@@ -1,0 +1,122 @@
+{
+ "01_05": {
+  "edits": [
+   {
+    "id": "tv_03",
+    "n": 1,
+    "tl": "Inês, outro pastel de nata? Então e a dieta?",
+    "ko": "이네스, 파스텔 드 나타 또 먹어? 그럼 다이어트는?",
+    "note": "outro = 또 하나 · pastel de nata = 에그타르트 · Então e…? = 그럼 ~는?(포르투갈 구어)"
+   },
+   {
+    "id": "tv_04",
+    "n": 8,
+    "tl": "Então queria um café e um pastel de nata. Quanto é?",
+    "ko": "그럼 커피 한 잔이랑 파스텔 드 나타 하나 주세요. 얼마예요?",
+    "note": "queria = ~ 주세요(공손한 주문, querer) · Quanto é? = (다 해서) 얼마예요?"
+   },
+   {
+    "id": "tv_04",
+    "n": 14,
+    "tl": "Então… queria também o sumo.",
+    "ko": "그럼… 주스도 주세요.",
+    "note": "queria = ~ 주세요 · também = ~도"
+   },
+   {
+    "id": "tv_04",
+    "n": 16,
+    "tl": "E eu só queria um café…",
+    "ko": "난 그냥 커피 한 잔 마시려던 건데…",
+    "note": "só queria = 그냥 ~하고 싶었을 뿐 — 여기서 queria 는 주문이 아니라 '원했다'는 뜻"
+   },
+   {
+    "id": "tv_05",
+    "n": 1,
+    "tl": "Boa tarde. Estou à procura de casa em Lisboa.",
+    "ko": "안녕하세요. 리스본에서 집을 구하고 있어요.",
+    "note": "estou à procura de = ~을 찾고 있다 · casa = 집"
+   },
+   {
+    "id": "tv_05",
+    "n": 8,
+    "tl": "Quinhentos? Então um quarto partilhado: trezentos euros.",
+    "ko": "500이요? 그럼 같이 쓰는 방이요. 300유로.",
+    "note": "partilhado = 같이 쓰는 · trezentos = 300"
+   }
+  ],
+  "rejected": [
+   "1편 1번 não acho / não sei onde pus — não encontro 도 일상에서 흔히 쓰는 말이고 검수 답도 유지 가능하다고 함",
+   "1편 2번 Ligo-te eu — Eu ligo-te 도 자연스러운 pt-PT 이고, Ligo-te eu 는 '내가 걸게'라는 강조가 더 세며 초급에 어려움",
+   "1편 10번 Está a tocar — 거는 쪽에서 신호가 가는 것은 está a chamar 가 맞고, tocar 는 전화기가 울리는 쪽",
+   "1편 15번 충전기 대사 추가 — 여덟 시 약속으로 끝나는 끝줄이 늘어지고 배울 것과 무관함",
+   "2편 7·9번 um quarto para as oito 병기 — 배울 것이 menos um quarto 이고 검수 답도 본문 유지를 권함",
+   "2편 14번 Até ao meio-dia / da segunda — 아침에 Boa noite 라고 하는 것이 웃음 포인트라 유지",
+   "3편 5번 Na terça é os anos da Beatriz — 수 일치가 틀림(são os anos 가 맞음). 원문 faz anos 가 정확하고 자연스러움",
+   "3편 5번 faz anos 를 '생일이 되다'로 풀이 — 현재 풀이 '생일이다'가 더 정확하고 자연스러움",
+   "3편 11번 Às sextas — 배울 것이 na terça 와 à sexta 의 구별이고, 단수 à sexta 도 습관을 나타내는 올바른 표현",
+   "4편 1번 Quanto é um café? 와 느낌표 삭제 — Quanto custa…? 가 배울 표현이고, 느낌표는 밝은 인사로 문제없음",
+   "4편 14번 leve / junte / ponha também o sumo — 새 명령형보다 8번 줄과 같은 queria 가 초급에 알맞음",
+   "5편 1번 Ando à procura — 제안 취지는 반영하되, 똑같이 자연스럽고 초급에 쉬운 Estou à procura 로 바꿈",
+   "5편 8번 quarto a dividir — quarto partilhado 가 표준 표현이고 뜻풀이도 이미 있음",
+   "5편 9번 caução 풀이에 entrada/depósito 추가 — entrada 는 계약금·선금 쪽이라 혼동을 주고, '보증금' 풀이로 충분함",
+   "5편 14번 euros 추가 — 앞에서 단위가 나와 생략이 자연스럽고, 짧아야 끝줄로 이어지는 웃음이 삶"
+  ],
+  "summary": "주문 표현 quero 를 공손한 queria 로 바꾸고(4편 8·14번), 16번 풀이에 queria 의 뜻 차이를 적음.\n3편 1번은 구어 Então e a dieta?, 5편 1번은 Estou à procura de casa 로 고치고, 5편 8번에 euros 를 넣음.\n브라질식 표현 지적은 없었고, 1·2편은 고친 줄 없이 유지. 배울 표현과 끝줄 반전은 모두 그대로임."
+ },
+ "06_10": {
+  "edits": [
+   {
+    "id": "tv_06",
+    "n": 11,
+    "tl": "E a tua avó?",
+    "ko": "너희 할머니는?",
+    "note": "avó = 할머니(입을 크게 벌린 '오') — avô(입을 좁힌 '오')와 소리만 다르다"
+   },
+   {
+    "id": "tv_06",
+    "n": 14,
+    "tl": "A mim? …Nês.",
+    "ko": "나? …네스.",
+    "note": "a mim = 나를 · Nês = Inês 의 애칭"
+   },
+   {
+    "id": "tv_06",
+    "n": 15,
+    "tl": "Quatro nomes para dizer «Nês»?!",
+    "ko": "이름 네 개 지어 놓고 '네스'라고 부른다고?!",
+    "note": "para dizer = ~라고 말하려고"
+   },
+   {
+    "id": "tv_08",
+    "n": 3,
+    "tl": "«Sou»? Para sempre? Se é só hoje, diz-se «estou».",
+    "ko": "'sou'? 평생? 오늘만 그런 거면 'estou'라고 해.",
+    "note": "para sempre = 영원히 · se é só hoje = 오늘만 그런 거면 · diz-se = ~라고 말한다"
+   },
+   {
+    "id": "tv_10",
+    "n": 1,
+    "tl": "Tiago, essa guitarra é tua?",
+    "ko": "티아구, 그 기타 네 거야?",
+    "note": "essa = 그 · é tua? = 네 거야? · 포르투갈에서는 통기타를 viola 라고도 한다"
+   },
+   {
+    "id": "tv_10",
+    "n": 15,
+    "tl": "Então toca. Desta vez vou sorrir a sério.",
+    "ko": "그럼 쳐 봐. 이번에는 진짜로 웃을게.",
+    "note": "toca = 쳐 봐 · desta vez = 이번에는 · vou sorrir = 웃을 거야(vou + 원형) · a sério = 진짜로"
+   }
+  ],
+  "rejected": [
+   "tv_06 14·15번 Nini → Nê — 애칭을 바꾸라는 지적은 받되, 'Nê'는 한글로 '네'가 되어 대답 '네'와 헷갈리므로 검수자가 함께 제시한 'Nês'를 골랐다",
+   "tv_08 3번 'Para hoje, diz-se «estou»' — 오해를 없애라는 취지는 받되, 뜻이 더 분명하고 13번 'Só hoje'와도 이어지는 'Se é só hoje'로 고쳤다",
+   "tv_07 4번 'Aqui soa mal' → 'Aqui não se diz assim' — 검수자도 그대로 두어도 된다고 했고, 틀린 말이 아니라 듣기 안 좋은 말이라는 뜻이 더 정확하다",
+   "tv_07 4번 você 의 지역·세대 차이 해설 추가 — 풀이에 이미 '들릴 수 있다'로 단정을 피했고, 더 넣으면 초급 풀이로는 길다",
+   "tv_07 10번 'Trata-me por tu' → 'Podes dizer «tu»' — 현지 필수 표현이고 풀이가 이미 있어 원문을 유지한다(검수자도 유지 권장)",
+   "tv_10 1·14번 guitarra → viola — guitarra 도 맞고 초급자가 익히기 쉬워 본문은 유지하고, 1번 풀이에만 viola 를 덧붙였다",
+   "tv_09 난이도를 A2 로 올리기 — 대사 수정이 아니라 과정 배치 문제이며, 세 시제 꼴은 이 편의 배울 것이라 유지한다"
+  ],
+  "summary": "Inês 의 애칭을 현지에서 쓰는 Nês 로 바꾸고, tv_08 3번의 'Hoje diz-se' 오해 소지를 없앴으며, tv_10 끝줄을 vou sorrir 로 고쳤다.\n풀이는 tv_10 1번에 viola 를 덧붙였고, 검수 답에 없던 오류인 tv_06 11번 avó 발음 설명('아' → 크게 벌린 '오')도 바로잡았다.\n브라질식 표현 지적은 없었고, tv_07·tv_09 는 고친 곳이 없다."
+ }
+}

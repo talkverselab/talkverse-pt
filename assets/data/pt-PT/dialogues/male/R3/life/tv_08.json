@@ -1,6 +1,6 @@
 {
  "id": "tv_08",
- "written_by": "fable-1221",
+ "written_by": "f+gemini-1225",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -58,13 +58,13 @@
   },
   {
    "speaker": "B",
-   "tl": "«Sou»? Para sempre? Hoje diz-se «estou».",
-   "ko": "'sou'? 평생? 오늘 그런 거면 'estou'라고 해.",
-   "note": "para sempre = 영원히 · diz-se = ~라고 말한다",
+   "tl": "«Sou»? Para sempre? Se é só hoje, diz-se «estou».",
+   "ko": "'sou'? 평생? 오늘만 그런 거면 'estou'라고 해.",
+   "note": "para sempre = 영원히 · se é só hoje = 오늘만 그런 거면 · diz-se = ~라고 말한다",
    "tags": [],
    "emotion": "tsukkomi",
    "num": 3,
-   "rd": "«쏘우»? 빠라 쎔프르? 오즈 디쉬 쓰 «이쉬또우»."
+   "rd": "«쏘우»? 빠라 쎔프르? 쓰 에 쏘 오즈, 디쉬 쓰 «이쉬또우»."
   },
   {
    "speaker": "A",

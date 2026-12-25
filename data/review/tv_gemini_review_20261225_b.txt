@@ -1,0 +1,154 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+리스본 표준 유럽 포르투갈어(pt-PT) 기준으로 5편의 대본을 꼼꼼히 검수했습니다. 전반적으로 estar a + 원형, 대명사 위치(전치/후치), tu 활용, galão·pastéis de nata 같은 현지 어휘까지 아주 잘 잡혀 있는 훌륭한 초안입니다. 브라질 포르투갈어 표현은 섞여 있지 않았고, 리스본 원어민의 실제 입말과 초급 학습자의 자연스러운 흐름을 중심으로 다듬을 부분만 짚어 드립니다.
+1. 자연스러움 검수 및 수정 제안 (고칠 것이 있는 줄만 기재)
+tv_06 · 2번 줄
+수정: Inês Maria Pereira de Almeida. (그대로 두어도 무방하나, 실제 구어에서는 이름 앞뒤 억양과 호흡이 중요합니다. 문법상 틀린 곳은 없습니다.)
+tv_06 · 14번 줄
+수정: A mim? …Nê. 또는 A mim? …Nês. (이유: 포르투갈에서 Inês의 애칭으로 Nini는 거의 쓰이지 않거나 아주 드뭅니다. 자세한 설명은 2번 항목에 적었습니다.)
+tv_07 · 1·3번 줄 (의도된 오답 확인)
+1번 줄(Tu tens pastéis de nata?)과 3번 줄(Você tem pastéis de nata?) 모두 한국인 학습자가 초급에서 가장 흔히 하는 실수입니다. 특히 1번 줄은 한국어 '너'를 떠올려 처음 본 어른에게 tu를 쓰는 실수, 3번 줄은 교과서나 브라질식 영향으로 você를 공손한 말로 착각해 쓰는 실수로 아주 현실적입니다.
+tv_08 · 2·4번 줄 (의도된 오답 확인)
+2번 줄(Sou {cansado|cansada})과 4번 줄(o café é frio)은 둘 다 한국어 '~이다'에 끌려 ser를 써 버리는 전형적인 초급 실수입니다. 교육적으로 매우 적절합니다.
+tv_08 · 3번 줄
+수정: «Sou»? Para sempre? Para hoje, diz-se «estou».
+이유: Hoje diz-se «estou»는 문맥상 '오늘(피곤한 거라면)'보다 '요즘/현대에는 estou라고 말한다'로 오해될 여지가 있습니다. Para hoje를 붙이면 뜻이 또렷해집니다.
+tv_09 · 9번 줄 (의도된 오답 확인)
+PUXE를 영어 push로 착각하는 것은 영어를 배운 한국인뿐 아니라 포르투갈을 처음 찾는 외국인 여행자 대부분이 실제로 겪는 가장 유명한 오해입니다. 아주 자연스럽고 효과적인 실수입니다.
+tv_10 · 15번 줄
+수정: Então toca. Desta vez vou sorrir a sério.
+이유: 현재형 sorrio도 구어에서 아예 못 쓰는 건 아니지만, '이번에는 진짜로 웃을게(의지·예정)'를 리스본 원어민처럼 자연스럽게 말하려면 근접미래 vou sorrir가 훨씬 natural합니다.
+2. 포르투갈 현실 및 세부 질문 답변
+tv_06 · 2·4번 줄 (어머니 성이 앞, 아버지 성이 뒤):
+맞습니다. 포르투갈의 가장 흔한 전통 작명 관행은 [이름] + [어머니 성] + [아버지 성] 순서입니다. 스페인과 정반대라서 한국인 학습자에게 알려 주기에 아주 좋은 문화 포인트입니다.
+tv_06 · 12번 줄 (할머니가 남편 성 de Almeida를 쓰는 설정):
+아주 자연스럽습니다. 오늘날 젊은 세대는 결혼해도 성을 바꾸지 않는 경우가 많지만, 할머니 세대(현재 70~80대 이상) 여성은 결혼 후 남편의 성을 자신의 성 뒤에 덧붙이는 일이 매우 흔했습니다.
+tv_06 · 6·8·10·12·14번 줄 (애칭들):
+Chico(Francisco), Teresinha(Teresa), avô Zé(José), avó Rosinha(Rosa) 모두 포르투갈에서 매일 듣는 지극히 표준적이고 자연스러운 애칭입니다.
+반면 Inês의 집안 애칭으로 Nini는 어색합니다. Nini는 포르투갈에서 유아어 느낌의 별명이거나 다른 이름(예: Aninhas, 또는 애완동물 이름)을 연상시킵니다. Inês의 실제 애칭으로는 Nês, Nê, 또는 Nené(가족 내 애교 섞인 애칭)가 훨씬 자연스럽습니다. 최종본에는 무난하고 실제로 많이 쓰는 Nê로 고쳤습니다.
+tv_07 · 2번 줄 (직원이 주인을 가리켜 「É a patroa!」):
+자연스럽습니다. 특히 동네 빵집이나 카페(pastelaria/padaria)처럼 가족적이고 친근한 분위기에서 직원이 여주인을 가리켜 a patroa라고 부르는 것은 포르투갈에서 아주 흔한 표현입니다.
+tv_07 · 4번 줄 (「«Você» também não! Aqui soa mal.」):
+이 문장 자체는 티아구의 지역·직장 분위기(여기서는 듣기 안 좋다)를 말하는 것이므로 Aqui가 들어가 있어 과하게 단정적이지는 않습니다. 다만 학습용 팁이나 해설에는 다음 뉘앙스를 덧붙여 주면 좋습니다.
+리스본·도시권/중산층 이상: 처음 본 어른이나 고객·사장님에게 você를 직접 입 밖으로 내면 무례하거나 건방지게 들리기 쉽습니다. (문법적으로 3인칭 동사는 쓰되, 주어 você는 생략하거나 a senhora/o senhor로 바꿉니다.)
+지역·세대·관계 차이: 포르투갈 북부나 지방, 혹은 또래·가족 간(부모가 자식에게, 친구끼리 가볍게)에서는 você가 크게 무례하지 않고 무난하게 쓰이는 경우도 있습니다. 하지만 초급 외국인 학습자는 일단 você 주어를 쓰지 않고 a senhora/o senhor나 주어 생략 3인칭을 쓰는 쪽이 안전합니다.
+tv_07 · 8·10·14번 줄 (손님에게 「Trata-me por tu」, 직원에게 「a senhora」):
+매우 자연스럽고 재치 있습니다. 포르투갈에서는 중장년 여성이라도 a senhora라는 말을 들으면 "나 그렇게 늙어 보이나?"라며 농담 삼아 Trata-me por tu라고 편하게 말하라고 하는 일이 흔합니다. 반대로 매일 부대끼는 젊은 직원 티아구에게 "넌 안 돼, 사장님한테는 예의 갖춰"라고 선을 긋는 것도 포르투갈식 유머로 완벽히 통합니다.
+tv_08 · 3번 줄 (「Hoje diz-se «estou»」):
+위 1번에서 짚었듯, Hoje만 쓰면 "요즘 시대에는 estou라고 한다"로 오해될 소지가 있습니다. Para hoje, diz-se «estou»로 바꾸면 "오늘 상태라면 estou라고 해"라는 뜻이 명확하게 전달됩니다.
+tv_08 · 5·7·9번 줄 (「O gelado «é» frio」 및 ser/estar 단순화):
+초급(A1) 설명으로 아주 훌륭합니다. 아이스크림(gelado, 브라질어는 sorvete이므로 유럽 포르투갈어 정확함!)은 본래 차가운 음식이라는 대비가 직관적입니다. 물론 예외(예: 죽음·위치 등)는 있지만 A1 단계에서는 "늘 그런 것 vs 지금 그런 것"으로 단순화해 뼈대를 잡는 것이 맞습니다.
+tv_08 · 12~14번 줄 (「tu és chato」와 「estou chato」):
+친한 룸메이트 사이 농담으로 딱 좋습니다. chato는 "귀찮다, 성가시다, 까다롭다, 잔소리 심하다" 정도의 가벼운 투정이므로, 상대를 심하게 모욕하는 욕설이 아닙니다. tu és chato(원래 성격이 잔소리꾼/짜증나는 애)와 estou chato(오늘만 잠깐 유난 떠는 거)의 대비가 기가 막힌 농담으로 통합니다.
+tv_09 · 3·5번 줄 (「Empurro, empurro… e nada!」 / 「Bato, bato… e nada!」):
+리스본 입말에서 매우 자주 쓰는 자연스러운 반복 표현입니다. 행동이 반복되거나 노력해도 안 될 때 현재형을 두 번 겹쳐 쓰는 말투가 생동감 있습니다.
+tv_09 · 9·10번 줄 (PUXE와 push 오해):
+포르투갈 실제 풍경과 정확히 일치합니다. 포르투갈의 상점·카페 유리문에는 실제로 PUXE(당기세요)와 EMPURRE(미세요)가 크게 붙어 있습니다. PUXE와 영어 push의 발음·철자 유사성 때문에 벌어지는 이 해프닝은 포르투갈인도 웃고, 영어를 아는 한국인 학습자도 무릎을 탁 칠 만한 최고의 소재입니다.
+tv_09 전체 (시제 3종 난이도):
+A1 후반~A2 초반에 알맞습니다. 규칙동사(-ar, -er, -ir)의 현재형, 단순과거(pretérito perfeito simples) 1·2인칭, 근접미래(ir + 원형)가 한 번에 나오므로, 완전히 처음 배우는 A1 첫 주에는 벅찰 수 있습니다. 앱의 커리큘럼상 A1 후반 복습용이거나 A2로 올리는 것을 추천합니다.
+tv_10 · 1·14번 줄 (guitarra vs viola):
+정확히 보셨습니다! 포르투갈(pt-PT)에서:
+통기타(어쿠스틱 기타)는 보통 viola라고 많이 부릅니다(파두에 쓰는 12줄 포르투갈 기타가 guitarra portuguesa이기 때문입니다).
+다만 요즘 리스본 젊은 층이나 대중음악에서는 일반 기타도 guitarra(또는 guitarra acústica)라고 꽤 흔히 부릅니다. 따라서 guitarra가 틀린 말은 아니며, 초급 학습자에게는 영어 guitar와 연결되는 guitarra가 익히기 쉽습니다. (만약 포르투갈 현지 색채를 한 스푼 더 살리고 싶다면 viola로 바꾸고 주석을 달아 주셔도 좋습니다. 최종본에는 초급 친화성을 고려해 guitarra를 유지했습니다.)
+tv_10 · 6번 줄 (「ela foi-se embora」):
+문맥과 대명사 위치 모두 완벽합니다. 유럽 포르투갈어에서 긍정 평서문의 동사 뒤 후치(ênclise) 규칙에 따라 foi-se embora가 정확합니다. (브라질식인 se foi embora는 여기서는 틀립니다.)
+tv_10 · 11·12번 줄 (오후/문 닫을 무렵의 galão):
+자연스럽습니다. 포르투갈에서는 아침 식사 때 galão(우유를 많이 넣은 카페라테)을 가장 많이 마시지만, 오후 간식 시간(lanche)이나 저녁 무렵에도 카페에서 galão를 시키는 사람이 적지 않습니다. (어색하지 않습니다.)
+tv_10 · 13번 줄 (「eu não sorri」):
+문법적으로 정확하고 자연스럽습니다. sorrir의 단순과거(pretérito perfeito simples) 1인칭 단수형은 sorri입니다.
+tv_10 · 15번 줄 (「Desta vez sorrio a sério」 vs 「vou sorrir」):
+현재형도 통하지만, 포르투갈어 구어에서 "이번에는 진짜로 ~할게(다짐/예정)"라는 뉘앙스는 Desta vez vou sorrir a sério.가 훨씬 부드럽고 원어민답습니다.
+3. 초급(A1~A2) 학습자에게 어려울 수 있는 표현과 쉬운 대안
+tv_07 · 4번 줄: Aqui soa mal. (soar 동사가 초급에게 낯설 수 있습니다.)
+쉬운 대안: Aqui não se diz assim. (여기서는 그렇게 말 안 해.) / 또는 그대로 두고 뜻만 잘 익히게 해도 무방합니다.
+tv_07 · 10번 줄: Trata-me por tu. (관용 표현이라 A1에게는 조금 어렵습니다.)
+쉬운 대안: Podes dizer «tu». (편하게 'tu'라고 해도 돼.) — 다만 현지에서 Trata-me por tu는 워낙 필수 표현이므로 원문을 살리고 해설을 붙이는 쪽을 권장합니다.
+tv_10 · 13번 줄: bocejar (하품하다)
+A1~A2 필수 어휘는 아니지만, 문맥상 반전의 핵심이라 대체하기 어렵습니다. 그림이나 이모지, 한국어 뜻으로 보조해 주면 재미있게 외울 수 있습니다.
+4. 각 편 반전(끝부분) 평가
+tv_06 (이름 네 개 지어 놓고 '니니'라고 부른다고?!)
+평가: 포르투갈 가족 문화를 잘 찌른 귀여운 반전입니다. 다만 애칭을 Nini 대신 Nê로 바꾸면 현지인도 훨씬 공감하며 웃을 수 있습니다.
+tv_07 (넌 안 돼. 너한테는 'a senhora'야. 가서 일이나 해!)
+평가: 5편 중 가장 포르투갈스럽고 웃긴 반전입니다. 손님 앞에서는 쿨하고 젊은 사장님인 척하다가 직원에게는 바로 서열을 정리하는 리듬감이 완벽합니다. 수정할 필요 없습니다.
+tv_08 (아니, 아니. 'és'야. 평생 그래.)
+평가: 문법 학습(ser vs estar)과 유머가 정확히 맞물리는 교과서적인 명장면입니다. 룸메이트의 뻔뻔함과 학습자의 반격이 아주 깔끔합니다.
+tv_09 (오늘도 열렸고, 늘 열리고, 내일도 열릴 거야.)
+평가: 학습 목표(과거·현재·미래)를 한 줄로 묶는 언어유희가 재치 있습니다. 시제 복습용 마무리로 딱 좋습니다.
+tv_10 (그럼 쳐 봐. 이번에는 진짜로 웃을게.)
+평가: 하품이었다는 반전 뒤에 로맨틱하고 따뜻한 여운이 남는 좋은 엔딩입니다. 마지막 줄을 Desta vez vou sorrir a sério.로 고치면 감정이 더 자연스럽게 살아납니다.
+최종 수정본 (유럽 포르투갈어만 수록)
+tv_06 이름과 가족 · 이름이 네 개?
+나: Inês, qual é o teu nome completo?
+Inês: Inês Maria Pereira de Almeida.
+나: Quatro nomes?! Tantos!
+Inês: Pereira é da minha mãe. Almeida é do meu pai.
+나: Ah! E o teu irmão?
+Inês: Francisco Pereira de Almeida. Mas é o Chico.
+나: E a tua irmã?
+Inês: Ana Teresa Pereira de Almeida. A Teresinha.
+나: E o teu avô?
+Inês: José António Rocha de Almeida. O avô Zé.
+나: E a tua avó?
+Inês: Maria Rosa Lopes de Almeida. A avó Rosinha.
+나: Nomes tão longos! E a ti, como te chamam em casa?
+Inês: A mim? …Nê.
+나: Quatro nomes para dizer «Nê»?!
+tv_07 호칭 · tu? você? a senhora?
+나: Bom dia! Tu tens pastéis de nata?
+Tiago: Psst! «Tu» não. É a patroa!
+나: Ah, desculpe! Você tem pastéis de nata?
+Tiago: «Você» também não! Aqui soa mal.
+나: Então como é que eu digo?
+Tiago: «A senhora». A senhora tem pastéis de nata?
+나: A senhora tem pastéis de nata?
+Fernanda: Tenho, sim. Mas «a senhora»? Não sou assim tão velha!
+나: Desculpe… Então é «tu»?
+Fernanda: Claro! Trata-me por tu. Sou a Fernanda.
+나: Está bem. Fernanda, tens pastéis de nata?
+Fernanda: Tenho. Estão quentinhos!
+Tiago: Então eu também posso dizer «tu», Fernanda?
+Fernanda: Tu não. Para ti é «a senhora». E vai trabalhar!
+tv_08 ser 와 estar · 넌 원래 그래
+Duarte: Bom dia! Como estás?
+나: Bom dia. Sou {cansado|cansada}.
+Duarte: «Sou»? Para sempre? Para hoje, diz-se «estou».
+나: Ah! Estou {cansado|cansada}. E o café é frio.
+Duarte: O café «está» frio. O gelado «é» frio.
+나: Está frio. E tu és de Lisboa, certo?
+Duarte: Isso! Sou de Lisboa. «Ser» é para sempre.
+나: E agora estás em casa.
+Duarte: Perfeito! «Estar» é para agora.
+나: Então… eu sou estudante e estou com fome.
+Duarte: Muito bem! Mais uma frase?
+나: Duarte, tu és chato.
+Duarte: «Estou» chato. Só hoje, não é?
+나: Não, não. «És». É para sempre.
+tv_09 시제 · 밀어 봤어?
+나: Tiago! A porta do café não abre!
+Tiago: Já empurraste?
+나: Já empurrei. Empurro, empurro… e nada! Vou empurrar outra vez.
+Tiago: Já bateste à porta?
+나: Já bati. Bato, bato… e nada! Vou bater outra vez.
+Tiago: E não desistes?
+나: Não desisti, não desisto e não vou desistir!
+Tiago: Muito bem. E já olhaste para o papel na porta?
+나: O papel? Diz «PUXE». Eu sei: é «push», empurrar!
+Tiago: Não. «Puxe» é ao contrário. Puxa!
+나: …Abriu.
+Tiago: Abriu hoje, abre sempre e vai abrir amanhã.
+tv_10 시제 2 · 어제는 쳤어
+나: Tiago, essa guitarra é tua?
+Tiago: É. Antes, eu tocava todos os dias.
+나: Tocavas? E agora já não tocas?
+Tiago: Não. Um dia parei.
+나: Porquê?
+Tiago: Tocava sempre para uma pessoa. Um dia, ela foi-se embora.
+나: Que pena… E nunca mais tocaste?
+Tiago: Nunca mais. Mas ontem toquei.
+나: Ontem? O que aconteceu ontem?
+Tiago: Ontem tu entraste no café. Eu estava a limpar as mesas.
+나: E eu pedi um galão. Só isso!
+Tiago: Pediste um galão e sorriste. À noite, toquei três horas.
+나: Tiago… eu não sorri. Estava a bocejar.
+Tiago: A sério?! …Bem, eu já estou a afinar a guitarra.
+나: Então toca. Desta vez vou sorrir a sério.

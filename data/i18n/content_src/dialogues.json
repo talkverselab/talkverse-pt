@@ -10997,12 +10997,12 @@
 "ko": "요일 이름이 '둘째 장날(segunda-feira)'식 숫자라 헷갈리고, 앞에 na 를 붙이느냐 à 를 붙이느냐로 뜻이 달라진다."
 },
 {
-"ko": "이네스, 파스텔 드 나타 또 먹어? 다이어트는?",
-"pt": "Inês, outro pastel de nata? E a dieta?"
+"ko": "이네스, 파스텔 드 나타 또 먹어? 그럼 다이어트는?",
+"pt": "Inês, outro pastel de nata? Então e a dieta?"
 },
 {
-"ko": "outro = 또 하나 · pastel de nata = 에그타르트",
-"pt": "Inês, outro pastel de nata? E a dieta?"
+"ko": "outro = 또 하나 · pastel de nata = 에그타르트 · Então e…? = 그럼 ~는?(포르투갈 구어)",
+"pt": "Inês, outro pastel de nata? Então e a dieta?"
 },
 {
 "ko": "다이어트는 월요일에 시작해.",
@@ -11162,11 +11162,11 @@
 },
 {
 "ko": "그럼 커피 한 잔이랑 파스텔 드 나타 하나 주세요. 얼마예요?",
-"pt": "Então quero um café e um pastel de nata. Quanto é?"
+"pt": "Então queria um café e um pastel de nata. Quanto é?"
 },
 {
-"ko": "quero = 주세요(원해요) · Quanto é? = (다 해서) 얼마예요?",
-"pt": "Então quero um café e um pastel de nata. Quanto é?"
+"ko": "queria = ~ 주세요(공손한 주문, querer) · Quanto é? = (다 해서) 얼마예요?",
+"pt": "Então queria um café e um pastel de nata. Quanto é?"
 },
 {
 "ko": "2유로 30센트예요.",
@@ -11210,11 +11210,11 @@
 },
 {
 "ko": "그럼… 주스도 주세요.",
-"pt": "Então… quero também o sumo."
+"pt": "Então… queria também o sumo."
 },
 {
-"ko": "também = ~도",
-"pt": "Então… quero também o sumo."
+"ko": "queria = ~ 주세요 · também = ~도",
+"pt": "Então… queria também o sumo."
 },
 {
 "ko": "좋아요! 5유로 80센트예요.",
@@ -11225,7 +11225,7 @@
 "pt": "E eu só queria um café…"
 },
 {
-"ko": "só queria = 그냥 ~하고 싶었을 뿐",
+"ko": "só queria = 그냥 ~하고 싶었을 뿐 — 여기서 queria 는 주문이 아니라 '원했다'는 뜻",
 "pt": "E eu só queria um café…"
 },
 {
@@ -11242,11 +11242,11 @@
 },
 {
 "ko": "안녕하세요. 리스본에서 집을 구하고 있어요.",
-"pt": "Boa tarde. Procuro casa em Lisboa."
+"pt": "Boa tarde. Estou à procura de casa em Lisboa."
 },
 {
-"ko": "procuro = 찾고 있다(procurar) · casa = 집",
-"pt": "Boa tarde. Procuro casa em Lisboa."
+"ko": "estou à procura de = ~을 찾고 있다 · casa = 집",
+"pt": "Boa tarde. Estou à procura de casa em Lisboa."
 },
 {
 "ko": "T2 가 하나 있어요. 한 달에 2,000유로예요.",
@@ -11293,12 +11293,12 @@
 "pt": "Seiscentos! Eu só tenho quinhentos."
 },
 {
-"ko": "500이요? 그럼 같이 쓰는 방이요. 300.",
-"pt": "Quinhentos? Então um quarto partilhado: trezentos."
+"ko": "500이요? 그럼 같이 쓰는 방이요. 300유로.",
+"pt": "Quinhentos? Então um quarto partilhado: trezentos euros."
 },
 {
 "ko": "partilhado = 같이 쓰는 · trezentos = 300",
-"pt": "Quinhentos? Então um quarto partilhado: trezentos."
+"pt": "Quinhentos? Então um quarto partilhado: trezentos euros."
 },
 {
 "ko": "보증금은요?",
@@ -11445,7 +11445,7 @@
 "pt": "E a tua avó?"
 },
 {
-"ko": "avó = 할머니(입을 크게 '아') — avô 와 소리만 다르다",
+"ko": "avó = 할머니(입을 크게 벌린 '오') — avô(입을 좁힌 '오')와 소리만 다르다",
 "pt": "E a tua avó?"
 },
 {
@@ -11461,20 +11461,20 @@
 "pt": "Nomes tão longos! E a ti, como te chamam em casa?"
 },
 {
-"ko": "나? …니니.",
-"pt": "A mim? …Nini."
+"ko": "나? …네스.",
+"pt": "A mim? …Nês."
 },
 {
-"ko": "a mim = 나를",
-"pt": "A mim? …Nini."
+"ko": "a mim = 나를 · Nês = Inês 의 애칭",
+"pt": "A mim? …Nês."
 },
 {
-"ko": "이름 네 개 지어 놓고 '니니'라고 부른다고?!",
-"pt": "Quatro nomes para dizer «Nini»?!"
+"ko": "이름 네 개 지어 놓고 '네스'라고 부른다고?!",
+"pt": "Quatro nomes para dizer «Nês»?!"
 },
 {
 "ko": "para dizer = ~라고 말하려고",
-"pt": "Quatro nomes para dizer «Nini»?!"
+"pt": "Quatro nomes para dizer «Nês»?!"
 },
 {
 "ko": "호칭 · tu? você? a senhora?"
@@ -11621,12 +11621,12 @@
 "pt": "Bom dia. Sou cansado."
 },
 {
-"ko": "'sou'? 평생? 오늘 그런 거면 'estou'라고 해.",
-"pt": "«Sou»? Para sempre? Hoje diz-se «estou»."
+"ko": "'sou'? 평생? 오늘만 그런 거면 'estou'라고 해.",
+"pt": "«Sou»? Para sempre? Se é só hoje, diz-se «estou»."
 },
 {
-"ko": "para sempre = 영원히 · diz-se = ~라고 말한다",
-"pt": "«Sou»? Para sempre? Hoje diz-se «estou»."
+"ko": "para sempre = 영원히 · se é só hoje = 오늘만 그런 거면 · diz-se = ~라고 말한다",
+"pt": "«Sou»? Para sempre? Se é só hoje, diz-se «estou»."
 },
 {
 "ko": "아! 나 피곤해. 그리고 커피는 (원래) 차가워.",
@@ -11833,7 +11833,7 @@
 "pt": "Tiago, essa guitarra é tua?"
 },
 {
-"ko": "essa = 그 · é tua? = 네 거야?",
+"ko": "essa = 그 · é tua? = 네 거야? · 포르투갈에서는 통기타를 viola 라고도 한다",
 "pt": "Tiago, essa guitarra é tua?"
 },
 {
@@ -11938,11 +11938,11 @@
 },
 {
 "ko": "그럼 쳐 봐. 이번에는 진짜로 웃을게.",
-"pt": "Então toca. Desta vez sorrio a sério."
+"pt": "Então toca. Desta vez vou sorrir a sério."
 },
 {
-"ko": "toca = 쳐 봐 · desta vez = 이번에는 · sorrio = 나는 웃는다",
-"pt": "Então toca. Desta vez sorrio a sério."
+"ko": "toca = 쳐 봐 · desta vez = 이번에는 · vou sorrir = 웃을 거야(vou + 원형) · a sério = 진짜로",
+"pt": "Então toca. Desta vez vou sorrir a sério."
 },
 {
 "ko": "acordada = 깨어 있는 · vens = (너) 오다 · praia = 해변",
@@ -12292,6 +12292,10 @@
 },
 {
 "ko": "나도. 너 참 다정해.",
+"pt": "Eu também. És muito querido."
+},
+{
+"ko": "também = ~도",
 "pt": "Eu também. És muito querido."
 },
 {

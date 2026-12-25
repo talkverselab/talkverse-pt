@@ -1,6 +1,6 @@
 {
  "id": "tv_05",
- "written_by": "fable-1221",
+ "written_by": "f+gemini-1225",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -38,13 +38,13 @@
  "turns": [
   {
    "speaker": "A",
-   "tl": "Boa tarde. Procuro casa em Lisboa.",
+   "tl": "Boa tarde. Estou à procura de casa em Lisboa.",
    "ko": "안녕하세요. 리스본에서 집을 구하고 있어요.",
-   "note": "procuro = 찾고 있다(procurar) · casa = 집",
+   "note": "estou à procura de = ~을 찾고 있다 · casa = 집",
    "tags": [],
    "emotion": "cheerful",
    "num": 1,
-   "rd": "보아 따르드. 프루꾸루 까자 앵 리쉬보아."
+   "rd": "보아 따르드. 이쉬또우 아 프루꾸라 드 까자 앵 리쉬보아."
   },
   {
    "speaker": "B",
@@ -108,13 +108,13 @@
   },
   {
    "speaker": "B",
-   "tl": "Quinhentos? Então um quarto partilhado: trezentos.",
-   "ko": "500이요? 그럼 같이 쓰는 방이요. 300.",
+   "tl": "Quinhentos? Então um quarto partilhado: trezentos euros.",
+   "ko": "500이요? 그럼 같이 쓰는 방이요. 300유로.",
    "note": "partilhado = 같이 쓰는 · trezentos = 300",
    "tags": [],
    "emotion": "neutral",
    "num": 8,
-   "rd": "낑옌뚜쉬? 엔따웅 웅 꽈르뚜 빠르띨랴두: 트르젠뚜쉬."
+   "rd": "낑옌뚜쉬? 엔따웅 웅 꽈르뚜 빠르띨랴두: 트르젠뚜즈 에우루쉬."
   },
   {
    "speaker": "A",

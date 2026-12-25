@@ -1,6 +1,6 @@
 {
  "id": "tv_10",
- "written_by": "fable-1221",
+ "written_by": "f+gemini-1225",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -40,7 +40,7 @@
    "speaker": "A",
    "tl": "Tiago, essa guitarra é tua?",
    "ko": "티아구, 그 기타 네 거야?",
-   "note": "essa = 그 · é tua? = 네 거야?",
+   "note": "essa = 그 · é tua? = 네 거야? · 포르투갈에서는 통기타를 viola 라고도 한다",
    "tags": [],
    "emotion": "cheerful",
    "num": 1,
@@ -178,13 +178,13 @@
   },
   {
    "speaker": "A",
-   "tl": "Então toca. Desta vez sorrio a sério.",
+   "tl": "Então toca. Desta vez vou sorrir a sério.",
    "ko": "그럼 쳐 봐. 이번에는 진짜로 웃을게.",
-   "note": "toca = 쳐 봐 · desta vez = 이번에는 · sorrio = 나는 웃는다",
+   "note": "toca = 쳐 봐 · desta vez = 이번에는 · vou sorrir = 웃을 거야(vou + 원형) · a sério = 진짜로",
    "tags": [],
    "emotion": "cheerful",
    "num": 15,
-   "rd": "엔따웅 또까. 데쉬따 베쉬 쏘히우 아 쎄리우."
+   "rd": "엔따웅 또까. 데쉬따 베쉬 보우 쑤히르 아 쎄리우."
   }
  ]
 }

@@ -1,0 +1,121 @@
+당신은 포르투갈(리스본) 표준 유럽 포르투갈어(português europeu, pt-PT) 원어민 편집자입니다. 아래는 한국인 초급(A1~A2) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한 가지 기초(숫자·시간·요일·돈·큰 숫자)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다.
+
+읽는 법:
+- 「나」는 학습자 본인입니다. 괄호 안은 한국어 뜻입니다.
+- {남성형|여성형} 표기가 나오면 학습자 성별에 따라 둘 중 하나를 고르는 낱말입니다(예: {cansado|cansada}). 「나」의 성별은 정해져 있지 않으므로, 고친 문장에서 「나」의 성별에 따라 꼴이 달라지는 낱말이 생기면 같은 표기로 적어 주세요.
+- 1편의 전화번호 990 123 456은 실제 번호와 겹치지 않도록 일부러 포르투갈에 없는 앞자리로 지은 것이니 바꾸지 마세요.
+
+검수해 주세요:
+1. 각 줄이 실제 포르투갈 사람이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 편·줄 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요. 브라질 포르투갈어 표현(낱말·어순·대명사 위치·호칭·철자)이 섞여 있으면 반드시 지적하고 유럽 포르투갈어로 고쳐 주세요. 고친 문장에도 브라질식 표현을 쓰지 마세요.
+2. 포르투갈 현실과 안 맞는 것(가격·관행·호칭·말장난)이 있으면 지적해 주세요. 특히 아래를 하나씩 확인해 주세요. 이 목록은 문제가 없어도 「괜찮음」이라고 짧게 답해 주세요.
+   - 1편 10번 「Está a chamar…」: 전화 신호가 간다는 뜻으로 자연스러운지, 「Está a tocar」가 더 흔한지.
+   - 1편 3~9번: 휴대폰 번호를 세 자리씩 끊어 한 자리씩 부르는 것이 실제 습관과 맞는지.
+   - 1편 13~15번: 가벼운 플러팅으로 자연스럽게 들리는지.
+   - 2편 7번 「oito menos um quarto」, 9번 「oito menos dez」: 「um quarto para as oito」「dez para as oito」와 비교해 리스본에서 어느 쪽이 더 흔한지, 초급 본문에는 어느 쪽을 두는 것이 좋은지.
+   - 3편 11번 「À sexta comemos sempre gelado」: 「금요일마다」의 뜻으로 자연스러운지. 이 편에서 가르치는 na terça(이번 화요일)와 à sexta(금요일마다)의 구별이 맞는지.
+   - 3편 14번 「Eu bem disse!」: 「내가 그랬잖아!」의 말맛이 사는지.
+   - 4편 13번 「Com cartão, só a partir de cinco euros」: 말이 자연스러운지, MB Way가 널리 쓰이는 요즘도 동네 빵집에서 흔한 관행인지.
+   - 4편 가격: 커피 1 €, 파스텔 드 나타 1,30 €, 오렌지 주스 3,50 €가 요즘 리스본 동네 빵집 값으로 알맞은지.
+   - 4편 8번·14번 「quero」: 손님이 주문할 때 쓰기에 무례하지 않은지, 「queria」가 나은지.
+   - 5편 2번 「São dois mil euros por mês」, 4번 「O T1 são mil e duzentos」, 6번 「Um quarto são seiscentos euros」: 값을 말할 때 são을 쓰는 것이 자연스러운지.
+   - 5편 15번 「Fico com o sofá」: 「소파로 할게요」의 뜻으로 자연스러운지.
+   - 5편 집세와 관행: 한 달에 T2 2.000 €, T1 1.200 €, 방 하나 600 €, 같이 쓰는 방 300 €, 보증금(caução) 두 달 치가 요즘 리스본 현실과 맞는지.
+   - 5편 전체의 호칭: 친구 사이(1~3편)의 tu와, 4편 빵집 주인·5편 집주인과의 대화에서 쓴 말투의 격식이 상황에 맞는지.
+3. 초급 학습자에게 너무 어려운 낱말이나 문장이 있으면 쉬운 대안을 주세요. 단, 각 편의 「배울 것」에 적힌 표현은 남겨 주세요.
+4. 반전(끝줄)이 포르투갈 사람에게도 웃긴지 편마다 짧게 평가해 주세요. 약하면 더 나은 끝줄을 하나 제안해 주세요.
+
+2번의 확인 목록 말고는, 고칠 것이 없는 줄은 적지 마세요. 설명은 모두 한국어로 써 주세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(포르투갈어만, 화자 이름과 줄 번호 유지, 고치지 않은 줄도 빠짐없이).
+
+## 1편 숫자 외우기 · 내 휴대폰 어디 갔지?
+장면: 리스본의 공원 벤치. 이네스가 휴대폰이 없어졌다며 '나'에게 전화를 걸어 달라고 하고, 번호를 세 자리씩 불러 준다.
+배울 것: 숫자 0~9 와 휴대폰 번호를 세 자리씩 끊어 읽고 받아 적기
+1. Inês: Ai, não encontro o meu telemóvel! (어떡해, 내 휴대폰이 안 보여!)
+2. 나: Calma. Eu ligo-te. Qual é o teu número? (진정해. 내가 전화해 볼게. 네 번호가 뭐야?)
+3. Inês: Nove, nove, zero… (구, 구, 영…)
+4. 나: Nove, nove, zero. (구, 구, 영.)
+5. Inês: Um, dois, três… (일, 이, 삼…)
+6. 나: Um, dois, três. (일, 이, 삼.)
+7. Inês: Quatro, cinco, seis. (사, 오, 육.)
+8. 나: Quatro, cinco, sete? (사, 오, 칠?)
+9. Inês: Sete não! Seis. Quatro, cinco, seis. (칠 아니야! 육. 사, 오, 육.)
+10. 나: Pronto. Está a chamar… (됐다. 신호 가고 있어…)
+11. Inês: Ah, olha! Estava no bolso. (어, 이것 봐! 주머니에 있었네.)
+12. 나: No bolso?! A sério? (주머니에?! 진짜로?)
+13. Inês: A sério. E agora tens o meu número. (진짜로. 그리고 이제 너한테 내 번호가 있네.)
+14. 나: …E tu tens o meu. (…너한테도 내 번호가 있고.)
+15. Inês: Então liga-me amanhã. Às oito! (그럼 내일 전화해. 여덟 시에!)
+
+## 2편 시간 읽기 · 5분만 더
+장면: 아침, 셰어하우스. '나'가 룸메이트 두아르트를 깨우는데 두아르트는 계속 5분만 더 잔다고 한다.
+배울 것: São … horas, e um quarto, e meia, menos um quarto, às oito 로 시간 말하기
+1. 나: Duarte, acorda! São sete horas. (두아르트, 일어나! 일곱 시야.)
+2. Duarte: Sete? Só mais cinco minutos… (일곱 시? 5분만 더…)
+3. 나: Duarte! Já são sete e um quarto. (두아르트! 벌써 일곱 시 십오 분이야.)
+4. Duarte: Mais cinco minutos… (5분 더…)
+5. 나: São sete e meia! (일곱 시 반이야!)
+6. Duarte: Hmm… cinco minutos… (음… 5분…)
+7. 나: São oito menos um quarto! O autocarro é às oito! (여덟 시 십오 분 전이야! 버스는 여덟 시야!)
+8. Duarte: A que horas? (몇 시에?)
+9. 나: Às oito! E já são oito menos dez! (여덟 시에! 그리고 벌써 여덟 시 십 분 전이야!)
+10. Duarte: Então ainda tenho dez minutos. (그럼 아직 10분 남았네.)
+11. 나: Duarte!! São oito em ponto! Perdeste o autocarro! (두아르트!! 여덟 시 정각이야! 버스 놓쳤어!)
+12. Duarte: Que autocarro? Hoje é domingo. (무슨 버스? 오늘 일요일이야.)
+13. 나: Domingo…? (일요일…?)
+14. Duarte: Pois. Acorda-me ao meio-dia. Boa noite! (그래. 정오에 깨워 줘. 잘 자!)
+
+## 3편 요일 · 다이어트는 월요일부터
+장면: 월요일 오후, 동네 빵집. 이네스가 파스텔 드 나타를 또 집으면서 다이어트는 다른 요일에 시작한다고 계속 미룬다.
+배울 것: 월~일 요일 이름과 na terça(이번 화요일)·à sexta(금요일마다) 구별
+1. 나: Inês, outro pastel de nata? E a dieta? (이네스, 파스텔 드 나타 또 먹어? 다이어트는?)
+2. Inês: A dieta começa na segunda-feira. (다이어트는 월요일에 시작해.)
+3. 나: Hoje é segunda-feira. (오늘이 월요일이야.)
+4. Inês: Ah. Então começa na terça. (아. 그럼 화요일에 시작해.)
+5. 나: Na terça a Beatriz faz anos. Há bolo. (화요일은 베아트리스 생일이야. 케이크 있어.)
+6. Inês: Pois é… Então na quarta. (그러네… 그럼 수요일에.)
+7. 나: Na quarta jantas com a tua avó. (수요일엔 너 할머니랑 저녁 먹잖아.)
+8. Inês: Quinta! (목요일!)
+9. 나: Na quinta temos o jantar da turma. (목요일엔 우리 반 저녁 모임이 있어.)
+10. Inês: E sexta? (그럼 금요일은?)
+11. 나: À sexta comemos sempre gelado. (금요일마다 우리 늘 아이스크림 먹잖아.)
+12. Inês: E ao sábado e ao domingo ninguém faz dieta. (그리고 토요일이랑 일요일엔 아무도 다이어트 안 해.)
+13. 나: Então quando é que começa? (그럼 언제 시작하는데?)
+14. Inês: Na segunda-feira. Eu bem disse! (월요일에. 내가 그랬잖아!)
+
+## 4편 돈 세기 · 5센트가 모자라요
+장면: 리스본 동네 빵집 계산대. 동전 몇 개뿐인 '나'가 주인 페르난다에게 값을 하나씩 묻는다.
+배울 것: Quanto custa…? · Quanto é? 로 값을 묻고 euros e cêntimos 를 듣고 말하기
+1. 나: Boa tarde! Quanto custa um café? (안녕하세요! 커피 한 잔 얼마예요?)
+2. Fernanda: Um euro. (1유로요.)
+3. 나: E um pastel de nata? (파스텔 드 나타는요?)
+4. Fernanda: Um euro e trinta. (1유로 30센트요.)
+5. 나: E um sumo de laranja? (오렌지 주스는요?)
+6. Fernanda: Três euros e cinquenta. (3유로 50센트요.)
+7. 나: Três e cinquenta?! Que caro! (3유로 50이요?! 비싸네요!)
+8. 나: Então quero um café e um pastel de nata. Quanto é? (그럼 커피 한 잔이랑 파스텔 드 나타 하나 주세요. 얼마예요?)
+9. Fernanda: São dois euros e trinta. (2유로 30센트예요.)
+10. 나: Só tenho dois euros e vinte e cinco cêntimos. (2유로 25센트밖에 없어요.)
+11. Fernanda: Faltam cinco cêntimos. (5센트가 모자라요.)
+12. 나: Posso pagar com cartão? (카드로 내도 돼요?)
+13. Fernanda: Com cartão, só a partir de cinco euros. (카드는 5유로부터만 돼요.)
+14. 나: Então… quero também o sumo. (그럼… 주스도 주세요.)
+15. Fernanda: Muito bem! São cinco euros e oitenta. (좋아요! 5유로 80센트예요.)
+16. 나: E eu só queria um café… (난 그냥 커피 한 잔 마시려던 건데…)
+
+## 5편 큰 숫자 · 100유로짜리 방
+장면: 리스본에서 집을 구하는 '나'. 집주인 마르타가 부르는 집세가 반씩 내려가고, 마지막에 100유로짜리가 나온다.
+배울 것: cem·cento e…·duzentos~novecentos·mil·dois mil 로 집세 말하기
+1. 나: Boa tarde. Procuro casa em Lisboa. (안녕하세요. 리스본에서 집을 구하고 있어요.)
+2. Marta: Tenho um T2. São dois mil euros por mês. (T2 가 하나 있어요. 한 달에 2,000유로예요.)
+3. 나: Dois mil?! E um T1? (2,000이요?! T1 은요?)
+4. Marta: O T1 são mil e duzentos. (T1 은 1,200이에요.)
+5. 나: Mil e duzentos… E só um quarto? (1,200… 방 하나만은요?)
+6. Marta: Um quarto são seiscentos euros. (방 하나는 600유로예요.)
+7. 나: Seiscentos! Eu só tenho quinhentos. (600! 저는 500밖에 없어요.)
+8. Marta: Quinhentos? Então um quarto partilhado: trezentos. (500이요? 그럼 같이 쓰는 방이요. 300.)
+9. 나: E a caução? (보증금은요?)
+10. Marta: São dois meses: seiscentos euros. (두 달 치예요. 600유로.)
+11. 나: Novecentos no total! E por cem euros, o que é que há? (다 해서 900이잖아요! 그럼 100유로로는 뭐가 있어요?)
+12. Marta: Por cem euros? Há o sofá da sala. (100유로요? 거실 소파가 있어요.)
+13. 나: O sofá?! (소파요?!)
+14. Marta: Com almofada, são cento e vinte. (베개 포함하면 120이에요.)
+15. 나: Fico com o sofá. Sem almofada. (소파로 할게요. 베개는 빼고요.)

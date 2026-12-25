@@ -1,6 +1,6 @@
 {
  "id": "tv_04",
- "written_by": "fable-1221",
+ "written_by": "f+gemini-1225",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -108,13 +108,13 @@
   },
   {
    "speaker": "A",
-   "tl": "Então quero um café e um pastel de nata. Quanto é?",
+   "tl": "Então queria um café e um pastel de nata. Quanto é?",
    "ko": "그럼 커피 한 잔이랑 파스텔 드 나타 하나 주세요. 얼마예요?",
-   "note": "quero = 주세요(원해요) · Quanto é? = (다 해서) 얼마예요?",
+   "note": "queria = ~ 주세요(공손한 주문, querer) · Quanto é? = (다 해서) 얼마예요?",
    "tags": [],
    "emotion": "neutral",
    "num": 8,
-   "rd": "엔따웅 께루 웅 까페 이 웅 빠쉬뗄 드 나따. 꽌뚜 에?"
+   "rd": "엔따웅 께리아 웅 까페 이 웅 빠쉬뗄 드 나따. 꽌뚜 에?"
   },
   {
    "speaker": "B",
@@ -168,13 +168,13 @@
   },
   {
    "speaker": "A",
-   "tl": "Então… quero também o sumo.",
+   "tl": "Então… queria também o sumo.",
    "ko": "그럼… 주스도 주세요.",
-   "note": "também = ~도",
+   "note": "queria = ~ 주세요 · também = ~도",
    "tags": [],
    "emotion": "flustered",
    "num": 14,
-   "rd": "엔따웅… 께루 땀벵 우 쑤무."
+   "rd": "엔따웅… 께리아 땀벵 우 쑤무."
   },
   {
    "speaker": "B",
@@ -190,7 +190,7 @@
    "speaker": "A",
    "tl": "E eu só queria um café…",
    "ko": "난 그냥 커피 한 잔 마시려던 건데…",
-   "note": "só queria = 그냥 ~하고 싶었을 뿐",
+   "note": "só queria = 그냥 ~하고 싶었을 뿐 — 여기서 queria 는 주문이 아니라 '원했다'는 뜻",
    "tags": [],
    "emotion": "sad",
    "num": 16,

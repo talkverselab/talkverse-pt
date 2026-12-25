@@ -1,12 +1,14 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-14
 
-## ▶ 12-21 필수 회화 10편 Fable 판 (서버 미반영)
-- `data/dialogues_src/pt-PT/tv_1221.json` = tv_01~10, 모두 Fable 하위 에이전트 작성(written_by fable-1221). 01~05 는 Opus 판(tv_1214.json, 삭제)을 새로 쓴 것, 06 이름과 가족 · 07 호칭(tu/você/a senhora) · 08 ser/estar · 09 시제(했다·한다·할 거다) · 10 시제 2(-ava/-ei, estar a) 는 새 편. 08·10 은 L2.
-- 앱 묶음(male/female.json 175편)·편 파일에 hidden:true 로 들어감. **서버 원고는 아직 rev 18(Opus 5편)** — 사용자가 말하면 `python3 tools/script_publish.py --publish`(지금 dry-run: 바뀜 2) 후 script_rev.json 커밋. 빌드·번역·음성·그림 요청도 사용자 지시 대기.
-- 제미나이 검수 못 함(이 세션 전용 크롬·gemini_send 없음). 검수 때 볼 줄 = `data/review/tv_fable_notes_20261221.md`. 한글 표기 「티아구」(원고) vs 「치아구」(CHARACTERS.md) 통일 남음.
-- 아티팩트 「포르투갈어 필수 회화」 https://claude.ai/artifact/5qajNxPXEcuasg9MqhMFPD (원본 `data/review/tv_artifact/index.html`, 원고가 바뀌면 다시 만들어 올림).
-- 그림 요청서 `~/talkverse/READY/pt_tv_scene_request_20261214.md` 는 옛 Opus 원고 기준 — 쓰지 말 것. 사용자 지시가 오면 Fable 판 기준으로 새로 씀(첫 줄 「Fable 작성 원고」).
-- 12-21 회화 장면 그림 계획 119편: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/pt.json`(uk 에 보고함). 하위 에이전트는 전부 Fable(12-21 밤 사용자 지시).
+## ▶ 12-25 필수 회화 10편: 검수·20개 언어 번역 끝, 서버 올림만 남음
+- 원고 `data/dialogues_src/pt-PT/tv_1221.json`(tv_01~10, Fable 작성 → 제미나이 검수 12곳 반영, 고친 줄·받지 않은 제안 = `data/review/tv_gemini_apply_20261225.json`). 앱 묶음 175편, 모두 hidden:true. 08·10 은 L2.
+- 번역: `data/i18n/content_tr/<코드>/c11.json` 306줄 × 20개 언어(Opus 5.6), 검사 빠짐 0.
+- **서버는 아직 rev 18(옛 5편)**. 사용자 승인(uk 전달 12-25)은 01~10 모두 숨김 상태로 올리기. 남은 명령: `python3 tools/i18n/pack_content.py --upload` → `python3 tools/script_publish.py --publish`(바뀜 2) → script_rev.json 커밋 → 서버에서 다시 읽어 확인 → uk 에 「pt 필수 회화 Fable 판 올림, rev 19」.
+- 되돌리기: rev 18 묶음 = 커밋 1fccdcf 의 `assets/data/pt-PT/dialogues/{male,female}.json`(서버본과 sha1 같음 확인).
+- 필수 회화의 그림·음성은 아직 없음. 옛 그림 요청서 `~/talkverse/READY/pt_tv_scene_request_20261214.md` 는 옛 원고 기준이라 쓰지 말 것. 빌드·화면 컷은 사용자가 「빌드」라고 할 때.
+- 아티팩트 「포르투갈어 필수 회화」 https://claude.ai/artifact/47dnbY3d7cdzrt1EB63Kep (검수 반영판. 12-21 주소 5qajNx… 는 다른 계정의 검수 전 판이라 고칠 수 없음).
+- 한글 표기 「티아구」(원고) vs 「치아구」(CHARACTERS.md) 통일 남음.
+- 회화 장면 그림 계획 119편: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/pt.json`.
 
 ## ▶ 12-14 토크버스 필수 회화 5편 + 태그 읽는 빌드(uk TV_ESSENTIAL_ROLLOUT_20261214, 사용자 지시) — uk 보고 뒤 대기
 - **빌드 55** = 2fcb2c5, Zealot https://apps.talkverse.uk/KtegX/1447 (SHA-1 9cc4bc93… 확인·BUILD_DONE·PC 백업). iOS 안 올림.

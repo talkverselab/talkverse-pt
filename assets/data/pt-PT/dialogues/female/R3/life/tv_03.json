@@ -1,6 +1,6 @@
 {
  "id": "tv_03",
- "written_by": "fable-1221",
+ "written_by": "f+gemini-1225",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -38,13 +38,13 @@
  "turns": [
   {
    "speaker": "A",
-   "tl": "Inês, outro pastel de nata? E a dieta?",
-   "ko": "이네스, 파스텔 드 나타 또 먹어? 다이어트는?",
-   "note": "outro = 또 하나 · pastel de nata = 에그타르트",
+   "tl": "Inês, outro pastel de nata? Então e a dieta?",
+   "ko": "이네스, 파스텔 드 나타 또 먹어? 그럼 다이어트는?",
+   "note": "outro = 또 하나 · pastel de nata = 에그타르트 · Então e…? = 그럼 ~는?(포르투갈 구어)",
    "tags": [],
    "emotion": "teasing",
    "num": 1,
-   "rd": "이네쉬, 오우트루 빠쉬뗄 드 나따? 이 아 디에따?"
+   "rd": "이네쉬, 오우트루 빠쉬뗄 드 나따? 엔따웅 이 아 디에따?"
   },
   {
    "speaker": "B",

@@ -1,6 +1,6 @@
 {
  "id": "tv_06",
- "written_by": "fable-1221",
+ "written_by": "f+gemini-1225",
  "region": "R3",
  "island": "life",
  "kind": "new",
@@ -140,7 +140,7 @@
    "speaker": "A",
    "tl": "E a tua avó?",
    "ko": "너희 할머니는?",
-   "note": "avó = 할머니(입을 크게 '아') — avô 와 소리만 다르다",
+   "note": "avó = 할머니(입을 크게 벌린 '오') — avô(입을 좁힌 '오')와 소리만 다르다",
    "tags": [],
    "emotion": "neutral",
    "num": 11,
@@ -168,23 +168,23 @@
   },
   {
    "speaker": "B",
-   "tl": "A mim? …Nini.",
-   "ko": "나? …니니.",
-   "note": "a mim = 나를",
+   "tl": "A mim? …Nês.",
+   "ko": "나? …네스.",
+   "note": "a mim = 나를 · Nês = Inês 의 애칭",
    "tags": [],
    "emotion": "shy",
    "num": 14,
-   "rd": "아 밍? …니니."
+   "rd": "아 밍? …네쉬."
   },
   {
    "speaker": "A",
-   "tl": "Quatro nomes para dizer «Nini»?!",
-   "ko": "이름 네 개 지어 놓고 '니니'라고 부른다고?!",
+   "tl": "Quatro nomes para dizer «Nês»?!",
+   "ko": "이름 네 개 지어 놓고 '네스'라고 부른다고?!",
    "note": "para dizer = ~라고 말하려고",
    "tags": [],
    "emotion": "tsukkomi",
    "num": 15,
-   "rd": "꽈트루 노므쉬 빠라 디제르 «니니»?!"
+   "rd": "꽈트루 노므쉬 빠라 디제르 «네쉬»?!"
   }
  ]
 }
