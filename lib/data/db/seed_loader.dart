@@ -18,12 +18,16 @@ class SeedLoader {
   static const _kDbVersion = 'db_version';
   Future<void> seedIfNeeded() async {
     final prefs = await Prefs.getInstance();
+    await _moveSpeakKeys(prefs); // 턴을 다시 넣기 전에(옛 턴 id 를 알 때) 옮긴다
     final bundled = await bundledVersion();
     if (prefs.getInt(_kDbVersion) == bundled) return;
-    await db.delete(db.words).go();
-    await _seedWords();
-    await _seedVerbs();
-    await _seedTurns();
+    // 한 트랜잭션 — 채우는 도중에 앱이 꺼지면 통째로 되돌아가 학습 기록이 남는다(다음에 켤 때 다시 채운다).
+    await db.transaction(() async {
+      await db.delete(db.words).go();
+      await _seedWords();
+      await _seedVerbs();
+      await _seedTurns();
+    });
     await prefs.setInt(_kDbVersion, bundled);
   }
 
@@ -163,6 +167,29 @@ class SeedLoader {
       ));
     }
     await db.batch((b) => b.insertAll(db.userProgress, rows));
+  }
+
+  /// 말하기 연습에서 통과한 단계의 저장 이름 — 턴 id 는 자료를 다시 채우면 바뀌므로 (레벨·편·턴 번호)로 적는다.
+  static String speakKey(TurnRow t) => 'speak_best_${_turnKey(t)}';
+
+  /// 2026-12-26 전에 턴 id 로 적힌 말하기 기록(`speak_best_<숫자>`)을 새 이름으로 옮긴다. 회화 원고 쪽 기록(`speak_best_<편 id>_<번호>`)은 그대로 둔다.
+  Future<void> _moveSpeakKeys(Prefs prefs) async {
+    const prefix = 'speak_best_';
+    final old = {
+      for (final k in prefs.getKeys())
+        if (k.startsWith(prefix)) k: ?int.tryParse(k.substring(prefix.length)),
+    };
+    if (old.isEmpty) return;
+    final byId = {for (final t in await db.select(db.turns).get()) t.id: t};
+    if (byId.isEmpty) return;
+    for (final MapEntry(key: k, value: id) in old.entries) {
+      final t = byId[id];
+      if (t != null) {
+        final v = prefs.getInt(k) ?? 0, nk = speakKey(t);
+        if (v > (prefs.getInt(nk) ?? 0)) await prefs.setInt(nk, v);
+      }
+      await prefs.remove(k); // 이미 없어진 턴의 기록은 붙일 곳이 없다
+    }
   }
 
   Future<int> turnCount() => db.turns.count().getSingle();
