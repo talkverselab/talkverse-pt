@@ -326,7 +326,7 @@ class _EpisodeBubble extends StatelessWidget {
                           borderRadius: BorderRadius.circular(4),
                         ),
                         child: Text(
-                          '✎ ${turn.note}',
+                          '✎ ${tr(turn.note!)}',
                           style: const TextStyle(fontSize: 11, color: AppColors.tinta),
                         ),
                       ),

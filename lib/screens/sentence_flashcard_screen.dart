@@ -258,7 +258,7 @@ class _SentenceFlashcardScreenState extends State<SentenceFlashcardScreen> {
                         const SizedBox(height: 18),
                         const BandDivider(height: 4),
                         const SizedBox(height: 10),
-                        Text('✎ ${t.note}',
+                        Text('✎ ${tr(t.note!)}',
                             style: const TextStyle(
                                 fontSize: 13, color: AppColors.tintaLight)),
                       ],

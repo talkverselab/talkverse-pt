@@ -144,6 +144,33 @@ void main() {
     expect(miss, isEmpty);
   });
 
+  test('회화 메모는 옮긴 뒤 그림 글자를 붙인다 — 모든 화면 언어에 번역이 있다', () async {
+    final notes = <String>{};
+    void take(Object? x) {
+      if (x is Map) {
+        if (x['note'] is String && han.hasMatch(x['note'] as String)) notes.add(x['note'] as String);
+        x.values.forEach(take);
+      } else if (x is List) {
+        x.forEach(take);
+      }
+    }
+
+    for (final p in ['dialogues/L1', 'pt-PT/dialogues/male', 'pt-PT/dialogues/female']) {
+      take(json.decode(File('assets/data/$p.json').readAsStringSync()));
+    }
+    expect(notes.length, greaterThan(500));
+    for (final c in langs) {
+      await use(c);
+      expect([for (final k in notes) if (tr(k) == k) k], isEmpty, reason: c);
+    }
+    final joined = RegExp(r"'[^'\n]*\$\{\w+\.note!?\}");
+    expect([
+      for (final d in ['lib/screens', 'lib/widgets'])
+        for (final f in Directory(d).listSync().whereType<File>())
+          if (joined.hasMatch(f.readAsStringSync())) f.path,
+    ], isEmpty);
+  });
+
   test('뜻이 일부라도 겹치면 퀴즈 보기에 함께 내지 않는다', () async {
     UiLang.code = 'ko';
     expect(sameMeaning('찾다 · 만나다', '찾다'), isTrue);
