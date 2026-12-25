@@ -19,7 +19,7 @@
 "grammar/lesson8.json": "0412754b86fd",
 "grammar/lesson9.json": "dae5550f2f5e",
 "grammar/lessons.json": "c9fa68bf54d3",
-"grammar/sense_course.json": "3ebcd2da7970",
+"grammar/sense_course.json": "bc3a129b663e",
 "i18n/de.json": "949f9c07f856",
 "i18n/en.json": "3930591b8f8f",
 "i18n/es.json": "35494d9d0c32",
@@ -45,5 +45,5 @@
 "sentences/l0_sentences_pt.json": "d7a55c23d07c",
 "wordsets/travel_pt.json": "f6132ab180f1"
 },
-"rev": 19
+"rev": 20
 }
