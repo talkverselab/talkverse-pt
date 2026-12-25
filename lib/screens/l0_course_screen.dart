@@ -4,10 +4,12 @@ import 'dart:convert';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
 import '../services/dialogue_audio.dart';
@@ -96,7 +98,12 @@ class L0Data {
   static Future<String> Function(String rel) read = (r) => ScriptSync.instance.load(r);
   static Future<L0Course>? _f;
   static void clear() => _f = null;
-  static Future<L0Course> load() => _f ??= read(rel).then(parse);
+  static int _rev = 0; // 읽어 둔 원고의 번호 — 서버 원고가 새로 들어오면 다시 읽는다
+  static Future<L0Course> load() {
+    if (_rev != ScriptSync.instance.rev) clear();
+    _rev = ScriptSync.instance.rev;
+    return _f ??= read(rel).then(parse);
+  }
 
   static L0Item _item(Map<String, dynamic> x) => L0Item(x['id'] as String, x['tl'] as String, x['rd'] as String? ?? '', x['ko'] as String? ?? '');
 
@@ -260,7 +267,10 @@ class L0CourseScreen extends StatefulWidget {
   State<L0CourseScreen> createState() => _L0CourseScreenState();
 }
 
-class _L0CourseScreenState extends State<L0CourseScreen> {
+class _L0CourseScreenState extends State<L0CourseScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   L0Course? _c;
   Set<String> _known = {}, _seen = {}, _done = {}, _rev = {};
 
@@ -440,7 +450,7 @@ class L0PlaceMap extends StatelessWidget {
             return Stack(children: [
               // 그림 지도 = 서버 art/map/pt/l0_town.jpg(모든 나라 같은 배치, 12-13 uk L0_MAP_GUIDE). 못 읽으면 코드로 그린 동네
               Positioned.fill(
-                child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
+                child: Image.asset(assetPath('assets/images/map/l0_town.jpg'), fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
               ),
               for (final p in places)
                 Positioned(

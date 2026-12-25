@@ -3,6 +3,7 @@ import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../data/access.dart';
 import '../services/dialogue_service.dart';
@@ -46,7 +47,10 @@ class DialogueLevelScreen extends StatefulWidget {
   State<DialogueLevelScreen> createState() => _DialogueLevelScreenState();
 }
 
-class _DialogueLevelScreenState extends State<DialogueLevelScreen> {
+class _DialogueLevelScreenState extends State<DialogueLevelScreen> with ScriptReload {
+  @override
+  void onScript() => setState(() {});
+
   @override
   void initState() {
     super.initState();

@@ -23,6 +23,9 @@ class ScriptSync {
   ScriptSync._();
   static ScriptSync instance = ScriptSync._();
 
+  /// 앱을 연 뒤 서버 원고가 들어와 번역 묶음까지 다시 읽으면 올라간다 — 열려 있는 목록이 듣는다(`core/script_reload.dart`).
+  static final ValueNotifier<int> arrived = ValueNotifier<int>(0);
+
   /// 시험용 — 폴더·요청·기준표를 바꿔 끼운다.
   @visibleForTesting
   ScriptSync.forTest({required Directory dir, required Future<String?> Function(String url) fetch, required Map<String, dynamic> baseline})

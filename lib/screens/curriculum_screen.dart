@@ -5,6 +5,7 @@ import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/curriculum_service.dart';
 import '../services/dialogue_audio.dart';
@@ -21,7 +22,10 @@ class CurriculumScreen extends StatefulWidget {
   State<CurriculumScreen> createState() => _CurriculumScreenState();
 }
 
-class _CurriculumScreenState extends State<CurriculumScreen> {
+class _CurriculumScreenState extends State<CurriculumScreen> with ScriptReload {
+  @override
+  void onScript() => setState(() {});
+
   final _svc = CurriculumService.instance;
   bool _loading = true;
   bool _picking = false; // 다이얼로그 고르는 중

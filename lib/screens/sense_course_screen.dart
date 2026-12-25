@@ -11,6 +11,7 @@ import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/script_sync.dart';
@@ -28,18 +29,19 @@ const _kRel = 'grammar/sense_course.json';
 class SenseCourse {
   static Map<String, dynamic>? _cache;
 
-  /// 서버 원고가 새로 들어오면 읽어 둔 것을 버린다 — 새로 올라온 회차가 앱을 다시 켜지 않아도 보이게(vi 23b0008).
-  static void clear() => _cache = null;
+  /// 읽어 둔 원고의 번호 — 서버 원고가 새로 들어오면 다시 읽는다. 새로 올라온 회차가 앱을 다시 켜지 않아도 보이게(vi 23b0008).
+  static int _rev = 0;
 
   static Future<Map<String, dynamic>> load() async {
-    final c = _cache;
-    if (c != null) return c;
+    final c = _cache, rev = ScriptSync.instance.rev;
+    if (c != null && _rev == rev) return c;
     String raw;
     try {
       raw = await ScriptSync.instance.load(_kRel);
     } catch (_) {
       raw = utf8.decode((await rootBundle.load(assetPath('assets/data/$_kRel'))).buffer.asUint8List());
     }
+    _rev = rev;
     return _cache = _onlyFilled(json.decode(raw) as Map<String, dynamic>);
   }
 
@@ -89,7 +91,10 @@ class SenseCourseScreen extends StatefulWidget {
   State<SenseCourseScreen> createState() => _SenseCourseScreenState();
 }
 
-class _SenseCourseScreenState extends State<SenseCourseScreen> {
+class _SenseCourseScreenState extends State<SenseCourseScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   Map<String, dynamic>? _data;
   Set<String> _done = {};
 

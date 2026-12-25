@@ -8,6 +8,7 @@ import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/level_label.dart';
 import '../core/platform.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../core/word_filter.dart';
 import '../services/art_service.dart';
@@ -151,7 +152,10 @@ Future<List<CliffWord>> loadCliffWords() async {
   ];
 }
 
-class _WordFreqScreenState extends State<WordFreqScreen> {
+class _WordFreqScreenState extends State<WordFreqScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<CliffWord> _words = [];
   List<CliffWord> _conv = [];
   bool _loading = true;

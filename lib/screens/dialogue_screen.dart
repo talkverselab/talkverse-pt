@@ -5,6 +5,7 @@ import '../core/l10n.dart';
 import '../services/usage.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/dialogue_audio.dart';
 import '../services/dialogue_service.dart';
@@ -28,7 +29,10 @@ class DialogueHomeScreen extends StatefulWidget {
   State<DialogueHomeScreen> createState() => _DialogueHomeScreenState();
 }
 
-class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
+class _DialogueHomeScreenState extends State<DialogueHomeScreen> with ScriptReload {
+  @override
+  void onScript() => setState(() {});
+
   bool _loading = true;
 
   @override

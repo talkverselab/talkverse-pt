@@ -7,6 +7,7 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
+import '../core/script_reload.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
 import '../services/ko_reading.dart';
@@ -68,7 +69,12 @@ class TravelData {
   static const rel = 'wordsets/travel_pt.json';
   static Future<String> Function(String rel) read = (r) => ScriptSync.instance.load(r);
   static Future<List<TravelUnit>>? _f;
-  static Future<List<TravelUnit>> load() => _f ??= read(rel).then(parse);
+  static int _rev = 0; // 읽어 둔 원고의 번호 — 서버 원고가 새로 들어오면 다시 읽는다
+  static Future<List<TravelUnit>> load() {
+    if (_rev != ScriptSync.instance.rev) _f = null;
+    _rev = ScriptSync.instance.rev;
+    return _f ??= read(rel).then(parse);
+  }
 
   static List<TravelUnit> parse(String raw) => [
         for (final u in ((jsonDecode(raw) as Map<String, dynamic>)['units'] as List).cast<Map<String, dynamic>>())
@@ -96,7 +102,10 @@ class TravelWordsScreen extends StatefulWidget {
   State<TravelWordsScreen> createState() => _TravelWordsScreenState();
 }
 
-class _TravelWordsScreenState extends State<TravelWordsScreen> {
+class _TravelWordsScreenState extends State<TravelWordsScreen> with ScriptReload {
+  @override
+  void onScript() => _load();
+
   List<TravelUnit>? _units;
   Set<String> _known = {};
 

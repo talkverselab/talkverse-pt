@@ -19,7 +19,6 @@ import 'services/content_sync.dart';
 import 'services/ko_reading.dart';
 import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
-import 'screens/sense_course_screen.dart' show SenseCourse;
 import 'services/usage.dart';
 
 export 'core/embed_env.dart' show embedded;
@@ -89,8 +88,8 @@ Future<bool> _startupWork() async {
   Future<void> script() async {
     final sync = ScriptSync.instance.refresh().then((changed) async {
       if (!changed) return;
-      SenseCourse.clear(); // 서버 원고가 늦게 들어와도 언어감각 새 회차를 다시 읽게(vi 23b0008)
       await UiLang.reload(); // 새 원고의 번역도 이번 실행부터
+      ScriptSync.arrived.value++; // 열려 있는 목록도 새 원고로(uk 12-25 ⑤)
     }).catchError((Object e) => debugPrint('script sync failed: $e'));
     await sync.timeout(ScriptSync.startupWait, onTimeout: () {});
   }

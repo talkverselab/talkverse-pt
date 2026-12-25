@@ -8,6 +8,7 @@ import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import 'word_freq_screen.dart' show kCliffEnds, kWordCap, loadCliffWords;
 import '../core/word_filter.dart';
@@ -35,16 +36,18 @@ List<(String, String, int)> get kQuizStages => [
     ];
 
 List<QWord>? _cache;
+int _cacheRev = 0; // 읽어 둔 원고의 번호 — 서버 원고가 새로 들어오면 다시 읽는다
 
 Future<List<QWord>> loadQuizWords() async {
-  final c = _cache;
-  if (c != null) return c;
+  final c = _cache, rev = ScriptSync.instance.rev;
+  if (c != null && _cacheRev == rev) return c;
   final out = <QWord>[];
   for (final w in await loadCliffWords()) {
     final ko = w.ko.trim(), tl = w.word.trim();
     if (w.excluded != null || ko.isEmpty || tl.isEmpty || isOffensiveWord(tl, ko)) continue; // 제외 낱말·12+ 비속어는 묻지 않는다
     out.add(QWord(w.rank, tl, ko, rd: w.rd));
   }
+  _cacheRev = rev;
   return _cache = out;
 }
 
