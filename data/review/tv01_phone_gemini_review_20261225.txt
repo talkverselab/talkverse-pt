@@ -1,0 +1,8 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+7 | Seis… Ai, o elétrico! | Seis… Ai, o elétrico! | 육… 아, 전차! | 리스본 20대 친구 사이에서 자연스럽고 브라질식 표현이 아님.
+8 | Sete? | Sete? | 칠? | 시끄러운 상황에서 앞자리/발음을 잘못 듣고 되묻는 반응으로 자연스러움.
+9 | Sete não! Seis. Dá cá, eu escrevo o resto. | Não, seis! Dá cá, eu marco o resto. | 아니, 육! 이리 줘, 나머지는 내가 누를게. | 「Dá cá」는 리스본 구어에서 아주 자연스럽지만, 번호를 누를 때는 「escrevo」보다 「marco」가 정확하고 「Não, seis!」가 구어 순서에 더 맞음.
+10 | Pronto. Está a chamar… | Pronto. Está a tocar… | 됐다. 신호 가고 있어… | 리스본 구어에서 전화가 울리는 신호는 「está a chamar」보다 「está a tocar」가 훨씬 자연스러움.
+13 | E agora tens o meu número. | E agora já tens o meu número. | 그리고 이제 내 번호 알았네. | 「tens o meu número」는 직역투라 문맥상 「já tens」를 쓰거나 「ficaste com o meu número」처럼 자연스럽게 다듬는 편이 좋음.
+14 | …E tu tens o meu. | …E tu já tens o meu. | …너도 내 번호 알았네. | 13번과 호응을 맞추고 구어 자연스러움을 살리기 위해 「já」를 넣음.
