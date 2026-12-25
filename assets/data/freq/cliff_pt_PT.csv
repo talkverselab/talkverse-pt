@@ -37,7 +37,7 @@ rank,word,cum_pct,region,ko
 36,aqui,49.96,R1,여기
 37,tu,50.29,R1,너
 38,sim,50.63,R1,네
-39,haver,50.96,R1,있다
+39,haver,50.96,R1,(무엇이) 있다
 40,todo,51.28,R1,모든
 41,lá,51.59,R1,저기
 42,bom,51.89,R1,좋은
@@ -59,10 +59,10 @@ rank,word,cum_pct,region,ko
 58,dia,55.74,R2,날
 59,ou,55.95,R2,또는
 60,ela,56.16,R2,그녀
-61,falar,56.35,R2,말하다
+61,falar,56.35,R2,이야기하다 · 말하다
 62,estás,56.54,R2,(너) ~있다 · estar
 63,ficar,56.73,R2,머물다
-64,casa,56.92,R2,집
+64,casa,56.92,R2,집 (사는 곳)
 65,onde,57.10,R2,어디
 66,também,57.29,R2,또한
 67,você,57.47,R2,당신
@@ -81,7 +81,7 @@ rank,word,cum_pct,region,ko
 80,nosso,59.66,R2,우리의
 81,pai,59.82,R2,아버지
 82,vida,59.97,R2,삶
-83,tempo,60.11,R2,시간
+83,tempo,60.11,R2,시간 · 날씨
 84,tua,60.25,R3,너의
 85,passar,60.39,R3,지나가다
 86,ano,60.52,R3,해
@@ -119,15 +119,15 @@ rank,word,cum_pct,region,ko
 118,senhora,64.09,R3,부인
 119,amigo,64.18,R3,친구
 120,mal,64.26,R3,나쁘게
-121,tem,64.35,R3,가지다
-122,preciso,64.43,R3,필요하다
+121,tem,64.35,R3,(그가) 가지고 있다 · ter
+122,preciso,64.43,R3,(나) 필요하다 · precisar
 123,pouco,64.52,R3,조금
-124,hora,64.60,R3,시간
+124,hora,64.60,R3,시각 · 한 시간
 125,voltar,64.68,R3,돌아가다
 126,olha,64.77,R3,봐 · 있잖아
-127,obrigado,64.85,R3,고맙습니다
+127,obrigado,64.85,R3,고맙습니다 (여자가 말할 때는 obrigada)
 128,verdade,64.92,R3,진실
-129,primeiro,65.00,R3,첫째
+129,primeiro,65.00,R3,첫째 (남성형)
 130,gente,65.08,R3,사람들
 131,vou,65.16,R3,간다
 132,levar,65.23,R3,가져가다
@@ -136,7 +136,7 @@ rank,word,cum_pct,region,ko
 135,morrer,65.46,R3,죽다
 136,acabar,65.53,R3,끝내다
 137,ouvir,65.61,R3,듣다
-138,dele,65.68,R3,그의
+138,dele,65.68,R3,그의 (그 남자의)
 139,embora,65.75,R3,비록
 140,claro,65.82,R3,분명한
 141,esperar,65.89,R3,기다리다
@@ -145,7 +145,7 @@ rank,word,cum_pct,region,ko
 144,ó,66.09,R3,"이봐, 오"
 145,mundo,66.16,R3,세계
 146,acontecer,66.23,R3,일어나다
-147,conhecer,66.29,R3,알다
+147,conhecer,66.29,R3,(사람·장소를) 알다
 148,filha,66.36,R3,딸
 149,matar,66.43,R3,죽이다
 150,contar,66.49,R3,세다
@@ -185,7 +185,7 @@ rank,word,cum_pct,region,ko
 184,terra,68.46,R3,땅
 185,menos,68.51,R3,덜
 186,medo,68.56,R3,두려움
-187,pedir,68.61,R3,요청하다
+187,pedir,68.61,R3,부탁하다 · 요청하다
 188,ah,68.66,R3,아
 189,lado,68.71,R3,옆
 190,trabalho,68.76,R3,일
@@ -246,7 +246,7 @@ rank,word,cum_pct,region,ko
 246,cantar,71.23,R4,노래하다
 247,cada,71.27,R4,각각
 248,momento,71.31,R4,순간
-249,pagar,71.35,R4,지불하다
+249,pagar,71.35,R4,돈을 내다 · 지불하다
 250,porta,71.38,R4,문
 251,caso,71.42,R4,경우
 252,parte,71.46,R4,부분
@@ -263,7 +263,7 @@ rank,word,cum_pct,region,ko
 263,ouve,71.87,R4,들어 봐 · ouvir
 264,último,71.90,R4,마지막
 265,carlos,71.94,R4,(이름) 카를루스
-266,acha,71.97,R4,생각하다
+266,acha,71.97,R4,(그가) 생각한다 · achar
 267,único,72.01,R4,유일한
 268,adeus,72.04,R4,"안녕, 작별"
 269,apenas,72.08,R4,단지
@@ -288,13 +288,13 @@ rank,word,cum_pct,region,ko
 288,rapaz,72.73,R4,소년
 289,pode,72.76,R4,할 수 있다
 290,pena,72.80,R4,안타까움
-291,quer,72.83,R4,원하다
+291,quer,72.83,R4,(그가) 원한다 · querer
 292,ora,72.86,R4,자
 293,junto,72.89,R4,함께
 294,quarto,72.93,R4,방
 295,tirar,72.96,R4,꺼내다
 296,próprio,72.99,R4,자신의
-297,tomar,73.02,R4,마시다
+297,tomar,73.02,R4,(약·음료를) 먹다 · 취하다
 298,esquecer,73.05,R4,잊다
 299,rei,73.09,R4,왕
 300,pedro,73.12,R4,(이름) 페드루
@@ -324,9 +324,9 @@ rank,word,cum_pct,region,ko
 325,importante,73.87,R4,중요한
 326,tia,73.90,R4,이모
 327,ok,73.93,R4,오케이
-328,sinto,73.96,R4,느끼다
+328,sinto,73.96,R4,(나) 느낀다 · sentir
 329,perceber,73.99,R4,알아채다
-330,vem,74.02,R4,오다
+330,vem,74.02,R4,(그가) 온다 · vir
 331,longe,74.04,R4,멀리
 332,semana,74.07,R4,주
 333,obrigada,74.10,R4,고마워요(여성)
@@ -336,7 +336,7 @@ rank,word,cum_pct,region,ko
 337,ontem,74.21,R4,어제
 338,frente,74.24,R4,앞
 339,ler,74.27,R4,읽다
-340,rapariga,74.29,R4,"소녀, 아가씨"
+340,rapariga,74.29,R4,"소녀, 아가씨 (브라질에서는 욕으로 들릴 수 있음)"
 341,cair,74.32,R4,떨어지다
 342,apanhar,74.35,R4,"잡다, 타다"
 343,ganhar,74.38,R4,이기다
@@ -366,11 +366,11 @@ rank,word,cum_pct,region,ko
 367,fico,75.00,R4,머문다
 368,mar,75.03,R4,바다
 369,seguir,75.05,R4,따르다
-370,prazer,75.08,R4,기쁨
+370,prazer,75.08,R4,기쁨 · 즐거움
 371,fugir,75.10,R4,도망치다
 373,possível,75.15,R4,가능한
 374,tornar,75.17,R4,되다
-375,era,75.20,R4,~였다
+375,era,75.20,R4,(그가) ~였다 · ser
 376,vivo,75.22,R4,살아있는
 377,existir,75.25,R4,존재하다
 378,lembrar,75.27,R4,기억하다
@@ -382,7 +382,7 @@ rank,word,cum_pct,region,ko
 384,guerra,75.41,R4,전쟁
 385,rainha,75.44,R4,여왕
 386,minuto,75.46,R4,분
-387,sozinho,75.48,R4,혼자
+387,sozinho,75.48,R4,혼자 (남성형)
 388,capaz,75.51,R4,유능한
 389,irmã,75.53,R4,언니/누나
 390,chorar,75.55,R4,울다
@@ -419,7 +419,7 @@ rank,word,cum_pct,region,ko
 421,vos,76.24,R4,너희를
 422,além,76.26,R4,~너머
 423,vender,76.28,R4,팔다
-424,diferente,76.30,R4,다른
+424,diferente,76.30,R4,서로 다른 · 같지 않은
 425,doutor,76.32,R4,박사
 426,festa,76.35,R4,파티
 427,direito,76.37,R4,권리
@@ -463,7 +463,7 @@ rank,word,cum_pct,region,ko
 466,são,77.13,R4,~이다(그들) · ser
 467,próximo,77.15,R4,다음의
 468,importar,77.17,R4,중요하다
-469,amiga,77.19,R4,여자친구
+469,amiga,77.19,R4,(여자인) 친구
 470,antónio,77.21,R4,(이름) 안토니우
 471,fizeste,77.22,R4,(너) 했다 · fazer
 472,adorar,77.24,R4,매우 좋아하다
@@ -472,7 +472,7 @@ rank,word,cum_pct,region,ko
 475,perto,77.30,R4,가까이
 476,notícia,77.31,R4,뉴스
 477,bocado,77.33,R4,"조각, 약간"
-478,amo,77.35,R4,사랑하다
+478,amo,77.35,R4,(나) 사랑한다 · amar
 479,decidir,77.37,R4,결정하다
 480,beijo,77.39,R4,키스
 481,falta,77.40,R4,부족
@@ -486,7 +486,7 @@ rank,word,cum_pct,region,ko
 489,depressa,77.55,R4,빨리
 490,diz,77.56,R4,말하다
 491,negócio,77.58,R4,사업
-492,servir,77.60,R4,제공하다
+492,servir,77.60,R4,시중들다 · 음식을 내다
 493,branco,77.62,R4,흰색
 494,escola,77.63,R4,학교
 495,vasco,77.65,R4,(이름) 바스쿠
@@ -517,12 +517,12 @@ rank,word,cum_pct,region,ko
 521,sofrer,78.08,R4,괴로워하다
 522,papel,78.10,R4,종이
 523,dor,78.12,R4,통증
-524,estão,78.13,R4,~이다
+524,estão,78.13,R4,(그들이) ~에 있다 · estar
 525,ajuda,78.15,R4,도움
 526,brincar,78.16,R4,놀다
 527,livre,78.18,R4,자유로운
 528,crer,78.20,R4,믿다
-529,fundo,78.21,R4,바닥
+529,fundo,78.21,R4,밑바닥 · 안쪽
 530,resto,78.23,R4,나머지
 531,eduardo,78.25,R4,(이름) 에두아르두
 532,vinho,78.26,R4,와인
@@ -554,7 +554,7 @@ rank,word,cum_pct,region,ko
 558,si,78.66,R4,자기 자신
 559,ponto,78.68,R4,점
 560,tá,78.69,R4,응 좋아
-561,jogar,78.71,R4,놀다
+561,jogar,78.71,R4,(경기·게임을) 하다
 562,uma,78.72,R4,하나의
 563,vergonha,78.74,R4,부끄러움
 564,imaginar,78.75,R4,상상하다
@@ -575,7 +575,7 @@ rank,word,cum_pct,region,ko
 579,afinal,78.97,R4,결국
 580,fome,78.99,R4,배고픔
 581,graça,79.00,R4,재미
-582,sozinha,79.02,R4,혼자
+582,sozinha,79.02,R4,혼자 (여성형)
 583,lhes,79.03,R4,그들에게
 584,connosco,79.04,R4,우리와 함께
 585,acaso,79.06,R4,우연
@@ -589,18 +589,18 @@ rank,word,cum_pct,region,ko
 593,pessoal,79.17,R4,개인의
 594,parabéns,79.18,R4,축하해요
 595,frio,79.20,R4,추운
-596,conto,79.21,R4,이야기
+596,conto,79.21,R4,짧은 이야기 · 단편
 597,desejo,79.23,R4,소망
 598,mariana,79.24,R4,(이름) 마리아나
 599,telefone,79.25,R4,전화
 600,custar,79.27,R4,비용이 들다
 601,portanto,79.28,R4,따라서
 602,perdão,79.30,R4,용서 · 죄송해요
-603,dê,79.31,R4,주다
+603,dê,79.31,R4,주세요 · dar
 604,companhia,79.32,R4,회사
 605,exemplo,79.34,R4,예
 606,encontro,79.35,R4,만남
-607,juro,79.36,R4,이자
+607,juro,79.36,R4,(나) 맹세한다 · jurar
 608,campo,79.38,R4,들판
 609,percebo,79.39,R4,(나) 이해한다 · perceber
 610,do,79.40,R4,~의
@@ -628,7 +628,7 @@ rank,word,cum_pct,region,ko
 634,toda,79.72,R4,모든
 635,demasiado,79.74,R4,"너무, 지나치게"
 636,os,79.75,R4,그 (정관사 · 남성 복수)
-637,procura,79.76,R4,찾다
+637,procura,79.76,R4,(그가) 찾는다 · procurar
 638,alegria,79.78,R4,기쁨
 639,pedra,79.79,R4,돌
 640,caro,79.80,R4,비싼
@@ -648,7 +648,7 @@ rank,word,cum_pct,region,ko
 654,dona,79.98,R4,(여성 존칭) 도나
 655,calar,80.00,R4,입 다물다
 656,mesa,80.01,R4,탁자
-657,destino,80.02,R5,목적지
+657,destino,80.02,R5,운명 · 목적지
 658,completamente,80.03,R5,완전히
 659,público,80.05,R5,대중
 660,dúvida,80.06,R5,의심
@@ -669,11 +669,11 @@ rank,word,cum_pct,region,ko
 676,sexo,80.26,R5,성별
 677,parede,80.27,R5,벽
 678,dançar,80.28,R5,춤추다
-680,vão,80.31,R5,간다
+680,vão,80.31,R5,(그들이) 간다 · ir
 681,língua,80.32,R5,언어
 682,levantar,80.33,R5,들어 올리다 · 일으키다
 683,brasil,80.34,R5,브라질
-684,sala,80.35,R5,방
+684,sala,80.35,R5,거실 · 홀
 685,cor,80.37,R5,색
 686,real,80.38,R5,진짜의
 687,má,80.39,R5,나쁜
@@ -681,8 +681,8 @@ rank,word,cum_pct,region,ko
 689,pegar,80.41,R5,잡다
 690,dom,80.43,R5,재능 · (남성 존칭) 동
 691,lamento,80.44,R5,유감이다 · lamentar
-693,pensa,80.46,R5,생각하다
-694,árvore,80.47,R5,나무
+693,pensa,80.46,R5,(그가) 생각한다 · pensar
+694,árvore,80.47,R5,나무 (식물)
 695,presidente,80.49,R5,대통령
 696,mário,80.50,R5,(이름) 마리우
 697,lembra,80.51,R5,기억하다
@@ -697,10 +697,10 @@ rank,word,cum_pct,region,ko
 706,contente,80.62,R5,기쁜
 707,felicidade,80.63,R5,행복
 708,acompanhar,80.64,R5,동행하다
-709,puto,80.65,R5,"사내아이, 꼬마"
+709,puto,80.65,R5,"사내아이, 꼬마 (브라질에서는 욕으로 들릴 수 있음)"
 710,canção,80.66,R5,노래
 711,papá,80.68,R5,아빠
-712,cabo,80.69,R5,끝
+712,cabo,80.69,R5,끝부분 · 케이블
 713,preparar,80.70,R5,준비하다
 714,normal,80.71,R5,보통의
 715,jornal,80.72,R5,신문
@@ -819,8 +819,8 @@ rank,word,cum_pct,region,ko
 831,grupo,81.94,R5,그룹
 832,sejas,81.95,R5,~이기를 · ser 접속법
 833,colega,81.96,R5,동료
-834,enviar,81.97,R5,보내다
-835,surpresa,81.98,R5,놀람
+834,enviar,81.97,R5,보내다 · 발송하다
+835,surpresa,81.98,R5,놀람 · 뜻밖의 일
 836,jardim,81.99,R5,정원
 837,grave,82.00,R5,심각한
 838,carne,82.01,R5,고기
@@ -838,7 +838,7 @@ rank,word,cum_pct,region,ko
 850,caixa,82.12,R5,상자
 851,peixe,82.13,R5,물고기
 852,colar,82.14,R5,붙이다
-853,câmara,82.15,R5,의회
+853,câmara,82.15,R5,시청 · 카메라
 854,gostava,82.16,R5,좋아했다
 855,confiança,82.17,R5,신뢰
 856,conversar,82.18,R5,대화하다
@@ -862,7 +862,7 @@ rank,word,cum_pct,region,ko
 874,ministro,82.35,R5,장관
 875,propósito,82.36,R5,목적
 876,graças,82.37,R5,덕분에
-877,empresa,82.37,R5,회사
+877,empresa,82.37,R5,회사 · 기업
 878,cliente,82.38,R5,고객
 879,pensei,82.39,R5,생각했다
 880,foto,82.40,R5,사진
@@ -965,8 +965,8 @@ rank,word,cum_pct,region,ko
 982,leva,83.26,R5,가져가다
 983,queimar,83.27,R5,태우다
 984,no,83.28,R5,~에
-985,gaja,83.29,R5,여자(속어)
-986,telefonar,83.29,R5,전화하다
+985,gaja,83.29,R5,"여자 (속어, 낮춰 들릴 수 있음)"
+986,telefonar,83.29,R5,전화를 걸다
 987,conde,83.30,R5,백작
 988,ciúme,83.31,R5,질투
 989,terminar,83.32,R5,끝내다
@@ -983,7 +983,7 @@ rank,word,cum_pct,region,ko
 1000,basta,83.40,R5,충분하다 · 그만
 1001,esqueça,83.41,R5,잊으세요 · esquecer
 1002,sob,83.42,R5,~아래
-1003,primeira,83.43,R5,첫째
+1003,primeira,83.43,R5,첫째 (여성형)
 1004,vestido,83.43,R5,원피스
 1005,nu,83.44,R5,벌거벗은
 1006,morar,83.45,R5,"살다, 거주하다"
@@ -992,7 +992,7 @@ rank,word,cum_pct,region,ko
 1009,estudar,83.47,R5,공부하다
 1010,presença,83.48,R5,존재
 1011,férias,83.49,R5,휴가
-1012,chama,83.50,R5,부르다
+1012,chama,83.50,R5,(그가) 부른다 · chamar
 1013,incrível,83.50,R5,믿을 수 없는
 1014,compra,83.51,R5,구매
 1015,cigarro,83.52,R5,담배
@@ -1006,7 +1006,7 @@ rank,word,cum_pct,region,ko
 1023,andré,83.58,R5,(이름) 안드레
 1024,descer,83.59,R5,내려가다
 1025,veja,83.59,R5,보다
-1026,fato,83.60,R5,사실
+1026,fato,83.60,R5,양복 · 정장 (브라질에서는 「사실」)
 1027,saída,83.61,R5,출구
 1028,proteger,83.62,R5,보호하다
 1029,chuva,83.62,R5,비
@@ -1014,13 +1014,13 @@ rank,word,cum_pct,region,ko
 1031,farto,83.64,R5,"질린, 배부른"
 1032,cheirar,83.65,R5,냄새 맡다
 1033,passa,83.65,R5,지나가다
-1034,há,83.66,R5,있다
+1034,há,83.66,R5,(무엇이) 있다
 1035,paciência,83.67,R5,인내
 1036,brincadeira,83.68,R5,장난
 1037,respirar,83.68,R5,숨 쉬다
 1038,seguinte,83.69,R5,다음의
 1039,beatriz,83.70,R5,(이름) 베아트리스
-1040,soldado,83.71,R5,군인
+1040,soldado,83.71,R5,군인 (병사)
 1041,parque,83.71,R5,공원
 1042,político,83.72,R5,정치인
 1043,diana,83.73,R5,(이름) 디아나
@@ -1036,16 +1036,16 @@ rank,word,cum_pct,region,ko
 1053,sapato,83.80,R5,구두
 1054,canto,83.81,R5,구석
 1055,dás,83.82,R5,(너) 준다 · dar
-1056,processo,83.82,R5,과정
+1056,processo,83.82,R5,절차 · 과정
 1057,trago,83.83,R5,(나) 가져온다 · trazer
-1058,virgem,83.84,R5,"처녀, 순결한"
+1058,virgem,83.84,R5,"손대지 않은, 순수한"
 1059,natal,83.84,R5,크리스마스
 1060,segurança,83.85,R5,안전
 1061,aproveitar,83.86,R5,즐기다
 1062,errar,83.87,R5,틀리다
 1063,risco,83.87,R5,위험
 1064,inferno,83.88,R5,지옥
-1065,perigo,83.89,R5,위험
+1065,perigo,83.89,R5,위험 (위험한 상황)
 1066,teste,83.90,R5,시험
 1067,cruz,83.90,R5,십자가
 1068,têm,83.91,R5,(그들) 가지고 있다 · ter
@@ -1078,8 +1078,8 @@ rank,word,cum_pct,region,ko
 1096,apaixonar,84.11,R5,사랑에 빠지게 하다
 1097,restar,84.12,R5,남다
 1098,barbara,84.12,R5,(이름) 바르바라
-1100,gozar,84.14,R5,"즐기다, 놀리다"
-1101,maravilhoso,84.14,R5,멋진
+1100,gozar,84.14,R5,"즐기다, 놀리다 (브라질에서는 속된 말로 들릴 수 있음)"
+1101,maravilhoso,84.14,R5,아주 멋진 · 훌륭한
 1102,tiveste,84.15,R5,(너) 가졌다 · ter
 1103,movimento,84.16,R5,움직임
 1104,falso,84.16,R5,거짓된
@@ -1113,7 +1113,7 @@ rank,word,cum_pct,region,ko
 1134,castelo,84.37,R5,성
 1135,justo,84.38,R5,공정한
 1136,esqueci,84.38,R5,(나) 잊었다 · esquecer
-1137,militar,84.39,R5,군인
+1137,militar,84.39,R5,군인 · 군대의
 1138,nele,84.40,R5,그 안에
 1139,valor,84.40,R5,가치
 1140,reunião,84.41,R5,회의
@@ -1141,7 +1141,7 @@ rank,word,cum_pct,region,ko
 1162,pesar,84.55,R5,무게를 재다
 1163,preferir,84.56,R5,선호하다
 1164,fizemos,84.57,R5,(우리) 했다 · fazer
-1165,trocar,84.57,R5,바꾸다
+1165,trocar,84.57,R5,교환하다 · 바꾸다
 1166,inocente,84.58,R5,결백한
 1167,ocupar,84.59,R5,차지하다
 1168,hipótese,84.59,R5,가설
@@ -1207,7 +1207,7 @@ rank,word,cum_pct,region,ko
 1232,mistério,85.00,R5,미스터리
 1233,vás,85.01,R5,가다 · não vás = 가지 마
 1234,saco,85.01,R5,자루
-1235,romance,85.02,R5,연애소설
+1235,romance,85.02,R5,장편소설 · 연애
 1236,almoçar,85.03,R5,점심 먹다
 1237,juízo,85.03,R5,판단력
 1238,agente,85.04,R5,요원
@@ -1339,7 +1339,7 @@ rank,word,cum_pct,region,ko
 1370,relógio,85.81,R5,시계
 1371,sofia,85.81,R5,(이름) 소피아
 1372,insistir,85.82,R5,고집하다
-1373,à,85.82,R5,~에
+1373,à,85.82,R5,~에 · ~로 (a + a)
 1374,mana,85.83,R5,누나 언니
 1375,complicado,85.83,R5,복잡한
 1376,conhecimento,85.84,R5,지식
@@ -1348,16 +1348,16 @@ rank,word,cum_pct,region,ko
 1379,pó,85.86,R5,먼지 가루
 1380,escada,85.86,R5,계단
 1381,palácio,85.87,R5,궁전
-1382,cujo,85.87,R5,그 사람의
+1382,cujo,85.87,R5,(관계사) 그 ~의
 1384,tristeza,85.88,R5,슬픔
 1385,fábrica,85.89,R5,공장
 1386,amália,85.89,R5,(이름) 아말리아
 1387,sorriso,85.90,R5,미소
 1388,vencer,85.90,R5,이기다
 1389,ovelha,85.91,R5,양
-1390,vários,85.91,R5,여러
+1390,vários,85.91,R5,여러 (남성형)
 1391,estiveste,85.92,R5,(너) ~있었다 · estar
-1392,precisa,85.93,R5,필요하다
+1392,precisa,85.93,R5,(그가) 필요하다 · precisar
 1393,ótimo,85.93,R5,아주 좋은
 1394,concerto,85.94,R5,콘서트
 1395,imagina,85.94,R5,상상해 봐 · imaginar
@@ -1389,7 +1389,7 @@ rank,word,cum_pct,region,ko
 1422,aberto,86.09,R5,열린
 1423,exame,86.09,R5,시험
 1424,tira,86.10,R5,빼 · 찍어 · tirar
-1425,várias,86.10,R5,여러
+1425,várias,86.10,R5,여러 (여성형)
 1426,agradável,86.11,R5,유쾌한
 1427,esteja,86.11,R5,있다
 1428,realidade,86.12,R5,현실
@@ -1418,14 +1418,14 @@ rank,word,cum_pct,region,ko
 1455,tribunal,86.26,R5,법원
 1456,rafael,86.26,R5,(이름) 하파엘
 1457,daquilo,86.27,R5,저것의
-1458,adivinhar,86.27,R5,맞히다
+1458,adivinhar,86.27,R5,알아맞히다 · 짐작하다
 1459,gostaria,86.28,R5,~하고 싶다(정중) · gostar
 1460,política,86.28,R5,정치
 1462,espectáculo,86.29,R5,공연
 1463,fixe,86.30,R5,멋진
 1464,traz,86.30,R5,가져오다
 1465,fique,86.31,R5,머물러라
-1466,ouvido,86.31,R5,귀
+1466,ouvido,86.31,R5,귀 · 청각
 1467,dedicar,86.32,R5,바치다
 1468,comum,86.32,R5,흔한
 1469,desgraçar,86.33,R5,망치다
@@ -1433,12 +1433,12 @@ rank,word,cum_pct,region,ko
 1471,italiano,86.34,R5,이탈리아의
 1472,praia,86.34,R5,해변
 1473,grito,86.35,R5,"외침, 비명"
-1474,posto,86.35,R5,둔
+1474,posto,86.35,R5,자리 · 초소 · 직위
 1475,passagem,86.36,R5,통로
 1476,conte,86.36,R5,말해 주세요 · contar
 1477,cumprir,86.37,R5,이행하다
 1478,percebeste,86.37,R5,(너) 이해했다 · perceber
-1479,mostra,86.38,R5,보여준다
+1479,mostra,86.38,R5,(그가) 보여 준다 · mostrar
 1480,paizinho,86.38,R5,아빠
 1481,piada,86.39,R5,농담
 1482,esquerda,86.39,R5,왼쪽
@@ -1470,7 +1470,7 @@ rank,word,cum_pct,region,ko
 1510,lume,86.53,R5,불
 1511,arranja,86.54,R5,마련해 · 고쳐 · arranjar
 1512,ódio,86.54,R5,증오
-1513,entretanto,86.55,R5,그러나
+1513,entretanto,86.55,R5,그동안 · 그사이
 1514,piedade,86.55,R5,연민
 1517,carla,86.57,R5,(이름) 카를라
 1518,diferença,86.57,R5,차이
@@ -1568,7 +1568,7 @@ rank,word,cum_pct,region,ko
 1616,fomos,87.03,R5,우리는 ~했다
 1617,operação,87.03,R5,작전
 1618,disseram,87.04,R5,말했다
-1619,desligar,87.04,R5,끄다
+1619,desligar,87.04,R5,끄다 · 전화를 끊다
 1620,malta,87.05,R5,무리 패거리
 1621,arrastar,87.05,R5,끌다
 1622,profundo,87.06,R5,깊은
@@ -1590,7 +1590,7 @@ rank,word,cum_pct,region,ko
 1638,serra,87.13,R5,산맥 · 톱
 1639,hum,87.13,R5,음
 1640,zona,87.13,R5,지역
-1641,toca,87.14,R5,연주하다
+1641,toca,87.14,R5,(그가) 연주한다 · tocar
 1642,falo,87.14,R5,말한다
 1644,asa,87.15,R5,날개
 1645,credo,87.16,R5,세상에(놀람) · 신조
@@ -1611,8 +1611,8 @@ rank,word,cum_pct,region,ko
 1662,ciência,87.23,R5,과학
 1663,inútil,87.24,R5,쓸모없는
 1664,fio,87.24,R5,실
-1665,arrumar,87.24,R5,정리하다
-1666,tabaco,87.25,R5,담배
+1665,arrumar,87.24,R5,치우다 · 정돈하다
+1666,tabaco,87.25,R5,담배 (담뱃잎)
 1667,pedido,87.25,R5,주문
 1668,assumir,87.26,R5,맡다
 1669,veio,87.26,R5,왔다
@@ -1637,9 +1637,9 @@ rank,word,cum_pct,region,ko
 1689,correio,87.35,R5,우편
 1690,cantor,87.35,R5,가수
 1691,fama,87.36,R5,명성
-1692,ponta,87.36,R5,끝
-1693,grávido,87.36,R5,임신한
-1694,pus,87.37,R5,고름
+1692,ponta,87.36,R5,끄트머리 · 뾰족한 끝
+1693,grávido,87.36,R5,임신한 (주로 여성형 grávida)
+1694,pus,87.37,R5,(나) 놓았다 · pôr
 1695,bora,87.37,R5,가자(구어)
 1696,doer,87.38,R5,아프다
 1697,causar,87.38,R5,일으키다 · 초래하다
@@ -1650,7 +1650,7 @@ rank,word,cum_pct,region,ko
 1703,come,87.41,R5,먹다
 1704,baixa,87.41,R5,낮은 · 시내 중심가
 1705,cometer,87.42,R5,저지르다
-1706,assistir,87.42,R5,보다
+1706,assistir,87.42,R5,(영화·경기를) 보다
 1707,construir,87.42,R5,짓다
 1708,maldição,87.43,R5,저주
 1709,disco,87.43,R5,디스크
@@ -1674,10 +1674,10 @@ rank,word,cum_pct,region,ko
 1727,viúva,87.51,R5,과부
 1728,tremer,87.51,R5,떨다
 1729,norte,87.51,R5,북쪽
-1730,rabo,87.52,R5,꼬리 엉덩이
+1730,rabo,87.52,R5,꼬리 (브라질에서는 욕으로 들릴 수 있음)
 1731,disparar,87.52,R5,발사하다
 1732,oficial,87.53,R5,공식의
-1733,engenheiro,87.53,R5,기술자
+1733,engenheiro,87.53,R5,엔지니어 · 기사
 1734,provavelmente,87.54,R5,아마도
 1735,mete,87.54,R5,넣어 · meter
 1736,mania,87.54,R5,버릇 집착
@@ -1700,7 +1700,7 @@ rank,word,cum_pct,region,ko
 1753,sopa,87.61,R5,수프
 1754,fale,87.62,R5,말하세요 · falar
 1755,morada,87.62,R5,거주지 주소
-1756,terreno,87.63,R5,땅
+1756,terreno,87.63,R5,땅 · 부지
 1757,companheiro,87.63,R5,"동료, 짝"
 1758,ruína,87.63,R5,폐허
 1759,major,87.64,R5,소령
@@ -1711,7 +1711,7 @@ rank,word,cum_pct,region,ko
 1766,querias,87.67,R5,(너) 원했다 · querer
 1767,curioso,87.67,R5,호기심 많은
 1768,hábito,87.67,R5,습관
-1769,bolsa,87.68,R5,가방
+1769,bolsa,87.68,R5,핸드백 · 가방
 1770,partida,87.68,R5,출발
 1771,caça,87.69,R5,사냥
 1772,estudo,87.69,R5,공부
@@ -1777,7 +1777,7 @@ rank,word,cum_pct,region,ko
 1845,apetite,87.98,R5,식욕
 1846,investigar,87.98,R5,조사하다
 1847,carolina,87.99,R5,(이름) 카롤리나
-1848,curto,87.99,R5,짧은
+1848,curto,87.99,R5,(길이가) 짧은
 1849,ferro,87.99,R5,철
 1850,besta,88.00,R5,짐승 바보
 1851,produção,88.00,R5,생산
@@ -1789,13 +1789,13 @@ rank,word,cum_pct,region,ko
 1857,sousa,88.02,R5,(성) 소자
 1858,esqueceste,88.03,R5,(너) 잊었다 · esquecer
 1859,realizar,88.03,R5,실현하다
-1860,tiver,88.04,R5,가지면
+1860,tiver,88.04,R5,가지면 · ter 접속법 미래
 1861,destes,88.04,R5,이것들의
 1862,saio,88.04,R5,(나) 나간다 · sair
 1863,destas,88.05,R5,이것들의
 1865,chegaste,88.05,R5,(너) 도착했다 · chegar
-1866,director,88.06,R5,감독 이사
-1867,comunicar,88.06,R5,전달하다
+1866,director,88.06,R5,이사 · 책임자
+1867,comunicar,88.06,R5,(소식을) 전하다 · 소통하다
 1868,pecador,88.07,R5,죄인
 1869,freira,88.07,R5,수녀
 1871,fodido,88.08,R5,(비속어) 망한
@@ -1807,14 +1807,14 @@ rank,word,cum_pct,region,ko
 1878,sabem,88.10,R5,안다
 1879,levanta,88.11,R5,일어나 · 들어 · levantar
 1880,foram,88.11,R5,~였다
-1881,surpreender,88.11,R5,놀라게 하다
+1881,surpreender,88.11,R5,(뜻밖의 일로) 놀라게 하다
 1882,farei,88.12,R5,(나) 할 것이다 · fazer
 1883,romântico,88.12,R5,낭만적인
 1884,guilherme,88.13,R5,(이름) 길레르므
-1885,mata,88.13,R5,죽이다
+1885,mata,88.13,R5,(그가) 죽인다 · matar
 1886,noiva,88.13,R5,신부 약혼녀
-1887,mama,88.14,R5,젖가슴
-1888,madeira,88.14,R5,나무
+1887,mama,88.14,R5,(몸의) 가슴
+1888,madeira,88.14,R5,나무 (재료) · 목재
 1889,atrasado,88.14,R5,늦은
 1890,provocar,88.15,R5,도발하다
 1891,mãezinha,88.15,R5,엄마
@@ -1875,11 +1875,11 @@ rank,word,cum_pct,region,ko
 1952,vaca,88.37,R5,"소, 암소"
 1953,penses,88.38,R5,생각하다 · não penses = 생각하지 마
 1954,dificuldade,88.38,R5,어려움
-1955,violar,88.39,R5,위반하다 겁탈하다
+1955,violar,88.39,R5,(규칙을) 어기다
 1956,eterno,88.39,R5,영원한
 1958,jamais,88.40,R5,결코
 1959,estação,88.40,R5,역
-1960,anunciar,88.40,R5,알리다
+1960,anunciar,88.40,R5,발표하다 · 알리다
 1961,ensaio,88.41,R5,리허설 시험
 1962,violeta,88.41,R5,보라색 · 제비꽃
 1963,nuvem,88.41,R5,구름

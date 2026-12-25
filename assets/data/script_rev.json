@@ -2,7 +2,7 @@
 "files": {
 "cliff/domains_pt.json": "f6c39e200e48",
 "cliff/levels_pt.json": "7396d7868ef3",
-"cliff/words_pt.json": "76c6d47dfadd",
+"cliff/words_pt.json": "9ec3c4f43806",
 "grammar/lesson1.json": "68a4d0f2c943",
 "grammar/lesson10.json": "b57ac59ef0ac",
 "grammar/lesson11.json": "2144f70afb5e",
@@ -42,8 +42,8 @@
 "i18n/zh-Hant.json": "5d891e72cd3b",
 "pt-PT/dialogues/female.json": "a6aedb861b60",
 "pt-PT/dialogues/male.json": "354ea3a08754",
-"sentences/l0_sentences_pt.json": "d7a55c23d07c",
-"wordsets/travel_pt.json": "f6132ab180f1"
+"sentences/l0_sentences_pt.json": "0f225a8b3e39",
+"wordsets/travel_pt.json": "eebbdaed0ba5"
 },
-"rev": 25
+"rev": 26
 }

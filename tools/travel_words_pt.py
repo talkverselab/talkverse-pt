@@ -17,21 +17,21 @@ UNITS = [
         ('o aeroporto', '공항', '🛫'), ('o avião', '비행기', '✈️'), ('o voo', '항공편', '🛬'), ('o passaporte', '여권', '🛂'),
         ('o bilhete', '표 · 티켓', '🎫'), ('a mala', '여행 가방', '🧳'), ('a bagagem', '짐 · 수하물', '💼'), ('a mochila', '배낭', '🎒'),
         ('a partida', '출발', '🛫'), ('a chegada', '도착', '🛬'), ('a porta de embarque', '탑승구', '🚪'), ('o cartão de embarque', '탑승권', '🎟️'),
-        ('a alfândega', '세관', '🛃'), ('o lugar', '자리 · 좌석', '💺'), ('a janela', '창문 · 창가', '🪟'), ('o corredor', '통로', '🚶'),
+        ('a alfândega', '세관', '🛃'), ('o lugar', '자리 · 좌석', '💺'), ('a janela', '창문 · 창가', '🪟'), ('o corredor', '통로 · 복도', '🚶'),
         ('o atraso', '지연 · 늦어짐', '⏰'), ('a saída', '출구', '🚪'), ('a casa de banho', '화장실', '🚻'), ('o carrinho', '카트', '🛒'),
     ]),
     ('transport', '교통', '🚇', [
         ('o metro', '지하철', '🚇'), ('o comboio', '기차', '🚆'), ('o autocarro', '버스', '🚌'), ('o elétrico', '트램 (노면 전차)', '🚋'),
         ('o táxi', '택시', '🚕'), ('a paragem', '정류장', '🚏'), ('a estação', '역', '🚉'), ('a linha', '노선', '🛤️'),
         ('o horário', '시간표', '🗓️'), ('o cartão', '카드 (교통카드)', '💳'), ('ida e volta', '왕복', '🔁'), ('só ida', '편도', '➡️'),
-        ('o barco', '배', '⛴️'), ('o carro', '자동차', '🚗'), ('alugar', '빌리다', '🔑'), ('a bicicleta', '자전거', '🚲'),
+        ('o barco', '배 (작은 배)', '⛴️'), ('o carro', '자동차', '🚗'), ('alugar', '빌리다', '🔑'), ('a bicicleta', '자전거', '🚲'),
         ('a portagem', '통행료', '🛣️'), ('a gasolina', '휘발유', '⛽'), ('o estacionamento', '주차장', '🅿️'), ('o mapa', '지도', '🗺️'),
     ]),
     ('directions', '길 찾기', '🧭', [
         ('a rua', '거리 · 길', '🛣️'), ('a avenida', '큰길 · 대로', '🏙️'), ('a praça', '광장', '⛲'), ('o largo', '작은 광장', '🏘️'),
         ('a esquina', '모퉁이', '↩️'), ('à direita', '오른쪽으로', '➡️'), ('à esquerda', '왼쪽으로', '⬅️'), ('em frente', '앞으로 · 똑바로', '⬆️'),
         ('perto', '가까이', '📍'), ('longe', '멀리', '🔭'), ('aqui', '여기', '👇'), ('ali', '저기', '👉'),
-        ('o semáforo', '신호등', '🚦'), ('a passadeira', '횡단보도', '🚸'), ('a ponte', '다리', '🌉'), ('o miradouro', '전망대', '🏞️'),
+        ('o semáforo', '신호등', '🚦'), ('a passadeira', '횡단보도', '🚸'), ('a ponte', '다리 (건너는)', '🌉'), ('o miradouro', '전망대', '🏞️'),
         ('o centro', '시내 · 중심가', '🏙️'), ('o bairro', '동네', '🏘️'), ('a morada', '주소', '📮'), ('virar', '돌다 (방향을 꺾다)', '↪️'),
     ]),
     ('hotel', '숙소', '🏨', [
@@ -78,7 +78,7 @@ UNITS = [
     ]),
     ('help', '건강·도움', '🆘', [
         ('a farmácia', '약국', '💊'), ('o hospital', '병원', '🏥'), ('o médico', '의사', '🩺'), ('a dor', '아픔 · 통증', '🤕'),
-        ('o medicamento', '약', '💊'), ('a febre', '열', '🤒'), ('a dor de cabeça', '두통', '🤕'), ('a alergia', '알레르기', '🤧'),
+        ('o medicamento', '약 (먹는)', '💊'), ('a febre', '열', '🤒'), ('a dor de cabeça', '두통', '🤕'), ('a alergia', '알레르기', '🤧'),
         ('o seguro', '보험', '📄'), ('a polícia', '경찰', '👮'), ('a embaixada', '대사관', '🏢'), ('a ajuda', '도움', '🙏'),
         ('Socorro!', '살려 주세요!', '🆘'), ('perdido', '길을 잃은', '❓'), ('roubado', '도둑맞은', '🦹'), ('o telemóvel', '휴대폰', '📱'),
         ('o carregador', '충전기', '🔌'), ('a bateria', '배터리', '🔋'), ('a urgência', '응급실', '🚑'), ('o número', '번호', '🔢'),
