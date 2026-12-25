@@ -437,7 +437,7 @@ class _WordTileState extends State<_WordTile> {
                         ),
                       if (word.ko.isNotEmpty)
                         Text(
-                          hideKo ? '???' : word.ko,
+                          hideKo ? '???' : trWord(word.ko),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
@@ -522,7 +522,7 @@ class _WordDetailSheet extends StatelessWidget {
             if (word.ko.isNotEmpty) ...[
               const SizedBox(height: 4),
               Text(
-                word.ko,
+                trWord(word.ko),
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   fontSize: 17,
@@ -623,7 +623,7 @@ class _WordRowState extends State<_WordRow> {
                         ),
                       if (word.ko.isNotEmpty)
                         Text(
-                          hideKo ? '???' : word.ko,
+                          hideKo ? '???' : trWord(word.ko),
                           style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w600,

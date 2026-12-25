@@ -1,15 +1,15 @@
 rank,word,cum_pct,region,ko
 1,o,9.72,R1,그 (정관사 · 남성)
 2,de,13.83,R1,~의
-3,que,17.51,R1,~인 것
+3,que,17.51,R1,~인 것 · 무엇
 4,ser,21.03,R1,~이다
 5,não,23.89,R1,아니다
-6,a,25.97,R1,그 (정관사 · 여성)
+6,a,25.97,R1,~에 · ~로 (전치사) · 그 (여성 정관사)
 7,eu,28.03,R1,나
 8,e,30.05,R1,그리고
 9,um,31.92,R1,하나의
 10,em,33.69,R1,~에
-11,se,34.89,R1,만약
+11,se,34.89,R1,만약 · 스스로 (대명사)
 12,estar,36.09,R1,있다
 13,ter,37.21,R1,가지다
 14,para,38.27,R1,~을 위해
@@ -20,7 +20,7 @@ rank,word,cum_pct,region,ko
 19,com,42.22,R1,~와 함께
 20,mas,42.89,R1,그러나
 21,te,43.47,R1,너를
-22,como,44.01,R1,처럼
+22,como,44.01,R1,어떻게 · ~처럼
 23,fazer,44.51,R1,하다
 24,dizer,45.01,R1,말하다
 25,saber,45.50,R1,알다
@@ -32,7 +32,7 @@ rank,word,cum_pct,region,ko
 31,bem,48.15,R1,잘
 32,poder,48.54,R1,할 수 있다
 33,isso,48.91,R1,그것
-34,seu,49.26,R1,그의
+34,seu,49.26,R1,그의 · 당신의
 35,ver,49.61,R1,보다
 36,aqui,49.96,R1,여기
 37,tu,50.29,R1,너
@@ -48,13 +48,13 @@ rank,word,cum_pct,region,ko
 47,quem,53.21,R1,누구
 48,esse,53.45,R1,그
 49,isto,53.70,R1,이것
-50,porque,53.94,R1,왜냐하면
+50,porque,53.94,R1,왜 · 왜냐하면
 51,dar,54.17,R1,주다
 52,então,54.40,R1,그러면
 53,agora,54.63,R1,지금
 54,me,54.85,R1,나를
 55,nós,55.08,R1,우리
-56,quando,55.30,R2,언제
+56,quando,55.30,R2,언제 · ~할 때
 57,outro,55.52,R2,다른
 58,dia,55.74,R2,날
 59,ou,55.95,R2,또는
@@ -68,7 +68,7 @@ rank,word,cum_pct,region,ko
 67,você,57.47,R2,당신
 68,assim,57.65,R2,이렇게
 69,vir,57.82,R2,오다
-70,mesmo,58.00,R2,같은
+70,mesmo,58.00,R2,같은 · 정말
 71,ainda,58.17,R2,아직
 72,senhor,58.34,R2,~씨
 73,homem,58.51,R2,남자
@@ -96,7 +96,7 @@ rank,word,cum_pct,region,ko
 95,aquele,61.67,R3,저
 96,pensar,61.78,R3,생각하다
 97,achar,61.90,R3,찾다 · 생각하다
-98,dever,62.02,R3,"~해야 하다, 의무"
+98,dever,62.02,R3,~해야 하다 · 빚지다
 99,quê,62.13,R3,무엇
 100,chegar,62.25,R3,도착하다
 101,eles,62.36,R3,그들
@@ -112,15 +112,15 @@ rank,word,cum_pct,region,ko
 111,ti,63.42,R3,너
 112,ninguém,63.53,R3,아무도
 113,gostar,63.63,R3,좋아하다
-114,pois,63.72,R3,왜냐하면
-115,andar,63.81,R3,걷다
+114,pois,63.72,R3,그렇지 · 왜냐하면
+115,andar,63.81,R3,걷다 · (건물의) 층
 116,favor,63.91,R3,부탁
 117,hoje,64.00,R3,오늘
 118,senhora,64.09,R3,부인
 119,amigo,64.18,R3,친구
 120,mal,64.26,R3,나쁘게
 121,tem,64.35,R3,(그가) 가지고 있다 · ter
-122,preciso,64.43,R3,(나) 필요하다 · precisar
+122,preciso,64.43,R3,(나) 필요하다 · 필요한
 123,pouco,64.52,R3,조금
 124,hora,64.60,R3,시각 · 한 시간
 125,voltar,64.68,R3,돌아가다
@@ -137,8 +137,8 @@ rank,word,cum_pct,region,ko
 136,acabar,65.53,R3,끝내다
 137,ouvir,65.61,R3,듣다
 138,dele,65.68,R3,그의 (그 남자의)
-139,embora,65.75,R3,비록
-140,claro,65.82,R3,분명한
+139,embora,65.75,R3,비록 · 가 버리다 (ir embora)
+140,claro,65.82,R3,분명한 · 밝은
 141,esperar,65.89,R3,기다리다
 142,comigo,65.96,R3,나와 함께
 143,sobre,66.03,R3,~에 관해
@@ -148,7 +148,7 @@ rank,word,cum_pct,region,ko
 147,conhecer,66.29,R3,(사람·장소를) 알다
 148,filha,66.36,R3,딸
 149,matar,66.43,R3,죽이다
-150,contar,66.49,R3,세다
+150,contar,66.49,R3,이야기하다 · 세다
 151,novo,66.56,R3,새로운
 152,sair,66.62,R3,나가다
 153,ali,66.69,R3,저기
@@ -166,7 +166,7 @@ rank,word,cum_pct,region,ko
 165,mão,67.43,R3,손
 166,quanto,67.48,R3,얼마나
 167,nenhum,67.54,R3,하나도 ~없는
-168,porquê,67.60,R3,이유
+168,porquê,67.60,R3,왜 · 이유
 169,alguém,67.66,R3,누군가
 170,começar,67.71,R3,시작하다
 171,desculpa,67.77,R3,미안
@@ -181,9 +181,9 @@ rank,word,cum_pct,region,ko
 180,qualquer,68.25,R3,아무
 181,certeza,68.31,R3,확신
 182,vá,68.36,R3,가라
-183,tarde,68.41,R3,오후
+183,tarde,68.41,R3,오후 · 늦게
 184,terra,68.46,R3,땅
-185,menos,68.51,R3,덜
+185,menos,68.51,R3,덜 · 빼기
 186,medo,68.56,R3,두려움
 187,pedir,68.61,R3,부탁하다 · 요청하다
 188,ah,68.66,R3,아
@@ -259,7 +259,7 @@ rank,word,cum_pct,region,ko
 259,pé,71.72,R4,발
 260,mau,71.76,R4,나쁜
 261,correr,71.79,R4,달리다
-262,mandar,71.83,R4,보내다
+262,mandar,71.83,R4,보내다 · 시키다
 263,ouve,71.87,R4,들어 봐 · ouvir
 264,último,71.90,R4,마지막
 265,carlos,71.94,R4,(이름) 카를루스
@@ -291,7 +291,7 @@ rank,word,cum_pct,region,ko
 291,quer,72.83,R4,(그가) 원한다 · querer
 292,ora,72.86,R4,자
 293,junto,72.89,R4,함께
-294,quarto,72.93,R4,방
+294,quarto,72.93,R4,방 · 네 번째
 295,tirar,72.96,R4,꺼내다
 296,próprio,72.99,R4,자신의
 297,tomar,73.02,R4,(약·음료를) 먹다 · 취하다
@@ -303,7 +303,7 @@ rank,word,cum_pct,region,ko
 303,rua,73.21,R4,거리 · 길
 304,polícia,73.24,R4,경찰
 305,amar,73.27,R4,사랑하다
-306,meio,73.30,R4,가운데
+306,meio,73.30,R4,절반 · 가운데
 307,maneira,73.34,R4,방식
 308,faltar,73.37,R4,"부족하다, 결석하다"
 309,buscar,73.40,R4,찾아보다 · 가져오다
@@ -320,12 +320,12 @@ rank,word,cum_pct,region,ko
 321,escrever,73.76,R4,쓰다
 322,país,73.79,R4,나라
 323,partir,73.81,R4,떠나다
-324,português,73.84,R4,포르투갈어
+324,português,73.84,R4,포르투갈어 · 포르투갈 사람
 325,importante,73.87,R4,중요한
 326,tia,73.90,R4,이모
 327,ok,73.93,R4,오케이
 328,sinto,73.96,R4,(나) 느낀다 · sentir
-329,perceber,73.99,R4,알아채다
+329,perceber,73.99,R4,이해하다 · 알아채다
 330,vem,74.02,R4,(그가) 온다 · vir
 331,longe,74.04,R4,멀리
 332,semana,74.07,R4,주
@@ -339,8 +339,8 @@ rank,word,cum_pct,region,ko
 340,rapariga,74.29,R4,"소녀, 아가씨 (브라질에서는 욕으로 들릴 수 있음)"
 341,cair,74.32,R4,떨어지다
 342,apanhar,74.35,R4,"잡다, 타다"
-343,ganhar,74.38,R4,이기다
-344,segundo,74.40,R4,두 번째
+343,ganhar,74.38,R4,이기다 · 얻다
+344,segundo,74.40,R4,두 번째 · 초 (시간)
 345,perguntar,74.43,R4,물어보다
 346,obrigar,74.46,R4,강요하다
 347,sonho,74.48,R4,꿈
@@ -357,12 +357,12 @@ rank,word,cum_pct,region,ko
 358,estranho,74.77,R4,이상한
 359,parar,74.80,R4,멈추다
 360,querido,74.82,R4,사랑하는
-361,conta,74.85,R4,계산서
+361,conta,74.85,R4,계산서 · 계좌
 362,caminho,74.87,R4,길
 363,casar,74.90,R4,결혼하다
 364,enquanto,74.93,R4,~하는 동안
 365,aparecer,74.95,R4,나타나다
-366,gosto,74.98,R4,(나) 좋아한다 · gostar
+366,gosto,74.98,R4,(나) 좋아한다 · 취향
 367,fico,75.00,R4,머문다
 368,mar,75.03,R4,바다
 369,seguir,75.05,R4,따르다
@@ -398,7 +398,7 @@ rank,word,cum_pct,region,ko
 400,pobre,75.78,R4,가난한
 401,peço,75.80,R4,요청하다
 402,nascer,75.83,R4,태어나다
-403,altura,75.85,R4,높이
+403,altura,75.85,R4,높이 · 때
 404,receber,75.87,R4,받다
 405,alto,75.89,R4,높은
 406,usar,75.92,R4,사용하다
@@ -456,8 +456,8 @@ rank,word,cum_pct,region,ko
 458,nisso,76.98,R4,그것에
 459,sítio,77.00,R4,장소
 460,procurar,77.02,R4,찾아보다
-462,ao,77.06,R4,~에게
-463,ordem,77.08,R4,질서
+462,ao,77.06,R4,~에 · ~에게 (a + o)
+463,ordem,77.08,R4,순서 · 질서 · 명령
 464,sol,77.09,R4,태양
 465,futuro,77.11,R4,미래
 466,são,77.13,R4,~이다(그들) · ser
@@ -536,11 +536,11 @@ rank,word,cum_pct,region,ko
 540,sequer,78.39,R4,~조차
 541,miguel,78.40,R4,(이름) 미겔
 542,rio,78.42,R4,강
-543,sentido,78.43,R4,의미
+543,sentido,78.43,R4,의미 · 방향
 544,entender,78.45,R4,이해하다
 545,pára,78.47,R4,멈춰 · parar
 546,miúdo,78.48,R4,"아이, 꼬마"
-547,café,78.50,R4,커피
+547,café,78.50,R4,커피 · 카페
 548,resolver,78.51,R4,해결하다
 549,descansar,78.53,R4,쉬다
 550,aceitar,78.54,R4,받아들이다
@@ -551,7 +551,7 @@ rank,word,cum_pct,region,ko
 555,sente,78.62,R4,느끼다
 556,fogo,78.63,R4,불
 557,crime,78.65,R4,범죄
-558,si,78.66,R4,자기 자신
+558,si,78.66,R4,자기 자신 · 당신 (전치사 뒤)
 559,ponto,78.68,R4,점
 560,tá,78.69,R4,응 좋아
 561,jogar,78.71,R4,(경기·게임을) 하다
@@ -597,7 +597,7 @@ rank,word,cum_pct,region,ko
 601,portanto,79.28,R4,따라서
 602,perdão,79.30,R4,용서 · 죄송해요
 603,dê,79.31,R4,주세요 · dar
-604,companhia,79.32,R4,회사
+604,companhia,79.32,R4,회사 · 함께 있어 주는 사람
 605,exemplo,79.34,R4,예
 606,encontro,79.35,R4,만남
 607,juro,79.36,R4,(나) 맹세한다 · jurar
@@ -628,7 +628,7 @@ rank,word,cum_pct,region,ko
 634,toda,79.72,R4,모든
 635,demasiado,79.74,R4,"너무, 지나치게"
 636,os,79.75,R4,그 (정관사 · 남성 복수)
-637,procura,79.76,R4,(그가) 찾는다 · procurar
+637,procura,79.76,R4,(그가) 찾는다 · 찾기
 638,alegria,79.78,R4,기쁨
 639,pedra,79.79,R4,돌
 640,caro,79.80,R4,비싼
@@ -693,7 +693,7 @@ rank,word,cum_pct,region,ko
 702,especial,80.57,R5,특별한
 703,sonhar,80.58,R5,꿈꾸다
 704,telemóvel,80.59,R5,휴대전화
-705,prova,80.60,R5,시험
+705,prova,80.60,R5,시험 · 증거
 706,contente,80.62,R5,기쁜
 707,felicidade,80.63,R5,행복
 708,acompanhar,80.64,R5,동행하다
@@ -761,7 +761,7 @@ rank,word,cum_pct,region,ko
 771,presente,81.34,R5,선물
 772,artista,81.35,R5,예술가
 773,bastante,81.36,R5,꽤
-774,lhe,81.37,R5,그에게
+774,lhe,81.37,R5,그에게 · 당신에게
 775,honra,81.39,R5,명예
 776,rir,81.40,R5,웃다
 777,vier,81.41,R5,오면 · vir 접속법 미래
@@ -835,7 +835,7 @@ rank,word,cum_pct,region,ko
 847,som,82.10,R5,소리
 848,perdi,82.11,R5,잃었다
 849,dedo,82.12,R5,손가락
-850,caixa,82.12,R5,상자
+850,caixa,82.12,R5,상자 · 계산대
 851,peixe,82.13,R5,물고기
 852,colar,82.14,R5,붙이다
 853,câmara,82.15,R5,시청 · 카메라
@@ -1237,7 +1237,7 @@ rank,word,cum_pct,region,ko
 1264,juntar,85.20,R5,모으다
 1265,escuro,85.20,R5,어두운
 1266,joana,85.21,R5,(이름) 조아나
-1267,apagar,85.22,R5,끄다
+1267,apagar,85.22,R5,끄다 · 지우다
 1268,voar,85.22,R5,날다
 1269,lucas,85.23,R5,(이름) 루카스
 1270,loja,85.23,R5,가게

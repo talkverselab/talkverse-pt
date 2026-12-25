@@ -1,0 +1,344 @@
+{
+ "Então, não falas comigo?": {
+  "falas": "falar"
+ },
+ "É que há uma barata!": {
+  "barata": "barata"
+ },
+ "A sério? Eu trabalho na padaria ali ao lado!": {
+  "trabalho": "trabalhar"
+ },
+ "Escreve melhor do que eu. Mandou-te um coração.": {
+  "melhor": "bem"
+ },
+ "Fixe! Mas atenção, eu canto bué alto.": {
+  "canto": "cantar"
+ },
+ "Tudo bem. Eu seguro-te a mão.": {
+  "seguro": "segurar"
+ },
+ "Gosto muito. Porque é que perguntas?": {
+  "perguntas": "perguntar"
+ },
+ "Às oito. Já sabia que vinhas.": {
+  "vinhas": "vir"
+ },
+ "Pronto, nunca mais canto na cozinha.": {
+  "canto": "cantar"
+ },
+ "Começo na segunda. Estou nervoso.": {
+  "segunda": "segunda"
+ },
+ "Não te esqueceste que não como carne, pois não?": {
+  "como": "comer"
+ },
+ "Então prova e depois dizes-me.": {
+  "prova": "provar"
+ },
+ "Como um pão.": {
+  "Como": "comer"
+ },
+ "Já foi. Não chego.": {
+  "foi": "ir"
+ },
+ "Fala. Ela está no carro... e já à porta!": {
+  "Fala": "falar"
+ },
+ "Pois é. Ajuda-me, vá lá! Ela acha que sou arrumado.": {
+  "Ajuda": "ajudar"
+ },
+ "Estou, sim. Porquê perguntas?": {
+  "perguntas": "perguntar"
+ },
+ "Ah! Afinal falas! Que atrevido!": {
+  "falas": "falar"
+ },
+ "Faço a roupa e limpo. Nada mais.": {
+  "limpo": "limpar"
+ },
+ "A que horas é que sais daqui hoje? É importante.": {
+  "sais": "sair"
+ },
+ "É dos nervos! Quando me dói o corpo todo, rio-me.": {
+  "rio": "rir"
+ },
+ "Ontem passei das marcas. Desculpa.": {
+  "marcas": null
+ },
+ "Acordei cedo e fui à pastelaria às oito só por causa disto.": {
+  "fui": "ir"
+ },
+ "Que vista! Nunca tinha visto Lisboa assim tão bela à noite.": {
+  "vista": "vista"
+ },
+ "Trazes todas as raparigas aqui quando sais com elas?": {
+  "sais": "sair"
+ },
+ "Pena. Eu também me rio bué.": {
+  "rio": "rir"
+ },
+ "Coitadinho! Já foste ao médico?": {
+  "foste": "ir"
+ },
+ "E eu seco. Assim é mais rápido.": {
+  "seco": "secar"
+ },
+ "Para, isso é... um encontro?": {
+  "Para": "parar"
+ },
+ "Estás aí parado há meia hora. Não danças? Pareces um padre.": {
+  "danças": "dançar"
+ },
+ "É que fico nervoso quando olho para ti.": {
+  "olho": "olhar"
+ },
+ "Boa desculpa.": {
+  "desculpa": "desculpa#n"
+ },
+ "Não é desculpa nenhuma. É estratégia.": {
+  "desculpa": "desculpa#n"
+ },
+ "Afonso… que cheiro é aquilo?": {
+  "cheiro": "cheiro"
+ },
+ "Eu pago. É o mínimo.": {
+  "mínimo": "mínimo"
+ },
+ "Para mim? Que querida!": {
+  "querida": "querido"
+ },
+ "Está bem. Estou a ouvir a primeira. É mesmo calma.": {
+  "calma": "calmo"
+ },
+ "Isso consigo. Deixa comigo.": {
+  "consigo": "conseguir"
+ },
+ "Há um mês. Só estava à espera da altura certa.": {
+  "espera": "espera"
+ },
+ "No momento em que me deste a mão nas escadas.": {
+  "deste": "dar"
+ },
+ "Sábado. Mas desta vez escolho eu.": {
+  "escolho": "escolher"
+ },
+ "Já demos isso no ano passado.": {
+  "demos": "dar"
+ },
+ "Não sei. Não a encontro.": {
+  "encontro": "encontrar",
+  "a": "a#c"
+ },
+ "Estava mesmo giro. Fui ver o perfil.": {
+  "Fui": "ir"
+ },
+ "Então leste tudo?": {
+  "leste": "ler"
+ },
+ "Queria seis papo-secos e um de forma.": {
+  "forma": null
+ },
+ "Oh, peço desculpa. Já tinha colocado dez.": {
+  "desculpa": "desculpa#n"
+ },
+ "Não faz mal. Vivo sozinho, não aguento comer tanto pão.": {
+  "Vivo": "viver"
+ },
+ "Aqui está. E o pão de forma é de hoje?": {
+  "forma": null
+ },
+ "Nota-se, realmente! Quanto fica tudo?": {
+  "Nota": "notar"
+ },
+ "Exatamente. Sinto muita dor nas costas e nas pernas. É grave?": {
+  "costas": "costas"
+ },
+ "Vivo aqui há cinquenta anos. Apanho este elétrico desde que era jovem.": {
+  "Vivo": "viver"
+ },
+ "Com certeza. O comboio parte daqui a três minutos.": {
+  "parte": "partir"
+ },
+ "Corra! E diga à sua amiga que da próxima compra ela o bilhete.": {
+  "compra": "comprar"
+ },
+ "Vista-o só um pouco. Dobre as mangas assim.": {
+  "Vista": "vestir"
+ },
+ "É verdade, ele tem pelos por todo o lado. Pronto, aqui está a certa.": {
+  "pelos": "pelo#n"
+ },
+ "Sinta-se à vontade para dormir. Eu acordo-o quando terminar.": {
+  "acordo": "acordar"
+ },
+ "Só peço que não me corte o cabelo como o gato!": {
+  "corte": "cortar"
+ },
+ "Conta, sim! O autocarro nunca me espera.": {
+  "Conta": "contar"
+ },
+ "Sim, é este. Tem dois quartos, cozinha nova e vista para o rio.": {
+  "vista": "vista"
+ },
+ "Às duas? Mas eu trabalho à noite. A essa hora nunca estou em casa.": {
+  "trabalho": "trabalhar"
+ },
+ "Cantar? Não faço ideia. Vivo sozinho.": {
+  "Vivo": "viver"
+ },
+ "É muita simpatia sua, mas ainda erro imenso.": {
+  "erro": "errar"
+ },
+ "Peço imensa desculpa. Sabia que hoje à tarde volta a chover?": {
+  "desculpa": "desculpa#n"
+ },
+ "Depois vire à direita, passe a igreja de Santo António e desça umas escadas.": {
+  "vire": "virar",
+  "direita": "direita"
+ },
+ "Subo, viro, passo a igreja, desço… Fica muito longe?": {
+  "passo": "passar"
+ },
+ "Que figura! Estava de costas para a vista!": {
+  "costas": "costas"
+ },
+ "Vou para a Graça. Acho que é a quarta paragem.": {
+  "Graça": null
+ },
+ "Está bem, sente-se. Depois paga na próxima.": {
+  "sente": "sentar"
+ },
+ "Mas faça-me um favor: avise-me quando for a paragem da Graça.": {
+  "for": "ser",
+  "Graça": null
+ },
+ "Olhe, a próxima é a Graça! Pode parar, se faz favor.": {
+  "Graça": null
+ },
+ "Vou já lá. Peço desculpa a quem está na fila.": {
+  "desculpa": "desculpa#n"
+ },
+ "Não encontro o passaporte!": {
+  "encontro": "encontrar"
+ },
+ "Posso dar uma sugestão? Vá pela beira-rio até Belém. É tudo plano.": {
+  "plano": null
+ },
+ "Deixe-me ver… está aqui o culpado! Uma meia vermelha.": {
+  "meia": "meia"
+ },
+ "A minha meia da sorte! Traiu-me. Nunca lhe vou perdoar.": {
+  "meia": "meia"
+ },
+ "De nada. E a meia vermelha… lave-a sozinha!": {
+  "meia": "meia"
+ },
+ "Doze euros. E ponho um laço sem pagar mais.": {
+  "ponho": "pôr"
+ },
+ "Obrigado. Amanhã volto e conto-lhe o fim.": {
+  "conto": "contar"
+ },
+ "Bom dia, entre. Não tenho água quente desde ontem.": {
+  "entre": "entrar"
+ },
+ "Pois. Compra-se uma nova na loja da esquina e fica resolvido.": {
+  "Compra": "comprar"
+ },
+ "Para quatro? Leve dois. Os portugueses comem bem!": {
+  "Leve": "levar"
+ },
+ "Na loja ao lado. A dona é a minha mulher. Diga que vem da minha parte.": {
+  "dona": "dono"
+ },
+ "Sente-se, por favor. Está em casa.": {
+  "Sente": "sentar"
+ },
+ "A minha mãe cozinha melhor que ninguém.": {
+  "cozinha": "cozinhar"
+ },
+ "Claro, eu como.": {
+  "como": "comer"
+ },
+ "Olha, eu contei-lhe primeiro. Por isso ela foi à praia.": {
+  "foi": "ir"
+ },
+ "Olá, eu trabalho também no café.": {
+  "trabalho": "trabalhar"
+ },
+ "Gosto. Espero que seja uma casa calma.": {
+  "calma": "calmo"
+ },
+ "Espera, não! Isso foi para outra conversa!": {
+  "foi": "ir"
+ },
+ "Eu acordo sempre às seis, sim.": {
+  "acordo": "acordar"
+ },
+ "Olha, quanto falta para o último elétrico?": {
+  "falta": "faltar"
+ },
+ "Chamo-me {name} e vivo em Alfama.": {
+  "vivo": "viver"
+ },
+ "Porque quero falar com os meus amigos daqui.": {
+  "daqui": "daqui"
+ },
+ "Vamos despachar! O comboio parte já.": {
+  "parte": "partir"
+ },
+ "Vá lá, há um autocarro daqui a pouco.": {
+  "daqui": "daqui"
+ },
+ "Ah! Afinal falas! Que atrevida!": {
+  "falas": "falar"
+ },
+ "Coitadinha! Já foste ao médico?": {
+  "foste": "ir"
+ },
+ "Estás aí parada há meia hora. Não danças? Pareces um padre.": {
+  "danças": "dançar"
+ },
+ "É que fico nervosa quando olho para ti.": {
+  "olho": "olhar"
+ },
+ "Não faz mal. Vivo sozinha, não aguento comer tanto pão.": {
+  "Vivo": "viver"
+ },
+ "São quarenta anos neste mercado, querida.": {
+  "querida": "querido"
+ },
+ "Sinta-se à vontade para dormir. Eu acordo-a quando terminar.": {
+  "acordo": "acordar"
+ },
+ "Cantar? Não faço ideia. Vivo sozinha.": {
+  "Vivo": "viver"
+ },
+ "Obrigada. Amanhã volto e conto-lhe o fim.": {
+  "conto": "contar"
+ },
+ "Ai, não encontro o meu telemóvel!": {
+  "encontro": "encontrar"
+ },
+ "Às oito! E já são oito menos dez!": {
+  "menos": "menos"
+ },
+ "Na quarta jantas com a tua avó.": {
+  "quarta": "quarta"
+ },
+ "Tocava sempre para uma pessoa. Um dia, ela foi-se embora.": {
+  "foi": "ir"
+ },
+ "Praça do Com...": {
+  "Com": null
+ },
+ "Hum, tu é que sabes. Mas depois não a largaste logo.": {
+  "a": "a#c"
+ },
+ "Sente-se, por favor. Apresente-se.": {
+  "Sente": "sentar"
+ },
+ "Onde a deixaste?": {
+  "a": "a#c"
+ }
+}

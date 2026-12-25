@@ -28,6 +28,10 @@ ko = {r['word']: r['ko'].strip() for r in csv.DictReader(open(ROOT / 'assets/dat
 for r in csv.DictReader(open(ROOT / 'data/freq/ko_fill_pt_PT.csv', encoding='utf-8')):
     if not ko.get(r['word']):
         ko[r['word']] = r['ko'].strip()
+# 표에 없는 뜻 — 「낱말#갈래」는 글자가 같은 다른 말(앱은 # 앞만 보인다)
+ko.update({'os#c': '그들을 · 그것들을', 'lhe': '그에게 · 당신에게', 'menor': '더 작은', 'o#c': '그를 · 그것을', 'a#c': '그녀를 · 그것을', 'pelo#n': '털', 'costas': '등 (몸)', 'quarta': '수요일', 'barata': '바퀴벌레', 'desculpa#n': '핑계 · 변명', 'secar': '말리다', 'notar': '알아차리다 · 티가 나다'})
+# 문장마다 잘못 잡힌 원형 고침표 {문장: {표면형: 원형 또는 null(칩을 뺌)}} — 12-26 Opus 5.6 이 문장을 모두 훑어 만듦
+CHIP_FIX = json.load(open(ROOT / 'data/cliff/pt_PT_chip_fix.json', encoding='utf-8'))
 EXCL = {'música', 'som', 'ruído', 'riso', 'aplauso', 'ok', 'baza', 'tuga', 'er', 'iá', 'dà', 'mister', 'miss', 'sir', 'yes', 'no_', 'man'}
 
 nlp = spacy.load('pt_core_news_md', disable=['parser', 'ner'])
@@ -47,6 +51,52 @@ def toks(text, cast=()):
         k = min(cands, key=lambda c: rank.get(c, 99999))
         out.append((tok.text, k, rank.get(k, 99999), tok.pos_, str(tok.morph)))
     return out
+
+
+# 표면형만 보고 정하는 것(활용표가 다른 말로 묶은 꼴)
+SELF = {'melhor': 'melhor', 'menor': 'menor', 'ótimo': 'ótimo', 'ótima': 'ótimo', 'si': 'si', 'daqui': 'daqui', 'lhe': 'lhe',
+        'precisas': 'precisar', 'eras': 'ser'}
+
+
+def chips(tl, tk):
+    """toks() 결과의 원형을 문장에 맞게 고친다 — 관사·전치사 a 와 대명사 a·o 가르기, 문장별 고침표."""
+    fix = CHIP_FIX.get(tl, {})
+    hy = {m.lower() for m in re.findall(r'-(l?[oa]s?)(?![^\W\d_])', tl, re.I)}
+    out = []
+    for s, b, r, pos, morph in tk:
+        low = s.lower()
+        if s in fix:
+            b = fix[s]
+            if b is None:
+                continue
+        elif low in ('o', 'a', 'os', 'as') and pos == 'PRON' and b in ('o', 'a') or low in ('lo', 'la', 'los', 'las') or low in hy:
+            b = 'os#c' if low.endswith('s') else 'a#c' if 'a' in low else 'o#c'
+        elif low in ('a', 'as'):
+            b = 'a'
+        elif low in ('à', 'às'):
+            b = 'à'
+        elif low in ('ao', 'aos'):
+            b = 'ao'
+        elif low == 'nos' and (pos == 'PRON' or re.search(r'-nos(?![^\W\d_])', tl, re.I)):
+            b = 'nos'
+        elif low in SELF:
+            b = SELF[low]
+        else:
+            out.append((s, b, r, pos, morph))
+            continue
+        # 표에 순위가 없는 말도 고침표가 고른 것은 보인다(순위 0 → 앱에서 순위 줄 없음)
+        out.append((s, b, min(rank.get(b.split('#')[0], CLIFF_END), CLIFF_END), pos, morph))
+    # 접어를 떼면서 바뀐 표면형(buscá-lo → buscar + o)은 문장에 있는 꼴로 되돌린다
+    fixed = []
+    for s, *rest in out:
+        if not re.search(r'(?<![^\W\d_])' + re.escape(s) + r'(?![^\W\d_])', tl, re.I):
+            if s.endswith('r'):
+                m = re.search(re.escape(s[:-2]) + r'[áêéíô](?=-l)', tl, re.I)
+            else:
+                m = re.search(r'(?<=-)l' + re.escape(s) + r'(?![^\W\d_])', tl, re.I)
+            s = m.group(0) if m else s
+        fixed.append((s, *rest))
+    return fixed
 
 
 # ─── 문법 사항 ─────────────────────────────────────────────────────────────
@@ -196,10 +246,11 @@ def episode(turns_raw, cast):
     for t in turns_raw:
         tl = t.get('tl') or t.get('es') or ''
         tk = toks(tl, cast)
+        ck = chips(tl, tk)
         turns.append((t.get('num', 0), tl, t.get('tags') or [], tk))
-        cum[tl] = [[s, b] for s, b, r, _, _ in tk if r <= CLIFF_END and ko.get(b) and b not in EXCL]
-        for s, b, r, pos, _ in tk:
-            if b in seen or r <= L0_END or not ko.get(b) or b in EXCL or pos == 'PROPN':
+        cum[tl] = [[s, b] for s, b, r, _, _ in ck if r <= CLIFF_END and ko.get(b) and b not in EXCL]
+        for s, b, r, pos, _ in ck:
+            if b in seen or r <= L0_END or b in ('à', 'ao', 'nos') or not ko.get(b) or b in EXCL or pos == 'PROPN':
                 continue
             seen.add(b)
             words.append([b, s])
@@ -227,7 +278,7 @@ def main():
         used.update(b for b, _ in e['new'])
     for v in cum.values():
         used.update(b for _, b in v)
-    words = {b: [ko[b], rd(b), rank.get(b, 0)] for b in sorted(used)}
+    words = {b: [ko[b], rd(b.split('#')[0]), 0 if '#' in b else rank.get(b, 0)] for b in sorted(used)}
     out = {
         '_meta': 'tools/build_episode_intro_pt.py 가 만듦 — 회화 앞 새 단어(new: [원형, 표면형])·문법 한 장(grammar)·누적 단어 밑줄(cum: 문장 → [표면형, 원형]). '
                  'words: 원형 → [뜻, 독음, 순위]. 순위 = data/cliff/pt_PT_lemma_freq.csv, L0 = 1~45 는 새 단어에서 뺌.',

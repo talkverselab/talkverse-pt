@@ -45,6 +45,15 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 붙는 짧은 뜻 — 뜻 전체를 고른 화면 언어로 옮긴 뒤 첫 뜻만 남긴다(먼저 자르면 번역을 못 찾거나 화면 문구 번역이 나온다).
+/// 「(그가) 돈을 낸다 · pagar」처럼 괄호로 시작하면 괄호를 떼고 자른다.
+String chipGloss(String ko) {
+  final t = trWord(ko).trim();
+  final body = t.replaceFirst(RegExp(r'^[(（][^)）]*[)）]\s*'), '');
+  final s = (body.isEmpty ? t : body).split(RegExp(r'[,;·/(（、]')).first.trim();
+  return s.isEmpty ? t : s;
+}
+
 /// 단어 시트 — 단어·독음·뜻·듣기(단어장 화면이 따로 없는 동안의 작은 시트).
 Future<void> showWordSheet(BuildContext context, WordEntry e) => showModalBottomSheet(
       context: context,
@@ -89,7 +98,7 @@ class _Chip extends StatelessWidget {
           Text(label, style: TextStyle(fontSize: compact ? 12 : 13.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/(]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+            Text(chipGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
           ],
         ]),
       ),

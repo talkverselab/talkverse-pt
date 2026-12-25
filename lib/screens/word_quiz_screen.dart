@@ -135,11 +135,11 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     for (var k = 0; k < picked.length; k++) {
       final w = picked[k];
       if (k.isEven) {
-        // 뜻이 같은 단어는 보기에서 뺀다(정답이 둘이 되지 않게)
-        final others = ({for (final o in uniq) if (o.ko != w.ko && o.tl != w.tl) o.tl}.toList()..shuffle(_rnd)).take(3);
+        // 뜻이 같은 단어는 보기에서 뺀다(정답이 둘이 되지 않게) — 한국어가 달라도 고른 화면 언어로 옮긴 뜻이 같으면 뺀다
+        final others = ({for (final o in uniq) if (trWord(o.ko) != trWord(w.ko) && o.tl != w.tl) o.tl}.toList()..shuffle(_rnd)).take(3);
         qs.add(_Q(w, true, [w.tl, ...others]..shuffle(_rnd)));
       } else {
-        final others = ({for (final o in uniq) if (o.ko != w.ko) o.ko}.toList()..shuffle(_rnd)).take(3);
+        final others = ({for (final o in uniq) if (trWord(o.ko) != trWord(w.ko)) trWord(o.ko): o.ko}.values.toList()..shuffle(_rnd)).take(3);
         qs.add(_Q(w, false, [w.ko, ...others]..shuffle(_rnd)));
       }
     }
@@ -219,7 +219,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         Text('${q.reverse ? tr('단어') : tr('뜻')} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppColors.muted)),
         const SizedBox(height: 14),
         Text(
-          q.reverse ? w.ko : w.tl,
+          q.reverse ? trWord(w.ko) : w.tl,
           key: const ValueKey('wq-stem'),
           style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, color: AppColors.sumi),
         ),
@@ -257,7 +257,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
                     },
               child: Row(children: [
                 SizedBox(width: 26, child: Text('${k + 1}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.muted))),
-                Expanded(child: Text(q.options[k], style: TextStyle(fontSize: q.reverse ? 20 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+                Expanded(child: Text(q.reverse ? q.options[k] : trWord(q.options[k]), style: TextStyle(fontSize: q.reverse ? 20 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
               ]),
             ),
           ),

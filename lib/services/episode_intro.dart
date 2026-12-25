@@ -38,7 +38,7 @@ class EpisodeIntro {
   String note = '';
   final Map<String, GrammarPoint> _points = {};
   final List<String> _order = [];
-  final Map<String, WordEntry> _words = {};
+  final Map<String, WordEntry> _words = {}; // 열쇠 「a#c」처럼 # 뒤는 글자가 같은 다른 말의 갈래 — 화면에는 # 앞만
   Map<String, dynamic> _eps = const {};
   final Map<String, List<Lemma>> _cum = {};
 
@@ -55,7 +55,7 @@ class EpisodeIntro {
       }
       (j['words'] as Map<String, dynamic>).forEach((k, v) {
         final l = v as List;
-        _words[k] = WordEntry(word: k, ko: '${l[0]}', rd: '${l[1]}', rank: (l[2] as int) > 0 ? l[2] as int : null);
+        _words[k] = WordEntry(word: k.split('#').first, ko: '${l[0]}', rd: '${l[1]}', rank: (l[2] as int) > 0 ? l[2] as int : null);
       });
       _eps = j['episodes'] as Map<String, dynamic>;
       (j['cum'] as Map<String, dynamic>).forEach((tl, v) {
