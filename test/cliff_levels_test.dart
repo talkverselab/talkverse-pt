@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:portuguese_universe/core/level_label.dart';
+import 'package:portuguese_universe/core/word_renames.dart';
 import 'package:portuguese_universe/screens/word_freq_screen.dart';
 
 /// 절벽구간 확정(2026-12-03): L0 1~45 · L1 46~260 · L2 261~454 · L3 455~863 · L4 864~2,063, L0A·L0B 없음.
@@ -32,7 +33,12 @@ void main() {
       expect((w['ko'] as String).isNotEmpty, isTrue, reason: '${w['word']}');
       expect((w['reading'] as String).isNotEmpty, isTrue, reason: '${w['word']}');
     }
-    expect(words.where((w) => w['x'] != null).map((w) => w['word']), containsAll(['merda', 'ok', 'som']));
+    expect(words.where((w) => w['x'] != null).map((w) => w['word']), containsAll(['merda', 'ok', 'som', 'mijar', 'ponhar', 'tragar']));
+    // 배우는 낱말은 겹치지 않고, 옛 철자가 남아 있지 않다(uk 12-26)
+    final learn = [for (final w in words) if (w['x'] == null) w['word'] as String];
+    expect(learn.toSet().length, learn.length);
+    expect(learn.where(kWordRenames.containsKey), isEmpty);
+    expect(learn, containsAll(kWordRenames.values));
   });
 
   test('분야 묶음 — 단계마다 묶음, 묶음은 20낱말 안팎', () {

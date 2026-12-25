@@ -51,7 +51,7 @@ void main() {
     addTearDown(db.close);
     await SeedLoader(db).seedIfNeeded();
     final words = await db.select(db.words).get();
-    expect(words.length, greaterThanOrEqualTo(2500));
+    expect(words.length, greaterThanOrEqualTo(2490));
     final querer = words.singleWhere((w) => w.word == 'querer');
     expect(querer.meaningKo, isNotEmpty);
     expect(querer.region, 'R1');

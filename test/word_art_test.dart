@@ -16,4 +16,20 @@ void main() {
     expect(await art.urlFor('carta'), 'https://x/art/c.webp');
     expect(await art.urlFor('contra'), isNull);
   });
+
+  test('새 철자는 옛 철자의 그림을 쓰고, 틀린 뜻의 그림은 보이지 않는다', () async {
+    final art = ArtService.instance
+      ..setForTest(json.encode({
+        'base': 'https://x/art/',
+        'items': [
+          {'word': 'óptimo', 'key_512': 'o.webp'},
+          {'word': 'acção', 'key_512': 'old.webp'},
+          {'word': 'ação', 'key_512': 'new.webp'},
+          {'word': 'fato', 'key_512': 'fact.webp'},
+        ],
+      }));
+    expect(await art.urlFor('ótimo'), 'https://x/art/o.webp');
+    expect(await art.urlFor('ação'), 'https://x/art/new.webp');
+    expect(await art.urlFor('fato'), isNull);
+  });
 }

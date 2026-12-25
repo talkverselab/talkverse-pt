@@ -12,6 +12,7 @@ import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import 'word_freq_screen.dart' show kCliffEnds, kWordCap, loadCliffWords;
 import '../core/word_filter.dart';
+import '../core/word_renames.dart';
 
 /// 단어 퀴즈 복습(베트남어앱 word_quiz_screen 이식, 2026-11-22).
 /// 단어 = 절벽 낱말 `assets/data/cliff/words_pt.json`(pt-PT 1~2,063위, 제외 낱말 빼고 — 절벽 단어 화면과 같은 자료·독음).
@@ -126,7 +127,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _build() async {
     final p = await Prefs.getInstance();
-    final wrong = (p.getStringList(_kWrong) ?? const []).toSet();
+    final wrong = (p.getStringList(_kWrong) ?? const []).map(currentSpelling).toSet();
     final uniq = <String, QWord>{for (final w in widget.words) w.tl: w}.values.toList()..shuffle(_rnd);
     uniq.sort((a, b) => (wrong.contains(b.tl) ? 1 : 0) - (wrong.contains(a.tl) ? 1 : 0));
     final picked = uniq.take(kWordQuizSize).toList()..shuffle(_rnd);
@@ -147,7 +148,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
 
   Future<void> _record(String tl, bool ok) async {
     final p = await Prefs.getInstance();
-    final s = (p.getStringList(_kWrong) ?? const []).toSet();
+    final s = (p.getStringList(_kWrong) ?? const []).map(currentSpelling).toSet();
     ok ? s.remove(tl) : s.add(tl);
     await p.setStringList(_kWrong, s.toList());
   }

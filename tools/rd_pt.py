@@ -12,6 +12,9 @@ EXC = {
     'tu': '뚜', 'eu': '에우', 'ele': '엘르', 'ela': '엘라', 'eles': '엘르쉬', 'não': '나웅', 'sim': '씽', 'bem': '벵', 'também': '땀벵', 'muito': '무이뚜', 'muita': '무이따',
     'muitos': '무이뚜쉬', 'muitas': '무이따쉬', 'sou': '쏘우', 'é': '에', 'és': '에쉬', 'ou': '오우', 'mas': '마쉬', 'mais': '마이쉬', 'pois': '뽀이쉬', 'já': '자',
     'ok': '오께이', 'trouxe': '트로쓰', 'trouxeste': '트로쎄쉬뜨', 'tiago': '띠아구', 'fixe': '피쉬', 'bué': '부에', 'tás': '따쉬', 'tá': '따', 'nada': '나다', 'porquê': '뽀르께', 'porque': '뿌르끄', 'aliás': '알리아쉬', 'sexta': '쌔이쉬따', 'mesmo': '메쥬무', 'mesma': '메쥬마', 'só': '쏘', 'sozinho': '쏘지뉴', 'sozinha': '쏘지냐', 'gelo': '젤루', 'rua': '후아', 'cão': '까웅', 'nisto': '니쉬뚜', 'isto': '이쉬뚜', 'isso': '이쑤', 'esse': '에쓰', 'essa': '에싸', 'este': '에쉬뜨', 'esta': '에쉬따', 'está': '이쉬따', 'estou': '이쉬또우', 'estás': '이쉬따쉬', 'estar': '이쉬따르', 'meia': '메이아', 'hora': '오라', 'horas': '오라쉬', 'ya': '야', 'pá': '빠', 'epá': '에빠', 'ó': '오', 'wi-fi': '와이파이', 'wifi': '와이파이', 'táxi': '딱씨', 'próximo': '쁘로씨무', 'próxima': '쁘로씨마',
+    'sexo': '쎅쑤', 'sexual': '쎅쑤알', 'complexo': '꽁쁠렉쑤', 'boxe': '복쓰', 'máximo': '마씨무', 'aproximar': '아프로씨마르', 'tranquilo': '트랑뀔루', 'tranquila': '트랑뀔라',
+    'direção': '디레싸웅', 'diretor': '디레또르', 'objetivo': '오브제띠부', 'espetáculo': '이쉬뻬따꿀루', 'inspetor': '인쉬뻬또르',
+    'gay': '게이', 'km': '낄로메뜨루', 'árvore': '아르부르',
     'exemplo': '이젬쁠루', 'exame': '이자므', 'exato': '이자뚜', 'exatamente': '이자따멘뜨', 'hoje': '오즈', 'boa': '보아', 'bom': '봉', 'bons': '봉쉬', 'boas': '보아쉬',
     'quê': '께', 'qual': '꽐', 'quando': '꽌두', 'quanto': '꽌뚜', 'quanta': '꽌따', 'quantos': '꽌뚜쉬', 'quantas': '꽌따쉬', 'quatro': '꽈트루',
     'se': '쓰', 'sem': '쎙', 'tem': '땡', 'têm': '땡잉', 'vem': '벵', 'vêm': '벵잉', 'nem': '넹', 'quem': '껭', 'cem': '쎙', 'dez': '데쉬', 'seis': '쎄이쉬', 'três': '트레쉬', 'mês': '메쉬', 'vez': '베쉬', 'luz': '루쉬', 'fiz': '피쉬', 'diz': '디쉬', 'faz': '파쉬', 'paz': '빠쉬', 'traz': '트라쉬',
@@ -75,6 +78,8 @@ def tokens(w):
             out.append(('J', 'ㅈ') if d in ('e', 'i', 'é', 'ê', 'í') else ('C', 'g')); i += 1; continue
         if c == 'j':
             out.append(('J', 'ㅈ')); i += 1; continue
+        if c == 'x' and i == 1 and w[0] == 'e' and d and d in V:
+            out[0] = ('V', 'ㅣ'); out.append(('C', 'z')); i += 1; continue  # 어두 ex+모음 = 이즈 (existir 이지쉬띠르)
         if c == 'x':
             out.append(('Y', 'ㅅ')); i += 1; continue
         if c == 's':
@@ -121,12 +126,13 @@ def reduce_pretonic(w, t):
     if acc:
         st = groups.index(acc[-1])
     else:
-        st = len(groups) - 2 if re.search(r'([aeo]s?|am|em|ens)$', w) else len(groups) - 1
+        # 끝 모음이 둘 이상 이어지면(pessoa·alegria·correio) 악센트가 없는 한 강세는 거기 있다
+        st = len(groups) - 2 if re.search(r'([aeo]s?|am|em|ens)$', w) and len(groups[-1]) < 2 else len(groups) - 1
     for g in groups[:st]:
         if len(g) != 1 or g[0] == 0:
             continue
         k = g[0]
-        if len(t[k]) > 2 or (k + 1 < len(t) and t[k + 1][0] in ('N', 'NH')):
+        if len(t[k]) > 2 or (k + 1 < len(t) and t[k + 1][0] in ('N', 'NH', 'L')):  # l 로 닫힌 음절도 약해지지 않는다(voltar 볼따르)
             continue
         if t[k][1] == 'ㅔ':
             t[k] = ('V', 'ㅡ')

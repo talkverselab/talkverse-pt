@@ -4,6 +4,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart' show debugPrint, visibleForTesting;
 import '../core/prefs.dart';
+import '../core/word_renames.dart';
 
 import 'content_sync.dart';
 import 'learner_prefs.dart';
@@ -31,6 +32,8 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
+  /// 그림이 옛(틀린) 뜻으로 그려진 낱말 — 「사실」(fato 는 양복)·「이자」(juro 는 맹세한다)·「시험 합격」(passe 는 정기권). 그림 없이 보인다(12-26).
+  static const _wrongArt = ['fato', 'juro', 'passe'];
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
@@ -156,6 +159,12 @@ class ArtService {
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
       }
+      // 그림 목록이 아직 옛 철자인 낱말(óptimo → ótimo)은 새 철자로도 찾는다
+      kWordRenames.forEach((old, now) {
+        final k = _byWord[old];
+        if (k != null) _byWord.putIfAbsent(now, () => k);
+      });
+      _wrongArt.forEach(_byWord.remove);
       return _byWord.isNotEmpty;
     } catch (e) {
       debugPrint('ArtService: manifest 파싱 실패 $e');

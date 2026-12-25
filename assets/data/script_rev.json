@@ -1,8 +1,8 @@
 {
 "files": {
 "cliff/domains_pt.json": "f6c39e200e48",
-"cliff/levels_pt.json": "0ea9e2021fec",
-"cliff/words_pt.json": "c9da25617312",
+"cliff/levels_pt.json": "7396d7868ef3",
+"cliff/words_pt.json": "76c6d47dfadd",
 "grammar/lesson1.json": "68a4d0f2c943",
 "grammar/lesson10.json": "b57ac59ef0ac",
 "grammar/lesson11.json": "2144f70afb5e",
@@ -45,5 +45,5 @@
 "sentences/l0_sentences_pt.json": "d7a55c23d07c",
 "wordsets/travel_pt.json": "f6132ab180f1"
 },
-"rev": 24
+"rev": 25
 }

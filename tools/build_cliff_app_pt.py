@@ -53,7 +53,12 @@ exec('\n'.join(l for l in src.splitlines() if l.startswith(('EXCL = ', 'EXCL.upd
 EXCL = dict(ns['EXCL'])
 dart = (ROOT / 'lib/core/word_filter.dart').read_text(encoding='utf-8')
 OFFENSIVE = set(re.findall(r"'([^']+)'", dart[dart.index('kOffensiveWords'):dart.index('};')]))
-JUNK = {'vo': '분석 찌꺼기로 제외', 'legendagem': '자막 표기로 제외'}
+JUNK = {'vo': '분석 찌꺼기로 제외', 'ponhar': '분석 찌꺼기로 제외', 'tragar': '분석 찌꺼기로 제외', 'legendagem': '자막 표기로 제외'}
+# 옛 철자 → 지금 철자(1990 협정, uk 12-26). 순위 번호는 그대로 두고, 새 철자가 뒤에 또 나오면 그쪽을 뺀다. 앱의 lib/core/word_renames.dart 와 같게 둘 것.
+RENAME = {'óptimo': 'ótimo', 'há-de': 'há de', 'hei-de': 'hei de', 'exactamente': 'exatamente', 'acção': 'ação', 'direcção': 'direção', 'espectáculo': 'espetáculo',
+          'director': 'diretor', 'projecto': 'projeto', 'acto': 'ato', 'inspector': 'inspetor', 'actriz': 'atriz', 'directo': 'direto', 'actividade': 'atividade',
+          'objectivo': 'objetivo', 'fim-de-semana': 'fim de semana'}
+DUP = '앞에 나온 낱말과 같아 제외'
 
 
 def why(r):
@@ -65,11 +70,13 @@ def why(r):
     return None
 
 
-words = []
+words, have = [], set()
 for i, r in enumerate(rows[:CAP]):
     k = ko.get(r['word'], '')
-    w = {'rank': i + 1, 'word': r['word'], 'reading': rd(r['word']), 'ko': '' if k == '-' else k}
-    x = why(r)
+    name = RENAME.get(r['word'], r['word'])
+    w = {'rank': i + 1, 'word': name, 'reading': rd(name), 'ko': '' if k == '-' else k}
+    x = why(r) or (DUP if name in have else None)
+    have.add(name)
     if x: w['x'] = x
     words.append(w)
 missing = [w['word'] for w in words if not w['ko'] and 'x' not in w]
