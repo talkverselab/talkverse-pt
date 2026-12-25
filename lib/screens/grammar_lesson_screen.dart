@@ -81,10 +81,11 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
   @override
   void initState() {
     super.initState();
+    final before = ScriptSync.instance.rev;
     _load();
-    // 서버에 더 새 원고가 있으면 받아 다시 읽는다(없거나 실패하면 그대로)
+    // 서버에 더 새 원고가 있으면 받아 다시 읽는다(없거나 실패하면 그대로) — 읽는 사이에 받기가 끝났을 수도 있다
     ScriptSync.instance.refresh().then((changed) {
-      if (changed) _load();
+      if (changed || ScriptSync.instance.rev != before) _load();
     });
   }
 
