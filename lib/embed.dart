@@ -97,7 +97,8 @@ Widget embedApp({VoidCallback? onSwitchLanguage, void Function(double shortest)?
 class PortugueseUniverseApp extends StatelessWidget {
   final bool syncFirst;
   final void Function(double shortest)? onOrientation;
-  const PortugueseUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
+  final Widget main; // 홈 — 시험에서만 바꿔 넣는다
+  const PortugueseUniverseApp({super.key, this.syncFirst = false, this.onOrientation, this.main = const MainScreen()});
 
   @override
   Widget build(BuildContext context) {
@@ -121,14 +122,26 @@ class PortugueseUniverseApp extends StatelessWidget {
             child: Builder(builder: (c) => avoidDisplayFeatures(c, child ?? const SizedBox.shrink())), // 듀오 옆 상태 표시줄·경첩 비키기(core/platform.dart, 외부 리뷰 12-13)
           );
         },
-        // 단독 앱을 처음 켜면 화면 언어부터 고른다(2026-12-03). 고르면 UiLang.notifier 가 앱을 다시 그려 아래로 간다.
-        // 통합 앱(Talkverse)은 언어를 앱 쪽에서 정하므로 여기서 묻지 않는다 — 프로필 · 설정에서 바꿀 수 있다.
-        home: !embedded && !UiLang.chosen
-            ? UiLangSelectScreen(onDone: () {})
-            : syncFirst && !SyncScreen.passed
-                ? const SyncScreen(next: MainScreen())
-                : const MainScreen(),
+        // 첫 실행 순서(전 언어앱 공통, 12-25): 그림 내려받기 → 화면 언어 고르기 → 홈.
+        home: syncFirst && !SyncScreen.passed ? SyncScreen(next: FirstLang(main: main)) : FirstLang(main: main),
       ),
     );
   }
+}
+
+/// 단독 앱을 처음 켰을 때 한 번 화면 언어를 고르고 홈으로(2026-12-03). 이미 골랐으면 바로 홈.
+/// 통합 앱(Talkverse)은 언어를 앱 쪽에서 정하므로 여기서 묻지 않는다 — 프로필 · 설정에서 바꿀 수 있다.
+class FirstLang extends StatefulWidget {
+  final Widget main;
+  const FirstLang({super.key, required this.main});
+  @override
+  State<FirstLang> createState() => _FirstLangState();
+}
+
+class _FirstLangState extends State<FirstLang> {
+  @override
+  Widget build(BuildContext context) => embedded || UiLang.chosen
+      ? widget.main
+      // 고른 언어가 지금 언어와 같으면 UiLang.notifier 가 울리지 않으므로 여기서도 다시 그린다
+      : UiLangSelectScreen(onDone: () => setState(() {}));
 }
