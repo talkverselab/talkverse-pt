@@ -1,9 +1,9 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-14
 
-## ▶ 12-25 필수 회화 10편: 검수·20개 언어 번역 끝, 서버 올림만 남음
+## ▶ 12-25 필수 회화 10편: 검수·20개 언어 번역·서버 올림 끝(rev 19, 숨김)
 - 원고 `data/dialogues_src/pt-PT/tv_1221.json`(tv_01~10, Fable 작성 → 제미나이 검수 12곳 반영, 고친 줄·받지 않은 제안 = `data/review/tv_gemini_apply_20261225.json`). 앱 묶음 175편, 모두 hidden:true. 08·10 은 L2.
 - 번역: `data/i18n/content_tr/<코드>/c11.json` 306줄 × 20개 언어(Opus 5.6), 검사 빠짐 0.
-- **서버는 아직 rev 18(옛 5편)**. 사용자 승인(uk 전달 12-25)은 01~10 모두 숨김 상태로 올리기. 남은 명령: `python3 tools/i18n/pack_content.py --upload` → `python3 tools/script_publish.py --publish`(바뀜 2) → script_rev.json 커밋 → 서버에서 다시 읽어 확인 → uk 에 「pt 필수 회화 Fable 판 올림, rev 19」.
+- 서버 rev 19 = 필수 회화 01~10(모두 숨김) + 번역 묶음 20개. 올린 뒤 다시 읽어 저장소와 같음 확인. 숨김을 푸는 것은 사용자 지시 때.
 - 되돌리기: rev 18 묶음 = 커밋 1fccdcf 의 `assets/data/pt-PT/dialogues/{male,female}.json`(서버본과 sha1 같음 확인).
 - 필수 회화의 그림·음성은 아직 없음. 옛 그림 요청서 `~/talkverse/READY/pt_tv_scene_request_20261214.md` 는 옛 원고 기준이라 쓰지 말 것. 빌드·화면 컷은 사용자가 「빌드」라고 할 때.
 - 아티팩트 「포르투갈어 필수 회화」 https://claude.ai/artifact/47dnbY3d7cdzrt1EB63Kep (검수 반영판. 12-21 주소 5qajNx… 는 다른 계정의 검수 전 판이라 고칠 수 없음).
