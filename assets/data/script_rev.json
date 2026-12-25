@@ -23,7 +23,7 @@
 "i18n/de.json": "949f9c07f856",
 "i18n/en.json": "3930591b8f8f",
 "i18n/es.json": "35494d9d0c32",
-"i18n/fil.json": "589ca26fcbec",
+"i18n/fil.json": "34857cd3e48c",
 "i18n/fr.json": "1cf8a6bcbebd",
 "i18n/hi.json": "2ba2d984f2ca",
 "i18n/id.json": "e902fab9ce11",
@@ -31,12 +31,12 @@
 "i18n/ja.json": "0e5632b847ba",
 "i18n/kk.json": "381f64600aa1",
 "i18n/km.json": "b7413adc7d79",
-"i18n/lo.json": "54367f43a3d3",
-"i18n/mn.json": "336e485a86dd",
-"i18n/ms.json": "615ae54e94a9",
+"i18n/lo.json": "e55670197a70",
+"i18n/mn.json": "1af3a22685dc",
+"i18n/ms.json": "d951f67adc5b",
 "i18n/my.json": "28e7c033eefd",
 "i18n/nl.json": "969e0371a346",
-"i18n/th.json": "e47305c35f36",
+"i18n/th.json": "a40686ceff54",
 "i18n/uz.json": "be0ca423fe9b",
 "i18n/vi.json": "968b70107e8e",
 "i18n/zh-Hant.json": "498d7f360808",
@@ -45,5 +45,5 @@
 "sentences/l0_sentences_pt.json": "d7a55c23d07c",
 "wordsets/travel_pt.json": "f6132ab180f1"
 },
-"rev": 22
+"rev": 23
 }
