@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' show Locale;
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
@@ -73,8 +74,8 @@ class UiLang {
       }
     }
     chosen = c != null;
-    if (!embedded) c ??= guess(); // 아직 안 골랐으면 기기 언어로 — 첫 실행 내려받기 화면이 그 언어로 보인다(고르기 화면은 그 뒤, ja 와 같게)
-    if (c != null && langs.any((l) => l.$1 == c)) {
+    c ??= guess(); // 아직 안 골랐으면 기기 언어로(통합 앱도 같게, 12-25) — 첫 실행 내려받기 화면이 그 언어로 보인다. chosen 은 그대로 false
+    if (langs.any((l) => l.$1 == c)) {
       code = c;
       await _load();
     }
@@ -82,8 +83,8 @@ class UiLang {
   }
 
   /// 기기 언어에서 짐작한 첫 제안.
-  static String guess() {
-    final l = PlatformDispatcher.instance.locale;
+  static String guess([Locale? device]) {
+    final l = device ?? PlatformDispatcher.instance.locale;
     if (l.languageCode == 'zh') return 'zh-Hant';
     if (l.languageCode == 'tl') return 'fil';
     return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'en';
