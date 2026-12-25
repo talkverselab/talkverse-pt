@@ -1,5 +1,10 @@
 # HANDOFF — talkverse-pt (포르투갈어유니버스) · 2026-12-14
 
+## ▶ 12-25 문화 점검 뒤 고침 (rev 21) · 구독 · 첫 실행 순서
+- 사용자 결정(고르는 창): 낱말 8개 뜻풀이만 고침(puto·rapariga·rabo 에 브라질 안내, violar·mama·gaja·virgem·mijar 순하게), l3_scene_23 9번 줄 「Ora pois!」 → 「Ah!」, 장면 그림 8편은 다시 그릴 목록에. 서버 rev 21 + 20개 언어 번역 올림. 이전 판 = 커밋 4e249ad(rev 20).
+- 다시 녹음할 줄 `~/talkverse/READY/rerecord/pt.tsv`(1줄, 그때까지 그 줄은 기기 음성), 다시 그릴 장면 `~/talkverse/READY/pt_scene_redraw_20261225.md`(그림 아직 없음). 문화 점검 표 `~/talkverse/READY/culture/pt.md` — 하 등급은 손대지 않음, 공용 낱말 그림은 uk 가 맡음.
+- 안드로이드: 같은 언어의 다른 기간 구독이 살아 있으면 바꾸기로 삼(이중 구독 방지), Play 가 돌려준 구독은 지금부터 3일 열기. **스토어 실구매로는 확인 못 함.** 첫 실행 = 내려받기 → 화면 언어 → 홈. 둘 다 앱 코드라 다음 빌드부터.
+
 ## ▶ 12-25 필수 회화 10편: 검수·20개 언어 번역·서버 올림 끝(rev 19, 숨김)
 - 원고 `data/dialogues_src/pt-PT/tv_1221.json`(tv_01~10, Fable 작성 → 제미나이 검수 12곳 반영, 고친 줄·받지 않은 제안 = `data/review/tv_gemini_apply_20261225.json`). 앱 묶음 175편, 모두 hidden:true. 08·10 은 L2.
 - 번역: `data/i18n/content_tr/<코드>/c11.json` 306줄 × 20개 언어(Opus 5.6), 검사 빠짐 0.
