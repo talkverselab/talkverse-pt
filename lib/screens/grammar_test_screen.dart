@@ -91,7 +91,7 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text(trf('{0} · 테스트', [widget.lesson.title])),
+        title: Text(trf('{0} · 테스트', [tr(widget.lesson.title)])),
         actions: const [KoReadingToggleAction()],
       ),
       body: _qs.length < 2
@@ -204,7 +204,7 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
             color: Colors.white,
             child: ListTile(
               title: Text(q.answer, style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(trf('{0}\n내 답: {1}', [q.ko, mine]),
+              subtitle: Text(trf('{0}\n내 답: {1}', [tr(q.ko), mine]),
                   style: const TextStyle(fontSize: 12, height: 1.4)),
               isThreeLine: true,
               trailing: IconButton(

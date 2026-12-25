@@ -45,7 +45,7 @@ class ChunkIndexService {
         t.es,
         t.rd ?? '',
         t.ko ?? '',
-        trf('회화 · {0}', [titles['${t.level}/${t.episodeId}'] ?? t.level]),
+        trf('회화 · {0}', [tr(titles['${t.level}/${t.episodeId}'] ?? t.level)]),
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
       ));
     }
@@ -55,7 +55,7 @@ class ChunkIndexService {
           final tl = '${ex['tl'] ?? ''}';
           if (tl.isEmpty) continue;
           _add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
-              trf('문법 · {0}', [l.title]), 'female'));
+              trf('문법 · {0}', [tr(l.title)]), 'female'));
         }
       }
     }
@@ -105,6 +105,16 @@ class ChunkIndexService {
     return [for (final e in singles.take(n)) _display(e.key)];
   }
 
+  /// 고른 화면 언어로 옮긴 뜻에 [q] 가 든 문장. 로마자는 낱말 첫머리부터 맞을 때만(「art」가 「start」에 걸리지 않게).
+  static List<IndexedSentence> meaningHits(List<IndexedSentence> all, String q) {
+    final l = q.trim().toLowerCase();
+    if (l.isEmpty) return const [];
+    final latin = RegExp(r'^[\p{Script=Latin}\p{Script=Cyrillic}]', unicode: true).hasMatch(l);
+    if (latin && l.length < 2) return const [];
+    final re = RegExp('${latin ? r'(?<![\p{L}])' : ''}${RegExp.escape(l)}', unicode: true);
+    return [for (final s in all) if (re.hasMatch(UiLang.tr(s.ko).toLowerCase())) s];
+  }
+
   List<ChunkHit> search(String query) {
     final q = query.trim();
     if (q.isEmpty) return const [];
@@ -126,9 +136,15 @@ class ChunkIndexService {
         final c = _index[b]!.length.compareTo(_index[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
-    return [
+    final out = [
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
     ];
+    // 다른 화면 언어에서는 화면에 보이는 뜻에서도 찾는다(12-26) — 포르투갈어로 찾은 것 뒤에 붙인다
+    if (UiLang.code != 'ko') {
+      final byMeaning = meaningHits(_all, q);
+      if (byMeaning.isNotEmpty) out.add(ChunkHit(q, byMeaning));
+    }
+    return out;
   }
 }

@@ -95,6 +95,16 @@ class WordQuizHome extends StatelessWidget {
   }
 }
 
+/// 두 뜻이 일부라도 겹치는가(「찾다 · 만나다」와 「찾다」) — 한국어와 고른 화면 언어 둘 다 본다. 겹치면 보기에 함께 내지 않는다(답이 둘이 된다).
+bool sameMeaning(String a, String b) {
+  Set<String> parts(String s) => {
+        for (final x in s.replaceAll(RegExp(r'[(（][^)）]*[)）]'), ' ').split(RegExp(r'[·,;/、，]')))
+          if (x.trim().isNotEmpty) x.trim().toLowerCase(),
+      };
+  bool hit(String x, String y) => x == y || parts(x).intersection(parts(y)).isNotEmpty;
+  return hit(a, b) || hit(trWord(a), trWord(b));
+}
+
 class _Q {
   final QWord w;
   final bool reverse; // true = 뜻 → 포르투갈어, false = 포르투갈어 → 뜻
@@ -135,11 +145,11 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     for (var k = 0; k < picked.length; k++) {
       final w = picked[k];
       if (k.isEven) {
-        // 뜻이 같은 단어는 보기에서 뺀다(정답이 둘이 되지 않게) — 한국어가 달라도 고른 화면 언어로 옮긴 뜻이 같으면 뺀다
-        final others = ({for (final o in uniq) if (trWord(o.ko) != trWord(w.ko) && o.tl != w.tl) o.tl}.toList()..shuffle(_rnd)).take(3);
+        // 뜻이 같은 단어는 보기에서 뺀다(정답이 둘이 되지 않게) — 뜻이 일부라도 겹치면 뺀다([sameMeaning])
+        final others = ({for (final o in uniq) if (!sameMeaning(o.ko, w.ko) && o.tl != w.tl) o.tl}.toList()..shuffle(_rnd)).take(3);
         qs.add(_Q(w, true, [w.tl, ...others]..shuffle(_rnd)));
       } else {
-        final others = ({for (final o in uniq) if (trWord(o.ko) != trWord(w.ko)) trWord(o.ko): o.ko}.values.toList()..shuffle(_rnd)).take(3);
+        final others = ({for (final o in uniq) if (!sameMeaning(o.ko, w.ko)) trWord(o.ko): o.ko}.values.toList()..shuffle(_rnd)).take(3);
         qs.add(_Q(w, false, [w.ko, ...others]..shuffle(_rnd)));
       }
     }

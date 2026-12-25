@@ -8,6 +8,8 @@ import 'package:portuguese_universe/core/l10n.dart';
 import 'package:portuguese_universe/core/prefs.dart';
 import 'package:portuguese_universe/core/ui_lang.dart';
 import 'package:portuguese_universe/screens/word_quiz_screen.dart';
+import 'package:portuguese_universe/services/chunk_index_service.dart';
+import 'package:portuguese_universe/services/pt_phonetics.dart';
 import 'package:portuguese_universe/widgets/lemma_chips.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -109,6 +111,55 @@ void main() {
       }
     }
     expect(bad, isEmpty);
+  });
+
+  test('이어 붙이는 제목·설명이 모든 화면 언어에 있다', () async {
+    final titles = <String>{};
+    void take(Object? x) {
+      if (x is Map) {
+        if (x['title'] is String && han.hasMatch(x['title'] as String)) titles.add(x['title'] as String);
+        x.values.forEach(take);
+      } else if (x is List) {
+        x.forEach(take);
+      }
+    }
+
+    for (final p in ['wordsets/travel_pt', 'dialogues/L1', 'sentences/l0_sentences_pt', 'pt-PT/dialogues/male', 'pt-PT/dialogues/female']) {
+      take(json.decode(File('assets/data/$p.json').readAsStringSync()));
+    }
+    for (final f in Directory('assets/data/grammar').listSync().whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      take(json.decode(f.readAsStringSync()));
+    }
+    for (final g in kPtSoundGroups) {
+      for (final x in g.items) {
+        titles.addAll([x.korSim, x.korDiff].where(han.hasMatch));
+      }
+    }
+    expect(titles.length, greaterThan(200));
+    final miss = <String>[];
+    for (final c in langs) {
+      await use(c);
+      miss.addAll([for (final k in titles) if (tr(k) == k) '$c $k']);
+    }
+    expect(miss, isEmpty);
+  });
+
+  test('뜻이 일부라도 겹치면 퀴즈 보기에 함께 내지 않는다', () async {
+    UiLang.code = 'ko';
+    expect(sameMeaning('찾다 · 만나다', '찾다'), isTrue);
+    expect(sameMeaning('이야기하다 · 말하다', '말하다'), isTrue);
+    expect(sameMeaning('나무 (식물)', '나무 (재료) · 목재'), isTrue);
+    expect(sameMeaning('찾다', '먹다'), isFalse);
+    await use('en');
+    expect(sameMeaning('시작', '구매'), isFalse);
+  });
+
+  test('청크 검색: 고른 화면 언어의 뜻으로도 찾는다', () async {
+    await use('en');
+    final ko = raw['en']!.entries.firstWhere((e) => RegExp(r'\bcoffee\b', caseSensitive: false).hasMatch(e.value)).key;
+    final all = [IndexedSentence('Um café.', '', ko, '', 'male'), IndexedSentence('Olá!', '', '이', '', 'male')];
+    expect(ChunkIndexService.meaningHits(all, 'Coffee').map((s) => s.tl), ['Um café.']);
+    expect(ChunkIndexService.meaningHits(all, 'offee'), isEmpty); // 낱말 가운데는 안 걸린다
   });
 
   testWidgets('퀴즈: 영어 화면의 문제와 보기가 낱말 뜻으로 나오고, 옮긴 뜻이 같은 보기는 없다', (t) async {

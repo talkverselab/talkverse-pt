@@ -162,12 +162,12 @@ class _TravelWordsScreenState extends State<TravelWordsScreen> with ScriptReload
             decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(12)),
             child: Text(u.emoji, style: const TextStyle(fontSize: 22)),
           ),
-          title: Text('$n. ${u.title}', style: const TextStyle(color: AppColors.sumi, fontSize: 15, fontWeight: FontWeight.w800)),
+          title: Text('$n. ${tr(u.title)}', style: const TextStyle(color: AppColors.sumi, fontSize: 15, fontWeight: FontWeight.w800)),
           subtitle: Text('${u.words.take(3).map((w) => w.tl).join(' · ')} …  ${trf('{0}낱말 · 아는 낱말 {1}', [u.words.length, k])}',
               maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: AppColors.muted, fontSize: 12.5)),
           trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
           onTap: () async {
-            await openPane(context, (_) => TravelUnitScreen(title: '${u.emoji} ${u.title}', words: u.words));
+            await openPane(context, (_) => TravelUnitScreen(title: '${u.emoji} ${tr(u.title)}', words: u.words));
             _load();
           },
         ),

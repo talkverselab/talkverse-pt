@@ -107,10 +107,10 @@ class _KeyboardPracticeScreenState extends State<KeyboardPracticeScreen> {
           key: ValueKey('kbd-${s.id}'),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
           onTap: () async {
-            await openFull(context, (_) => TypingScreen(id: s.id, title: s.title, items: s.items));
+            await openFull(context, (_) => TypingScreen(id: s.id, title: tr(s.title), items: s.items));
             _load();
           },
-          title: Text('$n. ${s.title} · ${trf('{0}문장', [s.items.length])}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+          title: Text('$n. ${tr(s.title)} · ${trf('{0}문장', [s.items.length])}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           subtitle: Text(s.items.first.tl, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
           trailing: Icon(done ? Icons.check_circle : Icons.chevron_right, color: done ? AppColors.matcha : AppColors.muted),
         ),

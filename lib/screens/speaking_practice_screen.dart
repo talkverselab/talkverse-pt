@@ -461,7 +461,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       child: Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text(trf('{0} · {1}단계', [widget.meta?.title ?? widget.dialogue?.title ?? '', _stage])),
+        title: Text(trf('{0} · {1}단계', [tr(widget.meta?.title ?? widget.dialogue?.title ?? ''), _stage])),
         actions: [
           const KoReadingToggleAction(),
           IconButton(
@@ -616,7 +616,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
                         color: r.pass ? AppColors.oliva : AppColors.rojo),
                     title: Text(r.turn.tl, style: const TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text(
-                        trf('{0}\n인식: {1}', [r.turn.ko, r.heard.isEmpty ? '(없음)' : r.heard]),
+                        trf('{0}\n인식: {1}', [tr(r.turn.ko), r.heard.isEmpty ? tr('(없음)') : r.heard]),
                         style: const TextStyle(fontSize: 12, height: 1.4)),
                     isThreeLine: true,
                     trailing: IconButton(

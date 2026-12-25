@@ -103,7 +103,7 @@ class _SheetState extends State<_Sheet> {
             ],
             const SizedBox(height: 12),
             if (UiLang.code == 'ko') // 한글 소리 비교는 한국어 화면에서만
-            _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), c),
+            _box(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [tr(s.korSim), tr(s.korDiff)]), c),
           ],
         ),
       ),
