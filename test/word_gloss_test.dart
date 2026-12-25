@@ -155,7 +155,7 @@ void main() {
       }
     }
 
-    for (final p in ['dialogues/L1', 'pt-PT/dialogues/male', 'pt-PT/dialogues/female']) {
+    for (final p in ['dialogues/L1', 'pt-PT/dialogues/male', 'pt-PT/dialogues/female', 'grammar/sense_course']) {
       take(json.decode(File('assets/data/$p.json').readAsStringSync()));
     }
     expect(notes.length, greaterThan(500));
@@ -163,7 +163,7 @@ void main() {
       await use(c);
       expect([for (final k in notes) if (tr(k) == k) k], isEmpty, reason: c);
     }
-    final joined = RegExp(r"'[^'\n]*\$\{\w+\.note!?\}");
+    final joined = RegExp(r"'[^'\n]*\$(\{\w+\.note!?\}|note\b)");
     expect([
       for (final d in ['lib/screens', 'lib/widgets'])
         for (final f in Directory(d).listSync().whereType<File>())
