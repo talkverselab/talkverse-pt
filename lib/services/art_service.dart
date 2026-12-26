@@ -32,8 +32,8 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  /// 그림이 옛(틀린) 뜻으로 그려진 낱말 — 「사실」(fato 는 양복)·「이자」(juro 는 맹세한다)·「시험 합격」(passe 는 정기권). 그림 없이 보인다(12-26).
-  static const _wrongArt = ['fato', 'juro', 'passe'];
+  /// 그림이 옛(틀린) 뜻으로 그려진 낱말 — 「사실」(fato 는 양복)·「이자」(juro 는 맹세한다)·「시험 합격」(passe 는 정기권)·「빌려주다」(prestar 는 제공하다)·「마음에 들다」(como 는 어떻게)·「공놀이」(tocar 는 만지다·연주하다)·「곶」(cabo 는 끝부분·케이블). 그림 없이 보인다(12-26).
+  static const _wrongArt = ['fato', 'juro', 'passe', 'prestar', 'como', 'tocar', 'cabo'];
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 

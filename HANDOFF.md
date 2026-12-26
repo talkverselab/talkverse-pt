@@ -13,6 +13,10 @@
 - 기다리는 것: 필수 회화 10편 공개(숨김 풀기)·그림·음성, 다시 그릴 장면 8편, 다시 녹음 1줄, L1 맨 위 줄 화면 컷, 빌드 56 PC 백업(PC 재개 뒤), 기기에서 켜 보는 확인.
 - 사용자 허용(12-25): 서버 읽기·쓰기는 묻지 않고, **지우기만 uk 승인**. 정할 것은 고르는 창 + 알림으로 이 창에서 직접 묻기. 하위 에이전트는 Fable, 번역·제미나이 검수만 Opus 5.6. 기억 파일은 `~/.claude-debug/projects/-Users-talkverse-talkverse-pt/memory/` 에 있음(world 에서 안 보이면 여기를 읽기).
 
+## ▶ 12-26 단어장 이상 낱말 넷째 회(uk WORDFIX4)
+- 뺌: imbecil(욕) — `word_filter.dart` + words_pt.json 의 x(서버로도 나감). 그대로 둔 것: mama(보통 말로 「가슴」)·rogai·mataste·voltaste(활용형은 두기로 함)·prestar(앱의 뜻은 이미 맞음).
+- 뜻과 다른 그림 숨김 추가(`ArtService._wrongArt`, 다음 빌드부터): prestar·como·tocar·cabo. 새 그림이 오면 목록에서 뺄 것.
+
 ## ▶ 12-26 회화 그림이 대사보다 앞서가던 것 고침(다음 빌드부터)
 - 두 줄에 한 컷 → 대사 줄을 컷 수로 고르게 나눔(`ArtService.cutNo`, vi·fr 과 같은 규칙, uk CUT_SPLIT_20261226). 장면 그림을 쓰는 곳은 `episode_play_pane` 의 `SceneCut` 하나. 9줄이 넘는 그림 있는 편 8편이 어긋나 있었다.
 

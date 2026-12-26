@@ -6,6 +6,7 @@ const Set<String> kOffensiveWords = {
   'caralho', 'caralhos', 'puta', 'putas', 'porra', 'merda', 'merdas', 'cabrão', 'cabrões',
   'cona', 'conas', 'piça', 'pila', 'cu', 'sacana', 'paneleiro', 'broche', 'punheta', 'filho-da-puta',
   'mijar', 'bunda', // 몸을 가리키는 속된 말(uk 12-26)
+  'imbecil', // 사람을 낮추는 욕(uk 12-26 넷째 회)
   // 취함(12+ 기준, uk 판정 12-08) — 비속어는 아니지만 화면에서 뺀다
   'bêbado', 'bêbada', 'bêbados', 'bêbadas', 'embriagado', 'embriagada',
 };

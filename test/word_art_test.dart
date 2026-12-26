@@ -26,10 +26,14 @@ void main() {
           {'word': 'acção', 'key_512': 'old.webp'},
           {'word': 'ação', 'key_512': 'new.webp'},
           {'word': 'fato', 'key_512': 'fact.webp'},
+          for (final w in ['prestar', 'como', 'tocar', 'cabo']) {'word': w, 'key_512': '$w.webp'},
         ],
       }));
     expect(await art.urlFor('ótimo'), 'https://x/art/o.webp');
     expect(await art.urlFor('ação'), 'https://x/art/new.webp');
     expect(await art.urlFor('fato'), isNull);
+    for (final w in ['prestar', 'como', 'tocar', 'cabo']) {
+      expect(await art.urlFor(w), isNull, reason: w);
+    }
   });
 }
