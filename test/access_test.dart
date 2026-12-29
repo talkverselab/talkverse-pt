@@ -1,3 +1,6 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:portuguese_universe/data/access.dart';
 import 'package:portuguese_universe/data/entitlement.dart';
@@ -70,5 +73,37 @@ void main() {
     svc.applyPlan(const {'rev': 0, 'stages': []});
     expect(Access.stageOpen('R1'), isTrue);
     expect(Access.stageOpen('R2'), isFalse);
+  });
+
+  test('회화 첫 화면 카드: 잠긴 편을 눌러 봤어도 그 편의 대사를 보이지 않는다', () async {
+    final all = [d('R3'), d('R1', free: true), d('R2', free: true)];
+    expect(Access.cardDialogue(all, 'x_R3')!.id, 'x_R1');
+    expect(Access.cardDialogue(all, 'x_R2')!.id, 'x_R2');
+    expect(Access.cardDialogue(all, null)!.id, 'x_R1');
+    expect(Access.cardDialogue([d('R3')], 'x_R3'), isNull);
+    await Entitlement.set(true);
+    expect(Access.cardDialogue(all, 'x_R3')!.id, 'x_R3');
+  });
+
+  // 문장 카드·문장 찾기·말하기 연습은 DB 의 문장을 잠금 확인 없이 쓴다 — DB 에는 무료인 옛 이야기만 들어가야 한다.
+  // 이 시험이 깨지면 그 화면들에 Access.dialogueOpen 확인을 넣은 뒤에 자료를 더할 것(12-29, my ff33259).
+  test('DB 에 넣는 문장은 무료 옛 이야기뿐이고 유료 회화와 겹치지 않는다', () {
+    final files = Directory('assets/data/dialogues').listSync().map((f) => f.uri.pathSegments.last).where((n) => RegExp(r'^L\d').hasMatch(n)).toList();
+    expect(files, ['L1.json']);
+    expect(Access.dialogueOpen(d('L1')), isTrue);
+    String norm(String s) => s.toLowerCase().replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), ' ').trim();
+    final story = json.decode(File('assets/data/dialogues/L1.json').readAsStringSync()) as Map<String, dynamic>;
+    final db = {for (final e in story['episodes'] as List) for (final t in e['turns'] as List) norm(t['es'] as String)};
+    expect(db, isNotEmpty);
+    for (final g in ['male', 'female']) {
+      final eps = (json.decode(File('assets/data/pt-PT/dialogues/$g.json').readAsStringSync()) as List).cast<Map<String, dynamic>>();
+      final paid = {
+        for (final e in eps)
+          if (!Access.dialogueOpen(Dialogue.fromJson(e)))
+            for (final t in Dialogue.fromJson(e).turns) norm(t.tl),
+      };
+      expect(paid, isNotEmpty);
+      expect(db.intersection(paid), isEmpty, reason: g);
+    }
   });
 }

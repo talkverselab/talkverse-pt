@@ -20,6 +20,13 @@ class Access {
   static bool dialogueFree(Dialogue d) => d.free || d.region == 'L1';
   static bool dialogueOpen(Dialogue d) => premium || dialogueFree(d);
 
+  /// 회화 첫 화면 카드(첫 대사와 그림이 보인다)에 올릴 편 — 마지막으로 연 편, 그 편이 잠겼으면 열려 있는 첫 편(12-29).
+  /// 잠긴 편도 눌러 보면 「마지막으로 연 편」이 되어 첫 대사가 이용권 없이 보였다.
+  static Dialogue? cardDialogue(List<Dialogue> all, String? lastId) {
+    final open = all.where(dialogueOpen);
+    return open.where((d) => d.id == lastId).firstOrNull ?? open.firstOrNull;
+  }
+
   /// 커리큘럼 단계(또는 옛 R 레벨) 키.
   static bool stageFree(String key) => CurriculumService.instance.stageFree(key);
   static bool stageOpen(String key) => premium || stageFree(key);

@@ -88,21 +88,21 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> with ScriptRelo
   }
 }
 
-/// 「오늘의 컷」 — 마지막으로 열었던 편(없으면 현재 레벨 첫 편)의 장면 컷 + 읽기 시작(시안 02 홈).
+/// 「오늘의 컷」 — 마지막으로 열었던 편(없거나 잠겼으면 열려 있는 첫 편)의 장면 컷 + 읽기 시작(시안 02 홈).
 class _TodayCut extends StatelessWidget {
   const _TodayCut();
 
   @override
   Widget build(BuildContext context) {
     final svc = DialogueService.instance;
-    final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
-    final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
+    final d = Access.cardDialogue(svc.all, svc.lastOpenedId);
     if (d == null) return const SizedBox.shrink();
+    final resumed = d.id == svc.lastOpenedId;
     final wide = isWide(context);
     final t = d.turns.first;
     // 머리 줄 레벨 = 정규과정 레벨(편의 cliff, L1~L4). 옛 문법 단계 이름(R1 「L1 · 활용 골격」)은 L4 편에도 「L1」로 보여 헷갈렸다(12-08 화면 찍기).
     final info = Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-      Text(tr(last == null ? '오늘의 컷' : '이어서 읽기'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.beni, letterSpacing: 1)),
+      Text(tr(resumed ? '이어서 읽기' : '오늘의 컷'), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.beni, letterSpacing: 1)),
       const SizedBox(height: 4),
       Text('${d.emoji} ${tr(d.title)}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.sumi)),
       const SizedBox(height: 2),
