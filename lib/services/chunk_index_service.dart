@@ -1,3 +1,6 @@
+import 'package:flutter/foundation.dart' show visibleForTesting;
+
+import '../data/access.dart';
 import '../embed.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
@@ -11,7 +14,11 @@ class IndexedSentence {
   final String ko; // 뜻
   final String source; // '회화 · 제목' | '문법 · 강의'
   final String gender; // TTS 음성
-  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender);
+  final int? grammarStep; // 문법 예문이면 강의 번호, 회화 줄은 null(DB 에는 무료 옛 이야기만 — test/access_test.dart)
+  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender, {this.grammarStep});
+
+  /// 이용권 없이 잠긴 문법 강의의 예문은 찾기에 나오지 않는다(12-29). 결제하면 바로 열리게 찾을 때마다 본다.
+  bool get open => grammarStep == null || Access.grammarStepOpen(grammarStep!);
 }
 
 /// 청크 = 단어 1개 또는 이어진 단어 2~3개. 검색어가 들어간 청크별로 문장을 모은다.
@@ -31,7 +38,8 @@ class ChunkIndexService {
   final Map<String, Map<String, int>> _surface = {}; // 정규화 청크 → 원형 빈도
   bool _loaded = false;
 
-  List<IndexedSentence> get all => _all;
+  /// 지금 찾을 수 있는 문장(잠긴 것 제외).
+  List<IndexedSentence> get all => [for (final s in _all) if (s.open) s];
 
   Future<void> ensureLoaded() async {
     if (_loaded) return;
@@ -41,7 +49,7 @@ class ChunkIndexService {
     };
     final turns = await appDb.select(appDb.turns).get();
     for (final t in turns) {
-      _add(IndexedSentence(
+      add(IndexedSentence(
         t.es,
         t.rd ?? '',
         t.ko ?? '',
@@ -54,8 +62,8 @@ class ChunkIndexService {
         for (final ex in (p['examples'] as List? ?? const []).whereType<Map>()) {
           final tl = '${ex['tl'] ?? ''}';
           if (tl.isEmpty) continue;
-          _add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
-              trf('문법 · {0}', [tr(l.title)]), 'female'));
+          add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
+              trf('문법 · {0}', [tr(l.title)]), 'female', grammarStep: l.number));
         }
       }
     }
@@ -64,7 +72,8 @@ class ChunkIndexService {
 
   static final _wordRe = RegExp(r"[\p{L}\p{M}\p{N}'’-]+", unicode: true);
 
-  void _add(IndexedSentence s) {
+  @visibleForTesting
+  void add(IndexedSentence s) {
     final idx = _all.length;
     _all.add(s);
     final raw = _wordRe.allMatches(s.tl).map((m) => m.group(0)!).toList();
@@ -100,8 +109,9 @@ class ChunkIndexService {
   };
 
   List<String> topWords(int n) {
-    final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1 && !_names.contains(e.key)).toList()
-      ..sort((a, b) => b.value.length.compareTo(a.value.length));
+    int n0(Set<int> ids) => ids.where((i) => _all[i].open).length;
+    final singles = [for (final e in _index.entries) if (n0(e.value) case final c when c > 0) MapEntry(e.key, c)].where((e) => !e.key.contains(' ') && e.key.length > 1 && !_names.contains(e.key)).toList()
+      ..sort((a, b) => b.value.compareTo(a.value));
     return [for (final e in singles.take(n)) _display(e.key)];
   }
 
@@ -118,17 +128,18 @@ class ChunkIndexService {
   List<ChunkHit> search(String query) {
     final q = query.trim();
     if (q.isEmpty) return const [];
+    final visible = all;
     // 한글 → 뜻·독음에서 찾는다.
     if (_hasHangul(q)) {
       final hits = [
-        for (final s in _all)
+        for (final s in visible)
           if (s.ko.contains(q) || s.rd.contains(q)) s,
       ];
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
     final nq = _norm(q);
     if (nq.isEmpty) return const [];
-    final keys = _index.keys.where((k) => k.contains(nq)).toList()
+    final keys = _index.keys.where((k) => k.contains(nq) && _index[k]!.any((i) => _all[i].open)).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
         final eb = b == nq ? 0 : (b.startsWith(nq) ? 1 : 2);
@@ -138,11 +149,11 @@ class ChunkIndexService {
       });
     final out = [
       for (final k in keys.take(40))
-        ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+        ChunkHit(_display(k), [for (final i in _index[k]!) if (_all[i].open) _all[i]]),
     ];
     // 다른 화면 언어에서는 화면에 보이는 뜻에서도 찾는다(12-26) — 포르투갈어로 찾은 것 뒤에 붙인다
     if (UiLang.code != 'ko') {
-      final byMeaning = meaningHits(_all, q);
+      final byMeaning = meaningHits(visible, q);
       if (byMeaning.isNotEmpty) out.add(ChunkHit(q, byMeaning));
     }
     return out;

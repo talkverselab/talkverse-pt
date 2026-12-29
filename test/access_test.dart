@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:portuguese_universe/data/access.dart';
 import 'package:portuguese_universe/data/entitlement.dart';
+import 'package:portuguese_universe/services/chunk_index_service.dart';
 import 'package:portuguese_universe/services/curriculum_service.dart';
 import 'package:portuguese_universe/services/dialogue_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -105,5 +106,23 @@ void main() {
       expect(paid, isNotEmpty);
       expect(db.intersection(paid), isEmpty, reason: g);
     }
+  });
+
+  test('문장 찾기: 잠긴 문법 강의의 예문은 이용권이 있을 때만 나온다', () async {
+    final idx = ChunkIndexService.instance
+      ..add(const IndexedSentence('Zebra azul.', '제브라', '파란 얼룩말', '문법 · 2', 'female', grammarStep: 2))
+      ..add(const IndexedSentence('Zebra verde.', '제브라', '초록 얼룩말', '문법 · 3', 'female', grammarStep: 3))
+      ..add(const IndexedSentence('Zebra preta.', '제브라', '검은 얼룩말', '회화', 'female'));
+    Set<String> found(String q) => {for (final h in idx.search(q)) for (final s in h.sentences) s.tl};
+    expect(found('zebra'), {'Zebra azul.', 'Zebra preta.'});
+    expect(found('얼룩말'), {'Zebra azul.', 'Zebra preta.'}); // 뜻으로
+    expect(found('제브라'), {'Zebra azul.', 'Zebra preta.'}); // 독음으로
+    expect(idx.search('verde'), isEmpty);
+    expect(idx.topWords(9), isNot(contains('verde')));
+    expect(idx.all.length, 2);
+    await Entitlement.set(true); // 결제하면 다시 읽지 않아도 열린다
+    expect(found('zebra'), contains('Zebra verde.'));
+    expect(idx.search('verde'), isNotEmpty);
+    expect(idx.topWords(9), contains('verde'));
   });
 }
